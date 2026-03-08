@@ -1,13 +1,13 @@
 ---
 team: world
 actions:
-  addRepo: null
+  addRepo: world-goblins
   removeRepo: null
   triggersBuild: false
-  triggersRebuild: false
-  triggersRepoAdd: false
+  triggersRebuild: true
+  triggersRepoAdd: true
   triggersRepoRemove: false
-  triggersNoCheck: false
+  triggersNoCheck: true
 repos:
   system-goblins:
     version: null
@@ -22,8 +22,10 @@ repos:
     packages: []
     debug: []
   world-goblins:
-    version: null
-    packages: []
+    version: 21.1.8-1
+    packages:
+      - llvm21-21.1.8-1-x86_64.pkg.tar.zst
+      - llvm21-libs-21.1.8-1-x86_64.pkg.tar.zst
     debug: []
   world-gremlins:
     version: null
