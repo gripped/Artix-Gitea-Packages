@@ -2,7 +2,7 @@
 
 pkgname=sl-artixinstall-git
 pkgver=0.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Multi-init Artix edition of Arch Linux Installer TUI"
 arch=('any')
 url="https://github.com/slsrepo/t2archinstall-variants"
