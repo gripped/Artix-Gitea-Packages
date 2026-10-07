@@ -1,8 +1,8 @@
 # Maintainer: Sl (Shahaf Levi) <arch@slsrepo.com>
 
 pkgname=sl-artixinstall-git
-pkgver=0.1
-pkgrel=2
+pkgver=0.2.0
+pkgrel=1
 pkgdesc="Multi-init Artix edition of Arch Linux Installer TUI"
 arch=('any')
 url="https://github.com/slsrepo/t2archinstall-variants"
