@@ -1,8 +1,9 @@
-# Maintainer: Antonio Rojas <arojas@archlinux.org>
+# Maintainer: Cory Sanin <corysanin@artixlinux.org>
+# Contributor: Antonio Rojas <arojas@archlinux.org>
 # Contributor: Adam Fontenot <fontenot@ucla.edu>
 
 pkgname=libheif
-pkgver=1.23.6
+pkgver=1.23.7
 pkgrel=1
 pkgdesc='An HEIF and AVIF file format decoder and encoder'
 arch=(x86_64)
@@ -38,7 +39,7 @@ optdepends=('libjpeg-turbo: for heif-dec and heif-enc'
             'rav1e: rav1e encoder'
             'svt-av1: svt-av1 encoder')
 source=(git+https://github.com/strukturag/libheif#tag=v$pkgver)
-sha256sums=('3a14caa51845aabc12da553bd0b19320e31e5fe02ad4f9aae2181d2068f6154f')
+sha256sums=('05639954accb6829525d59877c064c020f186b18baac9ab2f711fd522c8e1a27')
 
 build() {
   cmake -B build -S $pkgname \
