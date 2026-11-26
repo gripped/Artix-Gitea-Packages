@@ -1,10 +1,10 @@
 ---
-version: 3.2-2
+version: 3.3-1
 pkgbase:
   name: nvme-cli
   pkgdesc: NVM-Express user space tooling for Linux
-  pkgver: 3.2
-  pkgrel: 2
+  pkgver: 3.3
+  pkgrel: 1
   url: https://github.com/linux-nvme/nvme-cli
   install: nvme-cli.install
   arch:
@@ -23,9 +23,9 @@ pkgbase:
     - libudev
     - util-linux
   source:
-    - nvme-cli-3.2.tar.gz::https://github.com/linux-nvme/nvme-cli/archive/v3.2.tar.gz
+    - nvme-cli-3.3.tar.gz::https://github.com/linux-nvme/nvme-cli/archive/v3.3.tar.gz
   sha256sums:
-    - 8ad36c9fe68a01e73e0dd542afdc38cc51309ed185fa9b80e4b0a8c61831a235
+    - 41cb53ccc6aa2c7678fefef5a047f7920f0c31dee34e3cc96ea4389d236d6fe5
 pkgname:
   - name: nvme-cli
 # generated with artixpkg 0.40.0-1-any
