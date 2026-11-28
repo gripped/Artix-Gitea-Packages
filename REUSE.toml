@@ -15,6 +15,7 @@ SPDX-License-Identifier = "0BSD"
 path = [
     "remove-cov.patch",
     "use-system-certificates.patch",
+    "python-httplib2-0.31.2-remove-flake8.patch",
 ]
 SPDX-FileCopyrightText = "python-httplib2 contributors"
 SPDX-License-Identifier = "MIT"

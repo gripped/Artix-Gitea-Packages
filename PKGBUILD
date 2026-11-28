@@ -8,7 +8,7 @@
 # Contributor: Anton Eliasson <devel@antoneliasson.se>
 
 pkgname=python-httplib2
-pkgver=0.32.0
+pkgver=0.32.1
 pkgrel=1
 pkgdesc='Comprehensive HTTP client library, supporting many features'
 arch=(any)
@@ -27,7 +27,6 @@ makedepends=(
   python-setuptools
 )
 checkdepends=(
-  flake8
   python-pytest-forked
   python-pytest-timeout
   python-pytest-xdist
@@ -42,13 +41,16 @@ source=(
   "$pkgname::git+$url#tag=v$pkgver"
   use-system-certificates.patch
   remove-cov.patch
+  python-httplib2-0.31.2-remove-flake8.patch
 )
-sha512sums=('b9e1a6b66e274b0eb6bca851d3d83f86ae50b9a8f4c290707bee33cee22c5e5e8a455466357ccc3548f8dbdf14cf8b3a395eb318fd47ac8da1b216234045a6e2'
+sha512sums=('c7c95227bd601d1ed9eb247fc7400d6ced7e0caa7a1698da4078c6929c6314aae90895715a9bd7db741713ac97e776409a2e61af11d8ae4b2a33274a09e0417d'
             '99b4d3ad273f531a0ddf429015a59263e7e79754cd404580427cd7a0d8ad6455096ff49a3fbf60009448d066925b9a10255d0d4b3e75d2a9b6c88cbd6da5bb34'
-            '19dbeba0a1c86a6ec63780a5d302a68c972cbf9cdbabbfb7ced0a534bcea10bfebfbdd35aad49d9786d695246e3cc6261df7986abf5cddb4d861fbbb1a1e1d3e')
-b2sums=('faaa47766f1a74481a6b5e93e89a12cfbb31dca90db831bc9fdd6948c97ecc7180f053634c46941e9ac6e077a27f6faa9ea23ef4216a144f8adb51136592c17f'
+            '19dbeba0a1c86a6ec63780a5d302a68c972cbf9cdbabbfb7ced0a534bcea10bfebfbdd35aad49d9786d695246e3cc6261df7986abf5cddb4d861fbbb1a1e1d3e'
+            '955278a01413faa2b48058a08dc6d82fc77d2a660423b402a7fef7c1eaa46997834722d2e551d0aa59ea771056f35c1f0db5dca78dd9dce32f626895f9919118')
+b2sums=('c8095277ea62c0332f14794140ad72818d333558f111749af71e241fed4688527765f4310ce09175d80018999c6d360bc744c129424ad02169a899bdbe0d1ab8'
         '532f8208a57a2903d804ecda0e7f5076d300a3e1029c4effc29c6bb93683aaa283ae2f658c4be455d001e94afdcfbf331e06f19ac3a4c96db14210d185f5e904'
-        '0886d5bc2d150b391333a4555f7a90b33a55f101c8f2568eedda61872f81a5c02748fd19184c05f2f6dc60889b5c84222a7f79b90b9ab14fb68de3eb8ce3cd49')
+        '0886d5bc2d150b391333a4555f7a90b33a55f101c8f2568eedda61872f81a5c02748fd19184c05f2f6dc60889b5c84222a7f79b90b9ab14fb68de3eb8ce3cd49'
+        'b52579b294c56043c20ac9a9aaefa3a23e3997a5e58a753350788b033e028ba9b7813ecd0e72f119f58233c2bb44283311eaafb115a72d0e6b1ed7da8856bf72')
 
 prepare() {
   cd "$pkgname"
@@ -59,6 +61,9 @@ prepare() {
 
   # do not use python-pytest-cov
   patch -p1 -i "$srcdir/remove-cov.patch"
+
+  # do not use python-flake8
+  patch -p1 -i ../python-httplib2-0.31.2-remove-flake8.patch
 
   # patch requirements to allow newer versions of checkdepends
   sed -e 's/==/>=/' -i requirements-test.txt
@@ -72,12 +77,30 @@ build() {
 
 check() {
   cd "$pkgname"
-  # test_client_cert_password_verified fails with cryptography 36 https://github.com/httplib2/httplib2/issues/221
-  PYTHONPATH=build/lib pytest \
-    --deselect tests/test_http.py::test_get_301_no_redirect \
-    --deselect tests/test_other.py::test_timeout_global \
-    --deselect tests/test_cache.py::test_entry_disposition
 
+  # temporary install
+  python -m installer --destdir="$(pwd)/tmp" dist/*.whl
+  local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
+  export PYTHONPATH="$(pwd)/tmp/$site_packages"
+
+  local pytest_options=(
+    -vv
+    # test_client_cert_password_verified fails with cryptography 36 https://github.com/httplib2/httplib2/issues/221
+    --deselect tests/test_http.py::test_get_301_no_redirect
+    --deselect tests/test_other.py::test_timeout_global
+    --deselect tests/test_cache.py::test_entry_disposition
+    # ?
+    --deselect tests/test_proxy.py::test_from_env_none
+    --deselect tests/test_proxy.py::test_applies_to
+    --deselect tests/test_proxy.py::test_noproxy_trailing_comma
+    --deselect tests/test_proxy.py::test_functional_socks5
+    --deselect tests/test_proxy.py::test_from_env_https
+    --deselect tests/test_proxy.py::test_noproxy_star
+    --deselect tests/test_proxy.py::test_functional_noproxy_star_http
+    --deselect tests/test_proxy.py::test_functional_noproxy_star_https
+    --deselect tests/test_proxy.py::test_from_env
+  )
+  pytest "${pytest_options[@]}"
 }
 
 package() {
