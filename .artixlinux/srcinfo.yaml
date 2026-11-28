@@ -1,10 +1,10 @@
 ---
-version: 51.0-1
+version: 51.0-2
 pkgbase:
   name: gnome-connections
   pkgdesc: Remote desktop client for the GNOME desktop environment
   pkgver: 51.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://apps.gnome.org/Connections/
   arch:
     - x86_64
@@ -43,7 +43,7 @@ pkgbase:
   b2sums:
     - 0cf61f7e82dec11cb3d923dfea83fe9dd5379ae2a962896c4e2e8402b508fb7daa247e09fbe4fd909845970dc935120d153f2f6db145407aded86bb4333d08cc
     - SKIP
-    - 5c4026d67d6f5771b7ace9d2c5b4a73d5f4980dcf8ca1b50f9266fe3c110f53d6d08a32373611eae81f2b3fbfd56a91a47445bccb4700e757ddd852d61f2e8e7
+    - 11a7432960b0bf279103d647daf928439e61792e07a3af0a74efff2fac725108983322759078ef36aa42f94bc75f5d3842f5e609acc23dae74d0a47ebe1e2cb7
 pkgname:
   - name: gnome-connections
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
