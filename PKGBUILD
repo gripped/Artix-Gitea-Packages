@@ -2,7 +2,7 @@
 # Contributor: Alexander Jacocks <alexander@redhat.com>
 
 pkgname=ansible-navigator
-pkgver=26.11.0
+pkgver=26.11.1
 pkgrel=1
 pkgdesc="A text-based user interface (TUI) for Ansible"
 url="https://github.com/ansible/ansible-navigator"
@@ -14,7 +14,7 @@ optdepends=('ansible: check official ansible collections'
             'docker: To use docker as a container runtime'
             'podman: To use podman as a container runtime')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('d01cd8c07f90ad8d2cc1d5754afcd17074baa61cc2e8759914cb2ebe4c9b6d24')
+sha256sums=('a08ae0e420a25ee9515a6519e6acfd6e60bb13ff1a094173216e6e282b75d4cd')
 
 build() {
 	cd "${pkgname}-${pkgver}"

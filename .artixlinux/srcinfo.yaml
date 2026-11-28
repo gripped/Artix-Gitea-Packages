@@ -1,9 +1,9 @@
 ---
-version: 26.11.0-1
+version: 26.11.1-1
 pkgbase:
   name: ansible-navigator
   pkgdesc: A text-based user interface (TUI) for Ansible
-  pkgver: 26.11.0
+  pkgver: 26.11.1
   pkgrel: 1
   url: https://github.com/ansible/ansible-navigator
   arch:
@@ -27,9 +27,9 @@ pkgbase:
     - 'docker: To use docker as a container runtime'
     - 'podman: To use podman as a container runtime'
   source:
-    - ansible-navigator-26.11.0.tar.gz::https://github.com/ansible/ansible-navigator/archive/refs/tags/v26.11.0.tar.gz
+    - ansible-navigator-26.11.1.tar.gz::https://github.com/ansible/ansible-navigator/archive/refs/tags/v26.11.1.tar.gz
   sha256sums:
-    - d01cd8c07f90ad8d2cc1d5754afcd17074baa61cc2e8759914cb2ebe4c9b6d24
+    - a08ae0e420a25ee9515a6519e6acfd6e60bb13ff1a094173216e6e282b75d4cd
 pkgname:
   - name: ansible-navigator
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
