@@ -1,9 +1,9 @@
 ---
-version: 0.24.20-1
+version: 0.25-1
 pkgbase:
   name: mpd
   pkgdesc: Flexible, powerful, server-side application for playing music
-  pkgver: 0.24.20
+  pkgver: 0.25
   pkgrel: 1
   url: https://www.musicpd.org/
   arch:
@@ -61,7 +61,6 @@ pkgbase:
     - libgcc
     - libgme
     - libmad
-    - libmms
     - libmodplug
     - libmpcdec
     - libnfs
@@ -77,7 +76,7 @@ pkgbase:
   backup:
     - etc/mpd.conf
   source:
-    - mpd::git+https://github.com/MusicPlayerDaemon/MPD?signed#tag=v0.24.20
+    - mpd::git+https://github.com/MusicPlayerDaemon/MPD?signed#tag=v0.25
     - mpd.conf
     - mpd.sysusers
     - mpd.tmpfiles
@@ -85,13 +84,13 @@ pkgbase:
   validpgpkeys:
     - 0392335A78083894A4301C43236E8A58C6DB4512
   sha512sums:
-    - b5882c18a3f4b24771a56ab107a986fe2b8548a8cf54d3b50c027c005ed13fbd4dd71686448843225b29899be1a116ef7151b58dac931de43da04cd87ff42be5
+    - 7aa1c8e3b99b3dcd4eb22627bb9076db6d9f91ddcb2416237f9f07a6cce0ab41da6cacae94ca57d485c8d25bc0a565fac0089c4ddddc106c31be7b8d8129bdce
     - 25a823740d92da8e186916701413114142eb6ad91a172c592e68b569c8e4f50fa99580e555ccf6cd31fc4f55a09bfe0278efa46e4e76ee0fe02846292fadf3c1
     - d66c1d771160ee1781a05e57f383acc466babb29924c07d83ac0e763c14380dd1f279ba7b4aec508dc70245370d9732b4bc6287df1a2e06a920f3b73551d3032
     - db473db27cd68994c3ee26e78e0fb34d13126301d8861563dcc12a22d62ecb14c4ffb1e0798c6aaccdff34e73bae3fbeeff7b42606c901a2d35e278865cdf35d
     - c1782b82f9db1d30aece43a07230c5d57370f2494a16e108af03815d83968805472f10f53ea5495cf0e08ff8f245430c3c3bc44025af43aaf9ecd12fcd6afc6c
   b2sums:
-    - d0a34f7ddf0bdba567f5b456c442171e9a6baf5d1ab52e80977159af4dbd0a59d0ea4198ec70369fed63f0059860f9e38d764f0e957e58b0d5716d8011c0fd46
+    - 65492957bb69ff1c33e49e176df860b1fbc2e192695a984d17a174120c68173f3e1fb85f6d305b10bc6bea37dc74cf6ff13b85af1d35cbf398966489ee3ff911
     - 0969a3c477b6a3f34b44e067e515d7f306414dd14e0163584417b9d071e3cc825898219f7ff66ead7905b15429b8411304052d3b2b14a72e560bfabf9bf0adcf
     - 814c2314de6040e895657a8c8d62f11bc38c224a3c0ef5cbf280c0e141c80f04b0ac5026be06fd5dc4a4b764f3d91ab46f365da0a7bd466abc3aed02b0612165
     - d7b587c25dd5830c27af475a8fdd8102139d7c8fdd6f04fe23b36be030e4411582e289f575c299255ff8183096f7d47247327276f9a24641cbd032d9675b837a
@@ -106,7 +105,6 @@ pkgname:
       - libgcc
       - libgme
       - libmad
-      - libmms
       - libmodplug
       - libmpcdec
       - libnfs
