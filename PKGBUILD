@@ -95,16 +95,16 @@ source=(
   "git+https://github.com/tdlib/td.git#commit=${_td_commit}"
   # We're vendoring wallet-engine because tdesktop requires a massive patch against it.
   wallet-engine-${_wallet_engine_ver}.tar.gz::https://github.com/i582/wallet-engine/archive/refs/tags/v${_wallet_engine_ver}.tar.gz
-  https://github.com/desktop-app/patches/raw/refs/heads/master/wallet-engine.patch
+  0001-wallet-engine.patch
 )
 sha512sums=('63e1649120de004530961b9fae6a3a0cb015af8ad24d2aba60bf2187e442a7a2cad02a876682a3b1bd8e6526de0c8b1457890caad6be0f18d935a3e832fe3702'
             'b77517cefa298b6420890a060fc917fb0d95ebf7b2c2a60fc491203859da3296fe33229ea03f53032642ed0eb14ef118916f9099ed0f0ba7c643dcb684d1d891'
             'f1a38de20459c5b780c98aaab037fdf34357980e7f3b93c4b523636d016ca4ffc9d9679c2ee4a246b138ef0474b8190d2db1874b204c006b0f30b3c950c62ff6'
-            'SKIP')
+            '02a56630652d9fbf80a78a4aba46d64a6a32cc9768dab8465a5ede75686895d10716b9ade03957eefdbec50abb4d93788352bf507f782a7e9b9f890ff2eca91d')
 
 prepare() {
   cd wallet-engine-${_wallet_engine_ver}
-  patch -Np1 -i "$srcdir"/wallet-engine.patch
+  patch -Np1 -i "$srcdir"/0001-wallet-engine.patch
   cargo fetch --locked --target host-tuple
 }
 
