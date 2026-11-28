@@ -1,10 +1,10 @@
 ---
-version: 1.6.1-2
+version: 1.9.2-1
 pkgbase:
   name: python-aioquic
   pkgdesc: QUIC and HTTP/3 implementation in Python
-  pkgver: 1.6.1
-  pkgrel: 2
+  pkgver: 1.9.2
+  pkgrel: 1
   url: https://github.com/aiortc/aioquic
   arch:
     - x86_64
@@ -25,11 +25,11 @@ pkgbase:
     - python-pyopenssl
     - python-service-identity
   source:
-    - https://files.pythonhosted.org/packages/source/a/aioquic/aioquic-1.6.1.tar.gz
+    - https://files.pythonhosted.org/packages/source/a/aioquic/aioquic-1.9.2.tar.gz
   sha256sums:
-    - 9a10d20e69b5914d6fa034becb30ab75ef6a777a3f1b16623ca599e9291c0a5c
+    - badbe512bc69f45e52414159a050140eab0f7ba3f91aab228e55dfa42f409504
   b2sums:
-    - ea5b965bf35e27a0bed0b71d48c0c175b67487d47026ecba2d499db37b4126fb017be1780ac796eb9cea8a4c64ccd97c063dbb812dab126c02262b3d1887aa4e
+    - a1aa29577e821fcaec7bed0ba0c5b17f48e67c6bd946d85eee2a283936e85cfeeada4ec4c3122c83d49c0934acf5dba68201a3254aa09cf772cecc72ac99ad08
 pkgname:
   - name: python-aioquic
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
