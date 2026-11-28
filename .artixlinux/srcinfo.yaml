@@ -1,9 +1,9 @@
 ---
-version: 3.33.0-1
+version: 3.34.0-1
 pkgbase:
   name: python-aiogram
   pkgdesc: A modern and fully asynchronous framework for Telegram Bot API
-  pkgver: 3.33.0
+  pkgver: 3.34.0
   pkgrel: 1
   url: https://github.com/aiogram/aiogram
   arch:
@@ -51,9 +51,9 @@ pkgbase:
     - 'python-cryptography: webhook signature verification support'
     - 'python-pytest: aiogram.test pytest plugin support'
   source:
-    - git+https://github.com/aiogram/aiogram.git#tag=v3.33.0
+    - git+https://github.com/aiogram/aiogram.git#tag=v3.34.0
   b2sums:
-    - 7f069b1333bc0f69b444592ba328a13bd6317039beca1d7567fd93086d8cfb2d8af71ea8404f21da394d7381cd9fc70afaf10299929672728855a606a9b2eff5
+    - b62e57ae12c2d2941ea07ed6b528106779b217b354da7bcbce56f66a123afd20d07153f5677723eef8f59a148ef0cfc74fd8510212d743e56085a0df4671a0ae
 pkgname:
   - name: python-aiogram
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

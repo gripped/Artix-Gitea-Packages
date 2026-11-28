@@ -3,7 +3,7 @@
 # Contributor: Evgeniy Filimonov <evgfilim1@gmail.com>
 
 pkgname=python-aiogram
-pkgver=3.33.0
+pkgver=3.34.0
 pkgrel=1
 pkgdesc="A modern and fully asynchronous framework for Telegram Bot API"
 arch=('any')
@@ -54,7 +54,13 @@ optdepends=(
   'python-pytest: aiogram.test pytest plugin support'
 )
 source=("git+$url.git#tag=v$pkgver")
-b2sums=('7f069b1333bc0f69b444592ba328a13bd6317039beca1d7567fd93086d8cfb2d8af71ea8404f21da394d7381cd9fc70afaf10299929672728855a606a9b2eff5')
+b2sums=('b62e57ae12c2d2941ea07ed6b528106779b217b354da7bcbce56f66a123afd20d07153f5677723eef8f59a148ef0cfc74fd8510212d743e56085a0df4671a0ae')
+
+prepare() {
+  cd aiogram
+  # pytest-asyncio 1.5 rejects class-scoped instance-method fixtures.
+  sed -i '/^    @pytest.fixture(scope="class")$/a\    @classmethod' tests/test_differential_routing.py
+}
 
 build() {
   cd aiogram
