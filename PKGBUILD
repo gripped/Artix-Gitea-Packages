@@ -4,7 +4,7 @@
 # Contributor: Daniel Bermond < yahoo-com: danielbermond >
 
 pkgname=nccl
-pkgver=2.32.6
+pkgver=2.32.7
 _upstr_pkgrel=1
 pkgrel=1
 pkgdesc='Library for NVIDIA multi-GPU and multi-node collective communication primitives'
@@ -21,8 +21,8 @@ makedepends=(
   cuda
 )
 source=(git+https://github.com/NVIDIA/nccl.git#tag=v$pkgver-$_upstr_pkgrel)
-sha256sums=('e8952eecc0e68bbd8352fae63784c53471c5fbf82077ac758e0aea5bddd33910')
-b2sums=('904d04b17d632f3b8f7921c81b6cf501d7b97f60d3556ac26f9c707b613925b7928a8f1b2e818a41fe4657d8536ae8579dd58668d18016b2a270ea9b09408dda')
+sha256sums=('9b85f81dd8c1cb8eb1ad446df901843a16cd6a8037820e4c0e691f47ba63efef')
+b2sums=('11ac8e2191ba76c59007c0455fe191a8df38e8257a852d05e024547af5a803a7a72adca5f52dcf625188285faedd2a5e6ca97e55dcadb1f42bdbf545f27d4091')
 
 prepare() {
   cd $pkgname
