@@ -1,10 +1,10 @@
 ---
-version: 8.1.0-2
+version: 8.2.0-1
 pkgbase:
   name: python-redis
   pkgdesc: The Python interface to the Redis key-value store
-  pkgver: 8.1.0
-  pkgrel: 2
+  pkgver: 8.2.0
+  pkgrel: 1
   url: https://github.com/redis/redis-py
   arch:
     - any
@@ -36,11 +36,11 @@ pkgbase:
     - 'python-pyopenssl: OCSP certificate validation'
     - 'python-requests: OCSP certificate validation'
   source:
-    - python-redis::git+https://github.com/redis/redis-py#tag=v8.1.0
+    - python-redis::git+https://github.com/redis/redis-py#tag=v8.2.0
   sha512sums:
-    - 081dbed2f0365f42c4683b0f2cfe6aaed530d39490c1b1ba3966c447516267b02c1019d21e9daee2bb9bc345a1d547e9a5470d271c13c6297838daeb0194db6b
+    - 88b3bc0dbd4d3f67d9086ca668e1830e485912af1679c6f1dd63c4c5459a87b4ee5ededd72d3598145128da6c5799c52c767faf8b6f62b9b8c319c8f862ffaa4
   b2sums:
-    - a3ece7c0664d3ad213cb5e3dd407ea0f1a40becfc8005aadc1a9c855565a9495144b714774cc2feacd44d61ea212db22c79ad89804117bf4e800517fdd8e859e
+    - 89548020dccb42f3f9c3b085b2cbd1bb6c2bc48a9503021f952e876b110429c248c13f65c5d3f5f221a31a7304d1a66befebe245c45d721fb0e3e3850cebe8b7
 pkgname:
   - name: python-redis
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
