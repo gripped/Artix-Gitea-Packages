@@ -4,8 +4,8 @@
 # Contributor: Ariel AxionL <i [at] axionl [dot] me>
 
 pkgname=dns-over-https
-pkgver=2.3.10
-pkgrel=2
+pkgver=2.4.0
+pkgrel=1
 pkgdesc="Client and server software to query DNS over HTTPS, using Google DNS-over-HTTPS protocol"
 url="https://github.com/m13253/dns-over-https"
 arch=('x86_64')
@@ -15,12 +15,12 @@ backup=('etc/dns-over-https/doh-client.conf'
 provides=('dns-over-https-client' 'dns-over-https-server')
 makedepends=('go' 'git')
 options=('!lto')
-source=("$pkgname-$pkgver.tar.gz::https://github.com/m13253/dns-over-https/archive/v$pkgver.tar.gz")
-sha256sums=('9df05f730099ca1a7bae506a1532a3876a74c87e74a0e7a19c97d2363cbdfefb')
+source=("git+https://github.com/m13253/dns-over-https.git#tag=v$pkgver")
+sha256sums=('aa9b04c5600fb810e5fb9f2cf400f376363b97a2cd0002a3e524b3121fa0841d')
 
 
 build() {
-  cd "$pkgname-$pkgver"
+  cd "$pkgname"
   export GOFLAGS="-buildmode=pie -trimpath"
   export CGO_LDFLAGS="${LDFLAGS}"
   export CGO_CFLAGS="${CFLAGS}"
@@ -30,12 +30,12 @@ build() {
 }
 
 check(){
-  cd "$pkgname-$pkgver"
+  cd "$pkgname"
   go test -v ./...
 }
 
 package() {
-  cd $pkgname-$pkgver
+  cd "$pkgname"
   install -Dm755 client "$pkgdir"/usr/bin/doh-client
   install -Dm644 doh-client/doh-client.conf -t "$pkgdir"/etc/dns-over-https/
   install -Dm755 NetworkManager/dispatcher.d/doh-client -t "$pkgdir"/etc/NetworkManager/dispatcher.d/
