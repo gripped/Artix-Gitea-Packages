@@ -1,9 +1,9 @@
 ---
-version: 7.17.4-1
+version: 7.17.5-1
 pkgbase:
   name: python-coverage
   pkgdesc: A tool for measuring code coverage of Python programs
-  pkgver: 7.17.4
+  pkgver: 7.17.5
   pkgrel: 1
   url: https://coverage.readthedocs.io/en/latest/
   arch:
@@ -24,11 +24,11 @@ pkgbase:
     - glibc
     - python
   source:
-    - git+https://github.com/nedbat/coveragepy.git#tag=7.17.4
+    - git+https://github.com/nedbat/coveragepy.git#tag=7.17.5
   sha512sums:
-    - c938f0b6719735cb0ea8146afe36cdaf08cbefe8553d5fccb5ecbf896d5331c86c094dd2acaa84836a8c7fe8105924199a9dcc222a88e7ea98783a8791bc2463
+    - d55319e64ed8242f1ea08e6c845eb4d2a06e80b9ba983b7849901052080fb3ecca4e13e3dc72eff0242db3db46feaacb6d6a5a02430f2a839c9c47ff5da61ab5
   b2sums:
-    - d0c54ccdfebe3aaf1eee42a76b0fe35dceb1f777d55cf1fdbeba714cd99b03b2a049e87b227800b7c77e9e9c1715a75f92795d9a822e243a4dad13f84ded832b
+    - 4274f6376475f830b3e8d6f1e3a2d380112c60eccbb72cd2bddd8f7f9de84a481546940da0ff07343951e24ee34db37ca817b71503c957d0bac00f7713cfa4dd
 pkgname:
   - name: python-coverage
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
