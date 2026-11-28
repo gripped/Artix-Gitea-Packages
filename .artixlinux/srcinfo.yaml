@@ -1,9 +1,9 @@
 ---
-version: 5.19.0-1
+version: 5.20.0-1
 pkgbase:
   name: python-keystoneauth1
   pkgdesc: Authentication Library for OpenStack Identity
-  pkgver: 5.19.0
+  pkgver: 5.20.0
   pkgrel: 1
   url: https://docs.openstack.org/keystoneauth/latest/
   arch:
@@ -46,9 +46,9 @@ pkgbase:
     - 'python-fixtures: for betamax support'
     - 'python-yaml: for betamax support'
   source:
-    - git+https://github.com/openstack/keystoneauth.git#tag=5.19.0
+    - git+https://github.com/openstack/keystoneauth.git#tag=5.20.0
   sha512sums:
-    - 400040013c3757a397ac6a987d78926436010672c17717da2de6eccacb7229db02b7d0b8deeb6ffe44535fd445455c961c50afa1752140ab5bbc81aa1b9c4302
+    - 377a5f68be364fad0c5801e7807ed8dd487d62ca40ba675cfe65de548a9619af43f12a4215dc69f0fba4b955c2240d76e30da2308c18b82b4438ea4ca80ab1ca
 pkgname:
   - name: python-keystoneauth1
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
