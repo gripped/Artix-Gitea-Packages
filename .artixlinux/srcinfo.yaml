@@ -1,9 +1,9 @@
 ---
-version: 0.7.2-1
+version: 0.7.3-1
 pkgbase:
   name: python-wand
   pkgdesc: Ctypes-based simple MagickWand API binding for Python
-  pkgver: 0.7.2
+  pkgver: 0.7.3
   pkgrel: 1
   url: https://github.com/emcconville/wand
   arch:
@@ -23,9 +23,9 @@ pkgbase:
     - imagemagick
     - python
   source:
-    - git+https://github.com/emcconville/wand.git#tag=0.7.2
+    - git+https://github.com/emcconville/wand.git#tag=0.7.3
   sha512sums:
-    - acf7adfb6104f90d3e56b0e22bbcc6d9c09c40e0c95b62dee3e9dba4633b24d66cd655716f0641bbafbd394a8ab8fb35027c69a713ec4c0e5d3231da9aa222a9
+    - e45aed1d4efab56254e4bef11295dcb8a86c98e764e8e702964f86ae722a13fde2b0f763d75485b8ce13637202edfd03e013a0616f5a675dd5cc1ba3a3cb3206
 pkgname:
   - name: python-wand
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
