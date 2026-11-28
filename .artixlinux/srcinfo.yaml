@@ -1,9 +1,9 @@
 ---
-version: 1:1.11.0-1
+version: 1:1.12.0-1
 pkgbase:
   name: cosmic-notifications
   pkgdesc: Layer Shell notifications daemon which integrates with COSMIC
-  pkgver: 1.11.0
+  pkgver: 1.12.0
   pkgrel: 1
   epoch: 1
   url: https://github.com/pop-os/cosmic-notifications
@@ -25,9 +25,9 @@ pkgbase:
     - libxkbcommon
     - wayland
   source:
-    - git+https://github.com/pop-os/cosmic-notifications.git#tag=epoch-1.11.0
+    - git+https://github.com/pop-os/cosmic-notifications.git#tag=epoch-1.12.0
   b2sums:
-    - ed3c2db18ae989024e515b985d6d06f6e46d5669e6b2d55803cddfbbe027ed552ab9655a2376e71480deb4a57f431746cd0b18005eddec9a60532f0c13d78e18
+    - da4e32dab21232fd96ca55485721a28404c30f840ebfb860213faa8bcc3e7248cc3dccb41259ca738510c8ce0dc57b2f084680fc21be3ed4a9693eb7a79d41fa
 pkgname:
   - name: cosmic-notifications
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
