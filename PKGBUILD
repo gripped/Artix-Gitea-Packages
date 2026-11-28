@@ -3,8 +3,8 @@
 
 _name=PyMuPDF
 pkgname=python-pymupdf
-pkgver=2.1
-pkgrel=1
+pkgver=2.2
+pkgrel=2
 pkgdesc="Python bindings for MuPDF's rendering library"
 arch=(x86_64)
 url="https://github.com/pymupdf/PyMuPDF"
@@ -31,6 +31,7 @@ makedepends=(
 checkdepends=(
   mypy
   python-fonttools
+  python-pandas
   python-pillow
   python-pytest
   tesseract-data-eng
@@ -45,10 +46,10 @@ source=(
   remove-clang-and-swig-dependencies.patch
   remove-pip-call-in-tests.patch
 )
-sha512sums=('d3ed63d05b37f5d6c589ceb3713c405f46f307995fcdbe3827a227b2daf3e0a2dfb7a589ca8908d80b79bb6dba9ec2e4078e126903c3392397d8142542738ab9'
+sha512sums=('289a22b112df590f5c5fdb50872148d50aeebeacfe7dd47dfb6257dae6f649568e08d6bfe5c7a805e2a8265c708c8351145a964590440d576d95736692236ee7'
             '62c1c1abd896aee3ba3b456ad5bc03c488a30c9e5f00e7623a68005827ffc6698359b475d5aa164e68fee5d5ff586d92573c430026bf4fd86b34f4a064905009'
             '8ddd524e124d579091f98b75ab02ed87a7dc431c1d85cf9b8da645a4935d3f7c1361d6796618cb1da05be95be05a694ab9b039a42c92012434cda6283158a0e7')
-b2sums=('6f2ca40b9ee885b698457c36bb965671dea9f023909807d62879ec5fd3cb47da202b4814d6e636e46219712a2eb822c76b733f0a715c15bc27e7efeeded3fa4b'
+b2sums=('0a90dd87515cdf6777f22446d73d5c6f462ea1081b4ad41a552177d311b71ccbcaf4571dbd854f0cd981c0af19a986a1e23db16c82d3902dc8d4b9e093827f16'
         '49b7b808bb67a484c98771e330a7cae0bd41b8bce896e25413bef068353c95158163b03dd4cb8f217d571e59ae5b22d5902b96451148be0a2d7827c568dfd893'
         '411b25296ed19f033270fe62afe12fe635c6c11e7d5d078188c76bef193e28ec2b461450d1366c80e2edad919baf730342ca84f02d9adbfbe7f3bce912884d88')
 
