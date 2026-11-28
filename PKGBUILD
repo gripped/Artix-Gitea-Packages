@@ -3,7 +3,7 @@
 
 _name=ansible-compat
 pkgname=python-ansible-compat
-pkgver=26.11.0
+pkgver=26.11.1
 pkgrel=1
 pkgdesc="Functions that help interacting with various versions of Ansible"
 arch=(any)
@@ -32,8 +32,8 @@ checkdepends=(
   python-uv
 )
 source=(git+$url.git#tag=v$pkgver)
-sha256sums=('57c18989ba1c9994041ed64d450aebf190e1af6fe305fe96097eedecb58ed6db')
-b2sums=('ecb35a0b7656cee7c15bea1bdf1172a40fdbf86af4244b09d2fb0a6d4afdcafdd5a4609cb0e3b09e03cdd85e01a4c00851fb4b9f5f12b8268cf7da8ee8817e9f')
+sha256sums=('d64579047e20223540306bc3540671f40d1814ee97d73d1ff054a3d0f82551cd')
+b2sums=('4cc59395455594bd27bb46bdc0fe85901be3e7566ac6cda6cf8cbab6a0d752319d66695fd8bfa254b2ff50f6d084cfbab3edb797dc5452528c4a093d3a1e3732')
 
 build() {
   cd $_name
