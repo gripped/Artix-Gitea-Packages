@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-deepdiff
-pkgver=9.2.0
+pkgver=9.2.1
 pkgrel=1
 pkgdesc="Deep Difference and Search of any Python object/data."
 url="https://github.com/qlustered/deepdiff"
@@ -17,8 +17,8 @@ makedepends=('python-build' 'python-flit-core' 'python-installer' 'git')
 checkdepends=('python-pytest' 'python-pytest-benchmark' 'python-clevercsv' 'python-click' 'python-dateutil'
               'python-jsonpickle' 'python-numpy' 'python-tomli-w' 'python-yaml' 'python-orjson'
               'python-pydantic' 'python-pandas' 'python-polars' 'python-pytz' 'python-uuid6')
-source=("git+https://github.com/qlustered/deepdiff.git#commit=a4441929dcce8524efaf0e10ab5accbdd5b0dd7b")
-sha512sums=('abc6bfc73198cc45ead72b27dc90fe4f4840ad6b3d0d2c6e2e23f78ab76d7b3a724844f6f6735cfcaa9d1dae94e450994fb2773e301a61f31fd1471d40e8b1a3')
+source=("git+https://github.com/qlustered/deepdiff.git#commit=cc3ff3e838f8be13565818fb72a500de08592ad3")
+sha512sums=('6ef07e7cb2c145f953e4e1eb0bca98c6ed27454d92d3cca1ae95ab42db330bed1cf25a12066b6593e76ce394fd4177472b7f9255ebd5ac1581c9db0e026264de')
 
 build() {
   cd deepdiff
