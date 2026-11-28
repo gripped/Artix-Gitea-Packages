@@ -2,8 +2,8 @@
 # Maintainer: Robin Candau <antiz@archlinux.org>
 
 pkgname=check-jsonschema
-pkgver=0.39.0
-pkgrel=3
+pkgver=0.40.0
+pkgrel=1
 pkgdesc="A JSON Schema CLI and pre-commit hook built on jsonschema"
 arch=(any)
 url="https://github.com/python-jsonschema/check-jsonschema"
@@ -37,8 +37,8 @@ optdepends=(
   'python-orjson: for using orjson as JSON parser'
 )
 source=($url/archive/$pkgver/$pkgname-$pkgver.tar.gz)
-sha512sums=('c3aa7dc54bcce7d4ea729bb0912c9537c07dbef269a7cc6054d341730d7c24a70387620a0ff3459b577ddb1e93a4703c78033a970aaf266b9d2fbe95cadb0f6e')
-b2sums=('2ea8ef10dbf3854dda0e8233adb5e33917ba2b1aea4bbfbcc22cf0bfd95e60ce71d32a93d3873c0d496b1306de7060cc6d25d26c036baf2cd1263b321b0dbba4')
+sha512sums=('73c0d7ec24d70910acb6e5455b3e92bc9b617df42dd2085abc477de67d5e946d6e4f3f23c5b6ad34dab292b5a58fb15ccac6631e7506b817ba0f9ef0488d213e')
+b2sums=('bc75fd2932f208b60e4c7aa1ed0e860438cab5e8d64e694f278103f8d585ce1707816e03befae4ecb3dddf167c0214656fbe99e6911774a8f3cdbff8f1986019')
 
 check() {
   # we don't support pinning
