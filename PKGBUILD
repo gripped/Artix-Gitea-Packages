@@ -7,7 +7,7 @@
 # Contributor: Douglas Soares de Andrade <dsa@aur.archlinux.org>
 
 pkgname=ipython
-pkgver=9.19
+pkgver=9.19.1
 pkgrel=1
 pkgdesc='Enhanced Interactive Python shell'
 arch=(any)
@@ -57,7 +57,7 @@ source=(
   git+https://github.com/ipython/ipython.git#tag=$pkgver
   'IPython-icon.png::https://www.packal.org/sites/default/files/public/styles/icon_large/public/workflow-files/nkeimipynbworkflow/icon/icon.png'
 )
-sha256sums=('120ab59a8efbcf2380402144c657897390a03a270e7db973dd00388b77d4b69c'
+sha256sums=('3c61b146d192324034f25e92f1cced3968a135fccf238d1b97e394961adc83de'
             '3c44a6fa1e3a8afc24754c90469404770b639cb960361988999a4cdd677699d8')
 validpgpkeys=(
   99B17F64FD5C94692E9EF8064968B2CC0208DCC8 # Matthias Bussonnier <bussonniermatthias@gmail.com>
