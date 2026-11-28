@@ -1,9 +1,9 @@
 ---
-version: 1:r500.d1cf250-1
+version: 1:r513.a9d098a-1
 pkgbase:
   name: libtg_owt
   pkgdesc: WebRTC library
-  pkgver: r500.d1cf250
+  pkgver: r513.a9d098a
   pkgrel: 1
   epoch: 1
   url: https://github.com/desktop-app/tg_owt
@@ -37,13 +37,13 @@ pkgbase:
   options:
     - staticlibs
   source:
-    - git+https://github.com/desktop-app/tg_owt.git#commit=d1cf250ea73de26c4c1f0a3c8173eb2648efbb04
+    - git+https://github.com/desktop-app/tg_owt.git#commit=a9d098a8f126dff818889d56f4241d7d2aaac9c1
     - git+https://chromium.googlesource.com/libyuv/libyuv/
     - git+https://github.com/google/crc32c
   b2sums:
-    - 3837e3ba0f236a27780c838afcc5852e2f8aca2cfd78ea5a6658211d676859c2297c758a6d303acbc86742302f64b6bb19beb790f68d65a816809a57133bca35
+    - 8d5542a8f55aca883850728a388b6fdc3e9ea3db4d4dbc5d8ce4ee17c0e4399326087c221695e8b33f1acd1aea9ecc2e8c7ac6439d6e67ef2f920b3fa4addbd1
     - SKIP
     - SKIP
 pkgname:
   - name: libtg_owt
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
