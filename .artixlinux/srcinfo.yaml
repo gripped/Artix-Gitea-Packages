@@ -1,9 +1,9 @@
 ---
-version: 2026.8.0-1
+version: 2026.11.0-1
 pkgbase:
   name: python-distributed
   pkgdesc: Distributed task scheduler for Dask
-  pkgver: 2026.8.0
+  pkgver: 2026.11.0
   pkgrel: 1
   url: https://distributed.dask.org/
   arch:
@@ -59,9 +59,9 @@ pkgbase:
     - python-yaml
     - python-zict
   source:
-    - https://github.com/dask/distributed/archive/2026.8.0/python-distributed-2026.8.0.tar.gz
+    - https://github.com/dask/distributed/archive/2026.11.0/python-distributed-2026.11.0.tar.gz
   b2sums:
-    - 63dc79fabdd31a7d33259c558911ee175549071a4c166710bb4efcca68f882bdfe9086bf56db256c81bff47d2e4255ab7efd0306c6a8d10ba01248b9a567113d
+    - 03c0bbbbfd8431b84699f8710f50a4c896270815e4e0f3f5496337772fba6f276c845193000a74e8ff221d464e64b480663bc0619b4a9a7af8f20cc90198d1e8
 pkgname:
   - name: python-distributed
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
