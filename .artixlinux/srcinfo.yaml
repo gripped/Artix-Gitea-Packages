@@ -1,10 +1,10 @@
 ---
-version: 6.0-3
+version: 6.1-1
 pkgbase:
   name: python-zope-deprecation
   pkgdesc: Zope Deprecation Infrastructure
-  pkgver: 6.0
-  pkgrel: 3
+  pkgver: 6.1
+  pkgrel: 1
   url: https://github.com/zopefoundation/zope.deprecation
   arch:
     - any
@@ -13,6 +13,7 @@ pkgbase:
   checkdepends:
     - python-zope-testrunner
   makedepends:
+    - git
     - python-build
     - python-installer
     - python-setuptools
@@ -20,9 +21,9 @@ pkgbase:
   depends:
     - python
   source:
-    - python-zope-deprecation-6.0.tar.gz::https://github.com/zopefoundation/zope.deprecation/archive/6.0.tar.gz
+    - git+https://github.com/zopefoundation/zope.deprecation.git#tag=6.1
   sha512sums:
-    - 8f332c4ecb42d78a0965d7fc9984d03efffc7add1309aec9c4db59dd39da84b255f35aa39aebe159b9ae612e54e1cbe8c5c515099b59d38c980940b4971627c8
+    - d787fc361ec38680ad0c530a64ad41453e5a5a29b5f2d2b5a9af3075689c68805dc3dc7456d1130c8274415293c7f2b7610b3cc1aa220169abf389faa8407fea
 pkgname:
   - name: python-zope-deprecation
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
