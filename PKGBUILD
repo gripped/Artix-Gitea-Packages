@@ -5,7 +5,7 @@
 
 pkgname=python-autobahn
 # https://github.com/crossbario/autobahn-python/blob/master/docs/changelog.rst
-pkgver=26.11.1
+pkgver=26.11.2
 pkgrel=1
 pkgdesc='Real-time framework for Web, Mobile & Internet of Things'
 arch=(x86_64)
@@ -42,7 +42,7 @@ optdepends=(
 source=("git+https://github.com/crossbario/autobahn-python.git#tag=v$pkgver"
         'remove-march-flags-for-safe-builds.patch'
         'fix-lazy-import-parent-binding.patch')
-sha256sums=('a08ad7ca4e557b1fadf3092b25508e2830f8a88970548e6ad7afa32e8005ed79'
+sha256sums=('5a9993ca16d0442dfb7247e31a2d0602023466a5d4affaffffbd92aff2cf68cc'
             'a27e5bb67aee427a2bd038a9d1bc0d2d2d34a90521fed1a5288a3cec5bfc9f7c'
             'b942bb00c7a6b8152e7c6bf4ad0f17319106cb503d20c336da1e484cda88330d')
 
