@@ -5,7 +5,7 @@
 # Contributor: Stefano Facchini <stefano.facchini@gmail.com>
 
 pkgname=gnome-boxes
-pkgver=50.0
+pkgver=50.1
 pkgrel=1
 pkgdesc='Simple GNOME application to access virtual systems'
 arch=(x86_64)
@@ -55,7 +55,7 @@ source=(
   0004-Revert-spice-display-Only-downscale-displays.patch
   0005-spice-display-Set-zoom-level-based-on-scale-factor.patch
 )
-b2sums=('3eb61e6c2d7f61a284f1bbeda810bd17536c59d4016c5d427dd569a907a64c5763d193672f70276132d980e4f1d43cd041074850baf48c98fc4ced7861d51596'
+b2sums=('86e668c384bf3f788efc73b56a5883b5d7128a24699ded2d448bc6dae7008e18179668239ae0d2e3d9d4e91de22a7a9cb4cb1b4fe31886e8acb9bd659881a848'
         'SKIP'
         '47eed5be1a5e051de69d53db5d00a0f063322ca96b1d9b7a3d4d2c62a07ce1f0a0cce68cee5ce0b5e18a8fb71a9b910c701c0349399435bb9644c9548cbf6128'
         '3a31d169de01e16fbf43857137b74c0b0931dbbd1aec4a91a290bc2983118f3c7167141c686dbc29cddbe799fc2a49f9b7a6f098f4e84ae2698301d8c328442f'
