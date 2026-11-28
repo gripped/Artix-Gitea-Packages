@@ -3,7 +3,7 @@
 
 pkgname=python-sentry_sdk
 _pkgname=sentry-python
-pkgver=2.75.0
+pkgver=3.0.1
 pkgrel=1
 pkgdesc="The official Python SDK for Sentry.io"
 arch=('any')
@@ -31,7 +31,7 @@ optdepends=('python-aiohttp: adds support for the AIOHTTP-Server Web Framework'
             'python-pure-eval: for richer stacktraces & additional variables'
             'python-executing: for richer stacktraces & better function names')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/getsentry/sentry-python/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('3998f0d8b43f7c17a4a1bba393da14d64b8b4509803ae58ea2c80b4eeb3e37b3')
+sha256sums=('f0773f86c099ccb14a5d34c955059b88378eb7c45c7540a52693ccb84ad5e282')
 
 build() {
 	cd "${_pkgname}-${pkgver}"
