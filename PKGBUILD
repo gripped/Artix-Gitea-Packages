@@ -6,18 +6,18 @@
 
 _pkgbase=regex
 pkgname=python-regex
-pkgver=2026.11.19
+pkgver=2026.11.25
 pkgrel=1
 pkgdesc="Alternative python regular expression module."
 arch=('x86_64')
 url="https://github.com/mrabarnett/mrab-regex"
 license=('Apache-2.0')
-depends=('python')
+depends=('python' 'glibc')
 makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 options=(!emptydirs)
 source=("https://files.pythonhosted.org/packages/source/r/${_pkgbase}/${_pkgbase}-${pkgver}.tar.gz")
-sha256sums=('2826a006b68acfd3ed5074433caafe21d7f9d026eb82cb856724a4a893a70915')
-b2sums=('d660911a27541e799d33a778d501f8104c1b77f86060817a0a3bd8018f07472f5789d766552e73450721fce668356d80a0405185c32ae0c3b0001bb480696fcd')
+sha256sums=('d3ea8d9698f13f3fd08c65f9bed0bb07bcfff80b61dfa14d86b8cc398f886588')
+b2sums=('126469537849964ee7e3683ae5937cbc946b8c37585c6f7c821956df1c42839e9f9d732d0d1f1d0bb27af6a4053e642aaa8a5e79965cfb1364aae31c53a8b57a')
 
 build() {
   cd "regex-${pkgver}"
