@@ -1,9 +1,9 @@
 ---
-version: 1.8.5-1
+version: 1.8.8-1
 pkgbase:
   name: python-pytest-env
   pkgdesc: pytest plugin to set environment variables in pytest.ini or pyproject.toml file
-  pkgver: 1.8.5
+  pkgver: 1.8.8
   pkgrel: 1
   url: https://github.com/pytest-dev/pytest-env
   arch:
@@ -19,16 +19,17 @@ pkgbase:
     - python-hatchling
     - python-hatch-vcs
     - python-hatch-fancy-pypi-readme
+    - python-python-sbom
   depends:
     - python
     - python-pytest
     - python-dotenv
   source:
-    - python-pytest-env::git+https://github.com/pytest-dev/pytest-env#tag=1.8.5
+    - python-pytest-env::git+https://github.com/pytest-dev/pytest-env#tag=1.8.8
   sha512sums:
-    - 81303c3d9a5fb5a03f56b4311dea1352720eedbe9bccceacb422d97ba1c722426bb15d2d329b8390df7c1dc550674c1efd054bb205318af7319113b499b51925
+    - 69243597a7de89090fae863258f28dc6f4d2d65a085863de3b526da4d970c829888f386c58d024fa8816e72a5013922545660e316371056e35ffc5396a4e1e55
   b2sums:
-    - 10819a6157082ade713068e51d00c819534763e29cf4fbc31b614af8dab1b0d24f62284f2b9a1c6c7cb4b00a82205dbcb0fd5e7fa5ff7f43009bf86cf579203e
+    - db5da6d1b5cdce341861f470d5c0dd518ea84275425f48b924b4515351c022a8d21ce3d036d8d7edc616795f8f40b8cd7eed3dbc471764ef84f80876546292ac
 pkgname:
   - name: python-pytest-env
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

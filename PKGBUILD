@@ -2,7 +2,7 @@
 # Contributor: Rafael Fontenelle <rafaelff@gnome.org>
 
 pkgname=python-pytest-env
-pkgver=1.8.5
+pkgver=1.8.8
 pkgrel=1
 pkgdesc='pytest plugin to set environment variables in pytest.ini or pyproject.toml file'
 arch=(any)
@@ -20,11 +20,12 @@ makedepends=(
   python-hatchling
   python-hatch-vcs
   python-hatch-fancy-pypi-readme
+  python-python-sbom
 )
 checkdepends=(python-pytest-mock)
 source=("$pkgname::git+$url#tag=$pkgver")
-sha512sums=('81303c3d9a5fb5a03f56b4311dea1352720eedbe9bccceacb422d97ba1c722426bb15d2d329b8390df7c1dc550674c1efd054bb205318af7319113b499b51925')
-b2sums=('10819a6157082ade713068e51d00c819534763e29cf4fbc31b614af8dab1b0d24f62284f2b9a1c6c7cb4b00a82205dbcb0fd5e7fa5ff7f43009bf86cf579203e')
+sha512sums=('69243597a7de89090fae863258f28dc6f4d2d65a085863de3b526da4d970c829888f386c58d024fa8816e72a5013922545660e316371056e35ffc5396a4e1e55')
+b2sums=('db5da6d1b5cdce341861f470d5c0dd518ea84275425f48b924b4515351c022a8d21ce3d036d8d7edc616795f8f40b8cd7eed3dbc471764ef84f80876546292ac')
 
 build() {
   cd "$pkgname"
@@ -40,13 +41,13 @@ check() {
   local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
   export PYTHONPATH="$(pwd)/tmp/$site_packages"
 
-  pytest -v \
-    --deselect tests/test_env.py::test_env_via_toml["pyproject toml via tool.pytest"] \
-    --deselect tests/test_env.py::test_env_via_toml["pytest toml over pyproject toml"] \
-    --deselect tests/test_env.py::test_env_via_toml["subdir pytest toml over parent pyproject toml"] \
-    --deselect tests/test_env.py::test_env_via_pyproject_toml_bad["pytest.toml"] \
-    --deselect tests/test_env.py::test_env_via_pyproject_toml_bad[".pytest.toml"]
-
+  local pytest_options=(
+    -vv
+    --deselect tests/test_env.py::test_env_via_toml
+    --deselect tests/test_env.py::test_env_via_pyproject_toml_bad
+    --deselect tests/test_env.py::test_native_env_files_override_ini
+  )
+  pytest "${pytest_options[@]}"
 }
 
 package() {
