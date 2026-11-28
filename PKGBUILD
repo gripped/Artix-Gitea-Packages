@@ -6,7 +6,7 @@
 # Contributer: nightuser <nightuser.android at gmail.com>
 
 pkgname=lxd
-pkgver=6.9
+pkgver=6.10.2
 pkgrel=1
 pkgdesc="Daemon based on liblxc offering a REST API to manage containers"
 arch=('x86_64')
@@ -48,24 +48,28 @@ optdepends=(
     'libudev: unix device hotplug support'
     'apparmor: apparmor support'
 )
-# options=('!debug')
-source=("https://github.com/canonical/lxd/releases/download/${pkgname}-${pkgver}/${pkgname}-${pkgver}.tar.gz"{,.asc}
+# options=(!debug)
+source=(
+  "$pkgname::git+https://github.com/canonical/lxd#tag=lxd-${pkgver}"
         "lxd.sysusers")
-validpgpkeys=('602F567663E593BCBD14F338C638974D64792D67'  # Stéphane Graber <stgraber@stgraber.org>
-              'ED1CA1E7A6F80E22E5CB2DA84ACE106615754614') # Thomas Parrott <tomp@tomp.uk>
-sha256sums=('c13dff67aa400d3cc4ef3a20344a500fa691263132ad9de843c5485caffe47dd'
-            'SKIP'
-            'd0184d9c4bb485e3aad0d4ac25ea7e85ac0f7ed6ddc96333e74fcd393a5b5ec4')
+sha512sums=('94e2780dc0d25c876c93d30f40e626d0bb8a4f2f69d9d24f7204254757224b307dab25902d5dd7da14f80111fc6911ff6ca6a47e53fa1bb7af3c7d2aa7aba6c3'
+            '0ebdb84d23fc590a612fed99ceaade6cdc2fc53f28a5d704f7d0956ce6540d2abbab4d6eb8096013f5a924c44f308b326e57f0b1b179af10304a2329ae40c9d7')
+b2sums=('6e9fcccfa8512858068b91000ef882402447605e5a7c728331a385517cbecb40a12d4bd668018b48dc8cca0c5e7b76ca08a883e89fee4bf2520a7ea69a7b83fc'
+        '561662b62dce645be024eed8d260653ad8dc7506e3e98fe11ad33ad090f6aa857fdb1a8d6f90e263ac32cecd1508ecdc52e34dd412a0218cbe8ef80456f8b9e8')
 
 prepare() {
-  cd "$pkgname-$pkgver"
+  cd "$pkgname"
 
+  # create directory for build output
   mkdir bin
+
+  # verify dependencies
+  export GOPATH="${srcdir}"
   go mod verify
 }
 
 build() {
-  cd "$pkgname-$pkgver"
+  cd "$pkgname"
 
   export GOFLAGS="-buildmode=pie -trimpath"
   export CGO_LDFLAGS_ALLOW="-Wl,-z,now"
@@ -79,7 +83,7 @@ build() {
 }
 
 package() {
-  cd "$pkgname-$pkgver"
+  cd "$pkgname"
 
   for tool in fuidshift lxc lxd lxd-agent lxd-benchmark lxd-convert lxd-user; do
     install -v -p -Dm755 "bin/$tool" "${pkgdir}/usr/bin/$tool"
