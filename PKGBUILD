@@ -5,7 +5,7 @@
 
 pkgname=python-openai
 _name=openai-python
-pkgver=3.7.0
+pkgver=3.11.0
 pkgrel=1
 pkgdesc="Python client library for the OpenAI API"
 arch=('any')
@@ -30,8 +30,8 @@ makedepends=(
   'python-wheel'
 )
 checkdepends=(
+  'curl'
   'nodejs-lts-krypton'
-  'npm'
   'procps-ng'
   'python-dirty-equals'
   'python-aiohttp'
@@ -44,6 +44,7 @@ checkdepends=(
   'python-rich'
   'python-botocore'
   'python-websockets'
+  'unzip'
 )
 optdepends=(
   'python-aiohttp: Use aiohttp as HTTP backend'
@@ -56,14 +57,7 @@ optdepends=(
 source=(
   "git+${url}.git#tag=v${pkgver}"
 )
-b2sums=('90b287c9139ece40ba1993f9467d5cae13d020d80ffd38a33265b5896a53c6fbce89e8b9e83228c001c8253442b17084e1996b495d8b78a590b5ce057e109500')
-
-prepare() {
-  cd "${_name}"
-  # Run Steady with the packaged Node.js; upstream's launcher requires exactly 22.22.3.
-  sed -i 's|node scripts/utils/node-tooling.cjs steady|npm exec --package=@stdy/cli@0.22.2 -- steady|' \
-    scripts/run-steady
-}
+b2sums=('b8a4fcc5d79f0c1e7736da3a2886cf8a786798b24b343b7a9d109a687526f329347af0de003f231811eff5ba16e1d4cb91fb527087fbe81685909c4e612764c3')
 
 build() {
   cd "${_name}"
@@ -76,9 +70,10 @@ check() {
   local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
   export PYTHONPATH="$PWD/tmp_install/${site_packages}"
 
+  ./scripts/steady/install
+
   # Start mock server and make sure it's cleaned up on exit
-  export npm_config_yes=true
-  trap 'pkill "npm exec steady"' EXIT
+  trap 'pkill -f "$PWD/scripts/steady/.cache/.*/cmd/steady.ts" || true' EXIT
   ./scripts/mock --daemon
 
   # Randomly generated mock API key
