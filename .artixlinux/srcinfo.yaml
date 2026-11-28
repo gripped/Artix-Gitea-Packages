@@ -1,9 +1,9 @@
 ---
-version: 4.24.0-1
+version: 4.26.0-1
 pkgbase:
   name: python-openstacksdk
   pkgdesc: An SDK for building applications to work with OpenStack
-  pkgver: 4.24.0
+  pkgver: 4.26.0
   pkgrel: 1
   url: https://docs.openstack.org/openstacksdk
   arch:
@@ -42,9 +42,9 @@ pkgbase:
     - python-typing_extensions
     - python-yaml
   source:
-    - git+https://github.com/openstack/openstacksdk.git#tag=4.24.0
+    - git+https://github.com/openstack/openstacksdk.git#tag=4.26.0
   sha512sums:
-    - ff5aa7864b478eecd74b32d4b2e2a5a911861fe5da405ac9b98f092cbed93ca0532fb345cedaab997f7a62dadb980d4363d4f607676586d18521302787407361
+    - 4b8a300c11d3ee4823e3dad1563deb981f70188d82bca34288a38a87bb3b158933864cf462ae8013b5719c69f1a4c5f841c8f61e47b46787be327604e124f4ae
 pkgname:
   - name: python-openstacksdk
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
