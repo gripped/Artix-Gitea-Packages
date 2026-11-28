@@ -1,9 +1,9 @@
 ---
-version: 0.14.1-1
+version: 0.15.0-1
 pkgbase:
   name: python-pynitrokey
   pkgdesc: A command line interface for the Nitrokey FIDO2, Nitrokey Start, Nitrokey 3 and NetHSM
-  pkgver: 0.14.1
+  pkgver: 0.15.0
   pkgrel: 1
   url: https://github.com/Nitrokey/pynitrokey
   arch:
@@ -39,7 +39,7 @@ pkgbase:
   optdepends:
     - 'python-pyscard: for PC/SC support'
   source:
-    - pynitrokey::git+https://github.com/Nitrokey/pynitrokey.git?signed#tag=v0.14.1
+    - pynitrokey::git+https://github.com/Nitrokey/pynitrokey.git?signed#tag=v0.15.0
   validpgpkeys:
     - 868184069239FF65DE0BCD7DD9BAE35991DE5B22
     - CC74B7120BFAA36FF42868724C1449F1C9804176
@@ -47,9 +47,9 @@ pkgbase:
     - 463D8C09EC635FC7DA5681439C44D117B05429AC
     - 93CCB0DB717DAE30622F671436DA48A4C827B354
   sha512sums:
-    - 2ebde2d498717461f3c80e817bd7ab577754bfc79274de348c1b73f755a41f9fa8a857a2abbcf07e85bbff99b9234d64672cbc810b9dbf078998a713ccf2f6e0
+    - 256e2f2c14ba848ca9b2b38e1281ff9efc018fc94a41d67c9b79e302286ab91fa8bac48c46f66e499128eec3dc71f6d8628f1fff056685823fe6c9ce767dee45
   b2sums:
-    - 9eb2634eed87e337a739995d3896998842f051b8656fd6cc402623cba579d581423376d08ccaa36e5980b28b6faab3276a5e73961b21eea7f15431d6ced4bfc1
+    - b8b12e226826b171f87c4e5995529322559122ba850609977405a7500dfb6654b2db81600d029e7f24c54ac9d2dbca9f919e010ef5fdf1aaa983dc88c7aa6a62
 pkgname:
   - name: python-pynitrokey
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
