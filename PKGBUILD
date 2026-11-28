@@ -3,7 +3,7 @@
 
 _name=dask
 pkgname=python-$_name
-pkgver=2026.8.0
+pkgver=2026.11.0
 pkgrel=1
 pkgdesc="Parallel computing with task scheduling"
 arch=(any)
@@ -82,7 +82,7 @@ checkdepends=(
 source=(
   https://github.com/dask/dask/archive/$pkgver/$pkgname-$pkgver.tar.gz
 )
-b2sums=('80c25b616365cfafc09bd34d16a76aff4159c720b3806cf201c2572d20152088cc5427c0a188d70d0cc6b4877b0a05494dc259f12f0accc3524185c50e18f539')
+b2sums=('a476d76ca99719fd681754424943b7c0170ef7a5b452ab5dd62ab2ba75e70380f0b3a0291e6c8eab5b2b399c4ffd26cb8ece4cc83757ccd1df3830117825e8d8')
 
 prepare() {
   cd $_name-$pkgver
