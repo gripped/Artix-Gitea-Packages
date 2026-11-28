@@ -1,9 +1,9 @@
 ---
-version: 3.0.5-1
+version: 3.0.6-1
 pkgbase:
   name: python-xapp
   pkgdesc: Python Xapp Library
-  pkgver: 3.0.5
+  pkgver: 3.0.6
   pkgrel: 1
   url: https://github.com/linuxmint/python3-xapp
   arch:
@@ -22,9 +22,9 @@ pkgbase:
     - python-psutil
     - xapp
   source:
-    - git+https://github.com/linuxmint/python3-xapp.git#tag=3.0.5
+    - git+https://github.com/linuxmint/python3-xapp.git#tag=3.0.6
   b2sums:
-    - 935e7ac1b6aebfef58f1b503cd0257a9e239e1794f5ae8b41b739feacff87992688762c14bae397ee3ff889c02d84772af3a0730fd4660597d552f88ad06cdc9
+    - d4746cf088bebd2cda6f8a7fcb47c81efa6a945f707fac0b39c3bc808f589d297c1b016074ba14c1664a106911baf256eea8c4ddebd83fd277b5cfafae7d8bf5
 pkgname:
   - name: python-xapp
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
