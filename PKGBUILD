@@ -2,7 +2,7 @@
 # Contributor: Eli Schwartz <eschwartz@archlinux.org>
 
 pkgname=python-authlib
-pkgver=1.9.6
+pkgver=1.9.10
 pkgrel=1
 pkgdesc='The ultimate Python library in building OAuth and OpenID Connect servers & clients'
 arch=(any)
@@ -36,8 +36,8 @@ checkdepends=(
   python-python-multipart
 )
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('29b0452305a09cdb83be50cd36cd5a7aeb3702744a7e3cb3ba60b5ba7176ee8e5be3a85061ca8614bb9918d19d13746894d7a009519353d6fd17f2a7508d0d16')
-b2sums=('b2aa0b39bc83004202ba83eec6d3b64a1731786267c1093b28440fcd30c22d00c10a3c92b357adc526bcb7b9a898c3c4412fd4568c768024fcb2e97885775be3')
+sha512sums=('5496c4d69645b8ec465afe9def79b87db261d9d6dfb2de4c53eaf78d1df7d68792eb6796ebd02cb0dbd016beb1152b0fea72df91682df983babce136dd5ee450')
+b2sums=('95c51c7bc93dbaeb111827d2b7bd3a3891b008e93ea9f405a89d105784eacd043363a059d1f3f5a66ff03c0ea58b057fb5b7704db3e409257ca1b3e8d3fdae02')
 
 build() {
   cd "$pkgname"
