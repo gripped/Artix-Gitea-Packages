@@ -1,9 +1,9 @@
 ---
-version: 3.13.10-1
+version: 3.17.7-1
 pkgbase:
   name: python-sphinx-autodoc-typehints
   pkgdesc: Type hints support for the Sphinx autodoc extension
-  pkgver: 3.13.10
+  pkgver: 3.17.7
   pkgrel: 1
   url: https://github.com/tox-dev/sphinx-autodoc-typehints
   arch:
@@ -14,21 +14,27 @@ pkgbase:
     - python-pytest
     - python-sphobjinv
     - python-typing_extensions
+    - python-annotated-doc
+    - python-pydantic
+    - python-numpydoc
+    - python-sphinx-design
   makedepends:
     - git
     - python-build
     - python-hatch-vcs
+    - python-hatch-fancy-pypi-readme
     - python-hatchling
     - python-installer
+    - python-python-sbom
   depends:
     - python
     - python-sphinx
   source:
-    - python-sphinx-autodoc-typehints::git+https://github.com/tox-dev/sphinx-autodoc-typehints.git#tag=3.13.10
+    - python-sphinx-autodoc-typehints::git+https://github.com/tox-dev/sphinx-autodoc-typehints.git#tag=3.17.7
   sha512sums:
-    - 2f9744116975a9308049cc5c27d460e1e74f7cc326fa48875f186d2d96099e3dae8c3859f1476c00f4a2b744df03c7a0ab3ad6c65b7d5b74bb013ce553e27cb8
+    - 21b1f43a94fe2317b878fe28a56eb1a65a3f961934c202e7aa543a80cbdc60a94e4ce3cb2d233432b0e348c6eba35443b34b71354146147ae2d17ac9b3cb9be7
   b2sums:
-    - f15898d6b1c04796a923b8d84602a96fcadccac650fc7da9b5298898c808aeb3aa1bb6a503f71072214c54d0f1b7ab9a15d7523bdc3c121364f8bb8f0bfcacec
+    - 90e93f0519268de9ee6304cba9dadc3bfac2f337c72dc0295623b226ca259c0b9815d8c2f70674aca7079957818897fde9139b1878213441d81a63025cc4376e
 pkgname:
   - name: python-sphinx-autodoc-typehints
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
