@@ -1,9 +1,9 @@
 ---
-version: 26.11.0-1
+version: 26.11.1-1
 pkgbase:
   name: molecule
   pkgdesc: Aids in the development and testing of Ansible roles
-  pkgver: 26.11.0
+  pkgver: 26.11.1
   pkgrel: 1
   url: https://github.com/ansible-community/molecule
   arch:
@@ -50,11 +50,11 @@ pkgbase:
     - 'python-pywinrm: for Windows support'
     - 'python-pytest-testinfra: for the testinfra verifier'
   source:
-    - git+https://github.com/ansible-community/molecule.git#tag=v26.11.0
+    - git+https://github.com/ansible-community/molecule.git#tag=v26.11.1
   sha512sums:
-    - 1d3c280c97fb41883381380c63d1537bb9538985c10f9b2629f787c55f78cf0dbc34dcd5462b24f3477b3cbe48964953d439b1fde3bf07026b4938f6a694e467
+    - 080c23df22e6ef8c10a30156ad5e7ab128fdcc01507fef1422d85f008079c53f80967286e568539b9e68f983c33e32b097dce3587e61879ecde3ea3a2ff2a649
   b2sums:
-    - 5b5d80fb2b72c934873283af78b3da4704b0a368af6d512e7e0f1ed394096cc1a16495dbbf470cac75448059c49f96b886061cf74af09b68ff59d30cb41b952a
+    - bcd24f4d1785e47942509e6603df02e438fba58d16d1a1fd042cab355c49cfe974201deae0092ebda245a7a663007d1e7c85b6f4f761962053b7cbdd504fa8ae
 pkgname:
   - name: molecule
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
