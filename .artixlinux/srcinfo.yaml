@@ -1,9 +1,9 @@
 ---
-version: 11.22-1
+version: 11.23-1
 pkgbase:
   name: wine-staging
   pkgdesc: A compatibility layer for running Windows programs - Staging branch
-  pkgver: 11.22
+  pkgver: 11.23
   pkgrel: 1
   url: https://www.wine-staging.com
   install: wine.install
@@ -83,25 +83,25 @@ pkgbase:
     - wine-gecko
     - wine-mono
   provides:
-    - wine=11.22
+    - wine=11.23
   conflicts:
     - wine
   options:
     - '!lto'
     - pestrip
   source:
-    - git+https://gitlab.winehq.org/wine/wine.git?signed#tag=wine-11.22
-    - git+https://gitlab.winehq.org/wine/wine-staging.git#tag=v11.22
+    - git+https://gitlab.winehq.org/wine/wine.git?signed#tag=wine-11.23
+    - git+https://gitlab.winehq.org/wine/wine-staging.git#tag=v11.23
     - 30-win32-aliases.conf
     - wine-binfmt.conf
   validpgpkeys:
     - 5AC1A08B03BD7A313E0A955AF5E6E9EEB9461DD7
     - DA23579A74D4AD9AF9D3F945CEFAC8EAAF17519D
   sha512sums:
-    - 6b0698972ce00c71feca7c2d0f307816085c8622fe34391a2e4fc39736b23b819db3ac75a3f5ab0ddb2c2b106f3b8687df79e3ce6f1927e8f1ade76351102742
-    - 71e8e6d171b3f436da07376a65c84687aba2fd1a4f448017a1056bd59146b471334209f1eea135f493c1351727fab0a0d064ce5aa23895a8b5fac51026324efb
+    - 063952af1509fba9ef61a3727fd65d216485633b1902cc676798d8c58fdd1b63f4666f852d670712b2be89a2578aa9b0668d0818d48dc6dcbb85aa6be8a43f53
+    - 72a751f6b432fcbc7db85ae945f6a3f2c7015ce85a7c84a0c869c61a348ca36bf461925eabfc111e38d49b4608bfdfda27605c47f4bd3d2415b055296fb8f4b0
     - 6e54ece7ec7022b3c9d94ad64bdf1017338da16c618966e8baf398e6f18f80f7b0576edf1d1da47ed77b96d577e4cbb2bb0156b0b11c183a0accf22654b0a2bb
     - bdde7ae015d8a98ba55e84b86dc05aca1d4f8de85be7e4bd6187054bfe4ac83b5a20538945b63fb073caab78022141e9545685e4e3698c97ff173cf30859e285
 pkgname:
   - name: wine-staging
-# generated with artixpkg 0.40.0-1.7-any
+# generated with artixpkg 0.40.1-2.1-any
