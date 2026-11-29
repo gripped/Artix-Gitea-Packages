@@ -4,7 +4,7 @@ pkgname=libkrunfw
 # Check https://github.com/containers/libkrunfw/blob/main/Makefile#L1 for kernel version
 _kver=7.3.6
 pkgver=6.0.0
-pkgrel=1
+pkgrel=1.1
 pkgdesc="A dynamic library bundling the guest payload consumed by libkrun"
 url="https://github.com/containers/libkrunfw"
 arch=('x86_64')
