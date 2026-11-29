@@ -1,9 +1,9 @@
 ---
-version: 0.50.0-1
+version: 0.51.1-1
 pkgbase:
   name: kitty
   pkgdesc: A modern, hackable, featureful, OpenGL-based terminal emulator
-  pkgver: 0.50.0
+  pkgver: 0.51.1
   pkgrel: 1
   url: https://github.com/kovidgoyal/kitty
   arch:
@@ -42,12 +42,12 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - https://github.com/kovidgoyal/kitty/releases/download/v0.50.0/kitty-0.50.0.tar.xz
-    - https://github.com/kovidgoyal/kitty/releases/download/v0.50.0/kitty-0.50.0.tar.xz.sig
+    - https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.tar.xz
+    - https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.tar.xz.sig
   validpgpkeys:
     - 3CE1780F78DD88DF45194FD706BC317B515ACE7C
   b2sums:
-    - 291ee2eca3541811ad3adda8b7cca24fd0d46b82446551116613f078e55a8c36a5073dace05dcbd9a7e72f642130cf261ff733dcdeaa0c4852c6194b06712fb2
+    - a668d4c168ef467eb10dc7cab4a90a5922067629750bc2f10e5d0169576d14cb0c611f96008722f39976af6aa30e0e0dc4a0d66e226d8009d48b21b30e2cc407
     - SKIP
 pkgname:
   - name: kitty
@@ -90,4 +90,4 @@ pkgname:
       - 'bash: Bash completions'
       - 'zsh: ZSH completions'
       - 'fish: Fish completions'
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.0-1-any
