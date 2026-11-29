@@ -4,7 +4,7 @@
 # Contributor: Tom Newsom <Jeepster@gmx.co.uk>
 
 pkgname=libmikmod
-pkgver=3.3.16
+pkgver=3.3.17
 pkgrel=1
 pkgdesc="Module player library supporting many formats, including MOD, S3M, IT and XM"
 url="https://mikmod.sourceforge.net"
@@ -25,7 +25,7 @@ provides=(libmikmod.so)
 source=(
   "git+https://git.code.sf.net/p/mikmod/mikmod#tag=libmikmod-$pkgver"
 )
-b2sums=('618583fb6e8b0ffbf1dab6a2a70a39c0160f65023873a8a0e296f5272f5f588223209d8a77869e3e95799b3bd2d81dfa02e707d2dae61242fbf84790c0e873f7')
+b2sums=('7a74d642d52a727106e0910e4cd6dbdd799e7774a3a1db33522b319e7de7ef19c789e528ea7c6efdc994c662dcb4780143fa1be68d555691683c06b8e3d6fb24')
 
 prepare() {
   cd mikmod
