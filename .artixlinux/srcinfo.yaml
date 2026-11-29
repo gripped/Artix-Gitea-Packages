@@ -1,10 +1,10 @@
 ---
-version: 1:2.22-1.2
+version: 1:2.23-1
 pkgbase:
   name: biber
   pkgdesc: A Unicode-capable BibTeX replacement for biblatex users
-  pkgver: 2.22
-  pkgrel: 1.2
+  pkgver: 2.23
+  pkgrel: 1
   epoch: 1
   url: https://github.com/plk/biber
   arch:
@@ -54,9 +54,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/plk/biber#tag=v2.22
+    - git+https://github.com/plk/biber#tag=v2.23
   sha256sums:
-    - bbb9462f38ff081c7e5da7bde85bba1419065715f7925ca4b2372d48983ec5da
+    - 1f2061b64519931d45ccd26b3328188e7cbc8960a332393cc1e3edb81e12399d
 pkgname:
   - name: biber
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

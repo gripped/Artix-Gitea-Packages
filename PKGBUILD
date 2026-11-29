@@ -3,8 +3,8 @@
 
 pkgname=biber
 epoch=1
-pkgver=2.22
-pkgrel=1.2
+pkgver=2.23
+pkgrel=1
 pkgdesc='A Unicode-capable BibTeX replacement for biblatex users'
 arch=(any)
 license=(Artistic-2.0)
@@ -50,7 +50,7 @@ checkdepends=(perl-capture-tiny
 options=(!emptydirs)
 # The sourceforge tarball is missing bblxml.pm
 source=(git+https://github.com/plk/biber#tag=v$pkgver)
-sha256sums=('bbb9462f38ff081c7e5da7bde85bba1419065715f7925ca4b2372d48983ec5da')
+sha256sums=('1f2061b64519931d45ccd26b3328188e7cbc8960a332393cc1e3edb81e12399d')
 
 build() {
   cd $pkgname
