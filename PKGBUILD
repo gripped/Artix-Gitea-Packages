@@ -3,8 +3,8 @@
 
 pkgbase=crun
 pkgname=(crun krun)
-pkgver=1.29.1
-pkgrel=1.2
+pkgver=1.31
+pkgrel=1
 pkgdesc="A fast and lightweight fully featured OCI runtime and C library for running containers"
 url="https://github.com/containers/crun"
 license=('LGPL-2.1-or-later')
@@ -25,19 +25,12 @@ makedepends=(
 )
 source=(
   "git+https://github.com/containers/crun.git#tag=$pkgver?signed"
-  0001-fix-missing-json-c-symbols-in-build.patch
-  "https://github.com/containers/crun/pull/2188.patch"
 )
-validpgpkeys=('AC404C1C0BF735C63FF4D562263D6DF2E163E1EA')
-sha256sums=('d5f2f27ea25554ad28c4163749cd3060f39ba48461b5dc6e80cf676b53ba5515'
-            '8d487cb316b802961d53620eac4b2c8742e14b68cee04511d36a070227635510'
-            '15a9bc24b4015f793876fa3b644c063de60f0e28752de1447e08f15d3f3e2ef7')
-
-prepare() {
-    cd "$pkgname"
-    patch -Np1 < ../0001-fix-missing-json-c-symbols-in-build.patch
-    patch -Np1 < ../2188.patch
-}
+validpgpkeys=(
+  'AC404C1C0BF735C63FF4D562263D6DF2E163E1EA' # Giuseppe Scrivano <gscrivano@gnu.org>
+  'C2428CD75720FACDCF76B6EA17DE5ECB75A1100E' # Kir Kolyshkin <kolyshkin@gmail.com>
+)
+sha256sums=('67465095f19ef9a368ec11b6e4f24b99bfefd55e74f602395f90ed069188dd46')
 
 build() {
     cd "$pkgname"
