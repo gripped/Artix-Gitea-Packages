@@ -1,0 +1,27 @@
+From 4772f08be8c54079afb5b6bb2a53d45407394b9c Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Ball=C3=B3=20Gy=C3=B6rgy?= <ballogyor@gmail.com>
+Date: Tue, 24 Nov 2026 11:28:17 +0000
+Subject: [PATCH] Fix shortcut matching with NumLock enabled
+
+Ignore modifier flags unrelated to keyboard shortcuts when matching
+key presses. This prevents lock-state modifiers such as NumLock from
+causing registered shortcuts to be missed.
+---
+ src/Ext/Shortcuts/Shortcuts.vala | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/src/Ext/Shortcuts/Shortcuts.vala b/src/Ext/Shortcuts/Shortcuts.vala
+index 5e8350a41..b7410d9fc 100644
+--- a/src/Ext/Shortcuts/Shortcuts.vala
++++ b/src/Ext/Shortcuts/Shortcuts.vala
+@@ -72,6 +72,7 @@ public class Gth.Shortcuts {
+ 		// Remove flags not related to the window context.
+ 		context = context & SHORTCUT_CONTEXT_ANY;
+ 		keyval = Gdk.keyval_to_lower (keyval);
++		modifiers &= Gtk.accelerator_get_default_mod_mask ();
+ 
+ 		foreach (unowned var shortcut in entries) {
+ 			if (((shortcut.context & context) != 0)
+-- 
+2.56.1
+
