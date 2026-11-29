@@ -1,9 +1,9 @@
 ---
-version: 0.6.5-1
+version: 0.6.6-1
 pkgbase:
   name: libgme
   pkgdesc: Video game music file emulation/playback library
-  pkgver: 0.6.5
+  pkgver: 0.6.6
   pkgrel: 1
   url: https://github.com/libgme/game-music-emu
   arch:
@@ -20,11 +20,11 @@ pkgbase:
     - libstdc++
     - zlib
   source:
-    - git+https://github.com/libgme/game-music-emu.git#tag=0.6.5
+    - git+https://github.com/libgme/game-music-emu.git#tag=0.6.6
   validpgpkeys:
     - 5406ECE83665DA9D201D35720BAF0C9C7B6AE9F2
   b2sums:
-    - fa9705864b7e028954e68e43f5d5a102f836faf5380323b5c2b4f59e10a6244e9dbc359fdcbafc6de28097575f60a8944ff80c9ccddfbfa62fd8abf166ecef82
+    - 1bac71af731a7a548a52540567cd465445d69d87cac01efa33755dea4eb25e7b9d72a675cc8ba37d2625cf7b7ffa1dc4296652c66a4c00ac6c74aa71aac1284b
 pkgname:
   - name: libgme
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-2.1-any
