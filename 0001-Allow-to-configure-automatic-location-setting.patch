@@ -9,19 +9,19 @@ f2eaf09e9bdd8c343a9dfc7ada0ba44a63cc7e9f
 
 Closes: https://gitlab.gnome.org/GNOME/gnome-weather/-/issues/384
 ---
- data/org.gnome.Weather.gschema.xml   |  8 +++++
- data/window.ui                       |  6 ++++
- src/app/application.ts               |  5 ++++
- src/app/currentLocationController.ts | 45 +++++++++++++++++++++++++---
- src/app/shell.ts                     |  9 ++++--
- src/shared/world.ts                  |  8 ++++-
- 6 files changed, 74 insertions(+), 7 deletions(-)
+ data/org.gnome.Weather.gschema.xml   |  7 +++
+ data/window.ui                       |  6 +++
+ src/app/application.ts               |  5 ++
+ src/app/currentLocationController.ts | 78 +++++++++++++++++++++++-----
+ src/app/shell.ts                     |  9 +++-
+ src/shared/world.ts                  |  8 ++-
+ 6 files changed, 97 insertions(+), 16 deletions(-)
 
 diff --git a/data/org.gnome.Weather.gschema.xml b/data/org.gnome.Weather.gschema.xml
-index d8942607579c..eaff52f8419e 100644
+index d8942607..f316e470 100644
 --- a/data/org.gnome.Weather.gschema.xml
 +++ b/data/org.gnome.Weather.gschema.xml
-@@ -1,6 +1,14 @@
+@@ -1,6 +1,13 @@
  <?xml version="1.0" encoding="UTF-8"?>
  <schemalist gettext-domain="org.gnome.Weather">
    <schema id="org.gnome.Weather" path="/org/gnome/Weather/">
@@ -29,15 +29,14 @@ index d8942607579c..eaff52f8419e 100644
 +      <default>true</default>
 +      <summary>Automatic location</summary>
 +      <description>
-+        The automatic location is the value of automatic-location switch which decides whether
-+        to fetch current location or not.
++        Whether to automatically determine the current location using GeoClue.
 +      </description>
 +    </key>
      <key name="locations" type="av">
        <default>[]</default>
        <summary>Configured cities to show weather for</summary>
 diff --git a/data/window.ui b/data/window.ui
-index b11aa03a6b28..bb8115f1287e 100644
+index b11aa03a..bb8115f1 100644
 --- a/data/window.ui
 +++ b/data/window.ui
 @@ -2,6 +2,12 @@
@@ -54,7 +53,7 @@ index b11aa03a6b28..bb8115f1287e 100644
        <attribute translatable="yes" name="label">Temperature Unit</attribute>
        <item>
 diff --git a/src/app/application.ts b/src/app/application.ts
-index 5fe52aab4d60..a9ceef4c2781 100644
+index 5fe52aab..a9ceef4c 100644
 --- a/src/app/application.ts
 +++ b/src/app/application.ts
 @@ -140,6 +140,11 @@ export class WeatherApplication extends Adw.Application {
@@ -70,10 +69,10 @@ index 5fe52aab4d60..a9ceef4c2781 100644
          // Sync settings changes to the legacy GTK3 GWeather interface if it is
          // available
 diff --git a/src/app/currentLocationController.ts b/src/app/currentLocationController.ts
-index 3cf14f79751d..95309f3b9127 100644
+index 3cf14f79..4bd515a6 100644
 --- a/src/app/currentLocationController.ts
 +++ b/src/app/currentLocationController.ts
-@@ -21,21 +21,35 @@ import GWeather from 'gi://GWeather';
+@@ -21,21 +21,37 @@ import GWeather from 'gi://GWeather';
  import Geoclue from 'gi://Geoclue';
  import Gio from 'gi://Gio';
  
@@ -84,7 +83,8 @@ index 3cf14f79751d..95309f3b9127 100644
      private world: WorldModel;
 +    private settings: Gio.Settings;
      private simple?: Geoclue.Simple;
-+    private processStarted?: boolean;
++    private processStarted = false;
++    private geolocationGeneration = 0;
 +    private locationUpdatedId?: number;
  
      private currentLocation?: GWeather.Location;
@@ -107,10 +107,69 @@ index 3cf14f79751d..95309f3b9127 100644
  
      private startGeolocationService(): void {
 +        this.processStarted = true;
++        const generation = ++this.geolocationGeneration;
          if (Geoclue.Simple.new_with_thresholds) {
              Geoclue.Simple.new_with_thresholds(
                  pkg.name,
-@@ -87,25 +101,48 @@ export class CurrentLocationController {
+@@ -44,7 +60,7 @@ export class CurrentLocationController {
+                 100 /* distance threshold */,
+                 null,
+                 (_, result) => {
+-                    this.onSimpleReady(result);
++                    this.onSimpleReady(result, generation);
+                 }
+             );
+         } else {
+@@ -53,48 +69,60 @@ export class CurrentLocationController {
+                 Geoclue.AccuracyLevel.CITY,
+                 null,
+                 (_, result) => {
+-                    this.onSimpleReady(result);
++                    this.onSimpleReady(result, generation);
+                 }
+             );
+         }
+     }
+ 
+-    private geoLocationFailed(e: unknown): void {
++    private geoLocationFailed(e: unknown, generation: number): void {
+         if (e instanceof Error) {
+             log('Failed to connect to GeoClue2 service: ' + e.message);
+         }
+ 
+         GLib.idle_add(GLib.PRIORITY_DEFAULT, () => {
+-            this.world.currentLocationChanged(undefined);
++            if (generation === this.geolocationGeneration)
++                this.world.currentLocationChanged(undefined);
++
+             return GLib.SOURCE_REMOVE;
+         });
+     }
+ 
+-    private onSimpleReady(result: Gio.AsyncResult): void {
++    private onSimpleReady(result: Gio.AsyncResult, generation: number): void {
++        let simple: Geoclue.Simple;
+         try {
+-            this.simple = Geoclue.Simple.new_finish(result);
++            simple = Geoclue.Simple.new_finish(result);
+         } catch (e) {
+-            this.geoLocationFailed(e);
++            this.geoLocationFailed(e, generation);
+             return;
+         }
+ 
++        if (generation !== this.geolocationGeneration) return;
++
++        this.simple = simple;
++
+         // geoclue doesn't use a client proxy inside a flatpak sandbox
+-        if (this.simple.client && !Geoclue.Simple.new_with_thresholds) {
+-            this.simple.client.distance_threshold = 100;
++        if (simple.client && !Geoclue.Simple.new_with_thresholds) {
++            simple.client.distance_threshold = 100;
+         }
+ 
+         this.findLocation();
      }
  
      private findLocation(): void {
@@ -128,16 +187,12 @@ index 3cf14f79751d..95309f3b9127 100644
      }
  
      private onLocationUpdated(simple?: Geoclue.Simple): void {
++        if (simple !== this.simple) return;
++
          this.currentLocation = undefined;
          const geoclueLocation = simple?.get_location();
          const world = GWeather.Location.get_world();
- 
-         if (geoclueLocation && world) {
-             this.currentLocation = world.find_nearest_city(
-                 geoclueLocation.latitude,
-                 geoclueLocation.longitude
-             );
-         }
+@@ -108,4 +136,28 @@ export class CurrentLocationController {
  
          this.world.currentLocationChanged(this.currentLocation);
      }
@@ -148,14 +203,18 @@ index 3cf14f79751d..95309f3b9127 100644
 +                this.startGeolocationService();
 +            }
 +        } else {
-+            if (this.locationUpdatedId)
++            const generation = ++this.geolocationGeneration;
++
++            if (this.locationUpdatedId !== undefined)
 +                this.simple?.disconnect(this.locationUpdatedId);
-+            this.locationUpdatedId = 0;
++            this.locationUpdatedId = undefined;
 +            this.simple = undefined;
 +            this.processStarted = false;
 +
 +            GLib.idle_add(GLib.PRIORITY_DEFAULT, () => {
-+                this.world.currentLocationChanged(undefined);
++                if (generation === this.geolocationGeneration)
++                    this.world.currentLocationChanged(undefined);
++
 +                return GLib.SOURCE_REMOVE;
 +            });
 +            this.currentLocation = undefined;
@@ -163,10 +222,10 @@ index 3cf14f79751d..95309f3b9127 100644
 +    }
  }
 diff --git a/src/app/shell.ts b/src/app/shell.ts
-index 2e588a22dc1f..b67cdf9924b8 100644
+index 2e588a22..b67cdf99 100644
 --- a/src/app/shell.ts
 +++ b/src/app/shell.ts
-@@ -37,25 +37,30 @@ export class ShellIntegration {
+@@ -37,6 +37,12 @@ export class ShellIntegration {
  
          this.settings = new Gio.Settings({schema_id: 'org.gnome.Weather'});
  
@@ -179,17 +238,7 @@ index 2e588a22dc1f..b67cdf9924b8 100644
          this.settings.connect('changed::locations', () => {
              this.impl.emit_property_changed(
                  'Locations',
-                 new GLib.Variant('av', this.Locations)
-             );
-         });
-     }
- 
-     public export(connection: Gio.DBusConnection, path: string): void {
-         return this.impl.export(connection, path);
-     }
- 
-     public unexport(connection: Gio.DBusConnection): void {
-         return this.impl.unexport_from_connection(connection);
+@@ -54,8 +60,7 @@ export class ShellIntegration {
      }
  
      public get AutomaticLocation(): boolean {
@@ -200,7 +249,7 @@ index 2e588a22dc1f..b67cdf9924b8 100644
  
      public get Locations(): GLib.Variant[] {
 diff --git a/src/shared/world.ts b/src/shared/world.ts
-index 5129c8147a45..b818230e313a 100644
+index 5129c814..b818230e 100644
 --- a/src/shared/world.ts
 +++ b/src/shared/world.ts
 @@ -119,11 +119,17 @@ export class WorldModel extends GObject.Object {
