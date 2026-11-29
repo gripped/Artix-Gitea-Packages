@@ -1,9 +1,9 @@
 ---
-version: 6.0.1-1
+version: 6.1.0-1
 pkgbase:
   name: gitea-runner
   pkgdesc: Official runner for Gitea
-  pkgver: 6.0.1
+  pkgver: 6.1.0
   pkgrel: 1
   url: https://gitea.com/gitea/runner
   install: gitea-runner.install
@@ -25,11 +25,11 @@ pkgbase:
   backup:
     - etc/gitea-runner/config.yaml
   source:
-    - gitea-runner-6.0.1.tar.gz::https://gitea.com/gitea/runner/archive/v6.0.1.tar.gz
+    - gitea-runner-6.1.0.tar.gz::https://gitea.com/gitea/runner/archive/v6.1.0.tar.gz
     - gitea-runner.sysusers
     - gitea-runner.tmpfiles
   sha256sums:
-    - 302baec8d250021ce518f477f59ca774ca2bd79a27f87143e468dea29ddf9630
+    - b44cc601dfdc12393aa8af42c886b5761af71d1d91a43a87d1380f5df24e3031
     - d7d0ec932b3efd2c5a98b2084d6f13baa74ec458ed244aaa48053cee6628c89d
     - 476e49e002f64e996c1d7d5b0c46a1f850c52273e6f974496eaa71b4446d7f37
 pkgname:
