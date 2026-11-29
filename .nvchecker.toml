@@ -1,0 +1,4 @@
+[md4qt]
+source = 'regex'
+url = 'https://download.kde.org/stable/md4qt/'
+regex = 'href="([\d.]+)/"'
