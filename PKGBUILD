@@ -2,8 +2,8 @@
 # Contributor: csslayer <wengxt AT gmail com>
 
 pkgname=fcitx5-qt
-pkgver=5.1.16
-pkgrel=3
+pkgver=5.1.17
+pkgrel=1
 pkgdesc="Fcitx5 Qt Library (Qt5 & Qt6 integrations)"
 arch=('x86_64')
 url="https://github.com/fcitx/fcitx5-qt"
@@ -12,7 +12,7 @@ groups=('fcitx5-im')
 depends=('glibc' 'libgcc' 'libstdc++' 'libxcb' 'libxkbcommon' 'fcitx5' 'qt6-base' 'wayland')
 makedepends=('git' 'extra-cmake-modules' 'qt5-base' 'ninja')
 source=("git+https://github.com/fcitx/fcitx5-qt.git#tag=$pkgver?signed")
-sha512sums=('7f50a7530a666182342d0dd59d6a614de29576a9718e3048922fe759e3f0fa1f65ac40388360fee8fd67ec3c402472518739d02f1367692bd6e7d9c5f346a258')
+sha512sums=('70e31eb104e23861e19ce07819c30a054ae91e16cc1c643a8a64323894066b86edfdeda87495461bea1a6f943232670e66df23e1188c00542f0db64e6dbfaa00')
 validpgpkeys=('2CC8A0609AD2A479C65B6D5C8E8B898CBF2412F9') # Weng Xuetian <wengxt@gmail.com>
 
 build() {
