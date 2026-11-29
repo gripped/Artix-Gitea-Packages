@@ -1,9 +1,9 @@
 ---
-version: 12.11.1-1
+version: 12.11.3-1
 pkgbase:
   name: limine
   pkgdesc: Modern, secure, portable, multiprotocol bootloader and boot manager
-  pkgver: 12.11.1
+  pkgver: 12.11.3
   pkgrel: 1
   url: https://github.com/Limine-Bootloader/Limine
   install: limine.install
@@ -30,14 +30,14 @@ pkgbase:
   depends:
     - glibc
   source:
-    - git+https://github.com/Limine-Bootloader/Limine.git#tag=v12.11.1?signed
-    - edk2-ovmf-bins-20261026T212116Z.tar.xz::https://github.com/osdev0/edk2-ovmf-stable-bins/releases/download/20261026T212116Z/edk2-ovmf-bins.tar.xz
+    - git+https://github.com/Limine-Bootloader/Limine.git#tag=v12.11.3?signed
+    - edk2-ovmf-bins-20261124T171634Z.tar.xz::https://github.com/osdev0/edk2-ovmf-stable-bins/releases/download/20261124T171634Z/edk2-ovmf-bins.tar.xz
   validpgpkeys:
     - 05D29860D0A0668AAEFB9D691F3C021BECA23821
     - 6C222EA6B2BD216AA406516AC868F0B6DE38409D
   sha256sums:
-    - 9d3374780f7f2d3940c6064fb86ade25831572a7d9280896bd0b0cd2c0250051
-    - 1619a6884c9380516152c2fe3c73fe1d7851014f3ec6a784b5d7b0324983b4d4
+    - 55b23d123920ac18b09fdbc72f64c70fd3a0bfacb377e1ce650d3d8aeddf85ba
+    - 1acdbb3cafd1519729b66d27a89e0d3a688ca592bbfd9d1fb94a92b8f5154bfe
 pkgname:
   - name: limine
 # generated with artixpkg 0.40.1-2.1-any
