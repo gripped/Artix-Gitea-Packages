@@ -4,8 +4,8 @@
 # Contributor: Hugo Doria <hugo@archlinux.org>
 
 pkgname=libtorrent-rasterbar
-pkgver=2.1.2
-pkgrel=2.1
+pkgver=2.1.3
+pkgrel=1
 epoch=1
 pkgdesc='An efficient and feature complete C++ BitTorrent library implementation'
 url='https://www.rasterbar.com/products/libtorrent/'
@@ -34,7 +34,7 @@ source=('libtorrent-rasterbar'::"git+https://github.com/arvidn/libtorrent.git#ta
         'git+https://github.com/paullouisageneau/libjuice.git'
         'git+https://github.com/nlohmann/json.git'
         'git+https://github.com/cisco/libsrtp.git')
-sha512sums=('aaa6c35c34e3f821a63bb667595ceb1949ab42d98181ee55476931516b87e82200b9e92e1edf41cfba3d71caa40c396924e49aa0938e6f1b21e680bb347ba35e'
+sha512sums=('d052f3245dcab9307f98e3b03096b8d3b9201a5fb9c830a90bb9184857a74ef19102564b995576b1945a2c8a5c66a41e0a29b7d9d1ebdc26184cb7687e85dd78'
             'SKIP'
             'SKIP'
             'SKIP'
