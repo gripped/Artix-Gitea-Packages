@@ -2,7 +2,7 @@
 # Contributor: Hengfu <rhfcaesar@gmail.com>
 
 pkgname=xl2tpd
-pkgver=1.3.20
+pkgver=1.3.21
 pkgrel=1
 pkgdesc="an open source implementation of the L2TP maintained by Xelerance Corporation"
 arch=('x86_64')
@@ -17,7 +17,7 @@ source=($pkgname-$pkgver.tar.gz::https://github.com/xelerance/xl2tpd/archive/v$p
 	xl2tpd.conf.server-example
 	options.l2tpd
 	xl2tpd.tmpfiles)
-sha256sums=('3db95450c5e1efaeea7547af344b5621f4453af3c227f26ec43bcbc79087b045'
+sha256sums=('4b1c49f0fec133a7ff229561b807d9990b14b73432839d65730b1e10f311bb27'
             '444e84a01d9c379eb5cf25584451ccd06aad48e611c557eb572ba4f220af3ad7'
             '24d5588b0c8194b7763579be75a58c88e72296145d8d223e1549454e18665ba4'
             '8295d3f7522407beafb89d92b53c29ab80d7a5b18a0d3182dd65a18d88a05590'

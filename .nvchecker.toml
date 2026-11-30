@@ -2,3 +2,4 @@
 source = "git"
 git = "https://github.com/xelerance/xl2tpd.git"
 prefix = "v"
+exclude_regex = "(v1\\.0|.*rc|.*dev).*"
