@@ -6,8 +6,8 @@
 # Jan de Groot <jgc@archlinux.org>
 
 pkgname=cinnamon-control-center
-pkgver=6.8.0
-pkgrel=1.1
+pkgver=6.8.1
+pkgrel=1
 pkgdesc='A collection of configuration plugins used in cinnamon-settings'
 arch=(x86_64)
 url='https://github.com/linuxmint/cinnamon-control-center'
@@ -48,7 +48,7 @@ makedepends=(
 )
 options=(!emptydirs)
 source=("git+https://github.com/linuxmint/cinnamon-control-center.git#tag=$pkgver")
-b2sums=('b77d0453517ce9f23fd28f5b092bd242f91b1b6844ea83452a20bf71a5bda9b87a4bf5c0667701f212d028ba416ce8590b4e1125148d6242da868c79a1762c81')
+b2sums=('7d2dddf93e3f34dd0643ec37093d55202611f834a665ad124a95c13e6387356a852345f8dff53b64625b64b42aecd7c0ad692e894889322ae7916600d5124c74')
 
 build() {
   artix-meson $pkgname build
