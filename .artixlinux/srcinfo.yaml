@@ -1,10 +1,10 @@
 ---
-version: 0.5.23-1
+version: 0.5.23-2
 pkgbase:
   name: lutris
   pkgdesc: Open Gaming Platform
   pkgver: 0.5.23
-  pkgrel: 1
+  pkgrel: 2
   url: https://lutris.net
   arch:
     - any

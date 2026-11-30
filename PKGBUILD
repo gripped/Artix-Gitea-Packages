@@ -6,7 +6,7 @@
 
 pkgname=lutris
 pkgver=0.5.23
-pkgrel=1
+pkgrel=2
 pkgdesc='Open Gaming Platform'
 arch=(any)
 url=https://lutris.net
@@ -95,6 +95,11 @@ prepare() {
   # Deprecated/removed attributes in GnomeDesktop
   # https://github.com/lutris/lutris/pull/6833
   git cherry-pick -n fd91646fbae9b0f7ce90fb5d7dda34e8f13856fe
+
+  # Fix startup crash
+  # https://github.com/lutris/lutris/issues/7029
+  # https://github.com/lutris/lutris/pull/7031
+  git cherry-pick -n -m 1 ba28f51c1381f107a60a2275bc49dab7adad0c4d
 }
 
 build() {
