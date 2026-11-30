@@ -1,0 +1,30 @@
+---
+version: 1.0.10-1
+pkgbase:
+  name: xcb-imdkit
+  pkgdesc: Input method development support for xcb
+  pkgver: 1.0.10
+  pkgrel: 1
+  url: https://github.com/fcitx/xcb-imdkit
+  arch:
+    - x86_64
+  license:
+    - GPL
+  makedepends:
+    - git
+    - extra-cmake-modules
+    - ninja
+    - uthash
+    - xorgproto
+  depends:
+    - xcb-util
+    - xcb-util-keysyms
+  source:
+    - git+https://github.com/fcitx/xcb-imdkit.git#tag=1.0.10?signed
+  validpgpkeys:
+    - 2CC8A0609AD2A479C65B6D5C8E8B898CBF2412F9
+  sha512sums:
+    - 9fd3163e4b758c3bdb4ed97c667aa9f67e6539f4d7504d26bb0b17a2e3ff806431ca99eeae73ab1ca160dafb915d3dd3c97eeed7b569a44ba1cb88101835f1c9
+pkgname:
+  - name: xcb-imdkit
+# generated with artixpkg 0.40.1-1-any

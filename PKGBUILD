@@ -2,7 +2,7 @@
 # Contributor: csslayer <wengxt AT gmail com>
 
 pkgname=xcb-imdkit
-pkgver=1.0.9
+pkgver=1.0.10
 pkgrel=1
 pkgdesc="Input method development support for xcb"
 arch=('x86_64')
@@ -11,7 +11,7 @@ license=('GPL')
 depends=('xcb-util' 'xcb-util-keysyms')
 makedepends=('git' 'extra-cmake-modules' 'ninja' 'uthash' 'xorgproto')
 source=("git+https://github.com/fcitx/xcb-imdkit.git#tag=$pkgver?signed")
-sha512sums=('a3bbbe1cabde14b847f1568b3e4e017093b9d8d15f3870d9f433453ab473b062bd6827dfa8f7764d8df6d5077644486cde6a7690694c4ee2ad64336069c09f11')
+sha512sums=('9fd3163e4b758c3bdb4ed97c667aa9f67e6539f4d7504d26bb0b17a2e3ff806431ca99eeae73ab1ca160dafb915d3dd3c97eeed7b569a44ba1cb88101835f1c9')
 validpgpkeys=('2CC8A0609AD2A479C65B6D5C8E8B898CBF2412F9') # Weng Xuetian <wengxt@gmail.com>
 
 build() {
