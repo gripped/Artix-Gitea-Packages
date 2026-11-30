@@ -1,10 +1,10 @@
 ---
-version: 3.48.0-5
+version: 3.50.0-1
 pkgbase:
   name: accerciser
   pkgdesc: Interactive Python accessibility explorer for the GNOME desktop
-  pkgver: 3.48.0
-  pkgrel: 5
+  pkgver: 3.50.0
+  pkgrel: 1
   url: https://gitlab.gnome.org/GNOME/accerciser
   arch:
     - any
@@ -36,9 +36,9 @@ pkgbase:
     - python-traitlets
     - python-xdg
   source:
-    - git+https://gitlab.gnome.org/GNOME/accerciser.git#tag=3.48.0
+    - git+https://gitlab.gnome.org/GNOME/accerciser.git#tag=3.50.0
   b2sums:
-    - 9c1ce897e9a5d3eac9f3cb59b9de9476b36bc99fd44a7079fb94297c5ece91dee24810cf5785f10d6455c7d6580b117357cdcd602c655737b5421eb8b8902ef5
+    - 017623447356a4ab4e98063e4fa84d2bf327810770af292ff9cce378470b782316591b18a69c098559592e84389e5247ae6dfbda6fbe070c198c3155966e7c51
 pkgname:
   - name: accerciser
 # generated with artixpkg 0.40.1-1-any
