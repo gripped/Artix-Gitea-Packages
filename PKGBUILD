@@ -1,7 +1,7 @@
 # Maintainer: Sven-Hendrik Haase <svenstaro@archlinux.org>
 pkgname=lib32-sdl3
 pkgver=3.4.20
-pkgrel=1
+pkgrel=2
 pkgdesc="A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard (Version 3) - 32-bit"
 arch=('x86_64')
 url="https://www.libsdl.org"
@@ -15,6 +15,7 @@ depends=(
   'lib32-libgl'
   'lib32-libxcursor'
   'lib32-libusb'
+  'lib32-libxi'
 )
 makedepends=(
   'cmake'
