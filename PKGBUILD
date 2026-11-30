@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-qed
-pkgver=3.0.1
+pkgver=3.0.2
 pkgrel=1
 pkgdesc='Quality Ensured Documentation'
 arch=(any)
@@ -23,7 +23,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/rubyworks/qed.git#tag=$pkgver)
-sha256sums=('ecf32c11960acf13ffaba0c5797e56a72403c5698ee7ff965d2f9b3d3944b649')
+sha256sums=('8dd19f2ec3e5c4c34abcfc60036aa52b9c12171ea0df4179fcfdfd4b9f768dfb')
 
 build() {
   local _gemdir="$(gem env gemdir)"
