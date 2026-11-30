@@ -28,4 +28,4 @@ pkgbase:
     - ecf32c11960acf13ffaba0c5797e56a72403c5698ee7ff965d2f9b3d3944b649
 pkgname:
   - name: ruby-qed
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
