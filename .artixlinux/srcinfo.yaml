@@ -1,10 +1,10 @@
 ---
-version: 0.1.2-11
+version: 0.1.2-12
 pkgbase:
   name: hyprpwcenter
   pkgdesc: A GUI Pipewire control center
   pkgver: 0.1.2
-  pkgrel: 11
+  pkgrel: 12
   url: https://github.com/hyprwm/hyprpwcenter
   arch:
     - x86_64
@@ -32,4 +32,4 @@ pkgbase:
     - ab4cfd4710566b07e98973d6723c24802d95774aa9c02aca839ff03e3bf09659
 pkgname:
   - name: hyprpwcenter
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
