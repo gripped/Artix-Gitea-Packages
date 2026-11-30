@@ -6,8 +6,8 @@
 # Contributor: CReimer
 
 pkgname=cinnamon
-pkgver=6.8.2
-pkgrel=1.1
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='Desktop environment which provides advanced innovative features and a traditional user experience'
 arch=(x86_64)
 url='https://github.com/linuxmint/cinnamon'
@@ -100,11 +100,9 @@ source=(
   cinnamon-set-wheel.patch
   30_org.archlinux.cinnamon.gschema.override
 )
-b2sums=(
-  fc52036befa8643053b649b43da39795d4c3c5121e55f905179567acfb9681f27887c18584680e48d7e4a59f0c5e9b95bd453e2d0a10ef836ab2531f4dd21b51
-  3becf1f40068fc629109e6e7d464c3c484296afacc9ab6328b2ccbb3c9735bcbfa9550f9f73b430ede178ae668e37c660ce322b5b4d1873526de3d3d41185160
-  c071ce664c5189883c409d65b1d054ef4526c0283484e936b10500cec13efdaf3e3792459e648817e1c48e0505bc1154950ce3080cd9aafe0f5de8da5b16bafd
-)
+b2sums=('832cce67f77711745de84f226796a21b2b84a18c02f596eb0f26eff934c05adb8c5e6b09b25156521d54d7d5fdbf09f535e9ac00288ce7296d0f0dc70c6a53d8'
+        '3becf1f40068fc629109e6e7d464c3c484296afacc9ab6328b2ccbb3c9735bcbfa9550f9f73b430ede178ae668e37c660ce322b5b4d1873526de3d3d41185160'
+        'c071ce664c5189883c409d65b1d054ef4526c0283484e936b10500cec13efdaf3e3792459e648817e1c48e0505bc1154950ce3080cd9aafe0f5de8da5b16bafd')
 
 prepare() {
   cd $pkgname
