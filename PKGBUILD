@@ -2,7 +2,7 @@
 # Contributor: Sam Stuewe <halosghost at archlinux dot info>
 
 pkgname=hashcat
-pkgver=8.0.0
+pkgver=8.1.0
 pkgrel=1
 epoch=1
 pkgdesc='Multithreaded advanced password recovery utility'
@@ -24,7 +24,7 @@ license=('MIT')
 source=(
   https://hashcat.net/files/${pkgname}-${pkgver}.tar.gz{,.asc}
 )
-sha512sums=('8059a20d59852d1bcfcbcd4f36825b71568000c87e3d821e67dd115e17aeecd43d346072a7aee5d6c4de05dccbb395462f6a12c7481691ea60d5ffe3de5e08f3'
+sha512sums=('0d5a553227f32c9954e7d52e1bcc1c3dc56c84df093c5daef0ef13169fcde99b501abb6d26000998bc5ff53fea285f0c618868d30b0bfc801302947a4bdeaafb'
             'SKIP')
 validpgpkeys=('A70833229D040B4199CC00523C17DA8B8A16544F') # Hashcat signing key <signing@hashcat.net>
 
