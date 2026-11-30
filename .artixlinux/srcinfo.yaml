@@ -1,9 +1,9 @@
 ---
-version: 2.048-1
+version: 2.049-1
 pkgbase:
   name: perl-pdf-api2
   pkgdesc: Faciliates the creation and modification of PDF files
-  pkgver: 2.048
+  pkgver: 2.049
   pkgrel: 1
   url: https://metacpan.org/release/PDF-API2
   arch:
@@ -19,9 +19,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - https://www.cpan.org/modules/by-module/PDF/PDF-API2-2.048.tar.gz
+    - https://cpan.metacpan.org/authors/id/S/SS/SSIMMS/PDF-API2-2.049.tar.gz
   sha256sums:
-    - 369de1a4a5652899a39a45598326248d9c72f02c16812a50e868b7401f634d89
+    - 688f3e7c24a97cad42eb9d4a7c8f0b5830191f028d2e94ca2dbc5161070a1cdf
 pkgname:
   - name: perl-pdf-api2
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.0-1-any
