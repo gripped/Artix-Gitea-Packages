@@ -1,9 +1,9 @@
 ---
-version: 6.18.65-1
+version: 6.18.66-1
 pkgbase:
   name: linux-lts
   pkgdesc: LTS Linux
-  pkgver: 6.18.65
+  pkgver: 6.18.66
   pkgrel: 1
   url: https://www.kernel.org
   arch:
@@ -37,8 +37,8 @@ pkgbase:
     - '!debug'
     - '!strip'
   source:
-    - https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.65.tar.xz
-    - https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.65.tar.sign
+    - https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz
+    - https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign
     - 0001-add-sysctl-to-allow-disabling-unprivileged-CLONE_NEW.patch
     - 0002-drm-amdgpu-avoid-memory-allocation-in-the-critical-c.patch
     - 0003-drm-amdgpu-use-GFP_ATOMIC-instead-of-NOWAIT-in-the-c.patch
@@ -46,13 +46,13 @@ pkgbase:
     - ABAF11C65A2970B130ABE3C479BE3E4300411886
     - 647F28654894E3BD457199BE38DBBDC86092693E
   sha256sums:
-    - c92606f956f09dc50b5a0e2af9e86763fce27ada1647de97f8d1ac8cfc95801d
+    - ec20b4abccab56c0656ae93aa869d650b3436edb6a88cf557b66fb44911811a9
     - SKIP
     - fc4525901142589d4bf7d2b8d1bc474647bff879e610147cd3498eca935a2289
     - a5497e9e0a47a581cf7d259419b1ede98096512d2e671222caf59a06816c9167
     - 44caa7c6a79055539f16ab118bece58934cdf93557643a50017634366c864b91
   b2sums:
-    - 3a643179c5f5e59582fe43b4d8c4d86db470b7bd7324fe4ae2b3a34037b4002806bc05ab263fd850ad6f22e3f3f33af7e755af0d144b258eae8131ccb4441f05
+    - a41ac45b1013efd1ddb62afb37a24dd6ff191b6f38864083033391671efcfab0a40e045c407367a457615cda67426155e1387a66ec159ebda777428b75f2be4c
     - SKIP
     - 6da4d826e1f432b6fc148adbb636e338bfef4e51233c2fc78446666cd322b66b4846377524ede92dcea376b29359a2ecd2f9900f509c696fc5cd6efcc90363cd
     - bef18d34c0864787aa372db1a3d179a527741e1a86501918badba436555cdb38762a51cc6398230a7534bda276693792a2224f68a045dcdb6bdea63a96edc41b
@@ -60,9 +60,9 @@ pkgbase:
   source_x86_64:
     - config.x86_64
   sha256sums_x86_64:
-    - c49eb470207fd210f44f59967b4428ee8ee7c11371bedf19219feb9d47a5a7fa
+    - c41ef815ca833fcf7a60159161462626a01655cec0f68fb865946670314e947b
   b2sums_x86_64:
-    - b22cb171823520a1cf873568377f6198cb7cd68c6957a68dc3f1f7534fe718700bf018e8051065f03de182fb8f3859dd03c4f6c8e47aea8f5c572bcd36552397
+    - 2833d43ae775ed4bae77d140ed0678e45de51d51aba1a963b9379391fa5ec4238a56e6d3066920b6d10a6fe7dcb271776f0926be4b28c82f471ce4daa53e1b44
 pkgname:
   - name: linux-lts
     pkgdesc: The LTS Linux kernel and modules
