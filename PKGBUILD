@@ -5,26 +5,25 @@
 # Contributor: Tobias Powalowski <t.powa@gmx.de>
 
 pkgname=pstoedit
-pkgver=4.3
-pkgrel=2
+pkgver=4.4
+pkgrel=1
 pkgdesc='Translates PostScript and PDF graphics into other vector formats'
 arch=(x86_64)
 url='https://www.pstoedit.com'
 _url="https://github.com/woglu/$pkgname"
 license=(GPL-2.0-only)
-depends=(
+depends=(gd
          glibc
+         imagemagick
          libgcc
          libstdc++
-         gd
-         imagemagick
-         plotutils
-)
-makedepends=(ghostscript
+         plotutils)
+makedepends=(autoconf-archive
+             ghostscript
              texlive-{basic,bin,latex{,recommended}}) # all that for a man page
 _archive="$pkgname-$pkgver"
 source=("$_url/archive/refs/tags/v$pkgver/$_archive.tar.gz")
-sha256sums=('36dfdc79c750930dd57e2c4a4dee2a6ab1a1fe65cd8fc4dc047dbfb6f2cfa15b')
+sha256sums=('da1ba1f1ef9c96f2b8845fafb430f0492314eafb7570976f4c5b44a97bb20fd3')
 
 prepare() {
 	cd "$_archive"

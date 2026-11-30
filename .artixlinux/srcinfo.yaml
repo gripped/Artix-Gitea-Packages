@@ -1,32 +1,33 @@
 ---
-version: 4.3-2
+version: 4.4-1
 pkgbase:
   name: pstoedit
   pkgdesc: Translates PostScript and PDF graphics into other vector formats
-  pkgver: 4.3
-  pkgrel: 2
+  pkgver: 4.4
+  pkgrel: 1
   url: https://www.pstoedit.com
   arch:
     - x86_64
   license:
     - GPL-2.0-only
   makedepends:
+    - autoconf-archive
     - ghostscript
     - texlive-basic
     - texlive-bin
     - texlive-latex
     - texlive-latexrecommended
   depends:
+    - gd
     - glibc
+    - imagemagick
     - libgcc
     - libstdc++
-    - gd
-    - imagemagick
     - plotutils
   source:
-    - https://github.com/woglu/pstoedit/archive/refs/tags/v4.3/pstoedit-4.3.tar.gz
+    - https://github.com/woglu/pstoedit/archive/refs/tags/v4.4/pstoedit-4.4.tar.gz
   sha256sums:
-    - 36dfdc79c750930dd57e2c4a4dee2a6ab1a1fe65cd8fc4dc047dbfb6f2cfa15b
+    - da1ba1f1ef9c96f2b8845fafb430f0492314eafb7570976f4c5b44a97bb20fd3
 pkgname:
   - name: pstoedit
 # generated with artixpkg 0.40.1-1-any
