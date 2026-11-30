@@ -1,9 +1,9 @@
 ---
-version: 3.9.2-1
+version: 3.9.3-1
 pkgbase:
   name: xed
   pkgdesc: A small and lightweight text editor
-  pkgver: 3.9.2
+  pkgver: 3.9.3
   pkgrel: 1
   url: https://github.com/linuxmint/xed
   arch:
@@ -37,9 +37,9 @@ pkgbase:
     - python-gobject
     - xapp
   source:
-    - git+https://github.com/linuxmint/xed.git#tag=3.9.2
+    - git+https://github.com/linuxmint/xed.git#tag=3.9.3
   b2sums:
-    - 8ddce5b501c9034c38005314d19c203001e6654bc8cb60e6c72da5adf067d70f09069f98ccd69d463c3fae938ef1386e177c088219f2a62a8a21f99ace78e83e
+    - 056867f56825ed748b7f1dad1a212d91fa9beda8a94e19483607676bb496dc5a587367a578bb66fdd89750f18c66740d0b5497eed44aea5125411891171dfca4
 pkgname:
   - name: xed
 # generated with artixpkg 0.40.1-1-any
