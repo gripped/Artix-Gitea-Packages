@@ -1,10 +1,10 @@
 ---
-version: 0.1.7-3
+version: 0.1.7-4
 pkgbase:
   name: hyprlauncher
   pkgdesc: A multipurpose and versatile launcher / picker for Hyprland
   pkgver: 0.1.7
-  pkgrel: 3
+  pkgrel: 4
   url: https://github.com/hyprwm/hyprlauncher
   arch:
     - x86_64
@@ -39,4 +39,4 @@ pkgbase:
     - 66a8b893c13fbf6c523bdf2974ef65101a0ca94f25e020f4f53f043470418340
 pkgname:
   - name: hyprlauncher
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
