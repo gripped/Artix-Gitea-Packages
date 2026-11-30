@@ -1,10 +1,10 @@
 ---
-version: 9.1.0-9
+version: 9.2.0-1
 pkgbase:
   name: digikam
   pkgdesc: An advanced digital photo management application
-  pkgver: 9.1.0
-  pkgrel: 9
+  pkgver: 9.2.0
+  pkgrel: 1
   url: https://www.digikam.org/
   arch:
     - x86_64
@@ -38,6 +38,7 @@ pkgbase:
     - knotifications
     - knotifyconfig
     - kservice
+    - kwallet
     - kwidgetsaddons
     - kxmlgui
     - lcms2
@@ -56,6 +57,7 @@ pkgbase:
     - libx11
     - libxml2
     - libxslt
+    - llama-cpp
     - opencv
     - perl
     - perl-image-exiftool
@@ -77,19 +79,17 @@ pkgbase:
     - 'qt6-imageformats: support for additional image formats (WEBP, TIFF)'
     - 'rawtherapee: RAW import'
   source:
-    - https://download.kde.org/stable/digikam/9.1.0/digiKam-9.1.0.tar.xz
-    - https://download.kde.org/stable/digikam/9.1.0/digiKam-9.1.0.tar.xz.sig
+    - https://download.kde.org/stable/digikam/9.2.0/digiKam-9.2.0.tar.xz
+    - https://download.kde.org/stable/digikam/9.2.0/digiKam-9.2.0.tar.xz.sig
     - opencv-5.patch
-    - https://invent.kde.org/graphics/digikam/-/commit/17614e3fd6db5999cb14830192d5265cf8be6e27.patch
     - disable-aesthetic-detector.patch
   validpgpkeys:
     - D1CF2444A7858C5F2FB095B74A77747BC2386E50
   sha256sums:
-    - a7309191e9a4787853cb3ac4136e4f8d7c044b40338dc42c7e422c37625b72e1
+    - 51a1200367364dce79d3e1abe48a9873d1b0a78d2444be21b6de098ec594718f
     - SKIP
-    - bdf108388e667f26877aeb48a1e021fdb55472cb37d077787e227e45c1cebb9a
-    - f8d85951db4429cf6c6fb3819598fdcd79bc8303cb7c9e735e5aea0dc3503467
-    - f0d44d1d238fb47e940f0c72b938e9625999ce733b531b7775ce6ed27cd7dda3
+    - e06c5ccb8801dd9f35492e4716c509c8c99aef43c2e55091788d462580bcbced
+    - 2424fc4a3ce5f6c6a821f24696487aa8ece97f27c5fe9f8a0b1fc6f61c07281f
 pkgname:
   - name: digikam
 # generated with artixpkg 0.40.1-1-any
