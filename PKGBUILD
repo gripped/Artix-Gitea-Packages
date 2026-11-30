@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-lemon
-pkgver=0.9.3
+pkgver=0.9.4
 pkgrel=1
 pkgdesc='Pucker-Strength Unit Testing'
 arch=(any)
@@ -12,7 +12,7 @@ depends=(
   ruby
   ruby-ae
   ruby-ansi
-  ruby-rubytest-cli
+  ruby-rubytest
 )
 makedepends=(
   git
@@ -24,12 +24,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/rubyworks/lemon.git#tag=v$pkgver)
-sha256sums=('6c25bcab9ac1a9e5d924c652855ec45c697682a2c29a75e76d18e25bcd6cc0f0')
-
-prepare() {
-  cd lemon
-  sed -i -e 's/rubytest/rubytest-cli/' -e 's/Test::Runner.cli(\*ARGV)/Test::CLI.run(ARGV)/' lib/lemon/cli.rb
-}
+sha256sums=('77646b4ed426bddcd066d4027bfc1d57f79bc3ab2fa30bf5750acc1db3f9f9fa')
 
 build() {
   local _gemdir="$(gem env gemdir)"
