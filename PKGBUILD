@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-rubytest
-pkgver=0.9.0
+pkgver=0.10.0
 pkgrel=1
 pkgdesc='Core API for Ruby Universal Test Harness'
 arch=(any)
@@ -21,9 +21,11 @@ checkdepends=(
   ruby-erb
   ruby-qed
 )
+conflicts=('ruby-rubytest-cli')
+replaces=('ruby-rubytest-cli')
 options=(!emptydirs)
 source=(git+https://github.com/rubyworks/rubytest.git#tag=v$pkgver)
-sha256sums=('8b8d62626f74015f8453c7c34a37a83ec9282ae3dba4cacd85dda1cb1ab30f59')
+sha256sums=('ba23850483465d748c916c1a10db0930149acab21527224ce4822bc7f76df34d')
 
 build() {
   local _gemdir="$(gem env gemdir)"
