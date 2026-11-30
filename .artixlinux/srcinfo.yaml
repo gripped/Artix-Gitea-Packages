@@ -1,9 +1,9 @@
 ---
-version: 13.1.0-1
+version: 14.0.0-1
 pkgbase:
   name: quill
   pkgdesc: Ultra-low-latency asynchronous C++17 logging and metrics library for performance-critical applications
-  pkgver: 13.1.0
+  pkgver: 14.0.0
   pkgrel: 1
   url: https://quillcpp.readthedocs.io/
   arch:
@@ -14,9 +14,9 @@ pkgbase:
     - cmake
     - git
   source:
-    - git+https://github.com/odygrd/quill#tag=v13.1.0
+    - git+https://github.com/odygrd/quill#tag=v14.0.0
   sha256sums:
-    - bfd8665c989c414000b78250e65a0c2a3fdcb27ae1ad3cd73a40125a3aa5aeb8
+    - a6f8c881375511a6f955d4689279d1ae12f7dbd11634000bb86b1e6eba54b3a0
 pkgname:
   - name: quill
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
