@@ -1,0 +1,4 @@
+[ruby-rubytest]
+source = "git"
+git = "https://github.com/rubyworks/rubytest.git"
+prefix = "v"

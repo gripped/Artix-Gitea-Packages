@@ -2,18 +2,18 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-rubytest
-pkgver=0.8.1
-# https://github.com/rubyworks/rubytest/issues/7
-_commit=39e02662650f2954a7ae7198ac5ea2dc5a7410ce
-pkgrel=7
+pkgver=0.9.0
+pkgrel=1
 pkgdesc='Core API for Ruby Universal Test Harness'
 arch=(any)
 url='https://github.com/rubyworks/rubytest'
-license=(BSD)
+license=(BSD-2-Clause)
 depends=(
   ruby
+  ruby-ansi
 )
 makedepends=(
+  git
   ruby-rdoc
 )
 checkdepends=(
@@ -22,13 +22,13 @@ checkdepends=(
   ruby-qed
 )
 options=(!emptydirs)
-source=(https://github.com/rubyworks/rubytest/archive/$_commit/$pkgname-$_commit.tar.gz)
-sha256sums=('58130e9c6c9f7c5bb0659fdf385743bb6741233a95bed574a22f499fddca7667')
+source=(git+https://github.com/rubyworks/rubytest.git#tag=v$pkgver)
+sha256sums=('8b8d62626f74015f8453c7c34a37a83ec9282ae3dba4cacd85dda1cb1ab30f59')
 
 build() {
   local _gemdir="$(gem env gemdir)"
-  cd rubytest-$_commit
-  gem build .gemspec
+  cd rubytest
+  gem build rubytest.gemspec
   gem install \
     --local \
     --verbose \
@@ -53,12 +53,12 @@ build() {
 
 check() {
   local _gemdir="$(gem env gemdir)"
-  cd rubytest-$_commit
+  cd rubytest
   GEM_HOME="tmp_install/$_gemdir" qed -Ilib
 }
 
 package() {
-  cd rubytest-$_commit
+  cd rubytest
   cp -a tmp_install/* "$pkgdir"/
   install -Dm644 LICENSE.txt -t "$pkgdir"/usr/share/licenses/$pkgname/
 }
