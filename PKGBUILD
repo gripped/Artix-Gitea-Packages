@@ -1,7 +1,7 @@
 # Maintainer: Balló György <ballogyor+arch at gmail dot com>
 
 pkgname=xviewer
-pkgver=3.4.19
+pkgver=3.4.20
 pkgrel=1
 pkgdesc='Simple image viewer'
 arch=(x86_64)
@@ -38,7 +38,7 @@ makedepends=(
 )
 optdepends=('xviewer-plugins: Additional features')
 source=("git+https://github.com/linuxmint/xviewer.git#tag=$pkgver")
-b2sums=(ff683a376d65728c61edf338af6c63d521df07313c2fc25d39f4406a59618aa7637f80077ab28f80d627b2a4f1387593a7982d3ac2e315d84298f197b25b41c8)
+b2sums=(feff38c62fe233003558ff7dfa5f3d14ef4cf92eac1daa17b49c8f60d279fba79832cc37c0e62d536b88443238f0a2e9afc2032d1690d597e4a083d35cc94906)
 
 prepare() {
   cd $pkgname
