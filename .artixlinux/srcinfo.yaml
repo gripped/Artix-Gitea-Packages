@@ -1,10 +1,10 @@
 ---
-version: 0.165.0-1
+version: 0.165.0-1.1
 pkgbase:
   name: python-fastapi
   pkgdesc: FastAPI framework, high performance, easy to learn, fast to code, ready for production
   pkgver: 0.165.0
-  pkgrel: 1
+  pkgrel: 1.1
   url: https://github.com/fastapi/fastapi
   arch:
     - any
@@ -83,4 +83,4 @@ pkgbase:
     - 326e34650579926257f44bed43b3d713dbf8e366d8f83185c6b6d630373d1196c057547f4b9224c5123e3baecd7dc6a3a0f74184884ee4ac1832722337ad2827
 pkgname:
   - name: python-fastapi
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
