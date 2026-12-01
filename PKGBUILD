@@ -6,7 +6,7 @@
 # Contributor: Jens Maucher <defcon@archlinux.us>
 
 pkgname=python-rope
-pkgver=1.15.2
+pkgver=1.16.0
 pkgrel=1
 pkgdesc='Refactoring library'
 arch=('any')
@@ -16,7 +16,7 @@ depends=('python-pytoolconfig')
 makedepends=('python-setuptools' 'python-build' 'python-installer' 'python-wheel')
 checkdepends=('python-pytest')
 source=("https://pypi.io/packages/source/r/rope/rope-$pkgver.tar.gz")
-sha256sums=('7ce304aa86350d9454533b6817d0c7c01301b0a4fad356d8372b5d77df35756f')
+sha256sums=('396896fe82f58c0f3af8e886461be77e65746e4365bcc0cfcfe25a7c007158a2')
 
 build(){
   cd "rope-$pkgver"
