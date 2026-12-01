@@ -3,7 +3,7 @@
 
 _name=nethsm-sdk-py
 pkgname=python-nethsm-sdk-py
-pkgver=3.0.0
+pkgver=3.1.0
 pkgrel=1
 pkgdesc="Client-side Python SDK for NetHSM"
 arch=(any)
@@ -25,8 +25,8 @@ makedepends=(
 )
 provides=(python-nethsm)
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
-sha512sums=('83ff26b06b56f36239dd40063701fe3af33bee3a1edfabeef387dd3529994a7c9fd189374f55bc77fdd7e8cb7ed922b0aa25a9925d7695b5eb65cafb82786d11')
-b2sums=('b47c1d6db659e38bc55e8f27ef7ab7d4cd4b36850ab46eec2a581188a39090804c8dc2a4847a0f6efcdc8ade64f97b5a955ac2b767572ff6cc58449fbb12934a')
+sha512sums=('d17fa468578290319179e364208fb98c226f7e7c37ebf5c821a01ad5c5b0d2c798f9f034724649137efa1f4a7a88efbdfc8cece074daf7996bccc8ac59f52aae')
+b2sums=('96910a78764945b19cde08b39508480dda4b8d63a9862dea92e48226857c74bc639b4ea553ab6a84604eeb4da692ac127d56aa844b34e516f9359a83169ec5a6')
 
 build() {
   cd $_name-$pkgver
