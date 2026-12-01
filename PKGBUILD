@@ -3,7 +3,7 @@
 # Contributor: Guillaume Horel <guillaume.horel@gmail.com>
 
 pkgname=python-moto
-pkgver=5.2.4
+pkgver=5.2.6
 pkgrel=1
 pkgdesc='Moto is a library to mock out the boto library.'
 arch=(any)
@@ -74,7 +74,7 @@ optdepends=(
   'python-jsonschema: for quicksight'
 )
 source=("git+https://github.com/getmoto/moto#tag=$pkgver")
-b2sums=('7d98d0fe113a74a7589df77c3f70d14771ae9bd999d1bd633f6e32a980eb031fe80ded31386cdd56bfd45bb879ba23fefca4de1e73e947a7d1728093d16c0413')
+b2sums=('069a21ce8122a050e6eef89f9e2ea02ffe39f5ff528ca5ab29b77dc7a57ffa174964679359eb57be391805774b371e3bc30702ac12bc1e8c5ba8779dc677743f')
 
 prepare() {
   cd ${pkgname#python-}
