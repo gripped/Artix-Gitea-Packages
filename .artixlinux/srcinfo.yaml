@@ -1,19 +1,21 @@
 ---
-version: 3.12.1-1
+version: 3.13.0-1
 pkgbase:
   name: python-asgiref
   pkgdesc: Reference ASGI adapters and channel layers
-  pkgver: 3.12.1
+  pkgver: 3.13.0
   pkgrel: 1
-  url: http://github.com/django/asgiref
+  url: https://github.com/django/asgiref
   arch:
     - any
   license:
     - BSD-3-Clause
   checkdepends:
+    - python-packaging
     - python-pytest
     - python-pytest-asyncio
   makedepends:
+    - git
     - python-build
     - python-installer
     - python-setuptools
@@ -21,9 +23,9 @@ pkgbase:
   depends:
     - python
   source:
-    - https://pypi.io/packages/source/a/asgiref/asgiref-3.12.1.tar.gz
+    - git+https://github.com/django/asgiref.git#tag=3.13.0
   sha256sums:
-    - 59dcb51c272ad209d59bed5708a64a333083e86017d7fcdd67498eeab7784340
+    - 1c89b12eb4f530461e565372379b6816869f216340c6195b26edaa8d39ebab2e
 pkgname:
   - name: python-asgiref
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
