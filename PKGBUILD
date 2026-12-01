@@ -6,7 +6,7 @@
 
 pkgname=python-levenshtein
 pkgver=0.27.5
-pkgrel=1
+pkgrel=2
 pkgdesc='Python extension for computing string edit distances and similarities'
 arch=(x86_64)
 url='https://github.com/rapidfuzz/Levenshtein'
