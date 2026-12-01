@@ -1,7 +1,7 @@
 # Maintainer: George Rawlinson <grawlinson@archlinux.org>
 
 pkgname=python-python-discovery
-pkgver=1.9.7
+pkgver=1.9.8
 pkgrel=1
 pkgdesc='Python interpreter discovery'
 arch=(any)
@@ -29,9 +29,9 @@ source=(
   "$pkgname::git+https://github.com/tox-dev/python-discovery#tag=$pkgver"
   no-vermin.patch
 )
-sha512sums=('c390ccea9496e9b9f21af050ddc85fa29376bbb2911e695bf6412417bcaf4454659af88635a8b28df69bb1dd409ca54703d7e49d2e356cf621d090a540bcc37e'
+sha512sums=('c5625cce33d6a88dd28043f80618d7de088bd9f2b4cc608262d3f3f999473b15bc1b5b229228c576a6d0d3b038ede3553324a202aa15c08398c51efa04a4946c'
             '068c7ae0cd754733fbfa2dc79c418bd53e8260e029e59d399ad5751466efa091aee81c74bb6802fc39574f49c65002bd9dca8b30f825e23fb47479043d386152')
-b2sums=('baf20870de4ea9ed45e840353301c8b19749371248a739df1e99ed2c94c08fdb0ba9da56937365bedc1678a185badaa71fcc1524320851186051f1bcbbe96008'
+b2sums=('d93df7bb555de22e26be4e6a4309ede093469206645990de403dbc638f4cb3c448f289f1f454e632517d8cc841f64815f1eff6c26551b926b0b8c056a6eaac0c'
         '629feb031a435c2e80047ba3c42cdec099f2b446810d4bab99867a0b017828730b78bdc4341eb70407cbbf30aaa7d1cabb6dbbbb399b9488827c7b1904ae2573')
 
 prepare() {
