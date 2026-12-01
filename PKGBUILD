@@ -3,8 +3,8 @@
 # Contributor: Ron Huang <ronhuang+aur at gmail dot com>
 
 pkgname=fcgiwrap
-pkgver=1.1.0
-pkgrel=10
+pkgver=1.1.1
+pkgrel=1
 pkgdesc='A simple server for running CGI applications over FastCGI.'
 arch=('x86_64')
 url='https://www.nginx.com/resources/wiki/start/topics/examples/fcgiwrap/'
@@ -13,7 +13,7 @@ depends=('fcgi')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/gnosek/fcgiwrap/archive/${pkgver}.tar.gz"
         'dc0c3b14f0d7bb014a9a4c6c17eb55a123496365.patch'
         "$pkgname-LICENSE::https://raw.githubusercontent.com/gnosek/fcgiwrap/b6696a1495dc818d0b22d9c2e9be7c618e25b3af/COPYING")
-sha256sums=('4c7de0db2634c38297d5fcef61ab4a3e21856dd7247d49c33d9b19542bd1c61f'
+sha256sums=('b71f0dff6513f60ffaa8dd17f0f4f09beb815861df0a724eb03faf339c6bb387'
             '44342f94e21ba8cb1938c50d9a86bcfaeebb8802b4f5a77d126ddb2387ea2412'
             '1504c301f6d417f2626085337e5c3bb3dc0282265089396ab36bfe1942feef1c')
 
