@@ -2,27 +2,31 @@
 # Contributor: Pekka Ristola <pekkarr [at] protonmail [dot] com>
 
 pkgname=rapidfuzz-cpp
-pkgver=3.3.4
+pkgver=3.3.5
 pkgrel=1
 pkgdesc='Rapid fuzzy string matching in C++ using the Levenshtein Distance'
 arch=(any)
 url='https://github.com/rapidfuzz/rapidfuzz-cpp'
 license=(MIT)
 depends=(cmake)
-makedepends=(git catch2)
+makedepends=(git catch2 ninja)
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('6754afed21a36fb7e4bc7534aad69178d20ed8dc4132c112d39f5a9378aaadc93d7918d8730e9bfcf30c699fc06a2d71c2e914f13ab40ed3ac763a2459821ae9')
-b2sums=('a0c87d2dd5daad15bb493330991d16b879506fc31148ba5c54081acbade722e1ebce96bdc3020091b2a07af575dc40510e30386dae340d2051dcf59d99cc5252')
+sha512sums=('53c1752b7f8aae9d59f9cae3f4444b84a1c115b54c684eadde30590c992dcf2e8ada664970e2ba856d947edd66a7cbc9ff693fd01c576d8802612998d9531d65')
+b2sums=('8a23a6a41bc6a08cdb3f03a01538076f0ec972b0f103ad3ee1b14bf90320153d6f4956359f56fb8387ce0485ba456742fa76ee87f2ebe0a8249cb1b6e4e39279')
 
 build() {
-  cmake \
-    -B build \
-    -S "$pkgname" \
-    -D RAPIDFUZZ_BUILD_TESTING=ON \
-    -D RAPIDFUZZ_ENABLE_LINTERS=ON \
-    -D CMAKE_BUILD_TYPE=None \
-    -D CMAKE_INSTALL_PREFIX=/usr \
-    -W no-dev
+  local cmake_options=(
+    -B build
+    -S "$pkgname"
+    -G Ninja
+    -W no-author
+    -D CMAKE_BUILD_TYPE=None
+    -D CMAKE_INSTALL_PREFIX=/usr
+    -D RAPIDFUZZ_BUILD_TESTING=ON
+    -D RAPIDFUZZ_ENABLE_LINTERS=ON
+  )
+
+  cmake "${cmake_options[@]}"
 
   cmake --build build
 }
