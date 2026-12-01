@@ -3,7 +3,7 @@
 # Contributor: peeweep <peeweep at 0x0 dot ee>
 
 pkgname=neovide
-pkgver=0.17.5
+pkgver=0.17.6
 pkgrel=1
 pkgdesc='No Nonsense Neovim Client in Rust'
 arch=(x86_64)
@@ -39,7 +39,7 @@ optdepends=('vulkan-intel: vulkan support for intel'
 options=(!lto)
 _archive=("$pkgname-$pkgver")
 source=("$url/archive/$pkgver/$_archive.tar.gz")
-sha256sums=('ea4449f4021edd7d6cdf814782ee971a615f8da51589302c989a17aac1bc5b9a')
+sha256sums=('f6d5a58506444e292363a156369368345141bc1a0c1b2882e394ec1e72d2ed99')
 
 prepare() {
 	cd "$_archive"
