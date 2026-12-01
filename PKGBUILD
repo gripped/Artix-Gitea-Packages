@@ -4,7 +4,7 @@
 
 _pkgname=coveragepy
 pkgname=python-coverage
-pkgver=7.17.5
+pkgver=7.18.0
 pkgrel=1
 pkgdesc="A tool for measuring code coverage of Python programs"
 arch=('x86_64')
@@ -13,8 +13,8 @@ license=('Apache-2.0')
 depends=('glibc' 'python')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel' 'python-pytest' 'python-pytest-xdist' 'python-flaky' 'python-hypothesis')
 source=("git+https://github.com/nedbat/coveragepy.git#tag=$pkgver")
-sha512sums=('d55319e64ed8242f1ea08e6c845eb4d2a06e80b9ba983b7849901052080fb3ecca4e13e3dc72eff0242db3db46feaacb6d6a5a02430f2a839c9c47ff5da61ab5')
-b2sums=('4274f6376475f830b3e8d6f1e3a2d380112c60eccbb72cd2bddd8f7f9de84a481546940da0ff07343951e24ee34db37ca817b71503c957d0bac00f7713cfa4dd')
+sha512sums=('c14c64760446a4d55937bb7fcab6fa874c05a03c88661e3ddc151884ed8f3f130a31b5e2b97d5833e5888e88922f9833b71aadd1a2231132ace3118d2a48e1dc')
+b2sums=('c4a013b409a9bc154874a1505de5513c7920b5207d05457ef059f923fddf225da724782d26f5f15d93bf125bab9e2868421c7895930b02fd8f13796371ec1a1b')
 
 prepare() {
   cd $_pkgname
