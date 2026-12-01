@@ -1,0 +1,120 @@
+---
+version: 1.45.2-1
+pkgbase:
+  name: python-opentelemetry
+  pkgdesc: OpenTelemetry Python API, SDK and exporters
+  pkgver: 1.45.2
+  pkgrel: 1
+  url: https://github.com/open-telemetry/opentelemetry-python
+  arch:
+    - any
+  license:
+    - Apache-2.0
+  checkdepends:
+    - python-asgiref
+    - python-flaky
+    - python-googleapis-common-protos
+    - python-grpcio
+    - python-mocket
+    - python-protobuf
+    - python-psutil
+    - python-pytest
+    - python-pytest-benchmark
+    - python-requests
+    - python-typing_extensions
+    - python-urllib3
+  makedepends:
+    - git
+    - python-build
+    - python-hatchling
+    - python-installer
+  depends:
+    - python
+  source:
+    - git+https://github.com/open-telemetry/opentelemetry-python.git#tag=v1.45.2
+  sha256sums:
+    - f31c76fda1436bf5347039d68d605b0198ca5b50e943f4e8e34351df4f284691
+pkgname:
+  - name: python-opentelemetry-api
+    pkgdesc: OpenTelemetry Python API
+    depends:
+      - python
+      - python-typing_extensions
+  - name: python-opentelemetry-sdk
+    pkgdesc: OpenTelemetry Python SDK
+    depends:
+      - python
+      - python-opentelemetry-api
+      - python-opentelemetry-semantic-conventions
+      - python-typing_extensions
+  - name: python-opentelemetry-semantic-conventions
+    pkgdesc: OpenTelemetry Semantic Conventions
+    depends:
+      - python
+      - python-opentelemetry-api
+      - python-typing_extensions
+  - name: python-opentelemetry-proto
+    pkgdesc: OpenTelemetry Python Proto
+    depends:
+      - python
+      - python-protobuf
+  - name: python-opentelemetry-test-utils
+    pkgdesc: Test utilities for OpenTelemetry unit tests
+    depends:
+      - python
+      - python-asgiref
+      - python-opentelemetry-api
+      - python-opentelemetry-sdk
+      - python-requests
+  - name: python-opentelemetry-exporter-http-transport
+    pkgdesc: OpenTelemetry Exporters HTTP transport
+    depends:
+      - python
+      - python-opentelemetry-api
+    optdepends:
+      - 'python-requests: requests HTTP transport'
+      - 'python-urllib3: urllib3 HTTP transport'
+  - name: python-opentelemetry-exporter-otlp
+    pkgdesc: OpenTelemetry Collector Exporters
+    depends:
+      - python
+      - python-opentelemetry-exporter-otlp-proto-grpc
+      - python-opentelemetry-exporter-otlp-proto-http
+  - name: python-opentelemetry-exporter-otlp-common
+    pkgdesc: OpenTelemetry OTLP HTTP export utilities
+    depends:
+      - python
+      - python-opentelemetry-sdk
+    optdepends:
+      - 'python-opentelemetry-exporter-http-transport: OTLP HTTP client support'
+  - name: python-opentelemetry-exporter-otlp-proto-common
+    pkgdesc: OpenTelemetry Protobuf encoding
+    depends:
+      - python
+      - python-opentelemetry-proto
+  - name: python-opentelemetry-exporter-otlp-proto-grpc
+    pkgdesc: OpenTelemetry Collector Protobuf over gRPC Exporter
+    depends:
+      - python
+      - python-googleapis-common-protos
+      - python-grpcio
+      - python-opentelemetry-api
+      - python-opentelemetry-exporter-otlp-common
+      - python-opentelemetry-exporter-otlp-proto-common
+      - python-opentelemetry-proto
+      - python-opentelemetry-sdk
+      - python-typing_extensions
+  - name: python-opentelemetry-exporter-otlp-proto-http
+    pkgdesc: OpenTelemetry Collector Protobuf over HTTP Exporter
+    depends:
+      - python
+      - python-googleapis-common-protos
+      - python-opentelemetry-api
+      - python-opentelemetry-exporter-http-transport
+      - python-opentelemetry-exporter-otlp-common
+      - python-opentelemetry-exporter-otlp-proto-common
+      - python-opentelemetry-proto
+      - python-opentelemetry-sdk
+      - python-requests
+      - python-typing_extensions
+# generated with artixpkg 0.40.1-1-any
