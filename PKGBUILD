@@ -2,7 +2,7 @@
 # Contributor: Luis Martinez <luis dot martinez at disroot dot org>
 
 pkgname=python-icecream
-pkgver=2.2.0
+pkgver=2.3.0
 pkgrel=1
 pkgdesc='Sweet and creamy print debugging'
 arch=(any)
@@ -23,8 +23,8 @@ makedepends=(
   python-wheel
 )
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('d1192305f146665abf8354c0e471e30df4c0d18ab615c82ad3a9c69966b60fdde6388b6ac4abc4b06412e28ef9148881c337a540b03b073cbddd3aa4a4685624')
-b2sums=('ce6dd4224ebe69a5ae01410b5588a0c520f4edd1f720eac8261c16d14295ee302aa7983e23f83d03f7a0089dc25a94632f40d326c69e12add93e7ba4bd83826a')
+sha512sums=('ff41c2df83b01f4e2724a965a1f552763d847406cd72fd946b3502f5cc7a657053b5a40d76523f0556e2026bf1f6187fcfedd34c005258c3ad15dbbb22342971')
+b2sums=('b6ef60d0aac7978ad36515bee9723be65670daebffb1506d517b5f9017a1c1697a32c28ae37f9e4a2232e54da50f65439274f2f2fafc9d48012c7c2f345ca429')
 
 build() {
   cd "$pkgname"
