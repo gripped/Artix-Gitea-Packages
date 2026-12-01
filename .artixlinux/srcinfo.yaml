@@ -1,0 +1,28 @@
+---
+version: 0.10.0-1
+pkgbase:
+  name: python-zipremove
+  pkgdesc: Python package that extends the native zipfile module with remove-related capabilities
+  pkgver: 0.10.0
+  pkgrel: 1
+  url: https://github.com/danny0838/zipremove
+  arch:
+    - any
+  license:
+    - MIT
+  makedepends:
+    - git
+    - python-build
+    - python-installer
+    - python-setuptools
+  depends:
+    - python
+  source:
+    - python-zipremove::git+https://github.com/danny0838/zipremove#tag=v0.10.0
+  sha512sums:
+    - d3ac002b340b8d5e3090bb5a06951a04f7859ecd8c84d42b904682d52e0909313625377de0b832e13d754562f371bff3744e807c0862f445181bc79acb4d87ef
+  b2sums:
+    - 3aee187dcd5d73991f1862da8be3dfdd9ff0274e482ef8bc5e6b1dcc82ddd315e175a5864bc35e53724e5ba57925c0437b1a7e4cf19339324e1c6e1fd0d218ad
+pkgname:
+  - name: python-zipremove
+# generated with artixpkg 0.40.1-1-any
