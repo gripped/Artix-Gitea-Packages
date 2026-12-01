@@ -3,8 +3,8 @@
 # Contributor: Ivan Shapovalov <intelfx@intelfx.name>
 
 pkgname=matrix-synapse
-pkgver=1.163.0
-pkgrel=2
+pkgver=1.166.0
+pkgrel=1
 pkgdesc="Matrix reference homeserver"
 url="https://github.com/element-hq/synapse"
 arch=('x86_64')
@@ -92,7 +92,7 @@ source=(
   sysusers-synapse.conf
   tmpfiles-synapse.conf
 )
-sha256sums=('4c09d279083555f7a1d90c80d6d4db71140d2ad393bd92eaa0755da5e1a08d32'
+sha256sums=('2c46b57238dc0f3db5874aa665f204d9c2d6d2071a216e5a3b8e5d58a52f1a12'
             'f67334856609997eac26939d77cfc520e78e98d3755543ab730d83a0f362a35e'
             '574175c27a4f07d4ce6a676d86b697c82c36b796442d0955881da588b6f4bb65'
             '65588c8c64dfb84cab831cd8d028a295d753cf7322dd63053e8488466047b45f')
