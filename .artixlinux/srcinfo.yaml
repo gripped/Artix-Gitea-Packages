@@ -1,0 +1,29 @@
+---
+version: 0.8.0-1
+pkgbase:
+  name: python-sphinx-design
+  pkgdesc: A sphinx extension for designing beautiful, view size responsive web components
+  pkgver: 0.8.0
+  pkgrel: 1
+  url: https://github.com/executablebooks/sphinx-design
+  arch:
+    - any
+  license:
+    - MIT
+  makedepends:
+    - git
+    - python-build
+    - python-installer
+    - python-flit-core
+  depends:
+    - python
+    - python-sphinx
+  source:
+    - python-sphinx-design::git+https://github.com/executablebooks/sphinx-design#tag=v0.8.0
+  sha512sums:
+    - 3ff8af4f4aa3a14b1742f541d4eab45a77d9bd3bff9618431caf83d5f880f8f48892196841e4de8c8cdc8dc58454fd8ae37dbea1ba225d86bb7b06f7419bef86
+  b2sums:
+    - 44f9cd2972fceec45c96d1ab9835d9fb1190ecf5975faaff94711d1e1f4604fb2f8ab9f4a3534aa71a25ac0a5cbbf9b2175c233676471168e40e3a8c27d1ab01
+pkgname:
+  - name: python-sphinx-design
+# generated with artixpkg 0.40.1-1-any
