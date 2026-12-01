@@ -4,11 +4,11 @@
 
 pkgbase=django
 pkgname=('python-django')
-pkgver=5.2.13
+pkgver=5.2.14
 pkgrel=1
 pkgdesc="A high-level Python Web framework that encourages rapid development and clean design"
 arch=('any')
-license=('BSD')
+license=('BSD-3-Clause')
 url="http://www.djangoproject.com/"
 checkdepends=('python-pytest' 'python-tblib')
 makedepends=('python' 'python-setuptools' 'python-build' 'python-installer' 'python-wheel')
@@ -17,13 +17,7 @@ depends=('python' 'python-pytz' 'python-sqlparse' 'python-asgiref')
 optdepends=('python-psycopg2: for PostgreSQL backend'
             'python-argon2-cffi: for Argon2 password hashing support')
 source=("Django-$pkgver.tar.gz::https://www.djangoproject.com/download/$pkgver/tarball/")
-sha512sums=('dfe3bcc9cf8cfcacf832e7968687605bb06590d1c77f89373bdf4228baefa857faa441e757a5bf1b7b8b75027daec86f88f5fd7a37d579f26918cdb54448581f')
-
-prepare() {
-  cd "django-$pkgver"
-  # Drop versioned setuptools requirement
-  sed -i 's/>=61.0.0,<69.3.0//' pyproject.toml
-}
+sha512sums=('e6e05195d4693209de15be99fc6621cc23b5a0d28fbcf2516b271274aa1637be4f55a6b607fb1c5dc8e913a78eca99d76645bce1cc71468a8dfed7e16c129a84')
 
 build() {
   cd "django-$pkgver"
