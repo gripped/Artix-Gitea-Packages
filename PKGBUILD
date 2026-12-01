@@ -1,8 +1,8 @@
 # Maintainer: Massimiliano Torromeo <massimiliano.torromeo@gmail.com>
 
 pkgname=python-setproctitle
-pkgver=1.3.7
-pkgrel=2
+pkgver=1.3.8
+pkgrel=1
 pkgdesc="Allows a python process to change its process title"
 license=("BSD-3-Clause")
 url="https://github.com/dvarrazzo/py-setproctitle"
@@ -11,7 +11,7 @@ makedepends=(python-setuptools python-wheel python-build python-installer)
 checkdepends=('python-pytest' 'procps-ng')
 arch=('x86_64')
 source=(https://files.pythonhosted.org/packages/source/s/setproctitle/setproctitle-$pkgver.tar.gz)
-sha256sums=('bc2bc917691c1537d5b9bca1468437176809c7e11e5694ca79a9ca12345dcb9e')
+sha256sums=('cafe209d064a6efb88cb45a03e97981ff8832802b2b5d009dde0197a3b7b41c8')
 
 build() {
     cd "$srcdir"/setproctitle-$pkgver
