@@ -5,7 +5,7 @@
 
 pkgname=python-openai
 _name=openai-python
-pkgver=3.11.0
+pkgver=3.12.0
 pkgrel=1
 pkgdesc="Python client library for the OpenAI API"
 arch=('any')
@@ -57,7 +57,7 @@ optdepends=(
 source=(
   "git+${url}.git#tag=v${pkgver}"
 )
-b2sums=('b8a4fcc5d79f0c1e7736da3a2886cf8a786798b24b343b7a9d109a687526f329347af0de003f231811eff5ba16e1d4cb91fb527087fbe81685909c4e612764c3')
+b2sums=('1929e8b66b4dfc4c4384e56725d417f0294f8449ea8024241faa2eae14ea3d154b91bc3c7fc1a2cf4e4914d9c6b3280b0d30b114481d5a16dc2d77fcb417fd6e')
 
 build() {
   cd "${_name}"
