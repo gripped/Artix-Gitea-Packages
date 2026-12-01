@@ -5,7 +5,7 @@
 
 pkgbase=python-lxml
 pkgname=('python-lxml' 'python-lxml-docs')
-pkgver=6.2.0
+pkgver=6.2.1
 pkgrel=1
 pkgdesc="Python binding for the libxml2 and libxslt libraries"
 arch=('x86_64')
@@ -49,8 +49,8 @@ checkdepends=(
   'python-lxml-html-clean'
 )
 source=("$pkgbase::git+https://github.com/lxml/lxml#tag=lxml-${pkgver/_/-}")
-sha512sums=('2b4f63977b42fd85f0202917351dc12e5f1c9d94181a3fb1a09621866a4a4a85102844849d2dfeaf27a36a4f3ab97328064ef5d3f0946f82500c77d2860c8015')
-b2sums=('55f604171e1978154f6ec3c9ffbb3471fda397e93d2bcedd04f087a8cd96bf7c91f1e93e7e2f1aee000856679b037733a243be699890c0a81564226ef09f12b3')
+sha512sums=('22464241f795fce728d8ea992257075bc879b44e06e3f4cc3b769f3171aba9d1f5082a8a16fb50539d046cab1feafb40e86df425200f1fe7b58a9aedbb512efe')
+b2sums=('5bf125a49947985f2fe5932e8af29179353a9e1c9c6a905cf97b48c2be6a55d540e85952ddbf51632b31551b1bc2cb3263d32c7d62644e52ab59abf2f288c78e')
 
 prepare() {
   cd "$pkgbase"
