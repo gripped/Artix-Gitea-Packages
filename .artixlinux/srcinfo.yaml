@@ -1,9 +1,9 @@
 ---
-version: 4.6.0-1
+version: 4.7.0-1
 pkgbase:
   name: python-pycryptodome
   pkgdesc: Collection of cryptographic algorithms and protocols, implemented for use from Python 3.
-  pkgver: 4.6.0
+  pkgver: 4.7.0
   pkgrel: 1
   url: https://www.pycryptodome.org/
   arch:
@@ -30,9 +30,9 @@ pkgbase:
   replaces:
     - python-crypto
   source:
-    - git+https://github.com/Legrandin/pycryptodome.git#tag=v4.6.0
+    - git+https://github.com/Legrandin/pycryptodome.git#tag=v4.7.0
   sha512sums:
-    - 3477d413643b148a59b03eb0bb3d50729e2b0397885808eafe8005b697c886f6a38e59edbddb031b84622ab2969bee3f95a8e0f60f02f9810da9b73e9db0ddf5
+    - 81904cdb400fa05925772c077d9ca5868ce2477d2899371d7934aed36cbbdd285b9520d50b3be25e1f5e6f4f319893eb5d3f49fceaaf2f5042e13e68c10f9eb8
 pkgname:
   - name: python-pycryptodome
 # generated with artixpkg 0.40.1-1-any
