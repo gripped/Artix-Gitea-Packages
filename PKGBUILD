@@ -4,7 +4,7 @@
 # Contributor: Felix Kaiser <felix.kaiser@fxkr.net>
 
 pkgname=python-bottle
-pkgver=0.13.4
+pkgver=0.13.5
 pkgrel=1
 pkgdesc="A fast and simple micro-framework for small web-applications"
 arch=(any)
@@ -21,7 +21,7 @@ optdepends=('python-waitress: Waitress WSGI server'
             'python-cherrypy: Cherrypy WSGI server'
             'python-eventlet: Eventlet server support')
 source=("git+https://github.com/defnull/bottle.git#tag=$pkgver")
-sha512sums=('e46cf632b8d3ccdcc5ca7001165584d01bfd774e9ef1c3a933dcffda6b2c16c53f7cf99518226ecfab8eac27ca232ace6fb1139aa028f060769f09ece12c68d6')
+sha512sums=('6f39c638eb697690f0fcf5ad1685fea71a01cdc067acf4573eb4fd7e8bfc19ddfa1026137ece24ea17bd96fc4bba65b62d5561e547549b1f5cbe39b0e50d0b71')
 
 build() {
   cd bottle
