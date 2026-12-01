@@ -1,16 +1,49 @@
-From 4475a91c39f0b136caf867a2e0eeb37561f2151b Mon Sep 17 00:00:00 2001
-From: =?UTF-8?q?Mark=C3=A9ta?= <meggy.calabkova@gmail.com>
-Date: Thu, 19 Dec 2024 10:24:42 +0100
-Subject: [PATCH] remove six
-
----
- vobject/base.py      | 12 ++++++------
- vobject/hcalendar.py |  4 ++--
- vobject/icalendar.py | 10 +++++-----
- 3 files changed, 13 insertions(+), 13 deletions(-)
-
+diff --git a/setup.py b/setup.py
+index 2e3dea2..df89d04 100644
+--- a/setup.py
++++ b/setup.py
+@@ -11,7 +11,7 @@ or (experimentally) hCalendar unicode strings.
+ Requirements
+ ------------
+ 
+-Requires Python 2.7 or later, with dateutil, pytz, and six.
++Requires Python 2.7 or later, with dateutil and pytz.
+ 
+ Recent changes
+ --------------
+@@ -50,7 +50,7 @@ setup(name = "vobject",
+       include_package_data = True,
+       install_requires=["python-dateutil >= 2.5.0; python_version < '3.10'",
+                         "python-dateutil >= 2.7.0; python_version >= '3.10'",
+-                        "pytz", 'six'],
++                        "pytz"],
+       platforms = ["any"],
+       packages = find_packages(),
+       description = "A full-featured Python package for parsing and creating "
+diff --git a/tests.py b/tests.py
+index 810931c..59b7e1b 100644
+--- a/tests.py
++++ b/tests.py
+@@ -6,7 +6,7 @@ import datetime
+ 
+ import dateutil
+ import re
+-import six
++import io
+ import sys
+ import unittest
+ import json
+@@ -238,7 +238,7 @@ class TestCalendarSerializing(unittest.TestCase):
+             + "PROP3;QUOTED-PRINTABLE:embedded newline >=0C=0A<\r\n" \
+             + "PROP4:plain text\r\n"
+ 
+-        fp = six.StringIO(raw)
++        fp = io.StringIO(raw)
+         lines = list(base.getLogicalLines(fp, allowQP=True))
+         self.assertEqual(len(lines), 4)
+         self.assertEqual(lines[0][0], "PROP1;PAR1;PAR2=PV:plain text")
 diff --git a/vobject/base.py b/vobject/base.py
-index 6765608..8a1e694 100644
+index 008e1f4..c438244 100644
 --- a/vobject/base.py
 +++ b/vobject/base.py
 @@ -6,7 +6,7 @@ import copy
@@ -21,8 +54,8 @@ index 6765608..8a1e694 100644
 +import io
  import sys
  
- # Package version
-@@ -858,7 +858,7 @@ def getLogicalLines(fp, allowQP=True):
+ 
+@@ -894,7 +894,7 @@ def getLogicalLines(fp, allowQP=True):
      Quoted-printable data will be decoded in the Behavior decoding phase.
  
      # We're leaving this test in for awhile, because the unittest was ugly and dumb.
@@ -31,16 +64,16 @@ index 6765608..8a1e694 100644
      >>> f=StringIO(testLines)
      >>> for n, l in enumerate(getLogicalLines(f)):
      ...     print("Line %s: %s" % (n, l[0]))
-@@ -881,7 +881,7 @@ def getLogicalLines(fp, allowQP=True):
+@@ -940,7 +940,7 @@ def getLogicalLines(fp, allowQP=True):
+         # EQUALS-SIGN should escape it (=3D).
  
-     else:
          quotedPrintable = False
 -        newbuffer = six.StringIO
 +        newbuffer = io.StringIO
          logicalLine = newbuffer()
          lineNumber = 0
-         lineStartNumber = 0
-@@ -996,7 +996,7 @@ def defaultSerialize(obj, buf, lineLength):
+         lineStartNumber = 1
+@@ -1093,7 +1093,7 @@ def defaultSerialize(obj, buf, lineLength):
      """
      Encode and fold obj and its children, write to buf or return a string.
      """
@@ -49,7 +82,7 @@ index 6765608..8a1e694 100644
  
      if isinstance(obj, Component):
          if obj.group is None:
-@@ -1018,7 +1018,7 @@ def defaultSerialize(obj, buf, lineLength):
+@@ -1115,7 +1115,7 @@ def defaultSerialize(obj, buf, lineLength):
          if obj.behavior and not startedEncoded:
              obj.behavior.encode(obj)
  
@@ -58,7 +91,7 @@ index 6765608..8a1e694 100644
  
          if obj.group is not None:
              s.write(obj.group + '.')
-@@ -1082,7 +1082,7 @@ def readComponents(streamOrString, validate=False, transform=True,
+@@ -1185,7 +1185,7 @@ def readComponents(streamOrString, validate=False, transform=True,
      Generate one Component at a time from a stream.
      """
      if isinstance(streamOrString, basestring):
@@ -90,7 +123,7 @@ index 29c77f3..c9bec53 100644
          tabwidth = 3
  
 diff --git a/vobject/icalendar.py b/vobject/icalendar.py
-index dcabafc..b6095bb 100644
+index 7f62fe5..061bf1c 100644
 --- a/vobject/icalendar.py
 +++ b/vobject/icalendar.py
 @@ -10,7 +10,7 @@ import string
@@ -102,7 +135,7 @@ index dcabafc..b6095bb 100644
  
  try:
      import pytz
-@@ -56,7 +56,7 @@ def toUnicode(s):
+@@ -55,7 +55,7 @@ def toUnicode(s):
      """
      Take a string or unicode, turn it into unicode, decoding as utf-8
      """
@@ -111,16 +144,16 @@ index dcabafc..b6095bb 100644
          s = s.decode('utf-8')
      return s
  
-@@ -135,7 +135,7 @@ class TimezoneComponent(Component):
+@@ -134,7 +134,7 @@ class TimezoneComponent(Component):
          good_lines = ('rdate', 'rrule', 'dtstart', 'tzname', 'tzoffsetfrom',
                        'tzoffsetto', 'tzid')
          # serialize encodes as utf-8, cStringIO will leave utf-8 alone
 -        buffer = six.StringIO()
 +        buffer = io.StringIO()
-         # allow empty VTIMEZONEs
-         if len(self.contents) == 0:
-             return None
-@@ -569,7 +569,7 @@ class RecurringComponent(Component):
+         # allow empty VTIMEZONEs, and ones without any STANDARD or DAYLIGHT
+         # observance: RFC 5545 requires one, but some clients write only a
+         # TZID.  Properties using that TZID are then resolved by name.
+@@ -582,7 +582,7 @@ class RecurringComponent(Component):
                      self.add(name).value = setlist
              elif name in RULENAMES:
                  for rule in setlist:
@@ -129,7 +162,7 @@ index dcabafc..b6095bb 100644
                      buf.write('FREQ=')
                      buf.write(FREQUENCIES[rule._freq])
  
-@@ -1010,7 +1010,7 @@ class VCalendar2_0(VCalendarComponentBehavior):
+@@ -1029,7 +1029,7 @@ class VCalendar2_0(VCalendarComponentBehavior):
              transformed = obj
              undoTransform = False
          out = None
@@ -138,6 +171,3 @@ index dcabafc..b6095bb 100644
          if obj.group is None:
              groupString = ''
          else:
--- 
-2.48.1
-
