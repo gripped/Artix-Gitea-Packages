@@ -4,7 +4,7 @@
 
 pkgname=usbguard
 pkgver=1.1.4
-pkgrel=11
+pkgrel=12
 pkgdesc='Software framework for implementing USB device authorization policies'
 url='https://github.com/USBGuard/usbguard'
 arch=(x86_64)
@@ -31,14 +31,18 @@ makedepends=(
   glib2-devel
   libxml2
   libxslt
-  pegtl
+  pegtl3
 )
-provides=(libusbguard.so)
+provides=(
+  libusbguard.so
+)
 backup=(
   etc/usbguard/usbguard-daemon.conf
   etc/usbguard/rules.conf
 )
-source=("$url/releases/download/usbguard-${pkgver}/usbguard-${pkgver}.tar.gz"{,.asc})
+source=(
+  "$url/releases/download/usbguard-${pkgver}/usbguard-${pkgver}.tar.gz"{,.asc}
+)
 b2sums=('563aa06b332609388d2b3292672409761485eddfa5210231346d794425e061bcd9ab4738fcb2dc5ed128cfe43e9fdd9ae4e4b64c699e820e9f421f0f371d7c54'
         'SKIP')
 validpgpkeys=(
