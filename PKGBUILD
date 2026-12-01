@@ -3,25 +3,24 @@
 # Contributor: Antoine Pierlot-Garcin <antoine at bokbox dot com>
 
 pkgname=python-pykka
-pkgver=4.4.2
+pkgver=4.5.0
 pkgrel=1
 pkgdesc="Easy to use concurrency abstractions for Python using the actor model"
 arch=('any')
 url="http://pykka.readthedocs.org/"
 license=('Apache-2.0')
 depends=('python')
-makedepends=('python-build' 'python-installer' 'python-hatchling')
-optdepends=('python-gevent: Use gevent based actors from pykka.gevent')
-source=("https://pypi.python.org/packages/source/p/pykka/pykka-$pkgver.tar.gz")
-sha512sums=('daf0146ecb3de6719a61a9e4e75b79f2b7d4024b0e9e462feb774bfc1ee8258c78bb2e28190ecd65e37a28a6525dc5f5a3dcf95a5e95cb02950f8e265748dee2')
+makedepends=('git' 'python-build' 'python-installer' 'python-hatchling')
+source=("git+https://github.com/jodal/pykka.git#tag=v$pkgver")
+sha512sums=('0330fcec376338a72c61fb00742d86d66e7a9bda4ce72186e16d2278e8f2d241a36a24fe3af89a92f1366f3d0d50676a2dbc8097a441231eb8b259c849656058')
 
 build() {
-  cd "pykka-$pkgver"
+  cd pykka
   python -m build --wheel --no-isolation
 }
 
 package() {
-  cd "pykka-$pkgver"
+  cd pykka
   python -m installer --destdir="$pkgdir" dist/*.whl
   install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
