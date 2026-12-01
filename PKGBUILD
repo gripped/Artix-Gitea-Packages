@@ -2,7 +2,7 @@
 # Maintainer: Christian Heusel <gromit@archlinux.org>
 
 pkgname=python-cron-converter
-pkgver=2.0.2
+pkgver=2.0.3
 pkgrel=1
 pkgdesc="Cron string converter for Python"
 arch=(any)
@@ -20,8 +20,8 @@ makedepends=(
   python-wheel
 )
 source=("$pkgname::git+$url.git#tag=v$pkgver")
-sha512sums=('ac07e7312a277f8760add9f818d64b927fd3a97ef7bf96191ce147150dc03eefac4e426e97a7624fed9dec5e4e563c4da08e29501571ee69ee1cba8f614ad937')
-b2sums=('4f87efa5ca13c05d06f8aee248a75dc19b4d94d34770a419c4d2c59aa2b2f45da1ada96004eb39f97bf2182d28492370638be3fed6d92763e4704e4a16e358dc')
+sha512sums=('8bf9de69385ecfd0260a66d44f8964ac7a3abe4a009e89a56f36b453656a5338b0ef03c3b0e4a816d4efee747bc92c6ffbb24dac4e40757cdfb6b579b281d6e8')
+b2sums=('1077ebe8329f26a58e6c035c2001a607fc8be8f59f1efadf4291c985383de96a44eebbf49015071abb45e25ee5528a1fa4dcae28ac0f595d166760a4edee6bfa')
 
 build() {
   cd $pkgname
