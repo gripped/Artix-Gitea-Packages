@@ -1,0 +1,27 @@
+---
+version: 3.2.9-1
+pkgbase:
+  name: pegtl3
+  pkgdesc: Parsing Expression Grammar Template Library (v3)
+  pkgver: 3.2.9
+  pkgrel: 1
+  url: https://github.com/taocpp/PEGTL
+  arch:
+    - any
+  license:
+    - BSL-1.0
+  makedepends:
+    - cmake
+    - git
+  conflicts:
+    - pegtl
+  source:
+    - pegtl::git+https://github.com/taocpp/PEGTL#commit=d59d07a84cd437e2047c8303387c274587698aa9?signed
+  validpgpkeys:
+    - 3AC06334B62566C11A5912FB014C496DEC39EB21
+    - 7FC5CCB763BC7C9141E834CCA8B7BB79E2DC1F33
+  b2sums:
+    - fdee5618b5c60d477755c1eb6415504d815ddc732eed53ef044e8fefacb1cf300dee0cdf6833c8f2c5b682c34cd81ad6450c2c433ae8620c2ac4a8f906d75e85
+pkgname:
+  - name: pegtl3
+# generated with artixpkg 0.40.1-1-any
