@@ -3,7 +3,7 @@
 # Contributor: Storm Dragon <stormdragon2976@gmail.com>
 
 pkgname=magic-wormhole
-pkgver=0.24.0
+pkgver=0.25.0
 pkgrel=1
 pkgdesc="Securely transfer data between computers"
 arch=(any)
@@ -34,7 +34,7 @@ checkdepends=(python-magic-wormhole-mailbox-server
               python-hypothesis)
 _archive="$pkgname-$pkgver"
 source=("$url/archive/$pkgver/$_archive.tar.gz")
-sha512sums=('fb4c4430456a20575630dbdddea5557ef050e974da0306d5e9c6d2eedec43417444c7e17c7e6416fb6118dd6007a8fd420f40351fb358c107842e682ae2a2e0e')
+sha512sums=('70dc236dff29a13c904f6aa03b4cf2b8201753244493e23abdc40f987f2b8c175a9702c63c2e9888d7f9e1c8f89c29622862b564868484236b1d182b786010d8')
 
 prepare() {
 	cd "${pkgname#python-}-$pkgver"
@@ -66,7 +66,7 @@ package() {
 	install -vDm 644 -t "$pkgdir/usr/share/licenses/$pkgname/" LICENSE
 	install -vDm 644 -t "$pkgdir/usr/share/man/man1/" docs/wormhole.1
 	mkdir -p "$pkgdir/usr/share/"{bash-completion/completions,fish/vendor_completions.d,zsh/site-functions}/
-	mv "$pkgdir/usr/"{wormhole_complete.bash,share/bash-completion/completions/wormhole}
-	mv "$pkgdir/usr/"{wormhole_complete.fish,share/fish/vendor_completions.d/wormhole.fish}
-	mv "$pkgdir/usr/"{wormhole_complete.zsh,share/zsh/site-functions/_wormhole}
+	mv "$pkgdir/usr/share/bash-completion/completions/wormhole"{_complete.bash,}
+	mv "$pkgdir/usr/share/fish/vendor_completions.d/wormhole"{_complete,}.fish
+	mv "$pkgdir/usr/share/zsh/site-functions/"{wormhole_complete.zsh,_wormhole}
 }

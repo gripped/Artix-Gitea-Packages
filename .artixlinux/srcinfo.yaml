@@ -1,9 +1,9 @@
 ---
-version: 0.24.0-1
+version: 0.25.0-1
 pkgbase:
   name: magic-wormhole
   pkgdesc: Securely transfer data between computers
-  pkgver: 0.24.0
+  pkgver: 0.25.0
   pkgrel: 1
   url: https://github.com/magic-wormhole/magic-wormhole
   arch:
@@ -39,9 +39,9 @@ pkgbase:
     - python-txtorcon
     - python-zipstream-ng
   source:
-    - https://github.com/magic-wormhole/magic-wormhole/archive/0.24.0/magic-wormhole-0.24.0.tar.gz
+    - https://github.com/magic-wormhole/magic-wormhole/archive/0.25.0/magic-wormhole-0.25.0.tar.gz
   sha512sums:
-    - fb4c4430456a20575630dbdddea5557ef050e974da0306d5e9c6d2eedec43417444c7e17c7e6416fb6118dd6007a8fd420f40351fb358c107842e682ae2a2e0e
+    - 70dc236dff29a13c904f6aa03b4cf2b8201753244493e23abdc40f987f2b8c175a9702c63c2e9888d7f9e1c8f89c29622862b564868484236b1d182b786010d8
 pkgname:
   - name: magic-wormhole
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
