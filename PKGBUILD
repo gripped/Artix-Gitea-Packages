@@ -2,7 +2,7 @@
 
 pkgname=memray
 pkgver=1.21.0
-pkgrel=1
+pkgrel=2
 pkgdesc="A memory profiler for Python"
 arch=('x86_64')
 url="https://github.com/bloomberg/memray"
@@ -24,7 +24,7 @@ build() {
   export CXXFLAGS+=" -ffat-lto-objects"
 
   make build-js build-vendor
-  python -m build --wheel --no-isolation
+  python -m build --wheel --no-isolation -C build-dir="${srcdir}/build"
 }
 
 check() {
