@@ -9,7 +9,7 @@
 # Contributor: SanskritFritz (gmail)
 
 pkgname=rofi
-pkgver=2.1.1
+pkgver=2.1.2
 pkgrel=1
 pkgdesc="A window switcher, application launcher and dmenu replacement"
 url="https://davatorium.github.io/rofi"
@@ -24,7 +24,7 @@ source=("git+https://github.com/davatorium/rofi.git#tag=${pkgver}"
         'git+https://github.com/sardemff7/libgwater.git'
         'git+https://github.com/sardemff7/libnkutils.git'
         'fix_xfce4-terminal_binary_name.patch')
-sha256sums=('343cd7c5087fbd655210bf97670be3a6bfacda398d3e9f2e17ce30dee280b840'
+sha256sums=('fca68e0c5234e059d850e16a55480f0821d5c961f27c4545ec0e221899e8432b'
             'SKIP'
             'SKIP'
             '0cd6f1360580f49647ceb7d169ab015f4998e778fd750ce3ad2e861f333824e3')
