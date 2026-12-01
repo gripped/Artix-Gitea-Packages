@@ -2,7 +2,7 @@
 # Maintainer: DeepChirp <deepchirp@archlinux.org>
 
 pkgname=v2ray-domain-list-community
-pkgver=20261129021924
+pkgver=20261201001928
 pkgrel=1
 pkgdesc="A list of domains to be used as geosites for routing purpose in Project V"
 arch=('any')
@@ -10,7 +10,7 @@ url="https://github.com/v2fly/domain-list-community"
 license=('MIT')
 makedepends=('go' 'git')
 source=("git+https://github.com/v2fly/domain-list-community.git#tag=$pkgver")
-sha512sums=('5cfbaea4c7d75c347fa8dfc9564b12fce1928168cd655a80fb70dd89326a499070a06aede49adc5c9ef7abb24bf53e8b35dd6e6e61cf5aa7c9be122cd4960bc4')
+sha512sums=('67a8a97f5a01b06421a2d86b35d08ad600b5bfe1af822bafdb84aec805edbe4c33e33ca1e3797aab31164129c82f66475f3ba79a3bbc48fe64ac6882c120c322')
 
 build() {
   cd domain-list-community
