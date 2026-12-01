@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-semver
-pkgver=3.1.3
+pkgver=3.2.0
 pkgrel=1
 pkgdesc="Python helper for Semantic Versioning"
 url="https://github.com/python-semver/python-semver"
@@ -12,7 +12,7 @@ makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python
              'python-wheel')
 checkdepends=('python-pytest')
 source=("git+https://github.com/python-semver/python-semver.git#tag=$pkgver")
-sha512sums=('2156e39ff4e99918e63bd86ef87cfebd474c56c2cd5c3dc4693b224209a2028eb6c04000553f64c364ae596abfb5a741ee987a84b01339b5f47980def9b84d00')
+sha512sums=('221f16370e5d0325c4aabedb78b0bc037c5792202475d16cee56a3cc62f5539d8117dce271455f56f14bf16c2d0878afc088ffada9126950b3beb0b03db6cd0d')
 
 build() {
   cd python-semver
