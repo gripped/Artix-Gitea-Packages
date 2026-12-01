@@ -1,0 +1,35 @@
+---
+version: 0.17.6-1
+pkgbase:
+  name: python-packageurl-python
+  pkgdesc: Python implementation of the Package URL specification
+  pkgver: 0.17.6
+  pkgrel: 1
+  url: https://github.com/package-url/packageurl-python
+  arch:
+    - any
+  license:
+    - MIT
+  checkdepends:
+    - python-pytest
+    - python-pydantic
+  makedepends:
+    - git
+    - python-build
+    - python-installer
+    - python-setuptools
+    - python-wheel
+  depends:
+    - python
+  source:
+    - python-packageurl-python::git+https://github.com/package-url/packageurl-python#tag=v0.17.6
+    - github.com-package-url-purl-spec::git+https://github.com/package-url/purl-spec.git
+  sha512sums:
+    - 01975c79b91abd7e24fb42f07b812e639588f9eb5ade7bed1b5068387f9e5d9fea178cad7b9ab7fee602c3d05a5f8a19da26743bea8235b34b1dc358870ad2d1
+    - SKIP
+  b2sums:
+    - d699210662c8cf44e7e0417b547f6f3cb6ad2ffa7e9efd897b4c216ba32cb492ba3012cf2f3234a59e73b9e6f1eb99eba010107def1fe9c64b194e41722de6b7
+    - SKIP
+pkgname:
+  - name: python-packageurl-python
+# generated with artixpkg 0.40.1-1-any
