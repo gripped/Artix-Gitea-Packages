@@ -1,4 +1,5 @@
 [python-json-logger]
 source = "git"
-git = "https://github.com/madzak/python-json-logger.git"
+git = "https://github.com/nhairs/python-json-logger.git"
 prefix = "v"
+include_regex = '^v\d+\.\d+\.\d+$'

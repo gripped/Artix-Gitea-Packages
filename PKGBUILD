@@ -1,11 +1,11 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-json-logger
-pkgver=4.1.0
+pkgver=4.2.0
 pkgrel=1
 pkgdesc='A python library adding a json log formatter'
 arch=('any')
-license=('BSD')
+license=('BSD-2-Clause')
 url='https://github.com/nhairs/python-json-logger'
 depends=('python')
 makedepends=('git'
@@ -15,7 +15,7 @@ makedepends=('git'
 checkdepends=('python-freezegun'
               'python-pytest')
 source=("git+https://github.com/nhairs/python-json-logger.git#tag=v$pkgver")
-sha512sums=('d24c1056482164b59cd8fd282ea7721c92a531b969fc5ca57ec423026afc00bb0e4a8919e8c332ee5d040b814dce5e81b25c4baae19c99c5a44d2a0d854b24a0')
+sha512sums=('79611b11160c9fcb034aa3fb615bc94e0e8abaeff08dcf1a1db892d4800434b75a36e71726d691d4821db6c525c2adfb60fe7118f2775429ba20fca4ae271e9a')
 
 build() {
   cd python-json-logger
