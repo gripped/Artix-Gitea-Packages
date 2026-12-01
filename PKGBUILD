@@ -2,7 +2,7 @@
 # Contributor: Daniel Wallace <danielwallace at gtmanfred dot com>
 
 pkgname=python-cmd2
-pkgver=4.4.3
+pkgver=4.4.4
 pkgrel=1
 pkgdesc="A tool for building interactive command line apps"
 arch=('any')
@@ -12,7 +12,7 @@ depends=('python-prompt_toolkit' 'python-pyperclip' 'python-rich' 'python-rich-a
 makedepends=('git' 'python-setuptools-scm' 'python-build' 'python-installer' 'python-wheel')
 checkdepends=('python-pytest' 'python-pytest-mock' 'python-pyte' 'uv' 'vi')
 source=("git+https://github.com/python-cmd2/cmd2.git#tag=$pkgver")
-sha512sums=('77b5c60055f97caf44b75b5d836e23b1d1fdaf51c69f59cfe68a51e03c1255687166ffe86f87a876aa85a74bae985fd282a9f9a27e6fdd602153abc625021df1')
+sha512sums=('7c61f352f1e1fbe4b9d6b7a1768e0548a81e342ed504b1973c336eaedb4dd39bf30ab8d728f1e8eff91d10e8f4a1110e81e215cd8d34fafdfcc6975897a92ee8')
 
 build() {
   cd cmd2
