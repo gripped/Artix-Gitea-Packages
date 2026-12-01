@@ -1,19 +1,20 @@
 ---
-version: 6.3.0-1
+version: 7.0.0-1
 pkgbase:
   name: python-django-debug-toolbar
   pkgdesc: A configurable set of panels that display various debug information about the current request/response.
-  pkgver: 6.3.0
+  pkgver: 7.0.0
   pkgrel: 1
-  url: https://github.com/jazzband/django-debug-toolbar
+  url: https://github.com/django-commons/django-debug-toolbar
   arch:
     - any
   license:
-    - BSD
+    - BSD-3-Clause
   checkdepends:
     - python-jinja
     - python-html5lib
   makedepends:
+    - git
     - python-build
     - python-installer
     - python-wheel
@@ -22,9 +23,9 @@ pkgbase:
     - python-django
     - python-sqlparse
   source:
-    - python-django-debug-toolbar-6.3.0.tar.gz::https://github.com/jazzband/django-debug-toolbar/archive/6.3.0.tar.gz
+    - git+https://github.com/django-commons/django-debug-toolbar.git#tag=7.0.0
   sha256sums:
-    - 3d236d667f956054c66578ab75c810ed42d7db96d00a4a2e0ff238bbf9879bcd
+    - 582c183fed2c8296a4d161dc5f7131b95f113677933835fdc880efa6bee40f90
 pkgname:
   - name: python-django-debug-toolbar
-# generated with artixpkg 0.38.4-1-any
+# generated with artixpkg 0.40.1-1-any

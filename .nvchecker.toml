@@ -1,5 +1,4 @@
 [python-django-debug-toolbar]
 source = "git"
-git = "https://github.com/jazzband/django-debug-toolbar.git"
-prefix = "v"
+git = "https://github.com/django-commons/django-debug-toolbar.git"
 exclude_regex = ".*(alpha|beta).*"
