@@ -1,10 +1,10 @@
 ---
-version: 5.4.4-3
+version: 5.5.0-1
 pkgbase:
   name: md4qt
   pkgdesc: C++ library for parsing Markdown
-  pkgver: 5.4.4
-  pkgrel: 3
+  pkgver: 5.5.0
+  pkgrel: 1
   url: https://invent.kde.org/libraries/md4qt
   arch:
     - x86_64
@@ -17,15 +17,13 @@ pkgbase:
     - libstdc++
     - qt6-base
   source:
-    - https://download.kde.org/stable/md4qt/5.4.4/md4qt-5.4.4.tar.xz
-    - https://download.kde.org/stable/md4qt/5.4.4/md4qt-5.4.4.tar.xz.sig
-    - shared-library.patch
+    - https://download.kde.org/stable/md4qt/5.5.0/md4qt-5.5.0.tar.xz
+    - https://download.kde.org/stable/md4qt/5.5.0/md4qt-5.5.0.tar.xz.sig
   validpgpkeys:
     - C4121E61D794248B46B0B7DEB4C634B3B5921762
   sha256sums:
-    - a105abe8bdb24dcf7418670a62ae0a9f45107fa1ec315f01b32a7cd32b9de787
+    - 6a2ec70b0691ea7af782692387d32d7772dd6f781e1d3bcd80027622beca182f
     - SKIP
-    - 53704369c247c1e20cb08bf91d849b0e88dbc99ba542acde10f25c35a26efdb3
 pkgname:
   - name: md4qt
 # generated with artixpkg 0.40.1-1-any

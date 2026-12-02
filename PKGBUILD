@@ -2,8 +2,8 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=md4qt
-pkgver=5.4.4
-pkgrel=3
+pkgver=5.5.0
+pkgrel=1
 pkgdesc='C++ library for parsing Markdown'
 url='https://invent.kde.org/libraries/md4qt'
 arch=(x86_64)
@@ -18,21 +18,16 @@ makedepends=(
 )
 source=(
   https://download.kde.org/stable/$pkgname/$pkgver/$pkgname-$pkgver.tar.xz{,.sig}
-  shared-library.patch
 )
-sha256sums=('a105abe8bdb24dcf7418670a62ae0a9f45107fa1ec315f01b32a7cd32b9de787'
-            'SKIP'
-            '53704369c247c1e20cb08bf91d849b0e88dbc99ba542acde10f25c35a26efdb3')
+sha256sums=('6a2ec70b0691ea7af782692387d32d7772dd6f781e1d3bcd80027622beca182f'
+            'SKIP')
 validpgpkeys=(C4121E61D794248B46B0B7DEB4C634B3B5921762) # Igor Mironchik <igor.mironchik@gmail.com>
-
-prepare() {
-  patch -d $pkgname-$pkgver -p1 < shared-library.patch # Build shared lib
-}
 
 build() {
   cmake -B build -S $pkgname-$pkgver \
     -DCMAKE_BUILD_TYPE=None \
-    -DBUILD_MD4QT_TESTS=OFF
+    -DBUILD_MD4QT_TESTS=OFF \
+    -DBUILD_SHARED_LIBS=ON
   cmake --build build
 }
 
