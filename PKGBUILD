@@ -4,7 +4,7 @@
 
 pkgname=keepassxc
 pkgver=2.8.0
-pkgrel=4
+pkgrel=5
 pkgdesc="Cross-platform community-driven port of Keepass password manager"
 url="https://keepassxc.org/"
 arch=(x86_64)
@@ -28,9 +28,9 @@ validpgpkeys=(3489040C1F0C3EEAB8D556A5440FC65F2E0C6E01  # Jonathan White <suppor
               C1E4CBA3AD78D3AFD894F9E0B7A66F03B59076A8) # KeePassXC Release <release@keepassxc.org>
 
 prepare() {
-	cd $pkgname
+	cd "${pkgname}"
 	# Fix tests with botan 3.14 - backport ChiPass fix
-	patch -p1 -i ../botan-3.14.patch
+	patch -Np1 -i "${srcdir}/botan-3.14.patch"
 }
 
 build() {
@@ -40,13 +40,20 @@ build() {
 		-DCMAKE_INSTALL_PREFIX=/usr \
 		-DKPXC_FEATURE_UPDATES=OFF \
 		-DWITH_GUI_TESTS=ON
+
 	cmake --build build
 }
 
 check() {
-	xvfb-run --auto-servernum cmake --build build --target test -j1
+	xvfb-run --auto-servernum ctest \
+		--test-dir build \
+		--output-on-failure \
+		--parallel 1
 }
 
 package() {
-	cmake --build build --target install -- DESTDIR="${pkgdir}"
+	DESTDIR="${pkgdir}" cmake --install build
+
+	install -Dm 644 "${pkgname}/README.md" "${pkgdir}/usr/share/doc/${pkgname}/README.md"
+	install -Dm 644 "${pkgname}/CHANGELOG.md" "${pkgdir}/usr/share/doc/${pkgname}/CHANGELOG.md"
 }
