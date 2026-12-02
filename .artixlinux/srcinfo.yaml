@@ -1,10 +1,10 @@
 ---
-version: 7.2.15.rt3.artix1-4
+version: 7.2.15.rt3.artix1-5
 pkgbase:
   name: linux-rt
   pkgdesc: Linux RT
   pkgver: 7.2.15.rt3.artix1
-  pkgrel: 4
+  pkgrel: 5
   url: https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt
   arch:
     - x86_64
