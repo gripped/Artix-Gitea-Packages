@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-sequel
-pkgver=5.110.0
+pkgver=5.111.0
 pkgrel=1
 pkgdesc='Sequel: The Database Toolkit for Ruby'
 arch=(any)
@@ -25,8 +25,8 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/jeremyevans/sequel.git#tag=$pkgver)
-sha512sums=('d9b9999ece4cbda5ad904dd4edefd880f5984b40508476679bbcca0397a48f90174f350ef10d122ec7fca046d4b84f28de253f89b3749158ca0ffd61d1a6a54b')
-b2sums=('beb679f4ed31bb76c257840dba93b81582845b54b4ada6984ff3005f7a1bec542e9bc205b947fe5f93486b17c3f1a1b6633e0171d8fe1022a519256c30d90c57')
+sha512sums=('8a6983476ed2edf97755ee16263dc87b3466e672bcab4b6fd0a8f16e1de083dcf458937d111cb717f0e6673bc02a407c846da1ca08bde223d2d5b15f2b9dbda4')
+b2sums=('9a148d12ea0101771d47bf71808e9985485e7d980ebee1044eba6a5ff71be0812b14cef3e37aa562dbda82f5d7da3ff5a250bf8717f1bea21fff0b59a2222531')
 
 prepare() {
   cd sequel
