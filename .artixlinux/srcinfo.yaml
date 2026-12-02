@@ -1,10 +1,10 @@
 ---
-version: 1.1.2-4
+version: 1.1.3-1
 pkgbase:
   name: podofo
   pkgdesc: A C++ library to work with the PDF file format
-  pkgver: 1.1.2
-  pkgrel: 4
+  pkgver: 1.1.3
+  pkgrel: 1
   url: https://github.com/podofo/podofo
   arch:
     - x86_64
@@ -30,9 +30,9 @@ pkgbase:
     - openssl
     - zlib
   source:
-    - git+https://github.com/podofo/podofo#tag=1.1.2
+    - git+https://github.com/podofo/podofo#tag=1.1.3
   sha256sums:
-    - ac4d03c8fe4024b6d3e7e23171a493bc933a0d3b145553afeacfafd58df54f8c
+    - ee1b5e85182d78a545508903f06ec26574bab45f9a511e5a0a37628742c08d21
 pkgname:
   - name: podofo
     provides:
