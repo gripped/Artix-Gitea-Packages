@@ -1,9 +1,9 @@
 ---
-version: 0.10.0-1
+version: 0.11.0-1
 pkgbase:
   name: ruby-rubytest
   pkgdesc: Core API for Ruby Universal Test Harness
-  pkgver: 0.10.0
+  pkgver: 0.11.0
   pkgrel: 1
   url: https://github.com/rubyworks/rubytest
   arch:
@@ -14,12 +14,15 @@ pkgbase:
     - ruby-ae
     - ruby-erb
     - ruby-qed
+    - ruby-rake
   makedepends:
     - git
     - ruby-rdoc
   depends:
     - ruby
     - ruby-ansi
+  optdepends:
+    - 'ruby-rake: Rake task integration'
   conflicts:
     - ruby-rubytest-cli
   replaces:
@@ -27,9 +30,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/rubyworks/rubytest.git#tag=v0.10.0
+    - git+https://github.com/rubyworks/rubytest.git#tag=v0.11.0
   sha256sums:
-    - ba23850483465d748c916c1a10db0930149acab21527224ce4822bc7f76df34d
+    - 679835bb6cef44438835e71b9a65303cb06075ec40bb7667cd421f1d6b3a43ee
 pkgname:
   - name: ruby-rubytest
 # generated with artixpkg 0.40.1-1-any
