@@ -3,7 +3,7 @@
 
 pkgname=ruby-brass
 pkgver=1.3.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Bare-Metal Ruby Assertions System Standard'
 arch=(any)
 url='https://github.com/rubyworks/brass'
@@ -17,7 +17,7 @@ makedepends=(
 )
 checkdepends=(
   ruby-lemon
-  ruby-rubytest-cli
+  ruby-rubytest
 )
 options=(!emptydirs)
 source=(git+https://github.com/rubyworks/brass.git#tag=v$pkgver)
