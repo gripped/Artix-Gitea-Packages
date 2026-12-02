@@ -6,13 +6,13 @@
 # Contributor: Alexander Rødseth <rodseth@gmail.com>
 
 pkgname=openntpd
-pkgver=6.8p1
-pkgrel=10
+pkgver=7.9p1
+pkgrel=1
 pkgdesc='Free, easy to use implementation of the Network Time Protocol'
 url='https://www.openntpd.org/'
 arch=('x86_64')
 license=('BSD')
-depends=('glibc' 'libretls' 'esysusers')
+depends=('glibc' 'libretls')
 makedepends=('git')
 conflicts=('ntp')
 options=(emptydirs)
@@ -20,7 +20,7 @@ backup=('etc/ntpd.conf')
 source=(openntpd::git+https://github.com/openntpd-portable/openntpd-portable.git#tag=${pkgver}
         openbsd::git+https://github.com/openntpd-portable/openntpd-openbsd.git 
         openntpd.sysusers)
-sha512sums=('488cae440fecb7f33f68e46792b0a7d5ae86f5da6bfb1034ad79c19030d377376b532aa09e416526afb769531bd4826359e3fd451a24d604d412d89652c210a9'
+sha512sums=('7ed34146ac3f56b86adeb2d75b180a4cb1626197f63eb7d63d32f70916450f96ebd684943a20823b83c404dae2d14c77a2a6ab482c83e08850219d89bdc2e9c2'
             'SKIP'
             '2d709ce7ce83a799125158dc55b4ebb319e04d5ab6c133f0d8f7dd93503d670ff50e492059ad208e0272fdde5de407c685e18c6d7a328a2ce5901ec4e72108ed')
 validpgpkeys=('A1EB079B8D3EB92B4EBD3139663AF51BD5E4D8D5') # Brent Cook <bcook@openbsd.org>
