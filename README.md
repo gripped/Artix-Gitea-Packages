@@ -1,0 +1,2 @@
+# artix-appstream-generator
+
