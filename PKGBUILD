@@ -3,7 +3,7 @@
 
 pkgname=gnome-connections
 pkgver=51.0
-pkgrel=2
+pkgrel=3
 pkgdesc='Remote desktop client for the GNOME desktop environment'
 arch=(x86_64)
 url='https://apps.gnome.org/Connections/'
@@ -36,11 +36,9 @@ groups=(gnome)
 source=(
   "git+https://gitlab.gnome.org/GNOME/gnome-connections.git?signed#tag=${pkgver/[a-z]/.&}"
   git+https://gitlab.gnome.org/GNOME/gtk-frdp.git
-  0001-Use-GApplication-to-parse-command-line-options.patch
 )
 b2sums=('0cf61f7e82dec11cb3d923dfea83fe9dd5379ae2a962896c4e2e8402b508fb7daa247e09fbe4fd909845970dc935120d153f2f6db145407aded86bb4333d08cc'
-        'SKIP'
-        '11a7432960b0bf279103d647daf928439e61792e07a3af0a74efff2fac725108983322759078ef36aa42f94bc75f5d3842f5e609acc23dae74d0a47ebe1e2cb7')
+        'SKIP')
 validpgpkeys=(F55CDAB508C3ACBCB1C8B930C910F152653B1688) # Marek Kasik <mkasik@redhat.com>
 
 prepare() {
@@ -55,7 +53,7 @@ prepare() {
 
   # Use GApplication to parse command line options
   # https://gitlab.gnome.org/GNOME/gnome-connections/-/merge_requests/168
-  git apply -3 ../0001-Use-GApplication-to-parse-command-line-options.patch
+  git cherry-pick -n 3786f429f2895a0bfe4399a60362ec145ce8d9fe
 }
 
 build() {
