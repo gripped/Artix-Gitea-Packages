@@ -4,7 +4,7 @@
 # Contributor: sysrq
 
 pkgname=picard
-pkgver=3.0.5
+pkgver=3.0.6
 pkgrel=1
 pkgdesc="Official MusicBrainz tagger"
 arch=(x86_64)
@@ -35,9 +35,9 @@ optdepends=(
   'qt6-translations: full UI translation'
 )
 source=(https://data.musicbrainz.org/pub/musicbrainz/$pkgname/$pkgname-$pkgver.tar.gz{,.asc})
-sha512sums=('f37b0eb86cb56784a58b6a0184804aa8727876804c436fbbe0361fcdff3ac13f5106f6a948beed8590ff42b5a6313d92e9da39ddf963703ec3faf68307187ccb'
+sha512sums=('650cfcf4a1ff5fa955bccf6d1a24514af0636404587b040450183e348aa63e1018309ad11fc995863ab8f0cbf4f355ec721624c2fcde6d5cf86b091465b0f417'
             'SKIP')
-b2sums=('1a38af0ae682415c1e6838f4e9b48f828b40e19e93df773d863fb22b491d4c0f71316d88769afadcca452696bd4d8a8c8cb87cda5d86c0198815ca3f21927270'
+b2sums=('ed9391c616fcccf6d2fc655e3c050bdb68471ad63e6a4ac732ae9175db3fba11d2c6cdbcdae2dbc18f80da81d6cb98b3af2d7bd7d0f052b347a13c8070064886'
         'SKIP')
 # NOTE: OpenPGP signed tags and artifacts are being evaluated: https://tickets.metabrainz.org/browse/PICARD-1934
 validpgpkeys=('68990DD0B1EDC129B856958167997E14D563DA7C') # MusicBrainz Picard Developers <picard@metabrainz.org>
