@@ -1,0 +1,23 @@
+---
+version: 1.0-1
+pkgbase:
+  name: artix-appstream-generator
+  pkgdesc: Tool to generate appstream files for Artix init scripts
+  pkgver: 1.0
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/artix/artix-appstream-generator
+  arch:
+    - any
+  groups:
+    - artix-tools
+  makedepends:
+    - git
+  depends:
+    - bash
+  source:
+    - git+https://gitea.artixlinux.org/artix/artix-appstream-generator#tag=1.0
+  sha512sums:
+    - f09d26976570683f282d0816a01e22fe8af5dd954cfbb7e5715060fa09282a6fbe9b79660f9d3391cb93de2f9abfdbd125c16170036800998b7a8fffb24612a3
+pkgname:
+  - name: artix-appstream-generator
+# generated with artixpkg 0.40.1-1-any
