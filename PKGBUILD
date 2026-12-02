@@ -2,7 +2,7 @@
 # Contributor: csslayer <wengxt AT gmail com>
 
 pkgname=fcitx5-configtool
-pkgver=5.1.17
+pkgver=5.1.18
 pkgrel=1
 pkgdesc="Configuration Tool for Fcitx5"
 arch=('x86_64')
@@ -21,7 +21,7 @@ optdepends=('kcmutils: for KCM support'
 makedepends=('git' 'extra-cmake-modules' 'kcmutils' 'kdeclarative' 'kirigami' 'ksvg' 'libplasma'
              'ninja' 'python')
 source=("git+https://github.com/fcitx/fcitx5-configtool.git#tag=$pkgver?signed")
-sha512sums=('b20f14e1f5bbfe3557ae89294bba8f87c746b752a6bf00574698a348671a6ee01f56b7e251cc63d13226f19a2fb4d2d706e6ad6c28fae11a1fdf9aeb76554e57')
+sha512sums=('64e992c5923cc49ce8a373786a835b6231396b64d4a500fbdd0d2f2ab2f484918c54105fa3f15e2d5c38b5a5926cfe9d48819d74bed26609ebe54de5a8d6e6b9')
 validpgpkeys=('2CC8A0609AD2A479C65B6D5C8E8B898CBF2412F9') # Weng Xuetian <wengxt@gmail.com>
 
 prepare() {
