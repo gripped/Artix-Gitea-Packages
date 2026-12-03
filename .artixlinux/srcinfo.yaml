@@ -1,10 +1,10 @@
 ---
-version: 0.27.5-2
+version: 0.27.6-1
 pkgbase:
   name: python-levenshtein
   pkgdesc: Python extension for computing string edit distances and similarities
-  pkgver: 0.27.5
-  pkgrel: 2
+  pkgver: 0.27.6
+  pkgrel: 1
   url: https://github.com/rapidfuzz/Levenshtein
   arch:
     - x86_64
@@ -27,14 +27,14 @@ pkgbase:
     - python
     - python-rapidfuzz
   source:
-    - python-levenshtein::git+https://github.com/rapidfuzz/Levenshtein#tag=v0.27.5
+    - python-levenshtein::git+https://github.com/rapidfuzz/Levenshtein#tag=v0.27.6
     - remove-version-constraints.patch
   sha512sums:
-    - d9654cc2560eb9a380db7397d2b281d4cb83f377d1270a85071c5feb74d6ef323fc8d84a4bfb12a6b06861a92b6ca8b990a83db0a50a882a62d5f37edb3b835d
-    - 717cb36ec2e0b66303820dccd771b423cedfd5b30a57b52914cb5f1c2fa84cd064832cacaca5b81350eb83370f0f997e5012fa3c187f0f0b5b16b3d798e5e5b1
+    - 8d2cded418a2c8f03c2664d2c7adfef00819a19fe7bd205dedce40718bc0c582b236e72d3e1ff74ef652262b925d67f226cf250ba0b5422f4c2f0599866d35dc
+    - 391f2459ec188e77eacdf92eae24a38642e4173c1bebd7d8c59d1d224ccd64025add68e28c15d3013e7fdea78ccaef70d825653f6cb703945a63d079bbc8270e
   b2sums:
-    - 78cd03ac35852094f636ab586cf65df3746f4c03c92df71d6239142bd19075edd009f8a40e9b8dcb1e075203b650a55f8a1d6df5e6b9ebf2afae4fe12c1846c2
-    - 27e5d506d31becb2a1150b69e4b1fd683431f1a15ef9964cf09f4a5d4fa955202875a2a34925215b5fa595ec288b90971c01a62f4c4dacbc864b2f36beab3413
+    - 1186e04d8daba578d59af16da36bde185653b293ad8dd15a8cdcf9c90f6e1ccac701e108b4dee9dc057e185114757d641c0b1c3737408e64f81d32b7adbecae5
+    - b09ef8933ccc09792ad4864260615cbce17b853e3e995134acb48294dd1dd2227932511d5a1f695494232099cf38bd1860ae434c53f2409c9660937cf6137050
 pkgname:
   - name: python-levenshtein
 # generated with artixpkg 0.40.1-1-any
