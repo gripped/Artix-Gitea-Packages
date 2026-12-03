@@ -2,7 +2,7 @@
 # Contributor: David Runge <dvzrv@archlinux.org>
 
 pkgname=molecule
-pkgver=26.11.1
+pkgver=26.12.0
 pkgrel=1
 pkgdesc="Aids in the development and testing of Ansible roles"
 url="https://github.com/ansible-community/molecule"
@@ -16,8 +16,8 @@ optdepends=('ansible: for the ansible verifier'
             'python-pywinrm: for Windows support'
             'python-pytest-testinfra: for the testinfra verifier')
 source=("git+${url}.git#tag=v${pkgver}")
-sha512sums=('080c23df22e6ef8c10a30156ad5e7ab128fdcc01507fef1422d85f008079c53f80967286e568539b9e68f983c33e32b097dce3587e61879ecde3ea3a2ff2a649')
-b2sums=('bcd24f4d1785e47942509e6603df02e438fba58d16d1a1fd042cab355c49cfe974201deae0092ebda245a7a663007d1e7c85b6f4f761962053b7cbdd504fa8ae')
+sha512sums=('46b2d0bf84052e90eaeb1feb4ada86d2f285ab1593ad29de72971aa2f0be490870f96c1ab873df1c68160e67d51d8857ba958ecb38b1790eccb9905b45dd9f68')
+b2sums=('9056720ea47713846abfd2bd323e14d4b21454a4c970b156022135953a1ad9484be4a3e0e57868b5d798521136b10e8255d33c0e381033703a0bf1200265d662')
 
 build() {
 	cd "${pkgname}"
