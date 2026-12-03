@@ -1,10 +1,10 @@
 ---
-version: 3.6.4-1
+version: 3.6.4-2
 pkgbase:
   name: postgis
   pkgdesc: A spatial database extender for PostgreSQL
   pkgver: 3.6.4
-  pkgrel: 1
+  pkgrel: 2
   url: https://postgis.net/
   changelog: postgis.changelog
   arch:
@@ -37,4 +37,4 @@ pkgbase:
     - d4936600713c3046c09202fc32f6f723f193f45716438a2b97fd0b1c4eefc30a4645e841a52c5c050b13503adf1d328334f8eaf7d9a4a4bc2ab4cebdde22420d
 pkgname:
   - name: postgis
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
