@@ -3,7 +3,7 @@
 # Contributor: dnuux <dnuuxx@gmail.com>
 
 pkgname=python-faker
-pkgver=40.55.0
+pkgver=40.57.0
 pkgrel=1
 pkgdesc='Faker generates fake data for you.'
 arch=('any')
@@ -16,7 +16,7 @@ makedepends=('git' 'python-build' 'python-installer' 'python-pytest' 'python-set
 checkdepends=('python-validators' 'python-ukpostcodeparser' 'python-freezegun' 'python-pillow'
               'python-xmltodict' 'python-stdnum')
 source=("git+https://github.com/joke2k/faker.git#tag=v$pkgver")
-sha512sums=('d2d5a4fc607fa6c9b9e803cba622c54490be04584bed7503d5a0438f3745b02487548d1f1663fa0742b569fe9a0b7d41ebbf98dc077a3f8167f846fd3e61d7f6')
+sha512sums=('088b15805fb4ac0291393164d9f2735f56750c503e54a47ad900a14d0629d0126f800b7183692790793b98d27fadb36fff51aea8ebf6e8e41f357442c63b27eb')
 
 build() {
   cd faker
