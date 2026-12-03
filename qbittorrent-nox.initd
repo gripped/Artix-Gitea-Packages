@@ -1,4 +1,5 @@
-#!/sbin/openrc-run
+#!/usr/bin/openrc-run
+# SPDX-License-Identifier: GPL-3.0-or-later
 
 name=qbittorrent-nox
 description="qbittorrent torrent daemon"
@@ -7,14 +8,17 @@ command_background=true
 : ${directory:=/var/lib/qbittorrent}
 : ${command_user:=qbittorrent:qbittorrent}
 : ${umask:=0022}
+# start-stop-daemon needs a pidfile for command_background,
+# supervise-daemon tracks the process itself
+[ "$supervisor" = supervise-daemon ] || pidfile="/run/${RC_SVCNAME}.pid"
 # raise file descriptor count (many open files..)
 rc_ulimit="-n 50000"
 
 depend() {
-	need net
-	after firewall
+        need net
+        after firewall
 }
 
 start_pre() {
-	checkpath -d -o "$command_user" "$directory"
+        checkpath -d -o "$command_user" "$directory"
 }

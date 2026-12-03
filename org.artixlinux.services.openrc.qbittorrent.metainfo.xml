@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="service">
+    <id>org.artixlinux.services.openrc.qbittorrent</id>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>GPL-3.0-or-later</project_license>
+    <name>qbittorrent-openrc</name>
+    <summary>OpenRC init script for qbittorrent-nox</summary>
+    <launchable type="service">qbittorrent</launchable>
+    <categories>
+        <category>Network</category>
+        <category>P2P</category>
+        <category>ConsoleOnly</category>
+    </categories>
+    <developer id="org.artixlinux">
+        <name>Artix Linux</name>
+    </developer>
+    <url type="homepage">https://artixlinux.org/</url>
+</component>
