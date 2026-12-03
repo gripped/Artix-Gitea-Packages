@@ -21,7 +21,8 @@ source=(
   'lact.openrc-init'
   'org.artixlinux.services.openrc.lact.metainfo.xml'
 )
-sha256sums=()
+sha256sums=('eebc8a5b2c459c7c62f29b4e025286ba43aea9a6a3192bc6678cb59ad9f8e61e'
+            '515a7ed2fea80da6994b44b8f4d37229e7d6c618ef156712b139b6936cb27f8d')
 
 package() {
   install -D -v -m755 "${srcdir}/lact.openrc-init" "${pkgdir}/etc/init.d/lact"

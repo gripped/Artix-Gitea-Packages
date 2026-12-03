@@ -4,7 +4,6 @@ post_upgrade() {
     for symlink in /etc/runlevels/*/lactd; do
         [ -L "$symlink" ] || continue
         runlevel=${symlink%/*}
-        rm -f "$symlink"
-        rc-update add lact "${runlevel##*/}"
+        rc-update add lact "${runlevel##*/}" && rm -f "$symlink"
     done
 }
