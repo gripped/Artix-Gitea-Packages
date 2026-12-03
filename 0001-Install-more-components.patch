@@ -17,10 +17,10 @@ Subject: [PATCH] Install more components
  create mode 100644 tools/clang/lib/Headers/hlsl/CMakeLists.txt
 
 diff --git a/CMakeLists.txt b/CMakeLists.txt
-index 521071800513..8f24095bbdaf 100644
+index 50b21e943f87..4b73df9765bb 100644
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -805,7 +805,7 @@ endif()
+@@ -807,7 +807,7 @@ endif()
  include(CoverageReport)
  
  # HLSL Change begin - Set default distribution value.
@@ -100,10 +100,10 @@ index 000000000000..e685e78bd66d
 +            -DCMAKE_INSTALL_COMPONENT=hlsl-headers
 +            -P "${CMAKE_BINARY_DIR}/cmake_install.cmake")
 diff --git a/tools/clang/test/CMakeLists.txt b/tools/clang/test/CMakeLists.txt
-index 62381965526e..6e81d2fec488 100644
+index 9c84f893a17a..55e1298735cc 100644
 --- a/tools/clang/test/CMakeLists.txt
 +++ b/tools/clang/test/CMakeLists.txt
-@@ -85,11 +85,11 @@ endif()
+@@ -83,11 +83,11 @@ endif()
  set(CLANG_TEST_DEPS dxc dxa dxopt dxl dxv dxr dxcompiler clang-tblgen llvm-config opt FileCheck count not ClangUnitTests)
  if (WIN32)
  list(APPEND CLANG_TEST_DEPS

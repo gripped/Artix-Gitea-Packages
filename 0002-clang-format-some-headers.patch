@@ -10,10 +10,10 @@ ones.
  1 file changed, 17 insertions(+), 24 deletions(-)
 
 diff --git a/include/dxc/DXIL/DxilConstants.h b/include/dxc/DXIL/DxilConstants.h
-index 4705b90c5505..c134e141dfa8 100644
+index 5acecb971b06..75fdbf37abeb 100644
 --- a/include/dxc/DXIL/DxilConstants.h
 +++ b/include/dxc/DXIL/DxilConstants.h
-@@ -2086,41 +2086,34 @@ enum class NodeIOFlags : uint32_t {
+@@ -2050,41 +2050,34 @@ enum class NodeIOFlags : uint32_t {
  enum class NodeIOKind : uint32_t {
    Invalid = 0,
  

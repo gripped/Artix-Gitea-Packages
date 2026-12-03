@@ -1,10 +1,10 @@
 ---
-version: 1.10.2605.37-2
+version: 1.10.2611-1
 pkgbase:
   name: directx-shader-compiler
   pkgdesc: Compiler for HLSL to DXIL (DirectX Intermediate Language)
-  pkgver: 1.10.2605.37
-  pkgrel: 2
+  pkgver: 1.10.2611
+  pkgrel: 1
   url: https://github.com/microsoft/DirectXShaderCompiler
   arch:
     - x86_64
@@ -25,19 +25,19 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - directx-shader-compiler::git+https://github.com/microsoft/DirectXShaderCompiler#tag=v1.10.2605.37
+    - directx-shader-compiler::git+https://github.com/microsoft/DirectXShaderCompiler#tag=v1.10.2611
     - directx-headers::git+https://github.com/microsoft/DirectX-Headers
     - git+https://github.com/KhronosGroup/SPIRV-Headers
     - git+https://github.com/KhronosGroup/SPIRV-Tools
     - 0001-Install-more-components.patch
     - 0002-clang-format-some-headers.patch
   b2sums:
-    - f7577fce2433b9b2d6c24cc31bf950b87009acf473391ea50b3a66baaba27a09f5309c8033c5bcfdce3af1f63d0620e63e91087a3d07c2be57f19878049b7b53
+    - c052b030afde25cef3fc7287b28cdb60b2c6e991e781d61a753ef5a928c3257b365653fe88f5d20b4ad9e893c7da3838b9ca739a13c0ef70af0201aa03015bb1
     - SKIP
     - SKIP
     - SKIP
-    - 22c47f50daaff773357104b46740aa9d81851351a2dafac66ff10e2604374f9e922d361e63478ce82e0610c79f875f928f21bb9706efe0c1469f67b6204c46d4
-    - 1516294afb185dcca0f27bbbc609697ff6335cebccc6b222510600826488d5c57ec89ad7e9c205be4b5ef34b95717d6a6126210648b9477efc722c98aa42cefc
+    - 18ba439c561fb3751b2b1eec416e0665229fd4ffd1e7d7837fa07ffb8f72b826cc99b3519e44636d920951982ad3cb5d4e4ce5b8fbd4da1e7647ba1633aa5add
+    - f1dc2a7fec8418480532f1103714d3a69191d7cc7413430e2bebdbd80c7e61c280be1f4f352246aa81b43569f95229f6bed95377db0e7b44b5a0c6d0e1d70bf4
 pkgname:
   - name: directx-shader-compiler
 # generated with artixpkg 0.40.1-1-any
