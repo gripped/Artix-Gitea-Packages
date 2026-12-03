@@ -10,7 +10,7 @@ groups=('s6-world')
 provides=('init-chrony')
 conflicts=('init-chrony')
 depends=('chrony' 's6-base')
-makedepends=('git')
+makedepends=('artix-appstream-generator' 'git')
 backup=('etc/s6/config/chrony.conf')
 _commit=cce58829fcb5b466563749ffd7038719be0c3328
 source=("git+https://gitea.artixlinux.org/artix/s6-services.git#commit=$_commit")

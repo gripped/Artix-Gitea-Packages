@@ -11,6 +11,7 @@ pkgbase:
   groups:
     - s6-world
   makedepends:
+    - artix-appstream-generator
     - git
   depends:
     - chrony
