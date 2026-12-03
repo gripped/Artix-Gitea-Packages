@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="service">
+    <id>org.artixlinux.services.openrc.lact</id>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>GPL-3.0-or-later</project_license>
+    <name>lact-openrc</name>
+    <summary>OpenRC init script for lact</summary>
+    <launchable type="service">lact</launchable>
+    <categories>
+        <category>System</category>
+        <category>ConsoleOnly</category>
+    </categories>
+    <developer id="org.artixlinux">
+        <name>Artix Linux</name>
+    </developer>
+    <url type="homepage">https://artixlinux.org/</url>
+</component>
