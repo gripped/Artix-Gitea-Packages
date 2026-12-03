@@ -1,9 +1,9 @@
 ---
-version: 1.9.10-1
+version: 1.9.11-1
 pkgbase:
   name: python-authlib
   pkgdesc: The ultimate Python library in building OAuth and OpenID Connect servers & clients
-  pkgver: 1.9.10
+  pkgver: 1.9.11
   pkgrel: 1
   url: https://github.com/authlib/authlib
   arch:
@@ -35,11 +35,11 @@ pkgbase:
     - python-cryptography
     - python-joserfc
   source:
-    - python-authlib::git+https://github.com/authlib/authlib#tag=v1.9.10
+    - python-authlib::git+https://github.com/authlib/authlib#tag=v1.9.11
   sha512sums:
-    - 5496c4d69645b8ec465afe9def79b87db261d9d6dfb2de4c53eaf78d1df7d68792eb6796ebd02cb0dbd016beb1152b0fea72df91682df983babce136dd5ee450
+    - 7f7618f88ee956d3eba8b4e1d0b2603281ca53a84085b560042dfd103b6c8c9d368ec154e6b2204842a937b6f3e2be1848049d7bc92f061d2a58a6007983821f
   b2sums:
-    - 95c51c7bc93dbaeb111827d2b7bd3a3891b008e93ea9f405a89d105784eacd043363a059d1f3f5a66ff03c0ea58b057fb5b7704db3e409257ca1b3e8d3fdae02
+    - 56c3cdd3c0505e3a39d5331a0d3a79ae1c878459bc1f76a4483e2550c9d51c0751454dac6dbd3f0771a5e61d9091be253d77df8e95222438f40689c6ab399f82
 pkgname:
   - name: python-authlib
 # generated with artixpkg 0.40.1-1-any
