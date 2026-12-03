@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-soupsieve
-pkgver=4.1.3
+pkgver=4.1.4
 pkgrel=1
 pkgdesc='A CSS4 selector implementation for Beautiful Soup'
 arch=(any)
@@ -21,8 +21,8 @@ checkdepends=(
   python-lxml
 )
 source=("$pkgname::git+$url#tag=$pkgver")
-sha512sums=('af7a50768d67d31588a7b96769a9932493ee2e29d240c5ae556edb278132b623c8b76950d7567660074480968644d6b60bca1b0b074dcf4728f2e640a003ef13')
-b2sums=('2bf70eca976d28c74a67e6fac6ce47f3eeb293a654ffd0d1ce940ea6d7fd205cad206cdeec091568602075fd220ede5747992dc28f97a203dfb7d0dfa78ac806')
+sha512sums=('f93b5cdc49de5ac9f3e6e4ace8972798e83d0f57da889d795771955d6e772555452b640f6d90f8987a0c46802615eabdb8ec9489122abeed68e20464cc87cc57')
+b2sums=('3db3b53b3812d105ed8c62560539dd4208388d5849b3b52cd854a7c3c6664e6d154f0e5fa402324d92ff7000874bc00974c8f1b5e2ddfcc2b55be28e6b835390')
 
 build() {
   cd "$pkgname"
