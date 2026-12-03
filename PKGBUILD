@@ -2,7 +2,7 @@
 # Contributor: crab2313 <crab2313@gmail.com>
 
 pkgname=python-gitlab
-pkgver=9.0.0
+pkgver=9.0.1
 pkgrel=1
 pkgdesc="Python wrapper for the GitLab API"
 arch=('any')
@@ -16,8 +16,8 @@ optdepends=(
   'python-pyyaml: for YAML support'
 )
 source=($pkgname-$pkgver.tar.gz::$url/archive/v$pkgver/$pkgname-v$pkgver.tar.gz)
-sha512sums=('7a6798dbbb5306dc28d69353338211dcfdbe19aaae8d8f25a475353236a219dc9430debcb1a7884722c5e975e687c8f466b6ec85eeefdd513ddf063e6388e62f')
-b2sums=('cd124a2de471b5a57bbe2186303928065882c50e3a76b2c544b2c23e56dfa6786f69b3f0f5542be228979fc6655741a062ef323d573f959d3fabe5220cc5508e')
+sha512sums=('0d607ec19ce879e5aa80ac20c1d7fb526256a851fb2400019c7897b760ef79c117030eede68f6f547c42dc05f97f4e38d930df385c8960035b01264c7d8fa38d')
+b2sums=('23b339ac010fa4ccaddfe2afc0cdd44f4df1dcb4f26a0f9832856373bf2fc339411c5631406347574833377be588c81a9c54ed1afe2693d1b02eb2736aeccc77')
 
 build() {
   cd $pkgname-$pkgver
