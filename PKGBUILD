@@ -3,7 +3,7 @@
 # Contributor: Camille Moncelier <pix@devlife.org>
 
 pkgname=m17n-db
-pkgver=1.8.19
+pkgver=1.8.20
 pkgrel=1
 pkgdesc='Multilingual text processing library (database)'
 url='https://www.nongnu.org/m17n/'
@@ -13,7 +13,7 @@ depends=('glibc') # not because of compiling, but because of /usr/share/i18n/cha
 makedepends=('git')
 # Savannah's HTTPS endpoint returns 502 for Git smart HTTP; use the Git protocol.
 source=("$pkgname::git+git://git.savannah.gnu.org/m17n/m17n-db.git#tag=REL-${pkgver//./-}")
-sha256sums=('548a1abd0690921083ce1c9a06d549835c158188ba3a90542b1f53878e50bc21')
+sha256sums=('e73d6888ff278e942f7e7ae7c18cc9238a882f8ff793e6d8e17475bad677866f')
 
 prepare() {
   cd "$pkgname"
