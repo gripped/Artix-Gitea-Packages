@@ -2,7 +2,7 @@
 
 _name=dep-logic
 pkgname=python-dep-logic
-pkgver=0.8.0
+pkgver=0.8.1
 pkgrel=1
 pkgdesc="Python dependency specifications supporting logical operations"
 arch=(any)
@@ -22,8 +22,8 @@ checkdepends=(
   python-pytest
 )
 source=($pkgname-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz)
-sha512sums=('79cb3ec77ee25ab265ed793e62cb8b2b27238d29d5c35d26b66a49e71d0cdd9c5e297c7806270919c77aa08226ac69404ecd977b3f5505c8d54af9bfc2fd9fff')
-b2sums=('2850727049c9b993b0614de3e88eaccf951051ca70e7833efded9890ee26f62d85d1bb5df8478f410b9c48334712c17902c03351324a04fa0e0eddc6ef425428')
+sha512sums=('5a33c331f51b39da6edec307415d08b7c0b741df0746326e61969e09c172a373e0fdfc5c077383f667ffc9f709f2e0650938a1b8cffef5bdacf21e74f3c2a6cc')
+b2sums=('5aae380e45f4be4155247cd32cfda2ed52b249d19e9a4c71ddb28adc9f3a871024c5214ecb24080bd6acc0e73e29d435188bd9376248b746f0c49011a8e5be35')
 
 build() {
   cd $_name-$pkgver
