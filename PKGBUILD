@@ -4,7 +4,7 @@
 
 pkgname=krename
 pkgver=5.0.2
-pkgrel=14
+pkgrel=15
 pkgdesc='A very powerful batch file renamer'
 arch=(x86_64)
 url='https://apps.kde.org/krename/'
