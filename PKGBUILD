@@ -3,8 +3,8 @@
 
 pkgname=python-requests-credssp
 _module='requests-credssp'
-pkgver=2.0.0
-pkgrel=6
+pkgver=2.1.0
+pkgrel=1
 pkgdesc="HTTPS CredSSP authentication with the requests library"
 url="https://github.com/jborean93/requests-credssp"
 depends=('python' 'python-pyopenssl' 'python-requests' 'python-ntlm-auth' 'python-pyspnego')
@@ -12,7 +12,7 @@ makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel
 license=('MIT')
 arch=('any')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/jborean93/requests-credssp/archive/v${pkgver}.tar.gz")
-sha512sums=('d11a76bc9577f3054e5955aad513ee27ff2cf3a70414a1d4a81e721a7b40510d45fa33abc5957724ead6c04958a009153f670e154f38f32f2331cc14dd44ee27')
+sha512sums=('93d244c063cd31ddd860e578484af96d036874d004c8af04dc850863555898054984475e86693023f826b382086b99bdbea390821fdc3d03e72427b87f76911a')
 
 build() {
     cd "${_module}-${pkgver}"

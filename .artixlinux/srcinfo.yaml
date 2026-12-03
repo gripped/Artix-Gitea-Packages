@@ -1,10 +1,10 @@
 ---
-version: 2.0.0-6
+version: 2.1.0-1
 pkgbase:
   name: python-requests-credssp
   pkgdesc: HTTPS CredSSP authentication with the requests library
-  pkgver: 2.0.0
-  pkgrel: 6
+  pkgver: 2.1.0
+  pkgrel: 1
   url: https://github.com/jborean93/requests-credssp
   arch:
     - any
@@ -22,9 +22,9 @@ pkgbase:
     - python-ntlm-auth
     - python-pyspnego
   source:
-    - python-requests-credssp-2.0.0.tar.gz::https://github.com/jborean93/requests-credssp/archive/v2.0.0.tar.gz
+    - python-requests-credssp-2.1.0.tar.gz::https://github.com/jborean93/requests-credssp/archive/v2.1.0.tar.gz
   sha512sums:
-    - d11a76bc9577f3054e5955aad513ee27ff2cf3a70414a1d4a81e721a7b40510d45fa33abc5957724ead6c04958a009153f670e154f38f32f2331cc14dd44ee27
+    - 93d244c063cd31ddd860e578484af96d036874d004c8af04dc850863555898054984475e86693023f826b382086b99bdbea390821fdc3d03e72427b87f76911a
 pkgname:
   - name: python-requests-credssp
-# generated with artixpkg 0.38.2-1-any
+# generated with artixpkg 0.40.1-1-any
