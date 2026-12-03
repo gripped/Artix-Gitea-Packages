@@ -1,9 +1,9 @@
 ---
-version: 20261129-1
+version: 20261202-1
 pkgbase:
   name: networkmanager-s6
   pkgdesc: s6-rc service scripts for networkmanager
-  pkgver: 20261129
+  pkgver: 20261202
   pkgrel: 1
   url: https://gitea.artixlinux.org/artix/s6-services
   arch:
@@ -11,6 +11,7 @@ pkgbase:
   groups:
     - s6-world
   makedepends:
+    - artix-appstream-generator
     - git
   depends:
     - networkmanager
