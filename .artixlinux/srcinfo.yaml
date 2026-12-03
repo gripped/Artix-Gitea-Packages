@@ -1,9 +1,9 @@
 ---
-version: 20260526-1
+version: 20261202-1
 pkgbase:
   name: unbound-s6
   pkgdesc: s6-rc service scripts for unbound
-  pkgver: 20260526
+  pkgver: 20261202
   pkgrel: 1
   url: https://gitea.artixlinux.org/artix/s6-services
   arch:
@@ -11,6 +11,7 @@ pkgbase:
   groups:
     - s6-world
   makedepends:
+    - artix-appstream-generator
     - git
   depends:
     - unbound
@@ -27,4 +28,4 @@ pkgbase:
     - 05197163cabb08a855ed4ffa4e695afb9d9b6abf1452194323f55a6afa6b64f2
 pkgname:
   - name: unbound-s6
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
