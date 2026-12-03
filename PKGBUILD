@@ -3,7 +3,7 @@
 
 pkgname=python-pyotp
 _pkgname=pyotp
-pkgver=2.12.2
+pkgver=2.12.3
 pkgrel=1
 pkgdesc='Python library for generating and verifying one-time passwords'
 url='https://pyotp.readthedocs.io/'
@@ -22,8 +22,8 @@ makedepends=(
 )
 options=(!makeflags)
 source=("git+https://github.com/pyotp/pyotp#tag=v$pkgver")
-sha512sums=('8c28cb087636bc2f9b3d281d4296b5a6d93db3bf7db74a5828a417fa080e20c08d6d4384073ef6223c343ec3b4c7e5fcb83ebf6f558d7bcf002cb5be6779e19f')
-b2sums=('d3e38882bff407561c810f7a1762446b80343d7e77041bf5bcac9009fa8d7286ccda37794d9693370777da23e3b7be2c03e82e0206ebd2b0e1078d3f32e2f087')
+sha512sums=('46414423971c6dcfb171ea0fca3325ff8d625b00b2caf2021b143caaafea19aa9e7043a8fdff371078f691c3b94e21d558650f0b47d452c06cce7f0a286482c9')
+b2sums=('5fa5c11a8cb1946bad5c5ca588839d975792984d0a48b9f2b9e2d0b8f4c9356195939f6d4837fb5cc4dbf1e73c7e293f4c95bd0f0a0cebe5da314b236c0ccdb7')
 
 build() {
   cd ${_pkgname}
