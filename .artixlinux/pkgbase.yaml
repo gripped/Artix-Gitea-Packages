@@ -54,7 +54,7 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 1.0.6-1
+    version: 1.0.7-1
     packages:
-      - tlottie-1.0.6-1-x86_64.pkg.tar.zst
+      - tlottie-1.0.7-1-x86_64.pkg.tar.zst
     debug: []
