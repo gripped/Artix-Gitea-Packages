@@ -1,9 +1,9 @@
 ---
-version: 12.0.4-1
+version: 13.0-1
 pkgbase:
   name: python-wcmatch
   pkgdesc: Wilcard File Name matching library
-  pkgver: 12.0.4
+  pkgver: 13.0
   pkgrel: 1
   url: https://github.com/facelessuser/wcmatch
   arch:
@@ -18,9 +18,9 @@ pkgbase:
   depends:
     - python-bracex
   source:
-    - https://github.com/facelessuser/wcmatch/archive/12.0.4/wcmatch-12.0.4.tar.gz
+    - https://github.com/facelessuser/wcmatch/archive/13.0/wcmatch-13.0.tar.gz
   b2sums:
-    - 507cccdb26c91e57a15aa35daf8922ddcd460487c036c7b2439fd5cc4538d954f340ac688e30e4d3f347b5979519638d9d71b7df66245c13926cb0859b2c82ab
+    - e754a0448ca4e7af46a63f19f2f559ba53b439ec049ae9d33363ccc1f7972ae25eadf341b09e0edeb9ce2be3a4ba87912720ab9b96fa3ab3fbeca5a05469151c
 pkgname:
   - name: python-wcmatch
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
