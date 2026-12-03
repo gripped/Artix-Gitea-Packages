@@ -1,9 +1,9 @@
 ---
-version: 3.12.0-1
+version: 3.14.0-1
 pkgbase:
   name: python-openai
   pkgdesc: Python client library for the OpenAI API
-  pkgver: 3.12.0
+  pkgver: 3.14.0
   pkgrel: 1
   url: https://github.com/openai/openai-python
   arch:
@@ -51,9 +51,9 @@ pkgbase:
     - 'python-websockets: Realtime support'
     - 'python-botocore: AWS Bedrock OpenAI-compatible API support'
   source:
-    - git+https://github.com/openai/openai-python.git#tag=v3.12.0
+    - git+https://github.com/openai/openai-python.git#tag=v3.14.0
   b2sums:
-    - 1929e8b66b4dfc4c4384e56725d417f0294f8449ea8024241faa2eae14ea3d154b91bc3c7fc1a2cf4e4914d9c6b3280b0d30b114481d5a16dc2d77fcb417fd6e
+    - 8e100a4693f339df2946db05a0763daaa5a55b80a11de80a6b2467021f7f9b0716e7a48bad4f7bfcb97747f7f4ecb9996ccb83c506defbd68c4e22efdbb3bceb
 pkgname:
   - name: python-openai
 # generated with artixpkg 0.40.1-1-any
