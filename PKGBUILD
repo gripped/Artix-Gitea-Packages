@@ -1,7 +1,7 @@
 # Maintainer: Justin Kromlinger <hashworks@archlinux.org>
 
 pkgname=go-ethereum
-pkgver=1.17.10
+pkgver=1.17.11
 pkgrel=1
 pkgdesc='Official Go implementation of the Ethereum protocol'
 arch=('x86_64')
@@ -14,7 +14,7 @@ conflicts=('geth')
 replaces=('geth')
 source=("git+https://github.com/ethereum/go-ethereum.git#tag=v${pkgver}"
         )
-sha256sums=('196cd5ef574476b8bf6c0dc0a6d4a467fa94fedd7bf5cc4ab06a84957e1aa658')
+sha256sums=('7b6aec5ce08c6a12e69d2a678606757751b2c4257bab1bc895f68cc1339a2df5')
 
 build() {
     cd ${pkgname}
