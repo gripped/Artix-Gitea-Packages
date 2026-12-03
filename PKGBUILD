@@ -2,7 +2,7 @@
 # Contributor: onny <onny@project-insanity.org>
 
 pkgname=python-passlib
-pkgver=1.9.5
+pkgver=1.9.6
 pkgrel=1
 pkgdesc="A password hashing library for Python"
 arch=('any')
@@ -17,7 +17,7 @@ makedepends=('git' 'python-build' 'python-hatchling' 'python-installer')
 checkdepends=('python-pytest' 'python-argon2-cffi' 'python-bcrypt' 'python-cryptography'
               'python-django' 'python-scrypt')
 source=("git+https://github.com/notypecheck/passlib.git#tag=$pkgver")
-sha512sums=('0bbedf47843c81b6731aa6b7ea77334288518e4bb0c708efc551f8bd954d2bb0e622a7d35d47b3a4822656f2bcd5826476cf456a14fa741d537c34edb2027fb7')
+sha512sums=('773d74d334deb0b1ac8e9cc5018f6979c88b59b3e264ae2e0e54e4d415a8c5b7895a78b868b644f41572bffadc5d1e4d33900c2a8f0e3091559960e301237db5')
 
 build() {
   cd "$srcdir"/passlib

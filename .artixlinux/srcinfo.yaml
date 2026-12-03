@@ -1,9 +1,9 @@
 ---
-version: 1.9.5-1
+version: 1.9.6-1
 pkgbase:
   name: python-passlib
   pkgdesc: A password hashing library for Python
-  pkgver: 1.9.5
+  pkgver: 1.9.6
   pkgrel: 1
   url: https://github.com/notypecheck/passlib
   arch:
@@ -30,9 +30,9 @@ pkgbase:
     - 'python-cryptography: support AES-encrypted TOTP wallet keys'
     - 'python-scrypt: accelerate SCrypt hashes'
   source:
-    - git+https://github.com/notypecheck/passlib.git#tag=1.9.5
+    - git+https://github.com/notypecheck/passlib.git#tag=1.9.6
   sha512sums:
-    - 0bbedf47843c81b6731aa6b7ea77334288518e4bb0c708efc551f8bd954d2bb0e622a7d35d47b3a4822656f2bcd5826476cf456a14fa741d537c34edb2027fb7
+    - 773d74d334deb0b1ac8e9cc5018f6979c88b59b3e264ae2e0e54e4d415a8c5b7895a78b868b644f41572bffadc5d1e4d33900c2a8f0e3091559960e301237db5
 pkgname:
   - name: python-passlib
 # generated with artixpkg 0.40.1-1-any
