@@ -54,7 +54,7 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 158.0.8127.88-1
+    version: 158.0.8127.107-1
     packages:
-      - ungoogled-chromium-158.0.8127.88-1-x86_64.pkg.tar.zst
+      - ungoogled-chromium-158.0.8127.107-1-x86_64.pkg.tar.zst
     debug: []

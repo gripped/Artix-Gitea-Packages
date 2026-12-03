@@ -12,9 +12,9 @@
 
 pkg/
 src/
+crubit/
 
 *.service
 *.timer
 *.socket
-
 
