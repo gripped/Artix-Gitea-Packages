@@ -1,9 +1,9 @@
 ---
-version: 1.45.2-1
+version: 1.45.3-1
 pkgbase:
   name: python-opentelemetry
   pkgdesc: OpenTelemetry Python API, SDK and exporters
-  pkgver: 1.45.2
+  pkgver: 1.45.3
   pkgrel: 1
   url: https://github.com/open-telemetry/opentelemetry-python
   arch:
@@ -31,9 +31,9 @@ pkgbase:
   depends:
     - python
   source:
-    - git+https://github.com/open-telemetry/opentelemetry-python.git#tag=v1.45.2
+    - git+https://github.com/open-telemetry/opentelemetry-python.git#tag=v1.45.3
   sha256sums:
-    - f31c76fda1436bf5347039d68d605b0198ca5b50e943f4e8e34351df4f284691
+    - ba9f18153babc99345cb19edb9d746ac7f8ba61a43713670ebf88c0811d3a151
 pkgname:
   - name: python-opentelemetry-api
     pkgdesc: OpenTelemetry Python API
