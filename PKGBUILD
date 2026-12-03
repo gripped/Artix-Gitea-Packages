@@ -2,7 +2,7 @@
 # Contributor: Alexander Jacocks <alexander@redhat.com>
 
 pkgname=ansible-creator
-pkgver=26.11.1
+pkgver=26.12.0
 pkgrel=1
 pkgdesc="A CLI tool for scaffolding all your Ansible Content"
 arch=('any')
@@ -14,7 +14,7 @@ optdepends=('ansible: check official ansible collections'
             'docker: To use docker as a container runtime'
             'podman: To use podman as a container runtime')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('5300082cdc490c8112a2304feb31b809c1e2891b955452c3b98d8e9d50bf23b4')
+sha256sums=('2dfe782d5d80d273b6ac389bc7ae751d9b77048dfa694da33e8c2109bc4566f5')
 
 build() {
 	cd "${pkgname}-${pkgver}"

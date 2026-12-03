@@ -1,9 +1,9 @@
 ---
-version: 26.11.1-1
+version: 26.12.0-1
 pkgbase:
   name: ansible-creator
   pkgdesc: A CLI tool for scaffolding all your Ansible Content
-  pkgver: 26.11.1
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://github.com/ansible/ansible-creator
   arch:
@@ -27,9 +27,9 @@ pkgbase:
     - 'docker: To use docker as a container runtime'
     - 'podman: To use podman as a container runtime'
   source:
-    - ansible-creator-26.11.1.tar.gz::https://github.com/ansible/ansible-creator/archive/refs/tags/v26.11.1.tar.gz
+    - ansible-creator-26.12.0.tar.gz::https://github.com/ansible/ansible-creator/archive/refs/tags/v26.12.0.tar.gz
   sha256sums:
-    - 5300082cdc490c8112a2304feb31b809c1e2891b955452c3b98d8e9d50bf23b4
+    - 2dfe782d5d80d273b6ac389bc7ae751d9b77048dfa694da33e8c2109bc4566f5
 pkgname:
   - name: ansible-creator
 # generated with artixpkg 0.40.1-1-any
