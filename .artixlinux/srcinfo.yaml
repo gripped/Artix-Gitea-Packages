@@ -1,10 +1,10 @@
 ---
-version: 3.72.1-1
+version: 3.72.1-2
 pkgbase:
   name: filezilla
   pkgdesc: Fast and reliable FTP, FTPS and SFTP client
   pkgver: 3.72.1
-  pkgrel: 1
+  pkgrel: 2
   url: https://filezilla-project.org
   arch:
     - x86_64
@@ -36,4 +36,4 @@ pkgbase:
     - 4cac3c7665da76bbe44a69c9b0d9b23b21cd0e4f111de3b7ae4dbae69693c24ed6904b42e23cf9b0898c068a7b0ae75f4a82b755093c05fede9296302e88af20
 pkgname:
   - name: filezilla
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
