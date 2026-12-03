@@ -1,9 +1,9 @@
 ---
-version: 4.1.1-1
+version: 4.1.2-1
 pkgbase:
   name: python-filelock
   pkgdesc: A platform-independent file lock
-  pkgver: 4.1.1
+  pkgver: 4.1.2
   pkgrel: 1
   url: https://github.com/tox-dev/filelock
   arch:
@@ -27,9 +27,9 @@ pkgbase:
   depends:
     - python
   source:
-    - git+https://github.com/tox-dev/filelock.git#tag=4.1.1
+    - git+https://github.com/tox-dev/filelock.git#tag=4.1.2
   b2sums:
-    - eb5f1d05b20018f5aa1f90f3f2b5586edfda3e91bd9b83e9b01fbadfdc16796aad9e8570e34e34378b4bc6f501947de32a7a4a38f06e6bbb8acfe37c9232f701
+    - 6d81a2e73203cfcb169481d1ae18ef1fdaa11482480e791000e1ed782f98d4615057b1ec9e4db00b42e5d460a7d9dbf44a017ce1b044df1249c9e77313dfd442
 pkgname:
   - name: python-filelock
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
