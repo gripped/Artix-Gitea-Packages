@@ -11,7 +11,7 @@
 pkgname=vtk
 # May need bootstrapping on upgrades due to circular vtk <-> opencascade dependency
 pkgver=9.7.2
-pkgrel=1
+pkgrel=2
 # Remote modules pinned by VTK's Remote/*.remote.cmake files
 # See https://gitlab.kitware.com/vtk/vtk/-/tree/master/Remote
 _vtk_module_MomentInvariants_commit=ccb44911b7e1ccf99a36fe4ca6b7755ac4c87743
@@ -212,6 +212,9 @@ prepare() {
   # Fix vtkNanoVDBWriter with OpenVDB 12+: nanovdb::tools::build namespace
   # https://gitlab.kitware.com/vtk/vtk/-/issues/20171
   patch -p1 -i ../openvdb-13.patch
+
+  # support fast_float 9
+  sed -e 's|8.0.0|9.0.0|' -i ThirdParty/fast_float/CMakeLists.txt
 }
 
 build() {
