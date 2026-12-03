@@ -3,7 +3,7 @@
 
 pkgname=php-snuffleupagus
 _pkgname=snuffleupagus
-pkgver=0.14.0
+pkgver=0.15.0
 pkgrel=1
 pkgdesc="Security module for PHP"
 url='https://snuffleupagus.readthedocs.io/'
@@ -18,8 +18,8 @@ makedepends=('re2c')
 backup=('etc/php/conf.d/snuffleupagus.ini'
         'etc/php/conf.d/snuffleupagus.rules')
 source=(https://github.com/jvoisin/${_pkgname}/archive/v${pkgver}/${_pkgname}-${pkgver}.tar.gz)
-sha256sums=('080cf7e24d15a8650e271837030fca546e627c7a4c7317710c683282fdcb71c6')
-b2sums=('9062306e10c1c05c552d73037300f7050bdb2f4b0ecd64f14b9a01aace7c93c0a0134f8d3d40a3c79e9bd50623246aa53ad5c7c35cb32c28435617d5213e5353')
+sha256sums=('356a97af89517a91dbab37b1cb6bd6f81f4732f29e4db847da895a13c96781d5')
+b2sums=('1353492a2fc08fd466d082ee4409161e766313e8e6a0c3dcabf1801e6abfd77525a244f93a532dba8cf53a5dc6d7fc0584f6e3cd6caa0686f5dd36f3946a47bc')
 
 prepare() {
   cd ${_pkgname}-${pkgver}/src
