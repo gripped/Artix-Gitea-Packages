@@ -3,7 +3,7 @@
 
 pkgname=slirp4netns
 pkgdesc='User-mode networking for unprivileged network namespaces'
-pkgver=1.3.7
+pkgver=1.3.8
 pkgrel=1
 arch=(x86_64)
 url="https://github.com/rootless-containers/slirp4netns"
@@ -11,7 +11,7 @@ license=(GPL-2.0-or-later)
 depends=(glibc glib2 libcap libseccomp libslirp)
 makedepends=(git)
 source=("git+$url#tag=v$pkgver?signed")
-sha256sums=('226fa1a66c8860688055a2efef462a9dfa9a5e9440946df70d18d50d21f18d74')
+sha256sums=('e0ebd69614f912117cf01cad17e7535581af55e2f1b9667886a4aa5d47e4a202')
 validpgpkeys=('C020EA876CE4E06C7AB95AEF49524C6F9F638F1A') # Akihiro Suda <akihiro.suda.cz@hco.ntt.co.jp>
 
 prepare() {
