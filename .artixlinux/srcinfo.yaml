@@ -1,9 +1,9 @@
 ---
-version: 2.26.16-1
+version: 2.26.18-1
 pkgbase:
   name: checkbashisms
   pkgdesc: Debian script that checks for bashisms
-  pkgver: 2.26.16
+  pkgver: 2.26.18
   pkgrel: 1
   url: https://tracker.debian.org/pkg/devscripts
   arch:
@@ -15,11 +15,11 @@ pkgbase:
   depends:
     - perl
   source:
-    - checkbashisms::git+https://salsa.debian.org/debian/devscripts#tag=v2.26.16
+    - checkbashisms::git+https://salsa.debian.org/debian/devscripts#tag=v2.26.18
   sha512sums:
-    - 1d8fddb7f606426f31e17a3469a92e49b7e0719c24698788fab8a81122321a75bde49d657d77c524b4dc630addcd8b440de778848dbbd8c0422f0f78fbaff13c
+    - 0473682a34471258a61d71a9a9a59dae8f71d4008694624b1f9c46fb4060bfbf20fc4ffdbfa309b32ac336c3e214290f48bc6b22dfbaf76a567489a29d64ea81
   b2sums:
-    - 213817cf5e780426b1db03a0ca44b6626adcfe2c2b7ff564a55686f4bd8354c658cf38612beaa9860f77101ba6e29ea7c7c5fb340b9c0dcb644e4572ad5254de
+    - 0ca91250feb868377b1b2593c83e6bd88312a9d56679da1467ed6573789240c78b593a1d7b14f2ca6526ef1ad6b195b1f8516b5016b716d0d147c6178d820111
 pkgname:
   - name: checkbashisms
 # generated with artixpkg 0.40.1-1-any
