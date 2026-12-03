@@ -2,7 +2,7 @@
 
 pkgname=python-svglib
 _name="${pkgname#python-}"
-pkgver=2.4.0
+pkgver=2.5.0
 pkgrel=1
 pkgdesc="Read SVG files and convert them to other formats"
 arch=(any)
@@ -25,8 +25,8 @@ checkdepends=(
   python-pytest
 )
 source=($pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
-sha512sums=('12f08419dd261efb4476901354e32946e77ac971fd09d68f41fc195d6f53fb9934ac8c11833d1d7ccbd7249e8cf58f67829a7fa92152066db306d231ae9722dc')
-b2sums=('69717714418b6220ac10de573e91c80a1cb074a48e3ee2cad0a7223782f71e474bee4d30b9745d968adfb7c6f74650808f4e0927c28989686798804ff3503bc2')
+sha512sums=('73aa9fa205992093c660cbb3699a4bc96ca4f244ccf612ff1cfc527a506bca76e73f08df50bae389f60aa4ef1023bccdc3a10a4f49be6cab34691db6fb68dde9')
+b2sums=('ff16f8534b715a97c67527384d6e98fd4897aa145ea02b7e73a43a83b907cc7ff20a97d42d700ca3bde510ce93b65a8fca45ed6c1d9f89f293c36faa660aed59')
 
 build() {
   cd $_name-$pkgver
