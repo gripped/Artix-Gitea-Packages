@@ -6,7 +6,7 @@
 
 pkgname=perl-image-exiftool
 # We only package "production" releases
-pkgver=13.55
+pkgver=13.65
 pkgrel=1
 pkgdesc="Read and write EXIF information"
 arch=('any')
@@ -23,7 +23,7 @@ provides=(
 replaces=("perl-exiftool")
 options=('!emptydirs')
 source=("git+https://github.com/exiftool/exiftool.git#tag=${pkgver}")
-sha256sums=('7c6d27285894bcfdeda40f6fdbbed561797f6ada1220c780830f4697ab74f512')
+sha256sums=('1c091fb7fa3c00fd1a724811b5ad498e67f36ed0c311515be3df504a76111525')
 
 build() {
   cd exiftool
