@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-cachetools
-pkgver=8.0.4
+pkgver=8.0.5
 pkgrel=1
 pkgdesc="Extensible memoizing collections and decorators"
 url="https://github.com/tkem/cachetools"
@@ -11,7 +11,7 @@ depends=('python')
 makedepends=('git' 'python-setuptools' 'python-setuptools-scm' 'python-build' 'python-installer' 'python-wheel')
 checkdepends=('python-pytest')
 source=("git+https://github.com/tkem/cachetools.git#tag=v$pkgver")
-sha512sums=('6bc0bd4f85809bb0cd51b1d414b6d1d20e1eb132f7061ea8c2be91e25a1d9351119b502bdbc516333d0712e250fc20ee086d7775975077e6a71e443962431234')
+sha512sums=('164697915215fd90504cce011e9f36668b5fa4698451b126e141de9302f8e9f390bae8b23be5b3d9f9297dbd9d7adaa6796d2a9884c516d37e887a18d17a79a5')
 
 build() {
   cd cachetools
