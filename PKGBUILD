@@ -3,8 +3,8 @@
 # Contributor: Caltlgin Stsodaat <contact@fossdaily.xyz>
 
 pkgname=python-rapidfuzz
-pkgver=3.14.6.p1
-pkgrel=2
+pkgver=3.14.7.p1
+pkgrel=1
 pkgdesc='Rapid fuzzy string matching in Python using various string metrics'
 arch=(x86_64)
 url='https://github.com/rapidfuzz/RapidFuzz'
@@ -34,12 +34,12 @@ source=(
   'github.com-taskflow-taskflow::git+https://github.com/taskflow/taskflow'
   remove-version-constraints.patch
 )
-sha512sums=('f1e700715e61330fce9fe0af56daa4f4d8ad3a285c680cd614084a0955d2b5e924f8947aa8763b135e4e49dfdae01a529ca73d5f3428df132d1f5e01cd7a6fdc'
+sha512sums=('56918c9df15288eb90267ba948788c1c048d523cbdcfee1d97bd6afced33c7bdc7b49722e8eba7961251234d46a111380452bfa1875ddb35c01c0889ce46295d'
             'SKIP'
-            '37a0c5921d828dd6bfa0b48121ead76282e5ecfb55a7a8b1e972f43ae39cdf6145728d3be8e4f434d0a70ec0d7f0a3d681d7311a578b853c6dc734bd900c1ed1')
-b2sums=('eda67e3d6313e3779d7620397f1d2330889be81a4e5eb9ffe6c742ee5d0def9eeb55474e07da5a17909cfd269720088fb100777a9db1e62149a1869a77170aab'
+            '233f0a68c9ee74285dd6615f92a2ba1b16d49f1a75b8d1170693fa6acccc1070a3ea86bf3bb82f8e7a6736a4237f57150f4d6f0249770c79fcba7d3cc71b1a6b')
+b2sums=('204ee91b20a2c15f1d546c35d73cffdb1a4ac9bfcafc77cf6341e8015603efdabf6443e5bb5ee35e1232dd22314313a49b86f90a05c76148dc35151399498d1b'
         'SKIP'
-        'e18ec7e49d6c28ef6f55db753d4027206f8774dacb782cc6e77a9bdc4ece64533aa7eb002b9ac3effb34dbbc8164f376887fd0ab54d8ff66e022b05c1687360e')
+        'e3fd18970254c9545df086d91423c0de3bd19d7dcf1012cc6959ca7e6e350dbd288432eb10f9e2a1ec707d491f0f2f065898f231d806858d70b53a8ff222c94b')
 
 prepare() {
   cd "$pkgname"
