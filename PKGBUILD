@@ -2,7 +2,7 @@
 
 pkgname=python-pdm
 _name=${pkgname#python-}
-pkgver=2.29.7
+pkgver=2.29.8
 pkgrel=1
 pkgdesc="A modern Python package and dependency manager supporting the latest PEP standards"
 arch=(any)
@@ -65,8 +65,8 @@ optdepends=(
   'python-uv: use uv as installer and resolver'
 )
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz)
-sha512sums=('1b45c95d09e11a036abeb9287df51953e07a7def958b4756738cf54206cd11f66efbf47a5d7ee39069f43b7d7c99197b04208c9c46994e364076ff151c0ebd8f')
-b2sums=('d6cfc174bd03ae31d6ae78a092bbf4e822600e270e6a701d0d765777c2c2507e6e91c13dfaa215ec52afcb6ffe211b7bfeab090a7f9a44923e7176f00dbe390e')
+sha512sums=('36e46d90fd71b60a8388401c0760b352c5e39354005f7cd67d1d0475ed49110b6257fc7bf5769cb197f7f7c0da5e38839732430d5288ce9084ab6bc5fcd3c4f9')
+b2sums=('d1d32584d8e3457ab3615c05f36db123255902207ab4c63f09668a1286afa850e445b987b4e9f7bab56b000aee3d9e7dc4c96b52a123bcb7c0c5ddc7b4176de2')
 
 build() {
   cd $_name-$pkgver
