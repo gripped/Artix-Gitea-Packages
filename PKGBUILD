@@ -3,7 +3,7 @@
 # Contributor: Maxime Arthaud <maxime@arthaud.me>
 
 pkgname=zxing-cpp
-pkgver=3.2.0
+pkgver=3.2.1
 pkgrel=1
 pkgdesc='An open-source, multi-format linear/matrix barcode image processing library implemented in C++'
 arch=(x86_64)
@@ -24,7 +24,7 @@ makedepends=(cmake
 checkdepends=(gtest)
 optdepends=('qt6-multimedia: for ZXingQtCamReader')
 source=(git+https://github.com/zxing-cpp/zxing-cpp#tag=v$pkgver)
-sha256sums=('215d7376e407f54cfa0f30d52a77924a93b2fb8affbdd1e4f1c4e82a236ca3f2')
+sha256sums=('5d829375d09ae156d8201d359bcf1b87a02157beb2c7bb5bd01e1768276d9352')
 
 build() {
   cmake -B build -S $pkgname \
