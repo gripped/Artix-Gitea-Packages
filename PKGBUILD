@@ -17,5 +17,5 @@ sha256sums=('7ed937d8bb15ab5d229d1843df54cd491156f0635f8299e6dba5f983abcb70c2')
 package() {
     cd "${srcdir}"/s6-services
     sh install.sh "alsa-utils" "${pkgdir}"
-    artix-appstream-generator alsa-utils s6 "/usr/share/metainfo"
+    artix-appstream-generator alsa-utils s6 "${pkgdir}/usr/share/metainfo"
 }
