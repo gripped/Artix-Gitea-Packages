@@ -1,10 +1,10 @@
 ---
-version: 50.0.2-2
+version: 51.0.0-1
 pkgbase:
   name: python-cryptography
   pkgdesc: A package designed to expose cryptographic recipes and primitives to Python developers
-  pkgver: 50.0.2
-  pkgrel: 2
+  pkgver: 51.0.0
+  pkgrel: 1
   url: https://github.com/pyca/cryptography
   arch:
     - x86_64
@@ -33,9 +33,9 @@ pkgbase:
     - python
     - python-cffi
   source:
-    - git+https://github.com/pyca/cryptography.git#tag=50.0.2
+    - git+https://github.com/pyca/cryptography.git#tag=51.0.0
   b2sums:
-    - 5a133dc005375940d4c78730bc4fd7b482deb577abb2538158b45305c4c118cb5684f965223758d22144febe0db2a313a3ad7053df894aeed41b2695c6514b59
+    - 09841d24b6e98cff04afd9e57832a8947f6007f31593e423363fae3b44a30826d4aa6c945ccf31a2e5ff87a467f1cd5b89ff817b678df0014fe37feedb5453b6
 pkgname:
   - name: python-cryptography
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
