@@ -1,9 +1,9 @@
 ---
-version: 20260825-1
+version: 20261203-1
 pkgbase:
   name: lact-openrc
   pkgdesc: OpenRC init script for lact.
-  pkgver: 20260825
+  pkgver: 20261203
   pkgrel: 1
   url: https://github.com/ilya-zlobintsev/LACT
   install: lact-openrc.install
@@ -20,12 +20,10 @@ pkgbase:
     - etc/init.d/lact
   source:
     - lact.openrc-init
-    - copying-info.txt
-    - license-gpl3.txt::https://www.gnu.org/licenses/gpl-3.0.txt
+    - org.artixlinux.services.openrc.lact.metainfo.xml
   sha256sums:
-    - 063ed2bc6766aed3502fc43baea93a9cd8de4fa1d65fea3c962b209b0fa27317
-    - 55dea4a1301ea1c8dd9cfa7c7eefa6bf90bbf4ca1886c184f8517a6fd6ac6c5f
-    - 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+    - eebc8a5b2c459c7c62f29b4e025286ba43aea9a6a3192bc6678cb59ad9f8e61e
+    - 515a7ed2fea80da6994b44b8f4d37229e7d6c618ef156712b139b6936cb27f8d
 pkgname:
   - name: lact-openrc
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
