@@ -1,10 +1,10 @@
 ---
-version: 1.5.2-1
+version: 1.5.2-2
 pkgbase:
   name: fzssh
   pkgdesc: a SSH/SFTP library based on libfilezilla
   pkgver: 1.5.2
-  pkgrel: 1
+  pkgrel: 2
   url: https://filezilla-project.org
   arch:
     - x86_64
@@ -28,4 +28,4 @@ pkgbase:
     - efeb98387c28377dba6685acf01c1f6b47401414f9748c0135b8ab09d566b800b100a32971a9daa66480a3598549dd9ae1c5d2046e84b1199d0c906554826d31
 pkgname:
   - name: fzssh
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
