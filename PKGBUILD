@@ -4,7 +4,7 @@
 
 _pkgname=jwcrypto
 pkgname=python-$_pkgname
-pkgver=1.6.2
+pkgver=1.6.3
 pkgrel=1
 pkgdesc='Python implementation of JWK, JWS, JWE specifications'
 arch=(any)
@@ -27,8 +27,8 @@ makedepends=(
 )
 checkdepends=(python-pytest)
 source=("git+$url?signed#tag=v${pkgver}")
-sha512sums=('36076050f579e50b81f9e65a7d183a405b46305ec81164a75af58ce2f3a2f35d9d5a3bb585c418cb2393db26c77ba6ba08c12afcee5def18aaa19fb99afa2e0b')
-b2sums=('eb0c4fb28b879caf313f70327cc651ff2a19faa09ccd81378efd1f00eae7a56ae0c7566bbefaaf8b7dc1400897619a790af725f6159ab9b0d29bf1e7487ba64c')
+sha512sums=('5a164efe34d87d0c192f2e87af167342b16ba5a3adc6c0c22e0b6c5db18763e8e36b0939faebc17168853a711fa56d68b9f8b49170c437a290f2686d323bfc9e')
+b2sums=('5d2a21207d80550263b76918866841b4feeddbd6cc53586f21a362529eba9f2cfecfc7cb3ebb0349ab1779a512fd11b1ab956430fa99135fe93dbe2070f21ed1')
 # PyPI sdists for older versions are signed by tiran's key. Since version 1.0,
 # PyPI sdists are not signed, and tiran didn't declare transition of the
 # signing key for some reason. I temporarily trust simo5's signed git tags as
