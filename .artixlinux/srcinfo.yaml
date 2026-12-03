@@ -1,15 +1,15 @@
 ---
-version: 20260823-1.2
+version: 20261203-1
 pkgbase:
   name: qbittorrent-openrc
   pkgdesc: OpenRC qBittorrent client
-  pkgver: 20260823
-  pkgrel: 1.2
-  url: https://gitea.artixlinux.org/packages
+  pkgver: 20261203
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/qbittorrent-openrc
   arch:
     - any
   license:
-    - GPL-2.0-only
+    - GPL-3.0-or-later
   depends:
     - qbittorrent-nox
     - openrc
@@ -18,9 +18,11 @@ pkgbase:
   source:
     - qbittorrent-nox.initd
     - qbittorrent-nox.confd
+    - org.artixlinux.services.openrc.qbittorrent.metainfo.xml
   sha256sums:
-    - 4243ebde845be8fcc9a2432806463f3adb06ddd9b7d41e126a7e831d7590dbdf
-    - fb2aa41fbf07361160b98e00f267ab386c433d522dfba12bbeb01ce80ebf8564
+    - 47fef760bd3f8fee707ac34dd37af31cc38e795d92d4d0a21390e73ccd644251
+    - b952c6ee869a2f056b93ce37c784c4a0f21d3f7c405c54b6917c6e7eb820d85f
+    - 9fab76d0db9657bed757a74fb600d9d1a54b9ce3b22d1feb4be80aec0109ee76
 pkgname:
   - name: qbittorrent-openrc
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
