@@ -16,7 +16,9 @@ provides=('init-lact')
 source=('lact'
         'org.artixlinux.services.dinit.lact.metainfo.xml'
         'LICENSE.BSD')
-sha256sums=()
+sha256sums=('c05fd064ae5b49a28717e0f25b320d98c2c3dd2c858b3d9ec31e33171eb0c396'
+            'b56dd4cb6eb2eeb85e58293048f515ed6c595be74694ce3fa6576652924a373e'
+            'cbdedecfec0fa606db5be1213943f6f3feb9dd7f4c5119b29c21a9af19646066')
 
 package() {
     install -Dm644 "${srcdir}/lact" "${pkgdir}/etc/dinit.d/lact"
