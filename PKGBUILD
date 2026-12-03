@@ -3,7 +3,7 @@
 # Maintainer: Justin Kromlinger <hashworks@archlinux.org>
 
 pkgname=consul
-pkgver=2.0.4
+pkgver=2.1.1
 pkgrel=1
 pkgdesc="A tool for service discovery, monitoring and configuration."
 arch=('x86_64')
@@ -19,7 +19,7 @@ source=("git+https://github.com/hashicorp/consul#tag=v${pkgver}"
         )
 install=consul.install
 backup=('etc/default/consul')
-sha512sums=('2a784e72df317100ed31f34ea037dffb6825699772c778922ddfdb41fc37e2d93e457e1352881ad9132bacaecc6e96ee0a6a232f78d5fd06564d3236c14ce13a'
+sha512sums=('eff654716dd439fdad5577de0812bdbb9ba19f2f731a1f9f109c23df4f37c0c8d8104af5ea6d5b21745036cfe85a4c1993aa2d371854ff06d0b4defc06c46e68'
             'ec5a800529a297c709fa383c094ecf106351cf0f8ac7b613b972d415d77fe001088902d7ab805e63e78a8e6360323fec1b795db5a4446df1e21b9b4ed31e7079'
             'f6d66e970f7cdbba2f1a3d15d89df5dfa33810d6330dae0aaf42dee0938354667a505c39c65db74fe3c06c8f753bc6155a64419fa31b4445ccbe23f5e6a685c6'
             'c4292b8f56ee955ed7385a49843fd90d6434029891b3e1e724cb2fc841514c06e2554a26d3937c114371b18c2168c4e64319eb2cbd726ee8b35870df19089348')
