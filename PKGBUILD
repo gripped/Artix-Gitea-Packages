@@ -1,13 +1,13 @@
 # Maintainer: Dudemanguy <dudemanguy@artixlinux.org>
 pkgname=dbus-s6
-pkgver=20260512
+pkgver=20261202
 pkgrel=1
 pkgdesc="s6-rc service scripts for dbus"
 arch=('any')
 url="https://gitea.artixlinux.org/artix/s6-services"
 groups=('s6-system')
 depends=('dbus' 's6-base')
-makedepends=('git')
+makedepends=('artix-appstream-generator' 'git')
 provides=('init-dbus')
 conflicts=('init-dbus')
 backup=('etc/s6/config/dbus.conf')
@@ -21,6 +21,7 @@ sha256sums=('7ed937d8bb15ab5d229d1843df54cd491156f0635f8299e6dba5f983abcb70c2'
 package() {
     cd "${srcdir}"/s6-services
     sh install.sh "dbus" "${pkgdir}"
+    artix-appstream-generator dbus s6 "${pkgdir}/usr/share/metainfo"
 
     cd "${srcdir}"/alpm-hooks
     make DESTDIR="${pkgdir}" install_s6_dbus
