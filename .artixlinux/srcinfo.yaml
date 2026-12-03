@@ -1,9 +1,9 @@
 ---
-version: 6.10.2-1
+version: 6.10.3-1
 pkgbase:
   name: lxd
   pkgdesc: Daemon based on liblxc offering a REST API to manage containers
-  pkgver: 6.10.2
+  pkgver: 6.10.3
   pkgrel: 1
   url: https://ubuntu.com/lxd
   arch:
@@ -44,13 +44,13 @@ pkgbase:
     - 'libudev: unix device hotplug support'
     - 'apparmor: apparmor support'
   source:
-    - lxd::git+https://github.com/canonical/lxd#tag=lxd-6.10.2
+    - lxd::git+https://github.com/canonical/lxd#tag=lxd-6.10.3
     - lxd.sysusers
   sha512sums:
-    - 94e2780dc0d25c876c93d30f40e626d0bb8a4f2f69d9d24f7204254757224b307dab25902d5dd7da14f80111fc6911ff6ca6a47e53fa1bb7af3c7d2aa7aba6c3
+    - fd7258f617bcc6723a45da4487e42d6e17216a46fcf9a4e55d252b3aeaa115fe2fcd6faaafd74fdd0ade65182bde8cc1064d2d8b53f629ae9a543e7f8e64847f
     - 0ebdb84d23fc590a612fed99ceaade6cdc2fc53f28a5d704f7d0956ce6540d2abbab4d6eb8096013f5a924c44f308b326e57f0b1b179af10304a2329ae40c9d7
   b2sums:
-    - 6e9fcccfa8512858068b91000ef882402447605e5a7c728331a385517cbecb40a12d4bd668018b48dc8cca0c5e7b76ca08a883e89fee4bf2520a7ea69a7b83fc
+    - 249a2e68f7e209d2dae6ff6b58effb72bb015cd982033f8f02b12b8e3d908650cedc1d8ec62ea2791d18985a4fd173d4e2945ae6bcfd8170f76962fd4b8512da
     - 561662b62dce645be024eed8d260653ad8dc7506e3e98fe11ad33ad090f6aa857fdb1a8d6f90e263ac32cecd1508ecdc52e34dd412a0218cbe8ef80456f8b9e8
 pkgname:
   - name: lxd
