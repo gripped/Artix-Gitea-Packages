@@ -1,0 +1,4 @@
+[ungoogled-chromium]
+source = "aur"
+strip_release = true
+
