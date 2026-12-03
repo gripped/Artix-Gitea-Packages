@@ -5,8 +5,8 @@
 # Contributor: Gaetan Bisson <bisson@archlinux.org>
 
 pkgname=clamav
-pkgver=1.5.4
-pkgrel=2
+pkgver=1.5.5
+pkgrel=1
 pkgdesc='Anti-virus toolkit for Unix'
 url='https://www.clamav.net/'
 license=(GPL-2.0-only)
@@ -57,7 +57,7 @@ source=(
   clamav.tmpfiles
   clamav.sysusers
 )
-sha512sums=('412e230df84fa33c249d2eca4626917c5f70444a6afb91b4ecd0dee03d96f5f4b4e971689a91ac6609dbdfdaca4d11fa577260e5e16aeb73a962d7884b767de4'
+sha512sums=('5c9d2d83ca9615fa2f7bbc1347d7fc65dd044dc567a3e9b5058dae6bad8cdc06d8f1c643b42e0eb98eb9f59e8529c4845a91bfe62a370b03c2b996f6113fba1f'
             'SKIP'
             '9cb168c1c16bb43c99900d7ef34456e3f3b593d4d1943c875a0306bc86fd3872cb78e9e1413dcba93579e01b96d466c9eea1975e24190193663b7986c4525d48'
             'c5443634399bd87fe0d0192518538ffdb7296a8437b5b0160a0fbd58696b01285de3237e3feb552c0095c49e576832dec2e2b2107eef2be42424ed7edd13cd19'
