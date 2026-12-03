@@ -1,9 +1,9 @@
 ---
-version: 6.6.1-1
+version: 6.6.2-1
 pkgbase:
   name: python-tornado
   pkgdesc: open source version of the scalable, non-blocking web server and tools
-  pkgver: 6.6.1
+  pkgver: 6.6.2
   pkgrel: 1
   url: https://www.tornadoweb.org/
   arch:
@@ -26,9 +26,9 @@ pkgbase:
     - 'python-pycurl: for tornado.curl_httpclient'
     - 'python-twisted: for tornado.platform.twisted'
   source:
-    - git+https://github.com/tornadoweb/tornado.git#tag=v6.6.1
+    - git+https://github.com/tornadoweb/tornado.git#tag=v6.6.2
   sha512sums:
-    - 8db0d62d4f3f6daddeeb5c9ba8db7a18c37b9025609b9cfa71414b728f9e9c2361231f1a5a658a6bbebbb5a36b986af543b10aa30efc99a9a018aba88529911d
+    - 8751510b393cc185ec1f6183ed0b5e04d410ec3a069aa2ccf5793252cf71032eb701a4b3bcac9559c94f6eb608541e5812cdcfdb480fd28c44686b2707f5f324
 pkgname:
   - name: python-tornado
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
