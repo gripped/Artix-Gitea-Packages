@@ -1,9 +1,9 @@
 ---
-version: 2.29.0-1
+version: 2.30.0-1
 pkgbase:
   name: python-narwhals
   pkgdesc: Extremely lightweight and extensible compatibility layer between dataframe libraries
-  pkgver: 2.29.0
+  pkgver: 2.30.0
   pkgrel: 1
   url: https://narwhals-dev.github.io/narwhals/
   arch:
@@ -29,9 +29,9 @@ pkgbase:
     - 'python-pyarrow: for PyArrows support'
     - 'python-polars: for Polars support'
   source:
-    - python-narwhals-2.29.0.tar.gz::https://github.com/narwhals-dev/narwhals/archive/refs/tags/v2.29.0.tar.gz
+    - python-narwhals-2.30.0.tar.gz::https://github.com/narwhals-dev/narwhals/archive/refs/tags/v2.30.0.tar.gz
   sha256sums:
-    - 847a8eb9c2e214a06ea8d9985ef6e22972cc3666daf375d16713787527883317
+    - 7ab851920e8d1c559235d85642b401db229551b31775e44f032f98149fd43b6f
 pkgname:
   - name: python-narwhals
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
