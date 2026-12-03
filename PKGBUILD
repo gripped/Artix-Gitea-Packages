@@ -1,4 +1,5 @@
-# Maintainer: Felix Yan <felixonmars@archlinux.org>
+# Maintainer: Cory Sanin <corysanin@artixlinux.org>
+# Contributor: Felix Yan <felixonmars@archlinux.org>
 # Contributor: David Runge <dvzrv@archlinux.org>
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 # Contributor: Alexander Fehr <pizzapunk gmail com>
@@ -7,7 +8,7 @@
 
 pkgbase=xapian-core
 pkgname=(xapian-core{,-docs})
-pkgver=2.1.0
+pkgver=2.2.0
 pkgrel=1
 epoch=1
 pkgdesc='Open source search engine library'
@@ -16,9 +17,9 @@ url="https://www.xapian.org/"
 license=('GPL-2.0-or-later')
 makedepends=('util-linux' 'zlib')
 source=("https://oligarchy.co.uk/xapian/${pkgver}/${pkgname}-${pkgver}.tar.xz"{,.asc})
-sha512sums=('a3c650de333a0b6ba81f47df01d433a8fb86007a33e61509c7ceead822aa5104261fc539619054be8bed8721eff3cdd70a33bb06f6180a1fd7995642133d5ee9'
+sha512sums=('917c54d27245438b6eb8e0b0270af4f8f7a788a48cdfe7a3ff84325fda954f9b2ec873c472d675d5cc7c239276f4a367d093d14cb65df2e22b80c70d60ea774b'
             'SKIP')
-b2sums=('743e5ca19a0a646c51a06d2291a8339c891bbd05bb3c3061f8b30a822c72efedb8687a78b5559a9065a3b96016176be151f30695931b40592a5844417be405b0'
+b2sums=('115ac45396b4f79bd3ac7c2d739583eaafaf5053d6897fd82ce959131eb24822072801e48b7c7d80f3cd6262f4307d8a6234200c6febfd49e0cdec55a7709c1f'
         'SKIP')
 validpgpkeys=('08E2400FF7FE8FEDE3ACB52818147B073BAD2B07') # Olly Betts <olly@debian.org>
 
@@ -39,7 +40,9 @@ build() {
 }
 
 check() {
-  make check -C $pkgname-$pkgver
+  # Timed scalability checks such as qp_scale1 can fail under uneven build load.
+  # https://trac.xapian.org/wiki/PackagingXapian
+  AUTOMATED_TESTING=1 make check -C $pkgname-$pkgver
 }
 
 _pick() {
