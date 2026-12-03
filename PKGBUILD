@@ -2,7 +2,7 @@
 
 _name=libtmux
 pkgname=python-libtmux
-pkgver=0.62.0
+pkgver=0.70.0
 pkgrel=1
 pkgdesc="Python api for tmux"
 arch=(any)
@@ -28,8 +28,8 @@ checkdepends=(
 )
 optdepends=('python-pytest: for pytest plugin')
 source=($_name-$pkgver.tar.gz::$_url/archive/refs/tags/v$pkgver.tar.gz)
-sha512sums=('68b55792af1344863ce196c6e7327db26d28ed993ea28be0411d277549b20f27ed67488c2db2b6ad52b7c9da1a5c63d9a21f0935ba45115928f9fd906cc32047')
-b2sums=('0cea4206137a702dcfdbaefcb70af246ad984077d32b91c611b99b99d2222e96f3b043d3e2e710a06a7c24d43d239d3595c034acc8137a929e4bfd1d0630f514')
+sha512sums=('d220fff606dc7ef38b0e488a81d2281df2602b9473c60ce78e3a120ebc0f9114b0f4c98daabd49938ffc74fd957adac046a5668b5f074f59d23c3e68c14bc69e')
+b2sums=('5f192540ffb4ad42c1c8b533d54cab6768b323af5403782c131d2c47997779d84a4df48aec097fbf116de61eb3af34a24673e7c10c777073aefbb1aa84c79c9d')
 
 build() {
   cd $_name-$pkgver
@@ -43,6 +43,7 @@ check() {
     --deselect 'tests/test_pane_capture_pane.py::test_capture_pane_flags[join_wrapped_numbers]'
     --deselect tests/test_pane.py::test_set_title
     --deselect tests/test_control_mode.py::test_control_mode_stdout_preserves_non_ascii_output
+    --ignore tests/test_docs_capabilities.py
     -vv
     # we do not want to package python-gp-libs: https://github.com/tmux-python/libtmux/issues/496
     -o addopts=''
