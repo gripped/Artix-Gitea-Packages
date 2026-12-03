@@ -8,7 +8,7 @@
 
 pkgbase=uv
 pkgname=("$pkgbase" "python-$pkgbase"{,-build})
-pkgver=0.13.10
+pkgver=0.13.12
 pkgrel=1
 pkgdesc='An extremely fast Python package installer and resolver written in Rust'
 arch=('x86_64')
@@ -27,7 +27,7 @@ makedepends=(bzip2
              xz
              zstd)
 source=("git+$url.git#tag=$pkgver")
-sha256sums=('27d26c7de0c2001d899fdcc739b23b578fa5d6f138e8924ee383cd19259c67fd')
+sha256sums=('13161f8055a123e65fcd7a4bb708edecf75756d2ad26c134b7d6c25c2f0ed724')
 
 _srcenv() {
   cd "$pkgbase"
