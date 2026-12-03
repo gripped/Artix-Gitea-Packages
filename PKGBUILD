@@ -2,7 +2,7 @@
 # Maintainer: Robin Candau <antiz@archlinux.org>
 
 pkgname=ansible
-pkgver=15.0.0
+pkgver=15.1.0
 pkgrel=1
 pkgdesc='Official assortment of Ansible collections'
 arch=('any')
@@ -28,7 +28,7 @@ optdepends=('python-argcomplete: shell completions'
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools')
 source=("https://pypi.python.org/packages/source/a/ansible/ansible-${pkgver}.tar.gz"
         "ansible-13.4.0-remove-pkg_resources.patch")
-sha512sums=('6c8533cd4b9a789f16eb12a0cfc56e47813f409458cd78d3f07680d3ccec10bc197a2c230624c22e07913849c5faf062643bdc05c52a50bb44b17bee15d2b854'
+sha512sums=('becb64e0adde1d88e68237637a6bb36b1fcd76fc917fd254b4ffa4788182533e68b20b39dec43f3e0692e24fee28b2181edb29bda1426d36e47d93b1421a9835'
             '8055d481ca3f4705822ce22fc3057129150fd647817ac1fad3937382b3af6a3f0379274aff9e9c4c8039266971302c7daea0311ddd8dea4b2ce2150bce06f82d')
 
 prepare() {
