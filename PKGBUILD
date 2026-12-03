@@ -1,12 +1,12 @@
 # Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: Morten Linderud <foxboron@archlinux.org>
 # Contributor: Santiago Torres-Arias <santiago@archlinux.org>
 # Contributor: Robin Candau <antiz@archlinux.org>
+# Contributor: Morten Linderud <foxboron@archlinux.org>
 # Contributor: Sébastien "Seblu" Luttringer
 # Contributor: Iwan Timmer <irtimmer@gmail.com>
 
 pkgname=containerd
-pkgver=2.4.2
+pkgver=2.4.3
 pkgrel=1
 pkgdesc='An open and reliable container runtime'
 url='https://containerd.io/'
@@ -19,8 +19,9 @@ license=("Apache-2.0")
 source=("git+https://github.com/containerd/containerd.git#tag=v${pkgver}?signed")
 validpgpkeys=("8C7A111C21105794B0E8A27BF58C5D0A4405ACDB"  # Derek McGowan
               "910C28608D33DDE689C03290997C5A3CD3167CB5"  # Samuel Karp
-              "E11730FCC99E82014347C431F32F8A0F649BC9D4") # Fu Wei
-sha256sums=('f3675dedf2914f32e5b6340568643e4230d219cc973f04687f9094acb7f920f1')
+              "E11730FCC99E82014347C431F32F8A0F649BC9D4"  # Fu Wei
+              "C020EA876CE4E06C7AB95AEF49524C6F9F638F1A") # Akihiro Suda
+sha256sums=('2b8fa4164ade43ec92afa7721a48c17d620e3db358f313efaf39fa867c2e00de')
 
 
 build() {
