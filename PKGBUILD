@@ -2,7 +2,7 @@
 # Contributor: James Fryman <jfryman@gmail.com>
 
 pkgname=libdnet
-pkgver=1.18.2
+pkgver=1.18.3
 pkgrel=1
 pkgdesc='A simplified, portable interface to several low-level networking routines'
 arch=('x86_64')
@@ -10,7 +10,7 @@ checkdepends=('check')
 license=('BSD')
 url='https://github.com/ofalk/libdnet'
 source=("https://github.com/ofalk/${pkgname}/archive/${pkgname}-${pkgver}.tar.gz")
-sha256sums=('95611c6d2703f1772fc01ce74acf4ebcc4bcd4315cede35b343bb90dc43bfd8f')
+sha256sums=('b5c730b607ffd304e14bf73b5472e7bc317d55d7c2a5c89e704ee141b4b645c6')
 
 prepare() {
   cd "$srcdir"/$pkgname-$pkgname-$pkgver
