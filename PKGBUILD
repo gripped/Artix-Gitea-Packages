@@ -2,7 +2,7 @@
 # Contributor: Bartłomiej Piotrowski <bpiotrowski@archlinux.org>
 
 pkgname=haproxy
-pkgver=3.4.9
+pkgver=3.5.0
 pkgrel=1
 
 # Each release serie has its own repository. This is handled automatically in
@@ -35,7 +35,7 @@ source=("git+https://git.haproxy.org/git/haproxy-${pkgver%.*}.git?signed#tag=v${
         'haproxy.sysusers'
         '0001-Use-CFLAGS-and-LDFLAGS-when-building-admin.patch')
 
-sha256sums=('9a83b159613ca8bb298d64ddde069af476903817cb8aeee99384c8469472ef6e'
+sha256sums=('e1e3cf329c75e309e0374511e746f8aa69b1dd786fbba030ab99631b2bb61e91'
             'f6babef513b99a3fa0e50f2b144c73c980f1b78b119874ffa2580af1e651e7a9'
             'c6e716ea59272a8e871af53703726dd2a75b56c82dacf097d4bf08ac5e841a0d'
             'a1e3a1c2923465081383eb431bae55ff9841d89909469311cdba4b394ec4a998')
