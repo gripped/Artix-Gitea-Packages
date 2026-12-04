@@ -7,8 +7,8 @@
 # Contributor: Ben <ben@benmazer.net>
 
 pkgname=scribus
-pkgver=1.6.6
-pkgrel=11
+pkgver=1.6.7
+pkgrel=1
 pkgdesc="Desktop publishing software"
 arch=(x86_64)
 url="https://www.scribus.net/"
@@ -52,15 +52,9 @@ optdepends=('gdal: enable gdal plugin'
             'tk: scripts based on tkinter')
 options=(!lto)
 _archive="$pkgname-$pkgver"
-source=("https://downloads.sourceforge.net/${pkgname}/$_archive.tar.xz"{,.asc}
-        "fix_build_with_poppler_26.05.patch::https://github.com/scribusproject/scribus/commit/14a287fc1db2a44abfe1743260554447b31b4adf.patch?full_index=1"
-         2b9405a00a96a09e0183190ddc9f83d44963d4e0.patch
-        "fix_build_with_poppler_26.07.patch::https://github.com/scribusproject/scribus/commit/ba246c3a2dd086b4e84517723beab159736ba9ba.patch?full_index=1")
-sha256sums=('fdfe3e7cbe84b760b38d0561ed8736f9d25d4923adde6e15e03760d83be6166d'
-            'SKIP'
-            'e84b3f12333cac812c942b85f06403669ad3792bdae821a7e95fa9a3258e1cda'
-            'dffd5d9aabd1ae3c8c95832ceb4f3113c5d320ce185770fb961584bbe7bf4bc2'
-            '4238d53ae3cb4d545a7c0835a6a0cf082c3b51a3adb74f8cb3dd82977595b4b1')
+source=("https://downloads.sourceforge.net/${pkgname}/$_archive.tar.xz"{,.asc})
+sha256sums=('8c0c25b7afe0117d681a1d5e8cdc3652b72682f907cdeb30ded50a9b30bb50bf'
+            'SKIP')
 validpgpkeys=(5086B8D68E70FDDF4C40045AEF7B95E7F60166DA  # Peter Linnell <plinnell@scribus.net>
               757F5E9B13DD648887AD50092D47C099E782504E  # The Scribus Team (www.scribus.net) <the_scribus_team@scribus.net>
               6558BE84D27273A438A151198BEA48118AEBEE64) # Craig Bradney <cbradney@zipworld.com.au>
@@ -73,13 +67,6 @@ pkgver() {
 	else
 		echo "$pkgver"
 	fi
-}
-
-prepare() {
-	cd "$_archive"
-	patch -Np1 -i "$srcdir/fix_build_with_poppler_26.05.patch"
-	patch -Np1 --binary -i ../2b9405a00a96a09e0183190ddc9f83d44963d4e0.patch # Fix build with poppler 26.06
-	patch -Np1 -i "$srcdir/fix_build_with_poppler_26.07.patch"
 }
 
 build() {
