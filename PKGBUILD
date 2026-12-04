@@ -4,7 +4,7 @@
 
 pkgname=keepassxc
 pkgver=2.8.0
-pkgrel=5
+pkgrel=6
 pkgdesc="Cross-platform community-driven port of Keepass password manager"
 url="https://keepassxc.org/"
 arch=(x86_64)
@@ -35,7 +35,7 @@ prepare() {
 
 build() {
 	cmake -S "${pkgname}" -B build \
-		-DCMAKE_BUILD_TYPE=Release \
+		-DCMAKE_BUILD_TYPE=None \
 		-DKEEPASSXC_BUILD_TYPE=Release \
 		-DCMAKE_INSTALL_PREFIX=/usr \
 		-DKPXC_FEATURE_UPDATES=OFF \
