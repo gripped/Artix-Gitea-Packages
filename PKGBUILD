@@ -2,7 +2,7 @@
 
 pkgname=jupyterlab
 _pipname=jupyterlab
-pkgver=4.6.6
+pkgver=4.6.7
 pkgrel=1
 pkgdesc='JupyterLab computational environment'
 arch=(any)
@@ -33,7 +33,7 @@ checkdepends=(npm
               python-pytest-jupyter
               python-pytest-tornasync)
 source=(git+https://github.com/jupyterlab/jupyterlab#tag=v$pkgver)
-sha256sums=('5625ca2e1e16c505f0b626b8310f0541cb1616929f63301419499fdff072de20')
+sha256sums=('66287ffcd47b0f299176fdae90adfc652b1ab39d54aa938d821c718b7b795b90')
 
 build() {
   cd $pkgname
