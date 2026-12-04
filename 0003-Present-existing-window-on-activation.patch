@@ -3,30 +3,32 @@ From: =?UTF-8?q?Ball=C3=B3=20Gy=C3=B6rgy?= <ballogyor@gmail.com>
 Date: Wed, 23 Apr 2025 20:35:09 +0200
 Subject: [PATCH] Present existing window on activation
 
-This ensures that the window is raised to the front on second launch.
+This ensures that the existing window is raised when the application
+is launched again.
 
-Also, check if main window is exist before dismiss the toast on quit.
+Also, check whether the main window exists before dismissing its toast
+on shutdown.
 ---
  src/app.vala | 7 +++++--
  1 file changed, 5 insertions(+), 2 deletions(-)
 
 diff --git a/src/app.vala b/src/app.vala
-index 6a0ef8515dc6..9262b8ebd7b8 100644
+index 7688ce50..4be12ee6 100644
 --- a/src/app.vala
 +++ b/src/app.vala
-@@ -173,8 +173,10 @@ public void call_when_ready (owned CallReadyFunc func) {
+@@ -155,8 +155,10 @@ public void call_when_ready (owned CallReadyFunc func) {
      public override void activate () {
          base.activate ();
  
 -        if (main_window != null)
 +        if (main_window != null) {
-+            main_window.present();
++            main_window.present ();
              return;
 +        }
  
          var window = add_new_window ();
          window.set_state (UIState.COLLECTION);
-@@ -275,7 +277,8 @@ public override void shutdown () {
+@@ -297,7 +299,8 @@ public override void shutdown () {
              this.hold ();
          }
  

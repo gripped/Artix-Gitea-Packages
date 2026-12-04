@@ -6,12 +6,12 @@ Subject: [PATCH] Use GApplication to parse command line options
 It already supports adding and parsing option entries, so it's not
 necessary to parse them manually.
 ---
- src/app.vala  | 72 ++++++++++++++++++---------------------------------
+ src/app.vala  | 70 +++++++++++++++++++--------------------------------
  src/main.vala |  1 +
- 2 files changed, 26 insertions(+), 47 deletions(-)
+ 2 files changed, 27 insertions(+), 44 deletions(-)
 
 diff --git a/src/app.vala b/src/app.vala
-index 7688ce507321..6a0ef8515dc6 100644
+index 7688ce50..6dfa018f 100644
 --- a/src/app.vala
 +++ b/src/app.vala
 @@ -55,11 +55,29 @@ private class Boxes.App: Gtk.Application {
@@ -44,7 +44,7 @@ index 7688ce507321..6a0ef8515dc6 100644
          app = this;
          async_launcher = AsyncLauncher.get_default ();
          windows = new List<Boxes.AppWindow> ();
-@@ -166,69 +184,29 @@ public override void activate () {
+@@ -166,57 +184,21 @@ public override void activate () {
          window.show_welcome_tutorial ();
      }
  
@@ -67,12 +67,13 @@ index 7688ce507321..6a0ef8515dc6 100644
 -    };
 -
      public override int command_line (GLib.ApplicationCommandLine cmdline) {
--        opt_fullscreen = false;
--        opt_help = false;
--        opt_open_uuid = null;
--        opt_uris = null;
--        opt_search = null;
 +        var options = cmdline.get_options_dict ();
++
+         opt_fullscreen = false;
+-        opt_help = false;
+         opt_open_uuid = null;
+-        opt_uris = null;
+         opt_search = null;
  
 -        var parameter_string = _("— A simple application to access virtual machines");
 -        var opt_context = new OptionContext (parameter_string);
@@ -102,27 +103,23 @@ index 7688ce507321..6a0ef8515dc6 100644
  
          if (opt_uris.length > 1 ||
 -            (opt_open_uuid != null && opt_uris != null)) {
-+            (opt_open_uuid != null && opt_uris[0] != null)) {
++            (opt_open_uuid != null && opt_uris.length > 0)) {
              cmdline.printerr (_("Too many command line arguments specified.\n"));
 -            cmdline.printerr (opt_context.get_help (true, null));
              return 1;
          }
  
-         activate ();
- 
-         var app = this;
-         if (opt_open_uuid != null) {
-             var uuid = opt_open_uuid;
+@@ -228,7 +210,7 @@ public override int command_line (GLib.ApplicationCommandLine cmdline) {
              call_when_ready (() => {
                      app.open_uuid (uuid);
              });
 -        } else if (opt_uris != null) {
-+        } else if (opt_uris[0] != null) {
++        } else if (opt_uris.length > 0) {
              var arg = opt_uris[0];
  
              call_when_ready (() => {
 diff --git a/src/main.vala b/src/main.vala
-index 2c17889057b8..d79a51de74b2 100644
+index 2c178890..d79a51de 100644
 --- a/src/main.vala
 +++ b/src/main.vala
 @@ -66,6 +66,7 @@ private async void run_checks () {

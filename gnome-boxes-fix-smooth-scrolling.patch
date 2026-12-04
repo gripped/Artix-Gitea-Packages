@@ -1,0 +1,30 @@
+From 56a7a16c8a7b9a13b3d0334b0a8d10dfdbaaadab Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Ball=C3=B3=20Gy=C3=B6rgy?= <ballogyor@gmail.com>
+Date: Fri, 4 Dec 2026 04:46:30 +0100
+Subject: [PATCH] Fix scrolling after reopening a VM
+
+Listen for smooth scroll events in the display event box so they
+are forwarded to the SPICE display. This fixes scrolling not working
+after returning to the overview and reopening a running virtual machine.
+---
+ src/display-page.vala | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/src/display-page.vala b/src/display-page.vala
+index 1fc1b4a1..aefdfe8f 100644
+--- a/src/display-page.vala
++++ b/src/display-page.vala
+@@ -60,7 +60,9 @@ public void setup_ui (AppWindow window) {
+         this.window = window;
+ 
+         overlay_toolbar_invisible_timeout = AppWindow.TRANSITION_DURATION;
+-        event_box.set_events (EventMask.POINTER_MOTION_MASK | EventMask.SCROLL_MASK);
++        event_box.set_events (EventMask.POINTER_MOTION_MASK |
++                              EventMask.SCROLL_MASK |
++                              EventMask.SMOOTH_SCROLL_MASK);
+ 
+         window.window_state_event.connect ((event) => {
+             update_toolbar_visible ();
+-- 
+GitLab
+

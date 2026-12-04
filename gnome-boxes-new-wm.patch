@@ -1,0 +1,123 @@
+From b6ec17b3fa410e9c766e01c184c6df0110b8e46c Mon Sep 17 00:00:00 2001
+From: sid <sidtosh4@gmail.com>
+Date: Wed, 13 Sep 2023 00:31:17 +0000
+Subject: [PATCH 1/2] app-window: Fix Ctrl+N shortcut not working
+
+We now show "OS Download" dialog for Ctrl+N shortcut, and
+"FileChooser" dialog for Ctrl+O shortcut.
+
+Refer https://gitlab.gnome.org/GNOME/gnome-boxes/-/merge_requests/614
+---
+ src/app-window.vala         |  7 ++++++-
+ src/collection-toolbar.vala | 15 +++++++++++++--
+ src/topbar.vala             |  8 ++++++++
+ 3 files changed, 27 insertions(+), 3 deletions(-)
+
+diff --git a/src/app-window.vala b/src/app-window.vala
+index 088f14c9..66ffd928 100644
+--- a/src/app-window.vala
++++ b/src/app-window.vala
+@@ -360,7 +360,12 @@ public bool on_key_pressed (Widget widget, Gdk.EventKey event) {
+             return true;
+         } else if (event.keyval == Gdk.Key.n &&
+                    (event.state & default_modifiers) == Gdk.ModifierType.CONTROL_MASK) {
+-            show_vm_assistant ();
++            topbar.show_downloads_dialog ();
++
++            return true;
++        } else if (event.keyval == Gdk.Key.o &&
++                   (event.state & default_modifiers) == Gdk.ModifierType.CONTROL_MASK) {
++            topbar.show_filechooser_dialog ();
+ 
+             return true;
+         } else if (event.keyval == Gdk.Key.f &&
+diff --git a/src/collection-toolbar.vala b/src/collection-toolbar.vala
+index 8b725a3d..24ed251e 100644
+--- a/src/collection-toolbar.vala
++++ b/src/collection-toolbar.vala
+@@ -49,8 +49,7 @@ public void setup_ui (AppWindow window) {
+         {"open-downloads-dialog", open_downloads_dialog }
+     };
+ 
+-    [GtkCallback]
+-    private void open_filechooser () {
++    private void open_filechooser_dialog () {
+         var file_chooser = new Gtk.FileChooserNative (_("Select a device or OS media file"),
+                                                       window,
+                                                       Gtk.FileChooserAction.OPEN,
+@@ -59,7 +58,11 @@ private void open_filechooser () {
+         if (file_chooser.run () == Gtk.ResponseType.ACCEPT) {
+             new Boxes.Assistant (window, file_chooser.get_filename ()).present ();
+         }
++    }
+ 
++    [GtkCallback]
++    private void open_filechooser () {
++        open_filechooser_dialog ();
+         new_vm_popover.popdown ();
+     }
+ 
+@@ -69,6 +72,14 @@ private void open_downloads_dialog () {
+         new_vm_popover.popdown ();
+     }
+ 
++    public void show_downloads_dialog () {
++        new Boxes.OsDownloader (window).present ();
++    }
++
++    public void show_filechooser_dialog () {
++        open_filechooser_dialog ();
++    }
++
+     public void click_back_button () {
+         back_btn.clicked ();
+     }
+diff --git a/src/topbar.vala b/src/topbar.vala
+index bf873460..8b26b5b9 100644
+--- a/src/topbar.vala
++++ b/src/topbar.vala
+@@ -33,6 +33,14 @@ public void pop_main_menu () {
+         collection_toolbar.hamburger_btn.clicked ();
+     }
+ 
++    public void show_downloads_dialog () {
++        collection_toolbar.show_downloads_dialog ();
++    }
++
++    public void show_filechooser_dialog () {
++        collection_toolbar.show_filechooser_dialog ();
++    }
++
+     public string? _status;
+     public string? status {
+         get { return _status; }
+-- 
+GitLab
+
+
+From 3898ff1e5f4b43e4bb478c0d274af8cfd58e6ea5 Mon Sep 17 00:00:00 2001
+From: sid <sidtosh4@gmail.com>
+Date: Wed, 13 Sep 2023 00:31:17 +0000
+Subject: [PATCH 2/2] app-window: VM assistant needs the media URL in the new
+ design
+
+---
+ src/app-window.vala | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/app-window.vala b/src/app-window.vala
+index 66ffd928..2b18aaa6 100644
+--- a/src/app-window.vala
++++ b/src/app-window.vala
+@@ -256,7 +256,7 @@ private void ui_state_changed () {
+             current_item.set_state (ui_state);
+     }
+ 
+-    public void show_vm_assistant (string? path = null) {
++    public void show_vm_assistant (string path) {
+         new Boxes.Assistant (this, path).present ();
+     }
+ 
+-- 
+GitLab
+
