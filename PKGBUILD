@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=mdadm-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261204
+pkgrel=1
 pkgdesc="OpenRC mdadm init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/mdadm-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-system')
 provides=('init-mdadm')
 depends=('openrc' 'mdadm')
+makedepends=('artix-appstream-generator')
 conflicts=('init-mdadm')
 backup=('etc/conf.d/mdadm')
 source=("mdadm.confd"
@@ -26,6 +27,6 @@ package() {
         install -Dm644 "${srcdir}"/"$f".confd "${pkgdir}"/etc/conf.d/"$f"
         install -Dm755 "${srcdir}"/"$f".initd "${pkgdir}"/etc/init.d/"$f"
     done
+
+    artix-appstream-generator lvm2 openrc "${pkgdir}/usr/share/metainfo"
 }
-
-

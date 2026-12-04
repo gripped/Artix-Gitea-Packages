@@ -1,0 +1,38 @@
+---
+version: 20261204-1
+pkgbase:
+  name: mdadm-openrc
+  pkgdesc: OpenRC mdadm init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/mdadm-openrc
+  arch:
+    - any
+  groups:
+    - openrc-system
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - mdadm
+  provides:
+    - init-mdadm
+  conflicts:
+    - init-mdadm
+  backup:
+    - etc/conf.d/mdadm
+  source:
+    - mdadm.confd
+    - mdadm.initd
+    - mdraid.confd
+    - mdraid.initd
+  sha256sums:
+    - ec55674955af7a31da51b8b72b599e8519809287dad796a9b16155bcba471b79
+    - 19c26c3eac1cfceafb4ba8de66ea83a4e5ed12a3012913f1d24511edf796c12a
+    - b489ced10391d4295bb8ca29e128b0d4217c290f1b4e37b05f5a9275048d289d
+    - 761c36a7c34271025ca96138f408138233359dd5bce1f876e2bac69b3eabdfe1
+pkgname:
+  - name: mdadm-openrc
+# generated with artixpkg 0.40.1-1-any
