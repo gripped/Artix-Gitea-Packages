@@ -1,10 +1,10 @@
 ---
-version: 20261204-1
+version: 20261204-2
 pkgbase:
   name: mdadm-openrc
   pkgdesc: OpenRC mdadm init script
   pkgver: 20261204
-  pkgrel: 1
+  pkgrel: 2
   url: https://gitea.artixlinux.org/packages/mdadm-openrc
   arch:
     - any

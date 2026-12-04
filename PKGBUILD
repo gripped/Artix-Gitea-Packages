@@ -2,7 +2,7 @@
 
 pkgname=mdadm-openrc
 pkgver=20261204
-pkgrel=1
+pkgrel=2
 pkgdesc="OpenRC mdadm init script"
 arch=('any')
 url="https://gitea.artixlinux.org/packages/mdadm-openrc"
@@ -28,5 +28,5 @@ package() {
         install -Dm755 "${srcdir}"/"$f".initd "${pkgdir}"/etc/init.d/"$f"
     done
 
-    artix-appstream-generator lvm2 openrc "${pkgdir}/usr/share/metainfo"
+    artix-appstream-generator mdadm openrc "${pkgdir}/usr/share/metainfo"
 }
