@@ -1,0 +1,34 @@
+---
+version: 20261204-1
+pkgbase:
+  name: gpm-openrc
+  pkgdesc: OpenRC gpm init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/gpm-openrc
+  arch:
+    - any
+  groups:
+    - openrc-system
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - gpm
+  provides:
+    - init-gpm
+  conflicts:
+    - init-gpm
+  backup:
+    - etc/conf.d/gpm
+  source:
+    - gpm.confd
+    - gpm.initd
+  sha256sums:
+    - 73e7483fdc4b12ab4225a4cb13bbe7da71b07b9e69b17e3a6a4c63cb5e2287c8
+    - fa9e32999e2ffb699338f150f3e7f3c18dde1c3472feb1d9cb84e15659472e2c
+pkgname:
+  - name: gpm-openrc
+# generated with artixpkg 0.40.1-1-any
