@@ -1,17 +1,19 @@
 ---
-version: 20210505-1
+version: 20261204-1
 pkgbase:
   name: dhcpcd-openrc
   pkgdesc: OpenRC dhcpcd init script
-  pkgver: 20210505
+  pkgver: 20261204
   pkgrel: 1
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  url: https://gitea.artixlinux.org/packages/dhcpcd-openrc
   arch:
     - any
   groups:
-    - openrc-system
+    - openrc-world
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - dhcpcd
