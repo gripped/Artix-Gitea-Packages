@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=nfs-utils-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261204
+pkgrel=1
 pkgdesc="OpenRC nfs-utils init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/nfs-utils-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-system')
 provides=('init-nfs-utils')
 depends=('nfs-utils' 'rpcbind-openrc' 'device-mapper-openrc')
+makedepends=('artix-appstream-generator')
 conflicts=('init-nfs-utils')
 backup=('etc/conf.d/nfs'
         'etc/conf.d/nfsclient')
@@ -41,4 +42,6 @@ package() {
     for f in rpc.gssd rpc.idmapd rpc.pipefs rpc.statd rpc.svcgssd;do
         install -Dm755 "${srcdir}"/"$f".initd "${pkgdir}"/etc/init.d/"$f"
     done
+
+    artix-appstream-generator nfs-utils openrc "${pkgdir}/usr/share/metainfo"
 }
