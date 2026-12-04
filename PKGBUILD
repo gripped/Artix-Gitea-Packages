@@ -2,11 +2,11 @@
 
 pkgname=lvm2-openrc
 pkgver=20261204
-pkgrel=1
+pkgrel=2
 pkgdesc="OpenRC lvm2 init script"
 arch=('any')
 url="https://gitea.artixlinux.org/packages/lvm2-openrc"
-license=('GPL2')
+license=('GPL-2.0-or-later')
 groups=('openrc-system')
 provides=('init-lvm2')
 depends=('device-mapper-openrc' 'lvm2')
