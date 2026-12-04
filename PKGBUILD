@@ -5,7 +5,7 @@
 
 pkgbase=php-mongodb
 pkgname=(php-mongodb php-legacy-mongodb)
-pkgver=2.5.9
+pkgver=2.5.10
 pkgrel=1
 pkgdesc="MongoDB driver for PHP"
 arch=("x86_64")
@@ -16,7 +16,7 @@ source=(
 	"https://pecl.php.net/get/mongodb-$pkgver.tgz"
 	"mongodb.ini"
 )
-sha512sums=('016869c017918bae8970bcae7a9cc804c5fa5e009f5520585c359e3fa4d33e2a3d25bd2d5e3f2050a4b16d894f8d7606053c3b66b89221ac5fab3b34008995eb'
+sha512sums=('9fa75cc0b4e358873e5eb86ca793900574014385e5f333dec61efa26b407c58d0465609c5d44f31ae6609ef1f007c08d5fc3b08dffe25dd8898c80617711ce52'
             '47b167ab4d761f4cf8351fef14e46c714dacae6d9a1b6d281bb87129499ee520f55f35f47c16b55ea2ecf41c67aad12439a99d3363d381b2511659b01f0b6ef0')
 
 prepare() {
