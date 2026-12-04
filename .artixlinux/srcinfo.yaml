@@ -1,0 +1,38 @@
+---
+version: 20261204-1
+pkgbase:
+  name: lvm2-openrc
+  pkgdesc: OpenRC lvm2 init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/lvm2-openrc
+  arch:
+    - any
+  groups:
+    - openrc-system
+  license:
+    - GPL2
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - device-mapper-openrc
+    - lvm2
+  provides:
+    - init-lvm2
+  conflicts:
+    - init-lvm2
+  backup:
+    - etc/conf.d/lvm
+  source:
+    - lvm.confd
+    - lvm.initd
+    - lvm-monitoring.initd
+    - lvmpolld.initd
+  sha256sums:
+    - 70318500ade549f6587033ed18e89f35d77478d812765629783fbb47e82e209b
+    - d5fa0d21ff28cf50198699c1049470fef00ed725e8f8744341f184e095bd27d5
+    - 46604a5e759883de2758af947390e2a3af81b8977733540185a55484628f13b7
+    - c2ecb427721be25e42386b73f278da08944c40676acb3fe7124bc2239a5f7651
+pkgname:
+  - name: lvm2-openrc
+# generated with artixpkg 0.40.1-1-any

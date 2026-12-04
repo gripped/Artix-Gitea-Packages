@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=lvm2-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261204
+pkgrel=1
 pkgdesc="OpenRC lvm2 init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
+url="https://gitea.artixlinux.org/packages/lvm2-openrc"
 license=('GPL2')
 groups=('openrc-system')
 provides=('init-lvm2')
 depends=('device-mapper-openrc' 'lvm2')
+makedepends=('artix-appstream-generator')
 conflicts=('init-lvm2')
 backup=('etc/conf.d/lvm')
 source=("lvm.confd"
@@ -28,6 +29,8 @@ package() {
     for f in lvm lvm-monitoring lvmpolld; do
         install -Dm755 "${srcdir}"/"$f".initd "${pkgdir}"/etc/init.d/"$f"
     done
+
+    artix-appstream-generator lvm2 openrc "${pkgdir}/usr/share/metainfo"
 }
 
 
