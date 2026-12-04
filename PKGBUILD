@@ -5,7 +5,7 @@
 
 pkgname=qbittorrent-openrc
 pkgver=20261204
-pkgrel=1
+pkgrel=2
 pkgdesc="OpenRC qBittorrent client"
 url="https://gitea.artixlinux.org/packages/qbittorrent-openrc"
 arch=(any)
@@ -15,8 +15,8 @@ backup=('etc/conf.d/qbittorrent')
 source=("qbittorrent-nox.initd"
         "qbittorrent-nox.confd"
         "org.artixlinux.services.openrc.qbittorrent.metainfo.xml")
-sha256sums=('47fef760bd3f8fee707ac34dd37af31cc38e795d92d4d0a21390e73ccd644251'
-            'b952c6ee869a2f056b93ce37c784c4a0f21d3f7c405c54b6917c6e7eb820d85f'
+sha256sums=('8b738fd20f479452fab824be1378a34f9e35f9101f195cad7ddd07c97d1b3413'
+            '5571a2e20b3ae19372d4ebbcced1d64b0b61517599b18357272c4db380ec1223'
             '9fab76d0db9657bed757a74fb600d9d1a54b9ce3b22d1feb4be80aec0109ee76')
 
 package() {
