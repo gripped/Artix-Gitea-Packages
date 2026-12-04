@@ -1,9 +1,9 @@
 ---
-version: 2.5.8-1
+version: 2.5.9-1
 pkgbase:
   name: php-mongodb
   pkgdesc: MongoDB driver for PHP
-  pkgver: 2.5.8
+  pkgver: 2.5.9
   pkgrel: 1
   url: https://pecl.php.net/package/mongodb
   arch:
@@ -15,10 +15,10 @@ pkgbase:
     - php
     - re2c
   source:
-    - https://pecl.php.net/get/mongodb-2.5.8.tgz
+    - https://pecl.php.net/get/mongodb-2.5.9.tgz
     - mongodb.ini
   sha512sums:
-    - 185d657ed4b2f4a6c60d739ce7fd038f8fe201b2cf99b783c7015f8a8a87d9f08aac76c8b3f27443c70e6988de5312c2ce67706a65aad312e8301bbca9e73ea0
+    - 016869c017918bae8970bcae7a9cc804c5fa5e009f5520585c359e3fa4d33e2a3d25bd2d5e3f2050a4b16d894f8d7606053c3b66b89221ac5fab3b34008995eb
     - 47b167ab4d761f4cf8351fef14e46c714dacae6d9a1b6d281bb87129499ee520f55f35f47c16b55ea2ecf41c67aad12439a99d3363d381b2511659b01f0b6ef0
 pkgname:
   - name: php-mongodb
@@ -33,4 +33,4 @@ pkgname:
       - php-legacy
     backup:
       - etc/php-legacy/conf.d/mongodb.ini
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
