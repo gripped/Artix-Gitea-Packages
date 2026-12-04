@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=krb5-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261204
+pkgrel=1
 pkgdesc="OpenRC krb5 init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/krb5-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-system')
 provides=('init-krb5')
 depends=('openrc' 'krb5')
+makedepends=('artix-appstream-generator')
 conflicts=('init-krb5')
 source=("krb5kadmind.initd"
         "krb5kdc.initd"
@@ -22,4 +23,6 @@ package() {
     for f in krb5kadmind krb5kdc krb5kpropd;do
         install -Dm755 "${srcdir}/$f".initd "${pkgdir}"/etc/init.d/"$f"
     done
+
+    artix-appstream-generator krb5 openrc "${pkgdir}/usr/share/metainfo"
 }

@@ -1,0 +1,34 @@
+---
+version: 20261204-1
+pkgbase:
+  name: krb5-openrc
+  pkgdesc: OpenRC krb5 init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/krb5-openrc
+  arch:
+    - any
+  groups:
+    - openrc-system
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - krb5
+  provides:
+    - init-krb5
+  conflicts:
+    - init-krb5
+  source:
+    - krb5kadmind.initd
+    - krb5kdc.initd
+    - krb5kpropd.initd
+  sha256sums:
+    - 0fbe7d615394477503de5801a2b225c5ccbae255aef601a17b91a7c262648864
+    - 09f9599c63100d47e00f2fa76f21f5c1031b1b2358aaa51251599be9eb1fa9cc
+    - 3d30d8c1d5d1e4b4dd254ef7699315ca5b0cb542f0434c33d9b1b6a50b950a85
+pkgname:
+  - name: krb5-openrc
+# generated with artixpkg 0.40.1-1-any
