@@ -11,7 +11,7 @@
 pkgname=blender
 _optix_version=9.1.0
 pkgver=5.3.0
-pkgrel=1
+pkgrel=2
 epoch=17
 pkgdesc="A fully integrated 3D graphics creation suite"
 arch=('x86_64')
@@ -159,6 +159,9 @@ prepare() {
   patch -Np1 -i ../blender-hiprt-3-log-level.patch
   # Comparator arguments must be const for oneTBB parallel_sort
   patch -Np1 -i ../blender-onetbb-af82c3ca2d0f.patch
+
+  # DEPENDS is not a valid install() option and is rejected as of cmake 4.5
+  sed -i '/DEPENDS blender/d' source/creator/CMakeLists.txt
 
   # TODO Dirty hack / workaround to fix faulty manpage generation.. arguably an upstream issue.
   # https://gitlab.archlinux.org/archlinux/packaging/packages/blender/-/issues/19

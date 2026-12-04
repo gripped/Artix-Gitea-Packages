@@ -1,10 +1,10 @@
 ---
-version: 17:5.3.0-1
+version: 17:5.3.0-2
 pkgbase:
   name: blender
   pkgdesc: A fully integrated 3D graphics creation suite
   pkgver: 5.3.0
-  pkgrel: 1
+  pkgrel: 2
   epoch: 17
   url: https://www.blender.org
   arch:
@@ -134,4 +134,4 @@ pkgbase:
     - 5bf67423f1383f3ab70050c659d85dd697294e390c8f6d9366e501edf0a5efe770e0177c5130a880f0a800022335389c06c82035f0c49a06492ec65edfec30e2
 pkgname:
   - name: blender
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
