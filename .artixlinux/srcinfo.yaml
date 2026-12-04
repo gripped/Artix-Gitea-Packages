@@ -1,0 +1,34 @@
+---
+version: 20261204-1
+pkgbase:
+  name: rpcbind-openrc
+  pkgdesc: OpenRC rpcbind init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/rpcbind-openrc
+  arch:
+    - any
+  groups:
+    - openrc-system
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - rpcbind
+  provides:
+    - init-rpcbind
+  conflicts:
+    - init-rpcbind
+  backup:
+    - etc/conf.d/rpcbind
+  source:
+    - rpcbind.confd
+    - rpcbind.initd
+  sha256sums:
+    - cfe28557f14afc1b93537c5c41abdd12d8142a8f08eafaa0bc6b3ba02dc2aed0
+    - 58df0feb6ed546873d2d0a962fa859e94cfab0cfd5e9cb7e7ba5cdda8742a1a7
+pkgname:
+  - name: rpcbind-openrc
+# generated with artixpkg 0.40.1-1-any
