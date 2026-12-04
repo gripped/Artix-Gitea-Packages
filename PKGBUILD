@@ -5,7 +5,7 @@
 pkgbase=archlinux-keyring
 pkgname=(archlinux-keyring
          voa-verifiers-arch)
-pkgver=20260909
+pkgver=20261204
 pkgrel=1
 pkgdesc='Arch Linux PGP keyring'
 arch=('any')
@@ -14,7 +14,7 @@ license=('GPL-3.0-or-later')
 makedepends=('git' 'python' 'sequoia-sq' 'pkgconf' 'voa')
 checkdepends=('python-coverage' 'python-pytest')
 source=("archlinux-keyring::git+https://gitlab.archlinux.org/archlinux/archlinux-keyring.git?signed#tag=${pkgver}")
-sha256sums=('0b9fe486d3e644114752ef5b65a927411ca35c18c8d28a857a466ee6c6759af6')
+sha256sums=('07db70d064b63d05179756d38c24d508d189bd9f8f4c52174b812a7d14618e3f')
 validpgpkeys=('02FD1C7A934E614545849F19A6234074498E9CEE'  # Christian Hesse <eworm@archlinux.org>
               'F00B96D15228013FFC9C9D0393B11DAA4C197E3D'  # Christian Heusel <gromit@archlinux.org>
               '991F6E3F0765CF6295888586139B09DA5BF0D338'  # David Runge <dvzrv@archlinux.org>
