@@ -1,9 +1,9 @@
 ---
-version: 2.18.0-1
+version: 2.19.0-1
 pkgbase:
   name: python-babel
   pkgdesc: A collection of tools for internationalizing Python applications
-  pkgver: 2.18.0
+  pkgver: 2.19.0
   pkgrel: 1
   url: http://babel.pocoo.org/
   arch:
@@ -18,19 +18,22 @@ pkgbase:
     - python-installer
     - python-setuptools
     - python-wheel
+    - python-hatchling
   depends:
     - python
     - python-pytz
   noextract:
     - cldr-core-46.zip
   source:
-    - python-babel-2.18.0.tar.gz::https://github.com/python-babel/babel/archive/v2.18.0.tar.gz
+    - python-babel-2.19.0.tar.gz::https://github.com/python-babel/babel/archive/v2.19.0.tar.gz
+    - babel-hatchling-version.patch::https://github.com/python-babel/babel/commit/b778b94e19ddda2d63717855e368ccf3127c6b5d.patch
     - cldr-core-46.zip::http://unicode.org/Public/cldr/46/core.zip
     - cldr-common-46.0.zip::http://unicode.org/Public/cldr/46/cldr-common-46.0.zip
   sha256sums:
-    - e3afb21416ea7694744c1a18ad47db64257fb717ebca2d96b920d1ec5767e925
+    - 68f863ec6d7335f6df133f4aa94e0fd284489224c1b5f600d64fde403079c2df
+    - c70122a5f16d97a7eddea021c537e6f1d9d4e03617ca82a19baf6b076b17e3c7
     - fbce9c2275862ad26668fb34783fe6c339f3d92ddfeb5a10a1775fb58181a15d
     - fbce9c2275862ad26668fb34783fe6c339f3d92ddfeb5a10a1775fb58181a15d
 pkgname:
   - name: python-babel
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
