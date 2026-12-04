@@ -3,7 +3,7 @@
 
 pkgname=ruby-chef-utils
 _pkgname="${pkgname#ruby-}"
-pkgver=19.5.21
+pkgver=19.5.22
 pkgrel=1
 pkgdesc='Basic utility functions for Core Chef Infra development'
 arch=(any)
@@ -13,8 +13,8 @@ depends=(ruby ruby-concurrent)
 makedepends=(git ruby-rdoc ruby-rake ruby-bundler)
 options=(!emptydirs)
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('e128573e45906034f45b27e4bb6fe9afcb2b62547737055f1ef5a062d4596556765f50f299cafaec2eb7b9f294c28f964b1d14e4be52c134280f99ddeb353d56')
-b2sums=('b8cf3c8622d04ab911f62413602c6365d5c2a35c63655a8e06d63fadd4aca0f3869a1234da4e3eea8f9529d6c92205f23b1a1612494bc4c0abba701e5af0f87c')
+sha512sums=('4e711819af731d6c9b83a9a476b2683044a275a27c60a986d63c2729b709456821d1f4451dbb288931d35a3859b3c2142630450fc3a78bb360d3642d450b77ed')
+b2sums=('0d96a943cd7a24625becd5c5471da8aa52a7b1812c1ac46a801517f688b0f80f99029ec1488fb058a052b3f3297fa35ce0e02c56ae51a677f360ed1694fbcc07')
 
 build() {
   cd "$pkgname/$_pkgname"
