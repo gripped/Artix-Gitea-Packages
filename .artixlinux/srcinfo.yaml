@@ -1,0 +1,43 @@
+---
+version: 20261204-1
+pkgbase:
+  name: iptables-openrc
+  pkgdesc: OpenRC iptables init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/iptables-openrc
+  arch:
+    - any
+  groups:
+    - openrc-system
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - iptables
+  provides:
+    - init-iptables
+    - ebtables-openrc
+  conflicts:
+    - init-iptables
+    - ebtables-openrc
+  backup:
+    - etc/conf.d/iptables
+    - etc/conf.d/ip6tables
+  source:
+    - iptables.confd
+    - ip6tables.confd
+    - iptables.initd
+    - ebtables.confd
+    - ebtables.initd
+  sha256sums:
+    - 83a3c7eb1c123aab6123fb46d67949f0bfd5c909015dddff93dab17c55e2eaa9
+    - d48695e071e17fbf011d17f7a5a370b75fdd3e7726eeee92148e6ea9ad38716b
+    - a1da68566b01e81a82bec15c9bfb30fe69f03f14eb95b4acc5b5d6ea5ff1eb02
+    - 23f2ef80c8fa6545d004cca022fd80ec89b33f96f44ca4d29d5fdfa28778087d
+    - 5baf35a91b1f043c33e760eb362f6477292b063025cf543199a43d50e68a8ac4
+pkgname:
+  - name: iptables-openrc
+# generated with artixpkg 0.40.1-1-any
