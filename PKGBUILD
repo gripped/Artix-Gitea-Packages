@@ -2,7 +2,7 @@
 # Maintainer: George Rawlinson <grawlinson@archlinux.org>
 
 pkgname=python-phonenumbers
-pkgver=9.0.44
+pkgver=9.0.45
 pkgrel=1
 pkgdesc='Python library for parsing, formatting, storing and validating phone numbers'
 arch=(any)
@@ -17,8 +17,8 @@ makedepends=(git
 )
 checkdepends=(python-protobuf)
 source=("git+https://github.com/daviddrysdale/python-phonenumbers.git#tag=v$pkgver")
-sha512sums=('897e29091bb16d85813f44fb0c7b4cef434aee766248ef22728d11e051ee7dfe9795d5eaddd52bf7b57f29ec5ce9ca994ff0de3042afc943bdbde7bb405cec19')
-b2sums=('5ad262ba5d859177e3cce87743fd73b7e61fae60e83a5f5d1562917cf6f155dd5a22436bf6ce38f31991849f3d96bfb2880a86ddc2dc1fe02c2a8eb694c63a96')
+sha512sums=('623e14c3f2056d64340dd33e698477f479d49585fd38bfaaa24f5dccf39870fed63620fee47d4ba8610ad12a4800a1504321f1ef0ada948313efb93ba3060362')
+b2sums=('618e177113cd7c3937f87e75800e4f5641e3eacbeca685cc2a7545bee1a1b5512ac3baccb1271f857a0ceb24d13100c68700276151030226834646bc0ee76e33')
 
 build() {
   cd "$pkgname"
