@@ -4,7 +4,7 @@
 
 _name=types_python_dateutil
 pkgname=python-${_name//_/-}
-pkgver=2.9.0.20261104
+pkgver=2.9.0.20261122
 pkgrel=1
 pkgdesc="Typing stubs for python-dateutil"
 arch=(any)
@@ -18,7 +18,7 @@ makedepends=(
   python-wheel
 )
 source=("https://files.pythonhosted.org/packages/source/${_name::1}/$_name/$_name-$pkgver.tar.gz")
-b2sums=('85948558a49754ddea66339f4080328230c8eb6ab960565390d1c9f15042f5ebfe7723e6e8a789b6cbfd8cb985c55f4bf279502a9f09ae04b5a8cdf58533371f')
+b2sums=('b67dbb07edc20b47b10069eff655b3797e4b178f8e07116700c29d8bcce29a6abaaf43047d44c0bc6156c05873658c260cb27e61c48d5f8616133ca00cc7ce58')
 
 build() {
   cd $_name-$pkgver
