@@ -2,11 +2,11 @@
 
 pkgname=libavtp
 pkgver=0.2.0
-pkgrel=3
+pkgrel=4
 pkgdesc="Open source implementation of Audio Video Transport Protocol"
 arch=(x86_64)
 url="https://github.com/Avnu/libavtp"
-license=(BSD)
+license=(BSD-3-Clause)
 makedepends=(cmocka meson)
 provides=(libavtp.so)
 source=($url/archive/v$pkgver/$pkgname-v$pkgver.tar.gz)
@@ -15,7 +15,7 @@ b2sums=('a74d7ea25006aa03f4d30b47ca1a76012d3bd1ea74a33b14822fff5521f45923224a15c
 
 build() {
   artix-meson build $pkgname-$pkgver
-  ninja -C build
+  meson compile -C build
 }
 
 check() {
