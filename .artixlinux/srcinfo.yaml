@@ -1,0 +1,34 @@
+---
+version: 20261204-1
+pkgbase:
+  name: openldap-openrc
+  pkgdesc: OpenRC openldap init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/openldap-openrc
+  arch:
+    - any
+  groups:
+    - openrc-system
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - openldap
+  provides:
+    - init-openldap
+  conflicts:
+    - init-openldap
+  backup:
+    - etc/conf.d/slapd
+  source:
+    - slapd.confd
+    - slapd.initd
+  sha256sums:
+    - 77498f950014e63a0d1844cae4bdf1d57ce30a33fe5a43c0bc7978047a73f678
+    - 2d1b536b925a24513e4519428955449a654d89d72305a5f04f28d78061d0ec22
+pkgname:
+  - name: openldap-openrc
+# generated with artixpkg 0.40.1-1-any
