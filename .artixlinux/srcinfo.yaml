@@ -1,10 +1,10 @@
 ---
-version: 1.6.7-1
+version: 1.6.7-2
 pkgbase:
   name: scribus
   pkgdesc: Desktop publishing software
   pkgver: 1.6.7
-  pkgrel: 1
+  pkgrel: 2
   url: https://www.scribus.net/
   arch:
     - x86_64
