@@ -1,9 +1,9 @@
 ---
-version: 2.12.3-1
+version: 2.12.4-1
 pkgbase:
   name: python-pyotp
   pkgdesc: Python library for generating and verifying one-time passwords
-  pkgver: 2.12.3
+  pkgver: 2.12.4
   pkgrel: 1
   url: https://pyotp.readthedocs.io/
   arch:
@@ -24,11 +24,11 @@ pkgbase:
   options:
     - '!makeflags'
   source:
-    - git+https://github.com/pyotp/pyotp#tag=v2.12.3
+    - git+https://github.com/pyotp/pyotp#tag=v2.12.4
   sha512sums:
-    - 46414423971c6dcfb171ea0fca3325ff8d625b00b2caf2021b143caaafea19aa9e7043a8fdff371078f691c3b94e21d558650f0b47d452c06cce7f0a286482c9
+    - e2af5f3387056742f2c1f539d5093f5506737e1324130c648512d01ed1f80168188401fe26899b489ea0e2d78cb3092b91590adcab0ecfa1c343ed9c9f8c7f1a
   b2sums:
-    - 5fa5c11a8cb1946bad5c5ca588839d975792984d0a48b9f2b9e2d0b8f4c9356195939f6d4837fb5cc4dbf1e73c7e293f4c95bd0f0a0cebe5da314b236c0ccdb7
+    - c05675565e8d4134d2cab2bf1cb963184135a9f240c5ff77aff7b73661d114c6e58e371df5f16cb2b107f753dec1c2e5c3104d275e5b7796074e67a32c232dcd
 pkgname:
   - name: python-pyotp
 # generated with artixpkg 0.40.1-1-any
