@@ -1,9 +1,9 @@
 ---
-version: 0.16.3-1
+version: 0.17.0-1
 pkgbase:
   name: python-curl_cffi
   pkgdesc: Python FFI binding for curl-impersonate
-  pkgver: 0.16.3
+  pkgver: 0.17.0
   pkgrel: 1
   url: https://github.com/lexiforest/curl_cffi
   arch:
@@ -20,7 +20,7 @@ pkgbase:
     - unzip
   depends:
     - glibc
-    - curl-impersonate=2.2.2
+    - curl-impersonate=2.3.3
     - python
     - python-certifi
     - python-cffi
@@ -34,23 +34,23 @@ pkgbase:
     - python-lxml-html-clean
     - python-readability-lxml
   source:
-    - python-curl_cffi::git+https://github.com/lexiforest/curl_cffi#tag=v0.16.3
-    - curl-8_21_0.tar.gz::https://github.com/curl/curl/archive/curl-8_21_0.tar.gz
-    - curl-impersonate::git+https://github.com/lexiforest/curl-impersonate#tag=v2.2.2
+    - python-curl_cffi::git+https://github.com/lexiforest/curl_cffi#tag=v0.17.0
+    - curl-8_23_0.tar.gz::https://github.com/curl/curl/archive/curl-8_23_0.tar.gz
+    - curl-impersonate::git+https://github.com/lexiforest/curl-impersonate#tag=v2.3.3
     - use-system-curl-impersonate.patch
     - no-download.patch
   sha512sums:
-    - 64b23be54e4e7a809f6e5756157e057770240b2fb4c377740a20dfd8c39d79131b2c97dbdf536cb98827dd7a4318374837efd3499aff6416ca7c01b64f468f17
-    - 0ab6c99c3d5b86fb65c526db517c3159b11db2f8d82552d635c4887059c0602288603c93b754ce0ec543ea2f275122ccec2c8dcd866c2611b5b949c728ee72df
-    - c59e564a07357f6f2b67eb961f5521c16bf7aa3e47e6813265b6707984fe821793f199511855f1afa2f1224aea628a7d6315366c1c1d840487959bf74ddf672d
-    - f543f6aaf45809bcc144168db29cdf5cd28e21ccf6c8efb535e241111606a66115d674dc62540a4b2b17e96ce1de6e5c2696eff490424643235f68c633499700
-    - f9f74740d574cfea9d3c8f6f76c07359f896bed30aaf3c4791a4c92189d365ce61d50f60666d7cf2f25f3f4b20e90efe7f8176ed654870f46d20cc566834243e
+    - 8fc30d2cb53e9efcd022db5964fa0ccada08539e624682bdeab17a1f4950dd71cba909a17696ee57f8885d11c22e06db70db0fbfd13a486d1aabd6f2e1dba226
+    - e1003f374675a6ae50463995a6c705208c4247120093f1fcccf030847161235b3dfc0e40927114ccbc5b4530893990ccb96ec15400ffe4bcb275d26a0499f10e
+    - 0a9d9bf5e37c9764c331616ea402e51292cc4f8aedae81575059ade865bd898a409f73d87f3093fb78b766945addac34ddf374cefaa84459a477f0931e1066a8
+    - df42149e099b777475e77620271cfaa1244638aaece17d79247b2591dacd0c6a3ddfb4920cdd1c7b095c2ccd468289a3b05b5d31858a065168744b6fb7065940
+    - 7f2892c4e5f58c94ae650491372aff478a019d196582c135d4842daca3a10d8d7363ed16531e0e4d75f3caf3ca6dbb2c932c286844a9a0b39e1c1f747b1c144c
   b2sums:
-    - 6c5dc04db0420bb6bcc5ef6633d4325043310e40759cb142264d478720b70d94316a6d419d327844baa8c26ad98017462d7f2280504247f178f0ace78badf4a0
-    - 3e4df97e213a5aa56ef144cdfd085ea51b2902cf09d6006315e8036156eded548814a43983cd2eea9a653d635219675a8223682f2c98ce4379a8d6f5cd14f63c
-    - 69cbe84a8cd95036777458639cbec42d9613ef10d83ed53c21c8fc1d5dfdacc8c3920efd8cddae56f1ba96908ab0356a9104bc1276260bc5a668f9fd122c194a
-    - 3a83f7609c62416237ae8d8bd6a894e7d288070662a9dbfb7e776aa2035794ae94dcf09b4701e5700510fdcb51f11478ea361a74aa24ecf383b4dd530d0e89d0
-    - 01235672b138af083d1f3d292e9c7b78bc94f38934c87e532b40bd79bf10b5a9b791f91d34aa9c84ada6c73b42002e1d44381eaa7b41b7fee64219410c03bf17
+    - 5d484e5396d68086bbcf30c1c726c084a2294615ea6fea0235bf2c2c50d41215517aa611e758f64e93ffb32f2f0cc65400c9d538173de92e3a839975d333644b
+    - 1093af533a85ee0f5d63f3b60840ccb18e88db6bf0c5eddf313e126109ad7d9e1afbd9f0e25a60f327f94bf4600c387d5420cabc857609af69cea2da3f113d3e
+    - e31ab4c066a9177c6c7bbef28fc2ac081505a145397855c4686654f239b6f8856c10a141e18bcd57c954075b259b05040d8efdacb79ef40cad2559b8ad76e8fe
+    - c76ea2720adc2aa8c9a4a39a3a64df692802d8222dec679e406c5820694559b178f68e3ccd9cb609125c1c37bfe12fe056adf4e547c316db5f8b700f21e390d0
+    - 39e18f44147a9affc1a1374d1cc28158f3362403763509d74192da8997cda477c1b52ba19b02fbf8145c34e1a2d7e26a3e40dd4c85523d1be05a17a0d3cc9c3b
 pkgname:
   - name: python-curl_cffi
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
