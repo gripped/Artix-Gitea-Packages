@@ -4,7 +4,7 @@
 # Contributor: Chris Baker <baker.chris.3@gmail.com>
 
 pkgname=python-nltk
-pkgver=3.10.3
+pkgver=3.10.4
 pkgrel=1
 pkgdesc='Natural language processing in Python'
 arch=('any')
@@ -17,7 +17,7 @@ optdepends=('nltk-data: test data'
 	    'python-numpy: used for calculations'
 	    'python-matplotlib: used for plotting')
 source=(git+https://github.com/nltk/nltk#tag=v$pkgver)
-sha256sums=('10625f2a7c648af168d91ee5bc806c05a5f06bbc6373c658d49a6fe88db04276')
+sha256sums=('dff731bfbc9551bb4fb509193c7f06b12b61117a4346780d7a595f8b3ac5551e')
 
 build() {
   cd nltk
