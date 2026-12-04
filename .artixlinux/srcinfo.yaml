@@ -1,8 +1,8 @@
 ---
-version: 7.3.6-1
+version: 7.3.7-1
 pkgbase:
   name: linux-tools
-  pkgver: 7.3.6
+  pkgver: 7.3.7
   pkgrel: 1
   url: https://www.kernel.org
   arch:
@@ -46,13 +46,13 @@ pkgbase:
     - '!strip'
     - '!lto'
   source:
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.6.tar.xz
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.6.tar.sign
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.sign
   validpgpkeys:
     - ABAF11C65A2970B130ABE3C479BE3E4300411886
     - 647F28654894E3BD457199BE38DBBDC86092693E
   sha256sums:
-    - 8183d475a76a0faffa92d6cd500af421f589dfd0300a0f1060bb875e11d45723
+    - c4cbb90c12f90d59e49320b9ab0b5e7b7de0c15dd56ede5bc0c81ba16b30e59d
     - SKIP
   makedepends_x86_64:
     - libcap
@@ -170,4 +170,4 @@ pkgname:
       - x86_64
     depends:
       - glibc
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
