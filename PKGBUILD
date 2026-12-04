@@ -2,7 +2,7 @@
 # Contributor: George Rawlinson <grawlinson@archlinux.org>
 
 pkgname=buf
-pkgver=1.75.0
+pkgver=1.76.0
 pkgrel=1
 pkgdesc='A tool for working with Protocol Buffers'
 arch=(x86_64)
@@ -11,8 +11,8 @@ license=(Apache-2.0)
 depends=(glibc)
 makedepends=(git go)
 source=("$pkgname::git+https://github.com/bufbuild/buf#tag=v$pkgver")
-sha512sums=('e2d57f56ce858e1887f573c787296c9607fa776ee39ccf883b596f9f04e03b9da5ded03bce9b6a74701dc3d8a6a353be32c2a16a3a022cc66e7691c196487e3a')
-b2sums=('e761c77bc4188761829b98445da45000b8cf351eedf16fdd1f698ef40e18997f0c26634949529c4c82c2e79684e6fa227b732f9c2162166d21622378bcfc87a8')
+sha512sums=('e485adb5eb1234a8907bc4ced2893406c99da24ccd728ca7f69c9824cc405c20429900a344f40b4edd9057c17713700600ce4b93ff1510257d57ea59c719dac6')
+b2sums=('7003bfbb398cec9ae234e0b5221fc152cd5308c1c20429298cfce52f8f9de2d2148f91bf8b6bdb257fd2011f2f05b16ae85f1586598fe5de57d6c982f2d93764')
 
 prepare() {
   cd "$pkgname"
