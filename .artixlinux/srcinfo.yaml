@@ -1,26 +1,28 @@
 ---
-version: 1.17.10-2
+version: 1.17.10.r0.g722766e-3
 pkgbase:
   name: moksha-theme-green
   pkgdesc: Moksha Green theme
-  pkgver: 1.17.10
-  pkgrel: 2
+  pkgver: 1.17.10.r0.g722766e
+  pkgrel: 3
   url: https://github.com/thewaiter
   arch:
     - any
   license:
-    - BSD
+    - Imlib2
   makedepends:
     - git
     - efl
+  depends:
+    - bash
   options:
     - '!strip'
   source:
-    - git+https://github.com/thewaiter/MokshaGreen.git
+    - git+https://github.com/thewaiter/MokshaGreen.git#commit=722766ef45cc9e0bb80d4b49779fee62aaa428e2
     - LICENSE
   sha256sums:
-    - SKIP
+    - 9e85f7a12480da9841729ad5019e571f285370c39dbae40d04cc3f32fd9b3b02
     - c7937410c48066984c66bd41f01066cda3429e03808868a48a1d8f6348a41f87
 pkgname:
   - name: moksha-theme-green
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
