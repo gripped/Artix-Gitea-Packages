@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-cryptography
-pkgver=51.0.0
+pkgver=51.0.1
 pkgrel=1
 pkgdesc="A package designed to expose cryptographic recipes and primitives to Python developers"
 arch=('x86_64')
@@ -35,7 +35,7 @@ checkdepends=(
 source=(
   "git+https://github.com/pyca/cryptography.git#tag=$pkgver"
 )
-b2sums=('09841d24b6e98cff04afd9e57832a8947f6007f31593e423363fae3b44a30826d4aa6c945ccf31a2e5ff87a467f1cd5b89ff817b678df0014fe37feedb5453b6')
+b2sums=('0e1aa4400800cf684add4c466ea48a9722d7d9b8772ed6a38b912cf97a1654d50d0871325de41d7607b9bc4be3e7beee6c47a634f5402bb4a5d160dce7b10317')
 
 prepare() {
   cd cryptography
