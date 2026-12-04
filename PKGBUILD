@@ -1,10 +1,10 @@
 # Maintainer: Dovloran <dovloran@artixlinux.org>
-# Maintainer: capezotte <capezotte@artixlinux.org>
 
+# Contributor: capezotte <capezotte@artixlinux.org>
 # Contributor: ronin <https://auris.artixlinux.org/ronin>
 
 pkgname=lact-dinit
-pkgver=20261203
+pkgver=20261204
 pkgrel=1
 pkgdesc='dinit init script for lact'
 arch=('any')
