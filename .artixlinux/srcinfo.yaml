@@ -1,9 +1,9 @@
 ---
-version: 4.2.4-1
+version: 4.3.0-1
 pkgbase:
   name: bear
   pkgdesc: A tool to generate compilation database for clang tooling
-  pkgver: 4.2.4
+  pkgver: 4.3.0
   pkgrel: 1
   url: https://github.com/rizsotto/Bear
   arch:
@@ -20,11 +20,11 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - bear::git+https://github.com/rizsotto/Bear.git#tag=4.2.4
+    - bear::git+https://github.com/rizsotto/Bear.git#tag=4.3.0
   sha512sums:
-    - da6dff11c4e3c9847399d14e8bfad2741b6b6a23e7c7ffc220db28b4de6669b3f87a04ba3673b5a14a53dcf645ea4d8c2fe0bbdc6a15c1f77950f695db0bff51
+    - 958c0bb5e20aa36b7f679d8f67e6c458a4e613a90c5019865afcfda9a3626b19e79d8b8d81c7f5d740691e0dd5162ac4323508c41822c4336d76a067e22fa4eb
   b2sums:
-    - c2f23928907740513f68d9837e6d62230b9510a104773aa7901e95b2f1d936e35aa7248637ab5dc11151d3f54cf91c4103c930f47aa27009157244b0230c73ba
+    - 176d669547ff0b771fa783c56560ca2292d8879fa80a3c62f1947a985bace50fed8cb4bdd12c27e17172d895dd8fed899874a588dbdbf9b90b3aff8cf8ec91f4
 pkgname:
   - name: bear
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
