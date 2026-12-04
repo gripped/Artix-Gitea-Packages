@@ -1,0 +1,38 @@
+---
+version: 20261204-1
+pkgbase:
+  name: audit-openrc
+  pkgdesc: OpenRC audit init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/audit-openrc
+  arch:
+    - any
+  groups:
+    - openrc-system
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - audit
+  provides:
+    - init-audit
+  conflicts:
+    - init-audit
+  source:
+    - auditd.initd
+    - auditd.confd
+    - audit.rules.stop.pre
+    - audit.rules.stop.post
+    - audit.rules
+  sha256sums:
+    - 815d60bfe276afe59fb59355159f2675d6785f6010d70622f7eb8fc8c6f2a8b8
+    - bff88db7b3759870e702badca491f9699498e304b4ca77eb5bda21a7f34e4ebb
+    - 664b686eaf383deecdefdad2d96173cfe4208de0eb3508a0e2b0ce0067e43b50
+    - 4c972d0da35eed3510b8ba2977d9498e7d64808eb999651c9362180d4b942379
+    - 94f4f6c1dad194ad7a4caa719023f783eba6743fa735e9f61d75ab0ccc1c35ad
+pkgname:
+  - name: audit-openrc
+# generated with artixpkg 0.40.1-1-any

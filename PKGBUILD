@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=audit-openrc
-pkgver=20210505
-pkgrel=3
+pkgver=20261204
+pkgrel=1
 pkgdesc="OpenRC audit init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/audit-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-system')
 provides=('init-audit')
 depends=('openrc' 'audit')
+makedepends=('artix-appstream-generator')
 conflicts=('init-audit')
 source=("auditd.initd"
         "auditd.confd"
@@ -29,4 +30,6 @@ package() {
     for f in audit.rules audit.rules.stop.pre audit.rules.stop.post;do
         install -Dm755 "${srcdir}/$f" "${pkgdir}"/etc/audit/"$f"
     done
+
+    artix-appstream-generator audit openrc "${pkgdir}/usr/share/metainfo"
 }
