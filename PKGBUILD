@@ -1,7 +1,7 @@
 # Maintainer: George Rawlinson <grawlinson@archlinux.org>
 
 pkgname=curl-impersonate
-pkgver=2.2.2
+pkgver=2.3.3
 pkgrel=1
 pkgdesc='A build of curl that impersonates four major browsers: Chrome, Edge, Safari & Firefox'
 arch=(x86_64)
@@ -21,14 +21,15 @@ makedepends=(
   unzip
   chrpath
 )
-_brotli_version=1.2.0
+_brotli_version=1.2.1
 _boringssl_commit=156c7b75ae9b8c3b3f847acf264f17594c3859fb
 _nghttp2_version=1.63.0
 _ngtcp2_version=1.20.0
 _nghttp3_version=1.15.0
-_curl_version=curl-8_21_0
-_zlib_version=1.3.1
-_zstd_version=1.5.7
+_curl_version=curl-8_23_0
+_zlib_version=1.4
+_zstd_version=1.6.0
+_cares_version=1.34.9
 _libidn2_version=2.3.7
 source=(
   "$pkgname::git+$url#tag=v$pkgver"
@@ -41,6 +42,7 @@ source=(
   "zlib-${_zlib_version}.tar.gz::https://github.com/madler/zlib/releases/download/v${_zlib_version}/zlib-${_zlib_version}.tar.gz"
   "zstd-${_zstd_version}.tar.gz::https://github.com/facebook/zstd/releases/download/v${_zstd_version}/zstd-${_zstd_version}.tar.gz"
   "libidn2-${_libidn2_version}.tar.gz::https://ftp.gnu.org/gnu/libidn/libidn2-${_libidn2_version}.tar.gz"
+  "c-ares-${_cares_version}.tar.gz::https://github.com/c-ares/c-ares/releases/download/v${_cares_version}/c-ares-${_cares_version}.tar.gz"
   no-download.patch
 )
 noextract=(
@@ -54,28 +56,30 @@ noextract=(
   "zstd-${_zstd_version}.tar.gz"
   "libidn2-${_libidn2_version}.tar.gz"
 )
-sha512sums=('c59e564a07357f6f2b67eb961f5521c16bf7aa3e47e6813265b6707984fe821793f199511855f1afa2f1224aea628a7d6315366c1c1d840487959bf74ddf672d'
-            'f94542afd2ecd96cc41fd21a805a3da314281ae558c10650f3e6d9ca732b8425bba8fde312823f0a564c7de3993bdaab5b43378edab65ebb798cefb6fd702256'
+sha512sums=('0a9d9bf5e37c9764c331616ea402e51292cc4f8aedae81575059ade865bd898a409f73d87f3093fb78b766945addac34ddf374cefaa84459a477f0931e1066a8'
+            '460591287d428c8b5a8a2766b5b424d14501fcda12c7118b8f3cc4bfae44b90ac75ca156557f07b6e22542612724d904533e5f70019be07dbbb604c46f03ab69'
             '1bd18f7344d6b30ff58f7e4319d7932ba915f235ee7552a997fc59977a863fc66ab3bbcc5020584cf0ef0b17af0bc2bcc87e083c7cd71993c9fc78e5af469767'
             'a328b4642c6ca4395adfcaaf4e6eb6dbd39fa7bd86f872a76260af59a5a830e0ff5ad015865d6bc00e0baa8e4d0d9a67b4b97e9d78e5e05d1c53522364e5e235'
             'fead05300f91fe79bbacb1f57ca7f5e390ec0af5f847bcf2800434e0fa9a895851b71cc9774b0ac04cdd4d660bb1c02ddfa88cb08287649f57ce327a434b4262'
             'e2de0402f3b75f081f421052e8fc72d7a679fbab67b8b1ba383bbfc61c90e7ff58e475c563747712a680e367af237c47f3f890326a55440bfdd2e51d0ea1fb6c'
-            '0ab6c99c3d5b86fb65c526db517c3159b11db2f8d82552d635c4887059c0602288603c93b754ce0ec543ea2f275122ccec2c8dcd866c2611b5b949c728ee72df'
-            '580677aad97093829090d4b605ac81c50327e74a6c2de0b85dd2e8525553f3ddde17556ea46f8f007f89e435493c9a20bc997d1ef1c1c2c23274528e3c46b94f'
-            'b4de208f179b68d4c6454139ca60d66ed3ef3893a560d6159a056640f83d3ee67cdf6ffb88971cdba35449dba4b597eaa8b4ae908127ef7fd58c89f40bf9a705'
+            'e1003f374675a6ae50463995a6c705208c4247120093f1fcccf030847161235b3dfc0e40927114ccbc5b4530893990ccb96ec15400ffe4bcb275d26a0499f10e'
+            '13f02285da85956ff722d814695b96807aff7a511ebf4b6d98cf708c353920666093cc18b6653cd7992c8e75c103f7b4baf2de3a105c2db9dcd62bab2c940859'
+            '1f0cff634c27ab066621ceeed359479f7e8a7dfe70f23076c04adb03271704b89293f9f78f7ce94485e969bcb04270c2700eaeb12b3dd32ba957c000236b3c32'
             'eab5702bc0baed45492f8dde43a4d2ea3560ad80645e5f9e0cfa8d3b57bccd7fd782d04638e000ba07924a5d9f85e760095b55189188c4017b94705bef9b4a66'
-            'bc4cf3aa0a1be6bde148489756d495a92b3d079494d214b0a7905bbd5fecd58710f507cd43685be6900a1d622d4ad34825d73494496b05c6ca024af36f414406')
-b2sums=('69cbe84a8cd95036777458639cbec42d9613ef10d83ed53c21c8fc1d5dfdacc8c3920efd8cddae56f1ba96908ab0356a9104bc1276260bc5a668f9fd122c194a'
-        'e38ea35f4abe47b2113ccc0778bb7b0be77dcf4d26ce248347ecc4cfdea7ba40d17e0b175cad6f82055d07b1ec9976ffea649f59065866db2c36116c77e59824'
+            'f4be5818d14cec48e96cc66d3f7dea3de60e3ae3d990972cf2e055140ad995a3bbf38f2a6ffd5c671f04b5f105f28ef022af721477a2d126be0803355c7c297a'
+            '216fc3b01d56bfa38009b16dd4376954e932c5aa1bde4f57de59db313be86b28012135ed4e574ef4219d3ce4ff55ddf1a8f228c02e46e22f74abeac93d698a39')
+b2sums=('e31ab4c066a9177c6c7bbef28fc2ac081505a145397855c4686654f239b6f8856c10a141e18bcd57c954075b259b05040d8efdacb79ef40cad2559b8ad76e8fe'
+        'e8fc427aabd83fd688eef6484b4a551f9590ba07293ff328c5b86a9fadd4b354773f3e2cd684ebd80fca1ff4e6cc3cf165eb5e33204d637798a618f1261bc897'
         '65a466046a3e24e36d810afc18c700e6e41bbf1f683be858cf973e85a48126ec1562cfd9f7f91dba50f4c78591bdfc0af823587c30d75bc79d9bd2991a3d2999'
         '8caab3602d79abe03f0b266feba07edbdcc95288824d41b39c672a74a9ef9c97e9421138eba4fc04c87aaaa0f26a7ce3779831825629f421f293481fa9f315e3'
         'cb5fa78f07c8fe1dfe5890894e1f7811ae5750f7afc77bd6ff83b7086cd0654882f6acc58f2611af2a69827125a6f58d6e11721958a1d2ebd7b4fd092ba6a5eb'
         '95064a8c9025822937af77da74b6f9b3bb6bef012678d20a2daf20c16b9f242c0a637f2dac009da82addb359200a72614efa1e2cbb2b464ae164d58c4d6f3f02'
-        '3e4df97e213a5aa56ef144cdfd085ea51b2902cf09d6006315e8036156eded548814a43983cd2eea9a653d635219675a8223682f2c98ce4379a8d6f5cd14f63c'
-        '872ef9cc41ba57e9809ab5714ffa15cc9d3ef6c4a948c57107f800fc373bcfe2475136407203cb9aa33b189994336f36f2757b7a582e065ad477bfd49260184b'
-        'ef6bcf13bbb79edce2de21ef4860b01dcb4d2dd47ebd03657d5331c3bb1a207ef128e99ed907a32e787dca7bb51df225ebd8abb2097d03d02c003ca713e1e271'
+        '1093af533a85ee0f5d63f3b60840ccb18e88db6bf0c5eddf313e126109ad7d9e1afbd9f0e25a60f327f94bf4600c387d5420cabc857609af69cea2da3f113d3e'
+        'b313ea4f711e6e85543d095f285b8d10709b444020e3c006ded3fd3da40106209fbdf89237c957baa998073d1841df389ae0338357816abbf942b2d7522c201e'
+        'cbb9303f8953add6e3d0ee783d669ba3ca642659d6d37792b1a066ed4a45a8518ceb7418f85042d6ba9a64465ce633d3cfe6baad84850307a6ea60c9bce0a78e'
         '40fde88e6be1e4665738855608a65c949834728463a3fb466192403f1076e99f7d399b9631308ff6776a28915251a0136ddfe6a67e8e010c7ccdb7fc64125d39'
-        '074ef882f97baec253c7aee9db9af483018f9331a8734fa9088081ee88fe983b7b9fe18eabf1b451ceddb842834eb12ca0a0c2385a872fc44752a9a324a5babe')
+        'b708d8e302f7b2b8dcd9a30b9faa0864506990ced276ad4718b2cc3bbabbd548dcf3493033e777787089ba58c60e65f84d6ff47097a93cf1f3367490a3b00ee8'
+        'ad0d13829e06646c393c298733cdbe4143f141ee8264789c9e58c33467dd9fd91bba5170a58b9b175742d81b4e54e914604b513b3b13ee4a5eed86788d1b0927')
 
 prepare() {
   cd "$pkgname"
@@ -115,7 +119,7 @@ package() {
 
   DESTDIR="$pkgdir" cmake --install build
 
-  # remove unnecessary files
+  # remove files that conflict with curl
   rm -rf "$pkgdir/usr/include"
 
   # remove unsafe rpath
@@ -124,6 +128,5 @@ package() {
     "$pkgdir/usr/bin/curl-impersonate"
 
   # license
-  install -vd "$pkgdir/usr/share/licenses/$pkgname"
-  mv "$pkgdir"/usr/LICENSE* "$pkgdir/usr/share/licenses/$pkgname"
+  install -vDm644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE
 }
