@@ -2,7 +2,7 @@
 # Maintainer: Peter Jung <ptr1337@archlinux.org>
 
 pkgname=nvidia-open
-pkgver=620.73.04
+pkgver=620.85.02
 pkgrel=2
 pkgdesc="NVIDIA open kernel modules"
 arch=('x86_64')
