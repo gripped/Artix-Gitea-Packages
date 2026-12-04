@@ -2,7 +2,7 @@
 # Contributor:
 
 pkgname=anari-sdk
-pkgver=0.16.0
+pkgver=0.17.1
 pkgrel=1
 pkgdesc='ANARI Software Development Kit (SDK)'
 arch=(x86_64)
@@ -15,7 +15,7 @@ depends=(glibc
 makedepends=(cmake
              git)
 source=(git+https://github.com/KhronosGroup/ANARI-SDK#tag=v$pkgver)
-sha256sums=('cabd884e761c79bc9c14f8153bc9044849ba0dc7277c05ddc39e9d925324349e')
+sha256sums=('9b23c762cb36839ca46db3b26f564de75ee3721bcea52f2622885f3e9a04d6a3')
 
 build() {
   cmake -B build -S ANARI-SDK \
