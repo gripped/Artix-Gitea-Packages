@@ -1,7 +1,7 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=cryptsetup-openrc
-pkgver=20240225
+pkgver=20261204
 pkgrel=1
 pkgdesc="OpenRC cryptsetup init script"
 arch=('any')
@@ -10,6 +10,7 @@ license=('GPL-2.0-or-later')
 groups=('openrc-system')
 provides=('init-cryptsetup')
 depends=('device-mapper-openrc' 'cryptsetup')
+makedepends=('artix-appstream-generator')
 conflicts=('init-cryptsetup')
 backup=('etc/conf.d/dmcrypt')
 source=("dmcrypt.confd"
@@ -20,4 +21,6 @@ sha256sums=('f2ca1396df6db52b4ba0a5138e77cae9219f8332c4803cdc7876741870bf3e01'
 package() {
     install -Dm755 "${srcdir}"/dmcrypt.initd "${pkgdir}"/etc/init.d/dmcrypt
     install -Dm644 "${srcdir}"/dmcrypt.confd "${pkgdir}"/etc/conf.d/dmcrypt
+
+    artix-appstream-generator cryptsetup openrc "${pkgdir}/usr/share/metainfo"
 }
