@@ -1,17 +1,22 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
+_alpm_tag=3.0
+
 pkgname=dbus-openrc
-pkgver=20260805
+pkgver=20261204
 pkgrel=1
 pkgdesc="OpenRC dbus init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/dbus-openrc"
+license=('GPL-2.0-or-later')
 depends=(
     'dbus'
     'openrc'
 )
-makedepends=('git')
+makedepends=(
+    'git'
+    'artix-appstream-generator'
+)
 provides=(
     'init-dbus'
     'init-user-dbus'
@@ -20,7 +25,6 @@ conflicts=(
     'init-dbus'
     'init-user-dbus'
 )
-_alpm_tag=3.0
 source=(
     "git+https://gitea.artixlinux.org/artix/alpm-hooks.git#tag=$_alpm_tag"
     dbus{,.user}.initd
@@ -41,6 +45,7 @@ package() {
 
     install -Dm755 "${srcdir}"/80-dbus "${pkgdir}"/etc/X11/xinit/xinitrc.d/80-dbus.sh
 
-    cd "${srcdir}"/alpm-hooks
-    make DESTDIR="${pkgdir}" install_openrc_dbus
+    make -C "${srcdir}"/alpm-hooks DESTDIR="${pkgdir}" install_openrc_dbus
+
+    artix-appstream-generator dbus openrc "${pkgdir}/usr/share/metainfo"
 }

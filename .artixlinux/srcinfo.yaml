@@ -1,17 +1,18 @@
 ---
-version: 20260805-1
+version: 20261204-1
 pkgbase:
   name: dbus-openrc
   pkgdesc: OpenRC dbus init script
-  pkgver: 20260805
+  pkgver: 20261204
   pkgrel: 1
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  url: https://gitea.artixlinux.org/packages/dbus-openrc
   arch:
     - any
   license:
-    - GPL2
+    - GPL-2.0-or-later
   makedepends:
     - git
+    - artix-appstream-generator
   depends:
     - dbus
     - openrc
@@ -33,4 +34,4 @@ pkgbase:
     - bf25148ef002d25695571c02487776a583d6b0d3e1e0aa4de3f44a51e213b3a6
 pkgname:
   - name: dbus-openrc
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
