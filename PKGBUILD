@@ -4,7 +4,7 @@
 # Contributor: artist for Artix Linux
 
 pkgname=qbittorrent-openrc
-pkgver=20261203
+pkgver=20261204
 pkgrel=1
 pkgdesc="OpenRC qBittorrent client"
 url="https://gitea.artixlinux.org/packages/qbittorrent-openrc"
