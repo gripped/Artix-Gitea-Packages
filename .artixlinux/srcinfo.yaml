@@ -1,9 +1,9 @@
 ---
-version: 20260826-1
+version: 20261203-1
 pkgbase:
   name: power-profiles-daemon-s6
   pkgdesc: s6-rc service scripts for power-profiles-daemon
-  pkgver: 20260826
+  pkgver: 20261203
   pkgrel: 1
   url: https://gitea.artixlinux.org/artix/s6-services
   arch:
@@ -11,6 +11,7 @@ pkgbase:
   groups:
     - s6-world
   makedepends:
+    - artix-appstream-generator
     - git
   depends:
     - power-profiles-daemon
@@ -28,4 +29,4 @@ pkgbase:
     - 3b25fad860b5ce664b5b4841249cd23fa195c4861d704d46729b6207fec9f663
 pkgname:
   - name: power-profiles-daemon-s6
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
