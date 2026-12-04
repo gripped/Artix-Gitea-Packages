@@ -1,34 +1,36 @@
 ---
-version: 6.16.0-1
+version: 6.16.0-2
 pkgbase:
   name: freecell-solver
   pkgdesc: A program that automatically solves layouts of Freecell and similar variants of Card Solitaire
   pkgver: 6.16.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://fc-solve.shlomifish.org
   arch:
     - x86_64
   license:
     - MIT
   makedepends:
+    - asciidoctor
     - cmake
+    - git
     - gperf
     - perl-moo
     - perl-path-tiny
     - perl-template-toolkit
     - python-pysol_cards
-    - python-six
     - rinutils
   depends:
     - bash
     - glibc
   optdepends:
     - 'python-pysol_cards: for the Python interface'
-    - 'python-six: for the Python interface'
   source:
-    - https://fc-solve.shlomifish.org/downloads/fc-solve/freecell-solver-6.16.0.tar.xz
+    - git+https://github.com/shlomif/fc-solve#tag=freecell-solver-6.16.0
+    - git+https://github.com/shlomif/xxHash-wrapper
   sha256sums:
-    - 71b8882e68f1be62529069018d0c732b75078669077c96348279575849f34313
+    - b5c6a0b41e7c9af6c362ff64d597bbd3d425240b34ffeed3853bbdeaea6fb37b
+    - SKIP
 pkgname:
   - name: freecell-solver
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
