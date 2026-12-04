@@ -1,0 +1,30 @@
+---
+version: 20261204-1
+pkgbase:
+  name: elogind-openrc
+  pkgdesc: OpenRC elogind init script
+  pkgver: 20261204
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/elogind-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - elogind
+    - dbus-openrc
+  provides:
+    - init-logind
+    - init-elogind
+  conflicts:
+    - init-logind
+    - init-elogind
+  source:
+    - elogind.sv.initd
+  sha256sums:
+    - b4097e85f81f37d8529eb57563813e94b7c7afb9931d892907d805093187761b
+pkgname:
+  - name: elogind-openrc
+# generated with artixpkg 0.40.1-1-any
