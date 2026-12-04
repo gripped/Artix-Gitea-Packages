@@ -44,8 +44,8 @@ pkgname=(
   erlang-wx
   erlang-xmerl
 )
-pkgver=29.1.1
-pkgrel=2
+pkgver=29.1.3
+pkgrel=1
 pkgdesc='General-purpose concurrent functional programming language developed by Ericsson'
 arch=(x86_64)
 url='https://erlang.org/'
@@ -75,7 +75,7 @@ source=(
   "git+https://github.com/erlang/otp#tag=OTP-$pkgver"
   epmd.conf
 )
-b2sums=('643cc68d5fc298e67643fbfc5a5fc85caaa201f5e11fb744af209e34a87d0403099e47979d6c632075a36a039065561e5ba1e1ce6bb5e97b2f1e26506302fc83'
+b2sums=('9a4512a9f9b3fe64a225ba74efec919debd610be55be06f7f6bc2205157f11739ae3e4a1d491f83bb8332588f04c26f0198733ad92c8d5d9702a463c8c5fa439'
         '1675ac9bf948ab19e8b63077d870ccf356fcdbce14de2777f00b3488aa1ce34a5e0a5cdc0428707f744dee5940b12653a44e0ded0554de95ebb31bce4676ff87')
 
 prepare() {
