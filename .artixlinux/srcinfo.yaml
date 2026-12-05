@@ -1,0 +1,30 @@
+---
+version: 20261205-1
+pkgbase:
+  name: cyrus-sasl-openrc
+  pkgdesc: OpenRC cyrus-sasl init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/cyrus-sasl-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - cyrus-sasl
+  provides:
+    - init-cyrus-sasl
+  conflicts:
+    - init-cyrus-sasl
+  source:
+    - saslauthd.initd
+  sha256sums:
+    - 9b5f5c652cf354e73b04b4f410b6b7303d5b1d76723ec4bf93d956ea14340e9a
+pkgname:
+  - name: cyrus-sasl-openrc
+# generated with artixpkg 0.40.1-1-any
