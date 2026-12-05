@@ -37,4 +37,4 @@ pkgname:
       - python
     provides:
       - python-libcap-ng
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
