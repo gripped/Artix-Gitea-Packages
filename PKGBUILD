@@ -3,10 +3,8 @@
 # Contributor: Bruno Pagani <archange@archlinux.org>
 
 pkgname=lib32-spirv-llvm-translator
-pkgver=23.1.3
+pkgver=23.1.4
 pkgrel=1
-# https://github.com/KhronosGroup/SPIRV-LLVM-Translator/blob/v23.1.3/spirv-headers-tag.conf#L1
-_spirv_headers_commit=cb42dec3830d3ac67fa449ecdc0c0f73d5e74498
 pkgdesc="LLVM <-> SPIR-V converter for compilers targeting SPIR-V (32-bit)"
 url="https://www.khronos.org/spirv/"
 arch=(x86_64)
@@ -30,10 +28,17 @@ checkdepends=(
 )
 source=(
   git+https://github.com/KhronosGroup/SPIRV-LLVM-Translator#tag=v$pkgver
-  git+https://github.com/KhronosGroup/SPIRV-Headers#commit=$_spirv_headers_commit
+  git+https://github.com/KhronosGroup/SPIRV-Headers
 )
-b2sums=('41f5c9570f89c00951a967ef00bb0401df3030fde81831989ad740a9bef4a8ce8e843436c969b2a9450906abccdc5279c9d2edc56259ce0f8508de07459b6108'
-        '29a48bbcbfd89107fed795b43ca6965c056a8a6f56a579143050e786b3785a38ca7ed3d840e9a26d04b340d2d657b4d36b2048b58e643abea2cfd27a92332a53')
+b2sums=('68306da100bab098eeebc4377bd5641bc742de1e23f89f1d1649af8722d54b7c1c6dc70cc6dfe80501b3240ae544f856b477b1750619d55eef3eb799e2c558a6'
+        'SKIP')
+
+prepare() {
+  local spirv_headers_commit
+  spirv_headers_commit=$(<SPIRV-LLVM-Translator/spirv-headers-tag.conf)
+  echo "Checking out SPIRV-Headers @ $spirv_headers_commit"
+  git -C SPIRV-Headers switch --detach -- "$spirv_headers_commit"
+}
 
 build() {
   export CMAKE_PREFIX_PATH=/usr
