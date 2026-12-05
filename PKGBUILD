@@ -3,16 +3,17 @@
 # Contributor: Rafli Akmal <rafliakmaltejakusuma@gmail.com>
 
 pkgname=jenkins-openrc
-pkgver=20230718
-pkgrel=2
+pkgver=20261205
+pkgrel=1
 pkgdesc="OpenRC jenkins init script"
 arch=('any')
 url="https://gitea.artixlinux.org/packages/jenkins-openrc"
-license=('GPL2')
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 depends=('jenkins' 'openrc')
 provides=('init-jenkins')
 conflicts=('init-jenkins')
+makedepends=('artix-appstream-generator')
 backup=('etc/conf.d/jenkins')
 source=('jenkins.confd'
         'jenkins.initd'
@@ -25,4 +26,6 @@ package() {
     install -Dm755 "$srcdir/jenkins.initd" "$pkgdir/etc/init.d/jenkins"
     install -Dm644 "$srcdir/jenkins.confd" "$pkgdir/etc/conf.d/jenkins"
     install -Dm644 "${srcdir}/jenkins.logrotate" "${pkgdir}/etc/logrotate.d/jenkins"
+
+    artix-appstream-generator jenkins openrc "${pkgdir}/usr/share/metainfo"
 }
