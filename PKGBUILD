@@ -22,5 +22,5 @@ package() {
     install -Dm755 "${srcdir}"/alsasound.initd "${pkgdir}"/etc/init.d/alsasound
     install -Dm644 "${srcdir}"/alsasound.confd "${pkgdir}"/etc/conf.d/alsasound
 
-    artix-appstream-generator acpid openrc "${pkgdir}/usr/share/metainfo"
+    artix-appstream-generator alsa-utils openrc "${pkgdir}/usr/share/metainfo"
 }
