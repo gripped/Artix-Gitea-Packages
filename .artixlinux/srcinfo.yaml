@@ -1,0 +1,30 @@
+---
+version: 20261205-1
+pkgbase:
+  name: brltty-openrc
+  pkgdesc: OpenRC brltty init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/brltty-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - brltty
+  provides:
+    - init-brltty
+  conflicts:
+    - init-brltty
+  source:
+    - brltty.initd
+  sha256sums:
+    - 28156db939f74a46e24dbd19cb8e39f981ca0924b86a7f4543ec62b59df3895d
+pkgname:
+  - name: brltty-openrc
+# generated with artixpkg 0.40.1-1-any
