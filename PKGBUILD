@@ -5,8 +5,8 @@
 # Contributor: William Rea <sillywilly@gmail.com>
 
 pkgname=postgis
-pkgver=3.6.4
-pkgrel=2
+pkgver=3.7.0
+pkgrel=1
 pkgdesc="A spatial database extender for PostgreSQL"
 arch=(x86_64)
 url="https://postgis.net/"
@@ -33,8 +33,8 @@ makedepends=(
 )
 changelog=$pkgname.changelog
 source=(https://download.osgeo.org/postgis/source/${pkgname}-${pkgver}.tar.gz)
-sha256sums=('ed8dc6679f1e06f7b113592b04cde2a7e00f1b1e681294c8ca2204058990cec6')
-b2sums=('d4936600713c3046c09202fc32f6f723f193f45716438a2b97fd0b1c4eefc30a4645e841a52c5c050b13503adf1d328334f8eaf7d9a4a4bc2ab4cebdde22420d')
+sha256sums=('832bbf50f2b6f57fab053bc9676b3bfe641e5bf966cdcb28c7926f8d4b3c5e04')
+b2sums=('1a3812447478676d1eb8d436b0be1662ccdfe40e5923dc65bd7252b25c5f7d56e73c24c292dc645765c602e7c075394de73c1bf18f5ad22de10b5aab5014254a')
 
 prepare() {
   cd ${pkgname}-${pkgver}
