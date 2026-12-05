@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=net-snmp-openrc
-pkgver=20211001
+pkgver=20261206
 pkgrel=1
 pkgdesc="net-snmp OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/net-snmp-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 depends=('openrc' 'net-snmp')
 provides=('init-net-snmp')
+makedepends=('artix-appstream-generator')
 conflicts=('init-net-snmp')
 backup=('etc/conf.d/snmpd' 'etc/conf.d/snmptrapd')
 source=(snmpd.{confd,initd}
@@ -25,4 +26,6 @@ package() {
 
     install -Dm755 "$srcdir/snmptrapd.initd" "$pkgdir/etc/init.d/snmptrapd"
 	install -Dm644 "$srcdir/snmptrapd.confd" "$pkgdir/etc/conf.d/snmptrapd"
+
+	artix-appstream-generator net-snmp openrc "${pkgdir}/usr/share/metainfo"
 }
