@@ -1,0 +1,35 @@
+---
+version: 20261205-1
+pkgbase:
+  name: mariadb-openrc
+  pkgdesc: OpenRC mariadb init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/mariadb-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - mariadb
+    - openrc
+  provides:
+    - mysql-openrc
+    - init-mariadb
+  conflicts:
+    - init-mariadb
+  replaces:
+    - mysql-openrc
+  source:
+    - mariadb.initd
+    - mariadb-supervise.initd
+  sha256sums:
+    - 60b513205e767eaca9766e0d85ffd8489c3f9916bf9828dcef480e88731f5e80
+    - ca0dd5ba7c34c6213e769bac94ad06d5f851669928074974f6c63fdaced2a715
+pkgname:
+  - name: mariadb-openrc
+# generated with artixpkg 0.40.1-1-any
