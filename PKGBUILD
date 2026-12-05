@@ -1,15 +1,16 @@
 # Contributor: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=deluge-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261205
+pkgrel=1
 pkgdesc="${pkgname/-openrc//} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/deluge-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-deluge')
 depends=('openrc' 'deluge')
+makedepends=('artix-appstream-generator')
 conflicts=('init-deluge')
 backup=('etc/conf.d/deluged')
 source=("deluged".{confd,initd}
@@ -22,4 +23,6 @@ package() {
     install -Dm755 "${srcdir}"/deluged.initd "${pkgdir}"/etc/init.d/deluged
     install -Dm644 "${srcdir}"/deluged.confd "${pkgdir}"/etc/conf.d/deluged
     install -Dm755 "${srcdir}"/deluge-web.initd "${pkgdir}"/etc/init.d/deluge-web
+
+    artix-appstream-generator deluge openrc "${pkgdir}/usr/share/metainfo"
 }

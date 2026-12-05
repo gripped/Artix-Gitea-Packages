@@ -1,0 +1,36 @@
+---
+version: 20261205-1
+pkgbase:
+  name: deluge-openrc
+  pkgdesc: deluge/ OpenRC init
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/deluge-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - deluge
+  provides:
+    - init-deluge
+  conflicts:
+    - init-deluge
+  backup:
+    - etc/conf.d/deluged
+  source:
+    - deluged.confd
+    - deluged.initd
+    - deluge-web.initd
+  sha256sums:
+    - d26dfc890d33cd52e173739ff76341eadc9a1dfc39f2e7328cfc0795d6b2befd
+    - f485f43abc0c96d5dd4b08c6cc7afa9d801bcbb0cc16fb4bff44711918fae6b8
+    - 86b6f5ed159c136f12c91ec2aa593c07f309db305f31a9bf0ae1311572eafc82
+pkgname:
+  - name: deluge-openrc
+# generated with artixpkg 0.40.1-1-any
