@@ -6,7 +6,7 @@ pkgname=(
   pango
   pango-docs
 )
-pkgver=1.58.3
+pkgver=1.59.0
 pkgrel=1
 epoch=1
 pkgdesc="A library for layout and rendering of text"
@@ -37,7 +37,7 @@ makedepends=(
   python-docutils
 )
 source=("git+https://gitlab.gnome.org/GNOME/pango.git#tag=$pkgver")
-b2sums=('9f0e6a7eea2e8f90de706d3affe2857c0a3d244a092187afd23c5229fd974d6cbf4e909644e7fa1c8d06d54e55b225348f77f750a327ae20b7fbed002e01e14d')
+b2sums=('445be757fbc5e1ff6a00b1d1f8c37b8ec0f05d5f12674f1e62776030fa7bd05845bdf7b2840999a210ea0b17ba04ff410315ca9e38fea04add064253506d607d')
 
 prepare() {
   cd pango
