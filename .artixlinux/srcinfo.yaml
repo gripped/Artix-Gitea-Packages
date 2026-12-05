@@ -1,10 +1,10 @@
 ---
-version: 20261205-1
+version: 20261205-2
 pkgbase:
   name: alsa-utils-openrc
   pkgdesc: OpenRC alsa-utils init script
   pkgver: 20261205
-  pkgrel: 1
+  pkgrel: 2
   url: https://gitea.artixlinux.org/packages/alsa-utils-openrc
   arch:
     - any

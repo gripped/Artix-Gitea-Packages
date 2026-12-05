@@ -2,7 +2,7 @@
 
 pkgname=alsa-utils-openrc
 pkgver=20261205
-pkgrel=1
+pkgrel=2
 pkgdesc="OpenRC alsa-utils init script"
 arch=('any')
 url="https://gitea.artixlinux.org/packages/alsa-utils-openrc"
