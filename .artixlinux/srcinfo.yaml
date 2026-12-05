@@ -1,0 +1,30 @@
+---
+version: 20261205-1
+pkgbase:
+  name: bftpd-openrc
+  pkgdesc: OpenRC init script for bftpd
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/bftpd-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - bftpd
+  provides:
+    - init-bftpd
+  conflicts:
+    - init-bftpd
+  source:
+    - bftpd.initd
+  b2sums:
+    - 4a9f23e16e889e2fc78c5ec59d2ffea55db1aa55a0367f5e55f32e06a384108bac3317c632fbba3a58bb0fb609bddb5f3cae4ed784f27d81582f589b3a16c8fb
+pkgname:
+  - name: bftpd-openrc
+# generated with artixpkg 0.40.1-1-any
