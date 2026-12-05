@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=networkmanager-openrc
-pkgver=20210505
-pkgrel=6
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC networkmanager init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/networkmanager-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-networkmanager')
 depends=('openrc' 'networkmanager')
+makedepends=('artix-appstream-generator')
 conflicts=('init-networkmanager')
 backup=('etc/conf.d/NetworkManager')
 source=("NetworkManager".{initd,confd}
@@ -23,4 +24,6 @@ package() {
     install -Dm644 "${srcdir}"/NetworkManager.confd "${pkgdir}"/etc/conf.d/NetworkManager
 
     install -Dm755 "${srcdir}"/10-openrc-status "${pkgdir}"/etc/NetworkManager/dispatcher.d/10-openrc-status
+
+    artix-appstream-generator networkmanager openrc "${pkgdir}/usr/share/metainfo"
 }

@@ -1,0 +1,36 @@
+---
+version: 20261206-1
+pkgbase:
+  name: networkmanager-openrc
+  pkgdesc: OpenRC networkmanager init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/networkmanager-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - networkmanager
+  provides:
+    - init-networkmanager
+  conflicts:
+    - init-networkmanager
+  backup:
+    - etc/conf.d/NetworkManager
+  source:
+    - NetworkManager.initd
+    - NetworkManager.confd
+    - 10-openrc-status
+  sha256sums:
+    - eaf7d210540ed9f4c6b4ba81ddbb30a2aa5ce8b528057f7d64ce3478981f88e4
+    - 4594573f01fe5e04b6dde4525796acf909158591bdcefd662ec23fe0d1c3e1bd
+    - d32a21c0683cf7a09370b35b7e3d3b3f28f5d4d242ecde2c866cfb400b94bcbe
+pkgname:
+  - name: networkmanager-openrc
+# generated with artixpkg 0.40.1-1-any
