@@ -25,9 +25,9 @@ repos:
     packages: []
     debug: []
   world-gremlins:
-    version: 1.106.3-1
+    version: 1.106.4-1
     packages:
-      - tailscale-1.106.3-1-x86_64.pkg.tar.zst
+      - tailscale-1.106.4-1-x86_64.pkg.tar.zst
     debug: []
   world:
     version: 1.104.7-1
