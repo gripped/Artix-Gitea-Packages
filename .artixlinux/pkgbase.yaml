@@ -1,11 +1,11 @@
 ---
 actions:
-  addRepo: galaxy-gremlins
-  removeRepo: null
-  triggersBuild: true
+  addRepo: galaxy
+  removeRepo: galaxy-gremlins
+  triggersBuild: false
   triggersRebuild: false
   triggersRepoAdd: true
-  triggersRepoRemove: false
+  triggersRepoRemove: true
   triggersNoCheck: false
 repos:
   system-goblins:
@@ -49,15 +49,13 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
+    version: null
+    packages: []
+    debug: []
+  galaxy:
     version: 20261204-1
     packages:
       - archlinux-keyring-20261204-1-any.pkg.tar.zst
       - voa-verifiers-arch-20261204-1-any.pkg.tar.zst
-    debug: []
-  galaxy:
-    version: 20260909-1
-    packages:
-      - archlinux-keyring-20260909-1-any.pkg.tar.zst
-      - voa-verifiers-arch-20260909-1-any.pkg.tar.zst
     debug: []
 team: galaxy
