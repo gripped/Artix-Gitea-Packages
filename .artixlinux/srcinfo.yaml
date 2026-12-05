@@ -1,17 +1,19 @@
 ---
-version: 20260522-1
+version: 20261205-1
 pkgbase:
   name: gitea-runner-openrc
   pkgdesc: OpenRC gitea-runner init script
-  pkgver: 20260522
+  pkgver: 20261205
   pkgrel: 1
-  url: https://gitea.artixlinux.org/packages
+  url: https://gitea.artixlinux.org/packages/gitea-runner-openrc
   arch:
     - any
   groups:
     - openrc-world
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - gitea-runner
@@ -31,4 +33,4 @@ pkgbase:
     - 76c2a85b7657bc11d8042ff069527d03be043d9c28fd83e953d7b3ba6c26ca3d
 pkgname:
   - name: gitea-runner-openrc
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

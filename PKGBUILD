@@ -1,12 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=gitea-runner-openrc
-pkgver=20260522
+pkgver=20261205
 pkgrel=1
 pkgdesc="OpenRC gitea-runner init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/gitea-runner-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=(
     'init-gitea-runner'
@@ -14,6 +14,7 @@ provides=(
     'act-runner-openrc'
 )
 depends=('openrc' 'gitea-runner')
+makedepends=('artix-appstream-generator')
 conflicts=(
     'init-gitea-runner'
 )
@@ -27,5 +28,7 @@ sha256sums=('236b6a10d607cca568b9da64bb723ef6e4143528adfe79859354c8a383be0137'
 package() {
     install -Dm755 "${srcdir}"/gitea-runner.initd "${pkgdir}"/etc/init.d/gitea-runner
     install -Dm644 "${srcdir}"/gitea-runner.confd "${pkgdir}"/etc/conf.d/gitea-runner
+
+    artix-appstream-generator gitea-runner openrc "${pkgdir}/usr/share/metainfo"
 }
 
