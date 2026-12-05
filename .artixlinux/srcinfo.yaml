@@ -1,10 +1,10 @@
 ---
-version: 0.84.2-1.1
+version: 0.84.3-1
 pkgbase:
   name: vte3
   pkgdesc: Virtual Terminal Emulator widget
-  pkgver: 0.84.2
-  pkgrel: 1.1
+  pkgver: 0.84.3
+  pkgrel: 1
   url: https://gitlab.gnome.org/GNOME/vte
   arch:
     - x86_64
@@ -41,9 +41,9 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - git+https://gitlab.gnome.org/GNOME/vte.git#tag=0.84.2
+    - git+https://gitlab.gnome.org/GNOME/vte.git#tag=0.84.3
   b2sums:
-    - 6075d50037eef730aeb26fe8f03ef0e0b70658a37a99508210585320dddc5ee797615a258998a0eb19cb26f34541b8f0dfe47c197ca2cbb331937dde676eaf53
+    - 355a21bc3e87d6f15910dfa635df3112526c4abd52517add6cbb182ab7248df6aac7ace7531aeec02d37eae5a19497e3bd40958cfad8023ad66bd59b65eb3a96
 pkgname:
   - name: vte-common
     pkgdesc: Virtual Terminal Emulator widget (common files)
