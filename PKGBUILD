@@ -2,8 +2,8 @@
 
 pkgname=libmemcached-awesome
 _name=${pkgname/-awesome}
-pkgver=1.1.4
-pkgrel=5
+pkgver=1.2.0
+pkgrel=1
 pkgdesc="C/C++ client library and tools for the memcached server"
 arch=('x86_64')
 url="https://awesomized.github.io/libmemcached/"
@@ -24,15 +24,8 @@ options=('!debug') # some interaction with FIXTURES_OPTIONS_CONFIG makes it
                    # look in the wrong directory (/usr/src/..) for the file
 source=(
   https://github.com/awesomized/libmemcached/archive/$pkgver/$pkgname-$pkgver.tar.gz
-  $pkgname-1.1.4-memcapable-test.patch::https://github.com/awesomized/libmemcached/commit/664fada99d0260fc07c77b8514979fda2175e20c.patch
 )
-sha256sums=('c477e1f6510e1dc698e84f3717ce690a8f65b94c616ecaa62306cce0f5e3116a'
-            '0cb231caf77e3a94c357643317fcb0ebe98582632ed19a61a8aa72c98bcdec02')
-
-prepare() {
-  # Fix issue with bin/memcapable test: https://github.com/awesomized/libmemcached/issues/161
-  patch -Np1 -d $_name-$pkgver -i ../$pkgname-1.1.4-memcapable-test.patch
-}
+sha256sums=('c42a29e9898ae2827b83d81e9a58ae9fa2889d9e72da79886920ba2d7e67df08')
 
 build() {
   local cmake_options=(
