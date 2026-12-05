@@ -1,10 +1,10 @@
 ---
-version: 1:12.10.0-1
+version: 1:12.10.0-2
 pkgbase:
   name: libvirt
   pkgdesc: API for controlling virtualization engines (openvz,kvm,qemu,virtualbox,xen,etc)
   pkgver: 12.10.0
-  pkgrel: 1
+  pkgrel: 2
   epoch: 1
   url: https://libvirt.org/
   arch:
@@ -119,8 +119,10 @@ pkgbase:
     - etc/sasl2/libvirt.conf
   source:
     - git+https://gitlab.com/libvirt/libvirt.git#tag=v12.10.0
+    - fix-dnsmasq-permissions.patch
   sha256sums:
     - 54339227d75d6149f789612ea1d7bbef50d247787eb67a852eb5233c18490d50
+    - 9d3e812c16d49d443c51b38d20a29c549b5ff647f57e8f878ac0422024607fb9
 pkgname:
   - name: libvirt
     provides:

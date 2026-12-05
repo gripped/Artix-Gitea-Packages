@@ -7,7 +7,7 @@
 pkgname=(libvirt libvirt-storage-gluster libvirt-storage-iscsi-direct)
 epoch=1
 pkgver=12.10.0
-pkgrel=1
+pkgrel=2
 pkgdesc="API for controlling virtualization engines (openvz,kvm,qemu,virtualbox,xen,etc)"
 arch=('x86_64')
 url="https://libvirt.org/"
@@ -127,11 +127,14 @@ backup=(
 )
 source=(
   "git+https://gitlab.com/libvirt/libvirt.git#tag=v${pkgver}"
+  fix-dnsmasq-permissions.patch
 )
-sha256sums=('54339227d75d6149f789612ea1d7bbef50d247787eb67a852eb5233c18490d50')
+sha256sums=('54339227d75d6149f789612ea1d7bbef50d247787eb67a852eb5233c18490d50'
+            '9d3e812c16d49d443c51b38d20a29c549b5ff647f57e8f878ac0422024607fb9')
 
 prepare() {
   cd ${pkgname}
+  patch -Np1 < ../fix-dnsmasq-permissions.patch
   sed -i 's|/sysconfig/|/conf.d/|g' \
     src/remote/libvirtd.service.in \
     tools/{libvirt-guests.service,libvirt-guests.sh}.in \
