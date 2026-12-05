@@ -1,0 +1,34 @@
+---
+version: 20261205-1
+pkgbase:
+  name: haveged-openrc
+  pkgdesc: OpenRC haveged init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/haveged-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - haveged
+  provides:
+    - init-haveged
+  conflicts:
+    - init-haveged
+  backup:
+    - etc/conf.d/haveged
+  source:
+    - haveged.confd
+    - haveged.initd
+  sha256sums:
+    - e796a353534e8ec36b84a29ab4cbd738ebd18098efca5ed8d92b267a99dc58f6
+    - f2882c612006491f5e415f76660edc67d6fbbd33b70988930483f2784dc6c63c
+pkgname:
+  - name: haveged-openrc
+# generated with artixpkg 0.40.1-1-any

@@ -2,15 +2,16 @@
 # Maintainer: nous <nous@artixlinux.org>
 
 pkgname=haveged-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261205
+pkgrel=1
 pkgdesc="OpenRC haveged init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/haveged-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-haveged')
 depends=('openrc' 'haveged')
+makedepends=('artix-appstream-generator')
 conflicts=('init-haveged')
 backup=('etc/conf.d/haveged')
 source=("haveged."{confd,initd})
@@ -20,4 +21,6 @@ sha256sums=('e796a353534e8ec36b84a29ab4cbd738ebd18098efca5ed8d92b267a99dc58f6'
 package() {
 	install -Dm755 "${srcdir}"/haveged.initd "${pkgdir}"/etc/init.d/haveged
 	install -Dm644 "${srcdir}"/haveged.confd "${pkgdir}"/etc/conf.d/haveged
+
+	artix-appstream-generator haveged openrc "${pkgdir}/usr/share/metainfo"
 }
