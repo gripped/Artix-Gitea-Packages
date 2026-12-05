@@ -1,9 +1,9 @@
 ---
-version: 1.9.1-1
+version: 1.10.0-1
 pkgbase:
   name: timew
   pkgdesc: Timewarrior, A command line time tracking application
-  pkgver: 1.9.1
+  pkgver: 1.10.0
   pkgrel: 1
   url: https://timewarrior.net/
   install: timew.install
@@ -19,9 +19,11 @@ pkgbase:
     - 'task: Taskwarrior integration'
     - 'python: Holiday refresh script'
   source:
-    - https://github.com/GothenburgBitFactory/timewarrior/releases/download/v1.9.1/timew-1.9.1.tar.gz
+    - https://github.com/GothenburgBitFactory/timewarrior/releases/download/v1.10.0/timew-1.10.0.tar.gz
+    - https://github.com/GothenburgBitFactory/libshared/commit/98cf8096a2af2bf42f467294956fef04500c8ba8.patch
   sha256sums:
-    - 7ad34f95c0d61d356df55149f9479f8d9aaec417e5f57f2a1cc76ae2f8a3171b
+    - a9c9966cfd9fed6c4d4895dc2de530902e736608f4033799af4fe06edf0dd438
+    - 0ae6c4e8641553f14d18d445a95a4af950a039350f0cab14b76b7a49e89351b4
 pkgname:
   - name: timew
-# generated with artixpkg 0.37.1-1-any
+# generated with artixpkg 0.40.1-2.1-any
