@@ -11,9 +11,7 @@ pkgbase:
   groups:
     - openrc-world
   license:
-    - BSD-2-Clause
-  makedepends:
-    - artix-appstream-generator
+    - GPL-2.0-or-later
   depends:
     - greetd
     - openrc
