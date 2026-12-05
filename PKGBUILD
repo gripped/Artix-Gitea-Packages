@@ -2,7 +2,7 @@
 
 _name=cmocka
 pkgname=lib32-cmocka
-pkgver=2.0.2
+pkgver=2.0.4
 pkgrel=1
 pkgdesc='Elegant unit testing framework for C with support for mock objects'
 url='https://cmocka.org/'
@@ -16,9 +16,9 @@ makedepends=(cmake)
 provides=(libcmocka.so)
 options=(!lto)
 source=(https://cmocka.org/files/2.0/$_name-$pkgver.tar.xz{,.asc})
-sha512sums=('d02d65f0881f18f30b9e46c325acfa349261339daa2c1bf3a4e6360976f13b31588e997415197220f6def156f77d9864994d4e3cfd09c8f16a8594d0a4789a16'
+sha512sums=('41aa9be402886145488c0dcb5465d3c0210c60a231a63bd8123e67c0aea5cb8a1a55e0fcb54f6337e6ca588b694387cd0e76996d6d9d559294b380494c7188da'
             'SKIP')
-b2sums=('03bb0558c5bdb0d7ea222ae0e6a710106e63d3eb62333c91864488a33745120ab82f395388a984a9bd95ed1aedf228ee1ea42671ca6ae0112d33b7b06bf385c2'
+b2sums=('301be00528372915f6e09e3a53afc8351980b1f53000f698e58fede68cb87a2864d3e573a6ee764dd592a33603fe6fa8c729912dd7ff442adc5e3dcedbf3d3b4'
         'SKIP')
 validpgpkeys=('8DFF53E18F2ABC8D8F3C92237EE0FC4DCC014E3D') # Andreas Schneider <asn@cryptomilk.org>
 
