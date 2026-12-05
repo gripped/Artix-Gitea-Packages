@@ -1,15 +1,16 @@
 # Maintainer: artist for Artix Linux
 
 pkgname=apache-openrc
-pkgver=20241206
+pkgver=20261205
 pkgrel=1
 pkgdesc="OpenRC apache init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/apache-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-apache')
 depends=('apache' 'openrc')
+makedepends=('artix-appstream-generator')
 conflicts=('init-apache')
 backup=('etc/conf.d/httpd')
 source=("httpd.initd"
@@ -20,4 +21,6 @@ sha256sums=('583f7e0ad6b66429768ee4bbd923dc10a9ab1e6b5c1ae7fbddd30871ba33ec83'
 package() {
 	install -Dm755 "${srcdir}"/httpd.initd "${pkgdir}"/etc/init.d/httpd
 	install -Dm644 "${srcdir}"/httpd.confd "${pkgdir}"/etc/conf.d/httpd
+
+	artix-appstream-generator apache openrc "${pkgdir}/usr/share/metainfo"
 }
