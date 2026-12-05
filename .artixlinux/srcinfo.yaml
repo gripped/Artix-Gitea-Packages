@@ -1,10 +1,10 @@
 ---
-version: 26.09.4-2
+version: 26.09.5-1
 pkgbase:
   name: anki
   pkgdesc: A smart spaced repetition flashcard program
-  pkgver: 26.09.4
-  pkgrel: 2
+  pkgver: 26.09.5
+  pkgrel: 1
   url: https://apps.ankiweb.net/
   arch:
     - x86_64
@@ -49,7 +49,7 @@ pkgbase:
     - 'mplayer: play sound'
     - 'texlive-most: render LaTex in cards'
   source:
-    - git+https://github.com/ankitects/anki.git#tag=26.09.4
+    - git+https://github.com/ankitects/anki.git#tag=26.09.5
     - git+https://github.com/ankitects/anki-core-i18n.git
     - git+https://github.com/ankitects/anki-desktop-ftl.git
     - no-update.patch
@@ -59,7 +59,7 @@ pkgbase:
     - reproducible-sveltekit.patch
     - fix-d3-transition.patch
   b2sums:
-    - 353dac798806a5e34c380dc22a74844e4b1477d287086643bc1ae3909360369294c221461c335a690bb7882252f9d57423e2a6a958b216331a170fdb8e5a8da5
+    - b5b6b458c6b26980c05c821ad2a33ead9a563dad8265a84f822af3565069f12a09ad830aa492243dde83c211ba44c743a4b90badaee4358f9cadcfa72d2df07e
     - SKIP
     - SKIP
     - 0f3ce855e9eaea67ef461668c296ae08cad0d31a7a2bf9ea7006220b44c2cb2e132dfb656140828141fbf21dde2b686a4a3248b92bb3fa46217f1a987425ffa3
@@ -70,4 +70,4 @@ pkgbase:
     - f568bd95778fca88831b3db6aa4fee4e14a428369bf98e6a16ff23e7430585b3ad00ba48b4579c1c72d29956096a2ac19d7e9527bb14f03b02f36900afd46201
 pkgname:
   - name: anki
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

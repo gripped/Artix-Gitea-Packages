@@ -11,8 +11,8 @@
 # Contributor: Dave Pretty <david dot pretty at gmail dot com>
 
 pkgname=anki
-pkgver=26.09.4
-pkgrel=2
+pkgver=26.09.5
+pkgrel=1
 pkgdesc="A smart spaced repetition flashcard program"
 arch=('x86_64')
 url="https://apps.ankiweb.net/"
@@ -69,7 +69,7 @@ source=(
   "reproducible-sveltekit.patch"
   "fix-d3-transition.patch"
 )
-b2sums=('353dac798806a5e34c380dc22a74844e4b1477d287086643bc1ae3909360369294c221461c335a690bb7882252f9d57423e2a6a958b216331a170fdb8e5a8da5'
+b2sums=('b5b6b458c6b26980c05c821ad2a33ead9a563dad8265a84f822af3565069f12a09ad830aa492243dde83c211ba44c743a4b90badaee4358f9cadcfa72d2df07e'
         'SKIP'
         'SKIP'
         '0f3ce855e9eaea67ef461668c296ae08cad0d31a7a2bf9ea7006220b44c2cb2e132dfb656140828141fbf21dde2b686a4a3248b92bb3fa46217f1a987425ffa3'
