@@ -1,12 +1,12 @@
 ---
 team: galaxy
 actions:
-  addRepo: galaxy-gremlins
-  removeRepo: null
-  triggersBuild: true
+  addRepo: galaxy
+  removeRepo: galaxy-gremlins
+  triggersBuild: false
   triggersRebuild: false
   triggersRepoAdd: true
-  triggersRepoRemove: false
+  triggersRepoRemove: true
   triggersNoCheck: false
 repos:
   system-goblins:
@@ -51,12 +51,11 @@ repos:
       - vhba-module-20260313-60-x86_64.pkg.tar.zst
     debug: []
   galaxy-gremlins:
+    version: null
+    packages: []
+    debug: []
+  galaxy:
     version: 20260313-63
     packages:
       - vhba-module-20260313-63-x86_64.pkg.tar.zst
-    debug: []
-  galaxy:
-    version: 20260313-62
-    packages:
-      - vhba-module-20260313-62-x86_64.pkg.tar.zst
     debug: []
