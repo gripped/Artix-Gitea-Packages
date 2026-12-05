@@ -1,0 +1,30 @@
+---
+version: 20261205-1
+pkgbase:
+  name: greetd-openrc
+  pkgdesc: OpenRC greetd init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/greetd-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - BSD-2-Clause
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - greetd
+    - openrc
+  provides:
+    - init-displaymanager
+  conflicts:
+    - init-displaymanager
+  source:
+    - greetd.initd
+  sha256sums:
+    - 3d2881bd0238fe4c56604644bae2f900977c99859cb54c85a252324e9749d9d8
+pkgname:
+  - name: greetd-openrc
+# generated with artixpkg 0.40.1-1-any
