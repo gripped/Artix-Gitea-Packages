@@ -1,0 +1,34 @@
+---
+version: 20261205-1
+pkgbase:
+  name: gitea-openrc
+  pkgdesc: OpenRC Gitea init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/gitea-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - gitea
+  provides:
+    - init-gitea
+  conflicts:
+    - init-gitea
+  backup:
+    - etc/conf.d/gitea
+  source:
+    - gitea.confd
+    - gitea.initd
+  sha256sums:
+    - 1ae952b4401b88d495106bb3d31314376ec3283e3a15d03405abda1af00397a0
+    - 4d88928af6d78aed295585705facd2121ccd913ead0e93c44bf2a378debf1042
+pkgname:
+  - name: gitea-openrc
+# generated with artixpkg 0.40.1-1-any
