@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=dhcp-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261205
+pkgrel=1
 pkgdesc="OpenRC dhcp init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/dhcp-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-dhcp')
 depends=('openrc' 'dhcp')
+makedepends=('artix-appstream-generator')
 conflicts=('init-dhcp')
 backup=('etc/conf.d/dhcpd'
         'etc/conf.d/dhcrelay'
@@ -33,5 +34,7 @@ package() {
 
     install -Dm644 "${srcdir}"/dhcrelay6.confd "${pkgdir}"/etc/conf.d/dhcrelay6
     install -Dm755 "${srcdir}"/dhcrelay.initd "${pkgdir}"/etc/init.d/dhcrelay6
+
+    artix-appstream-generator dhcp openrc "${pkgdir}/usr/share/metainfo"
 }
 
