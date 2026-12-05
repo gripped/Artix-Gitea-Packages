@@ -1,9 +1,9 @@
 ---
-version: 412-1
+version: 413-1
 pkgbase:
   name: xterm
   pkgdesc: X Terminal Emulator
-  pkgver: 412
+  pkgver: 413
   pkgrel: 1
   url: https://invisible-island.net/xterm/
   arch:
@@ -30,11 +30,11 @@ pkgbase:
     - 'luit: locale converter for -lc option'
     - 'xorg-mkfontscale: font scaling'
   source:
-    - xterm::git+https://github.com/ThomasDickey/xterm-snapshots.git?signed#tag=xterm-412
+    - xterm::git+https://github.com/ThomasDickey/xterm-snapshots.git?signed#tag=xterm-413
   validpgpkeys:
     - 19882D92DDA4C400C22C0D56CC2AF4472167BE03
   b2sums:
-    - b8dfe4ad744d3d2c0789d122cc1569791c57657d5e50ed8db79f982b016c55fed66466f3a99aa75b887330c479107f0377afc1ddc8f9a2df7081d3febba8bd52
+    - 389409e6b5052096ec5dabb72a093f33cca866b560195de62c0b05c4c9ea1f95ea84a7e5bb4f30adaecf0e78e539a5e16137375b885f1abbd5547121ef3cdeef
 pkgname:
   - name: xterm
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-2.1-any
