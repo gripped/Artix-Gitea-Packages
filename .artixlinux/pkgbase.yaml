@@ -1,6 +1,6 @@
 ---
 actions:
-  addRepo: world
+  addRepo: world-goblins
   removeRepo: null
   triggersBuild: true
   triggersRebuild: false
@@ -21,9 +21,9 @@ repos:
     packages: []
     debug: []
   world-goblins:
-    version: 9.7.2-2
+    version: 9.7.2-4
     packages:
-      - vtk-9.7.2-2-x86_64.pkg.tar.zst
+      - vtk-9.7.2-4-x86_64.pkg.tar.zst
     debug: []
   world-gremlins:
     version: null
