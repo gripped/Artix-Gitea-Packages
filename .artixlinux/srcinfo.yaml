@@ -1,0 +1,31 @@
+---
+version: 20261205-1
+pkgbase:
+  name: colord-openrc
+  pkgdesc: Colord openrc init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - colord
+  provides:
+    - init-colord
+  conflicts:
+    - systemd-svsvcompat
+    - init-colord
+  source:
+    - colord.initd
+  sha256sums:
+    - 7bc342ad01d52c03d05d1572662c8f37b5ce7c93aab91739976f26b29430cadb
+pkgname:
+  - name: colord-openrc
+# generated with artixpkg 0.40.1-1-any
