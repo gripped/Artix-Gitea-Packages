@@ -2,7 +2,7 @@
 
 _pkgbasename=libxrender
 pkgname=lib32-$_pkgbasename
-pkgver=0.9.12
+pkgver=0.9.13
 pkgrel=1
 pkgdesc="X Rendering Extension client library (32-bit)"
 arch=('x86_64')
@@ -11,9 +11,9 @@ license=('custom')
 depends=('lib32-libx11>=1.3.4' $_pkgbasename)
 makedepends=('pkgconfig' 'gcc-multilib' 'xorgproto')
 source=(${url}/releases/individual/lib/libXrender-${pkgver}.tar.xz{,.sig})
-sha256sums=('b832128da48b39c8d608224481743403ad1691bf4e554e4be9c174df171d1b97'
+sha256sums=('3fe88c609df6782e1e7af2e4de36b2563d70cd70ff7dcb1cda561ad64912bb64'
             'SKIP')
-validpgpkeys=('4A193C06D35E7C670FA4EF0BA2FB9E081F2D130E') #Alan Coopersmith <alan.coopersmith@oracle.com>
+validpgpkeys=('3AB285232C46AE43D8E192F4DAB0F78EA6E7E2D2') # Alan Coopersmith <alan.coopersmith@oracle.com>
 validpgpkeys+=('C41C985FDCF1E5364576638B687393EE37D128F8') # Matthieu Herrb <matthieu.herrb@laas.fr>
 
 build() {
