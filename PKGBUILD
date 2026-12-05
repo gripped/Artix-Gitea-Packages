@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=lirc-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261205
+pkgrel=1
 pkgdesc="OpenRC lirc init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/lirc-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-lirc')
 depends=('openrc' 'lirc')
+makedepends=('artix-appstream-generator')
 conflicts=('init-lirc')
 backup=('etc/conf.d/lircd'
         'etc/conf.d/irexec'
@@ -29,4 +30,6 @@ package() {
         install -Dm755 "$srcdir/$_i.initd" "$pkgdir/etc/init.d/$_i"
         install -Dm644 "$srcdir/$_i.confd" "$pkgdir/etc/conf.d/$_i"
     done
+
+    artix-appstream-generator lirc openrc "${pkgdir}/usr/share/metainfo"
 }
