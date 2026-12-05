@@ -1,0 +1,44 @@
+---
+version: 20261205-1
+pkgbase:
+  name: lm_sensors-openrc
+  pkgdesc: OpenRC lm_sensors init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/lm_sensors-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - lm_sensors
+  provides:
+    - init-lm_sensors
+  conflicts:
+    - init-lm_sensors
+  backup:
+    - etc/conf.d/sensord
+    - etc/conf.d/fancontrol
+    - etc/conf.d/lm_sensors
+  source:
+    - sensord.confd
+    - sensord.initd
+    - fancontrol.confd
+    - fancontrol.initd
+    - lm_sensors.confd
+    - lm_sensors.initd
+  sha256sums:
+    - 0ce54c9c9055165ed87a348fa6a967a62ee228a0e1a42193bb577cd47d6cb0b0
+    - c2555624a5fc3776127d646d16c16ad5acf2e7e6bbc341dc1ed315557bd68d4f
+    - edffd2c89102a02e576dfa20d9c49a3e10f1f3b747e843fca63a8fe49c0a60ed
+    - 66caa430fc2e01c3106eb3f97e9ebb74f070d33ef88a3029dc8714b1e4690299
+    - 148c840ba5e701f6983bba2ebae6a087e8bf3e2b8276f09bc03ae3eadc011220
+    - 2bef0fc5ef25ba9035d190ae5c6b785eacf62a85c8c49f2e895bab26c9d2e759
+pkgname:
+  - name: lm_sensors-openrc
+# generated with artixpkg 0.40.1-1-any
