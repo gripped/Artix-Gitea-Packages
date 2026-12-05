@@ -1,0 +1,34 @@
+---
+version: 20261205-1
+pkgbase:
+  name: avahi-openrc
+  pkgdesc: OpenRC avahi init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/avahi-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - avahi
+    - openrc
+  provides:
+    - init-avahi
+  conflicts:
+    - init-avahi
+  source:
+    - avahi-daemon.initd
+    - avahi-dnsconfd.initd
+    - autoipd-openrc.sh
+  sha256sums:
+    - 0e6513b19d79edfe8d3a124e15fe48ee3cfa073fa93971c2265d82c4df7caa10
+    - a359e718f6c0be654ded4f27e2215067564358d43e17d9a99d5d65c8379eb815
+    - 064a4cedc00f67e93a6f2ef99489e2614305a673a75a2135010283e99da6d6bf
+pkgname:
+  - name: avahi-openrc
+# generated with artixpkg 0.40.1-1-any

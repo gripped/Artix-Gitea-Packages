@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=avahi-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261205
+pkgrel=1
 pkgdesc="OpenRC avahi init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/avahi-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-avahi')
 depends=('avahi' 'openrc')
+makedepends=('artix-appstream-generator')
 conflicts=('init-avahi')
 source=('avahi-daemon.initd'
         'avahi-dnsconfd.initd'
@@ -23,4 +24,6 @@ package() {
 	install -Dm755 "${srcdir}"/avahi-dnsconfd.initd "${pkgdir}"/etc/init.d/avahi-dnsconfd
 
 	install -Dm755 autoipd-openrc.sh "${pkgdir}"/usr/lib/netifrc/net/autoipd.sh
+
+	artix-appstream-generator avahi openrc "${pkgdir}/usr/share/metainfo"
 }
