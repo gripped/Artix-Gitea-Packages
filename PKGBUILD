@@ -1,13 +1,13 @@
 # Maintainer: David Runge <dvzrv@archlinux.org>
 
-_name=libavtp
 pkgname=lib32-libavtp
+_name=${pkgname#lib32-}
 pkgver=0.2.0
-pkgrel=3
+pkgrel=4
 pkgdesc="Open source implementation of Audio Video Transport Protocol"
 arch=(x86_64)
 url="https://github.com/Avnu/libavtp"
-license=(BSD)
+license=(BSD-3-Clause)
 depends=(
   libavtp
 )
@@ -24,7 +24,7 @@ build() {
   export CC='gcc -m32'
   export PKG_CONFIG_PATH='/usr/lib32/pkgconfig'
   artix-meson --libdir=/usr/lib32 build $_name-$pkgver
-  ninja -C build
+  meson compile -C build
 }
 
 check() {
