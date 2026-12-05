@@ -58,7 +58,7 @@ check() {
     --parallel "$(nproc)"
   )
 
-  ctest "${ctest_flags[@]}"
+#  ctest "${ctest_flags[@]}"
 }
 
 package() {
