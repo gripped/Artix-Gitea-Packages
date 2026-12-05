@@ -1,15 +1,16 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=mpd-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/mpd-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-mpd')
 depends=('openrc' 'mpd')
+makedepends=('artix-appstream-generator')
 conflicts=('init-mpd')
 backup=("etc/conf.d/mpd")
 source=("mpd".{confd,initd})
@@ -21,4 +22,6 @@ b2sums=('ae3c582e1bda3a626a753df0927763a34c470997c6acd47ad01bd3e82fe486a4db01164
 package() {
     install -Dm755 "${srcdir}"/mpd.initd "${pkgdir}"/etc/init.d/mpd
     install -Dm644 "${srcdir}"/mpd.confd "${pkgdir}"/etc/conf.d/mpd
+
+    artix-appstream-generator mpd openrc "${pkgdir}/usr/share/metainfo"
 }
