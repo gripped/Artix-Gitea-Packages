@@ -1,0 +1,30 @@
+---
+version: 20261205-1
+pkgbase:
+  name: fuse-openrc
+  pkgdesc: OpenRC fuse init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/fuse-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - fuse
+  provides:
+    - init-fuse
+  conflicts:
+    - init-fuse
+  source:
+    - fuse.initd
+  sha256sums:
+    - 294ac5f4d08cab106c42529cb10717a61a8b7158a1f429094f8543f13678ee9f
+pkgname:
+  - name: fuse-openrc
+# generated with artixpkg 0.40.1-1-any
