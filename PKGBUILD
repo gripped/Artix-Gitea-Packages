@@ -4,15 +4,16 @@
 
 
 pkgname=acpid-openrc
-pkgver=20210506
+pkgver=20261205
 pkgrel=1
 pkgdesc="OpenRC acpid init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/acpid-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 provides=('init-acpid')
 depends=('openrc' 'acpid')
+makedepends=('artix-appstream-generator')
 conflicts=('init-acpid')
 backup=('etc/conf.d/acpid')
 source=("acpid.confd"
@@ -23,4 +24,6 @@ sha256sums=('3755d4eb8bb64a1304e5defedb949305ac550565da36fe4f94d5f31beee821ba'
 package() {
     install -Dm755 "$srcdir/acpid.initd" "$pkgdir/etc/init.d/acpid"
     install -Dm644 "$srcdir/acpid.confd" "$pkgdir/etc/conf.d/acpid"
+
+    artix-appstream-generator acpid openrc "${pkgdir}/usr/share/metainfo"
 }
