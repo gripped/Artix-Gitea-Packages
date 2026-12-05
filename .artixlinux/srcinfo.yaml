@@ -1,0 +1,34 @@
+---
+version: 20261205-1
+pkgbase:
+  name: lighttpd-openrc
+  pkgdesc: OpenRC lighttpd init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/lighttpd-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - lighttpd
+  provides:
+    - init-lighttpd
+  conflicts:
+    - init-lighttpd
+  backup:
+    - etc/conf.d/lighttpd
+  source:
+    - lighttpd.confd
+    - lighttpd.initd
+  sha256sums:
+    - 0be7c9c04ce508cbefb3e913951d83c5ed7f0e01fe5aebcf3a5071f30ef3dbc2
+    - e0a1c19fdda0254d37d9298d0b87f5b04c169d42584d657c2987ed3c41fab3d5
+pkgname:
+  - name: lighttpd-openrc
+# generated with artixpkg 0.40.1-1-any
