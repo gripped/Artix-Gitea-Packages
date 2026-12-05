@@ -1,0 +1,30 @@
+---
+version: 20261205-1
+pkgbase:
+  name: lightdm-openrc
+  pkgdesc: OpenRC lightdm init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/lightdm-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - lightdm
+    - openrc
+  provides:
+    - init-displaymanager
+  conflicts:
+    - init-displaymanager
+  source:
+    - lightdm.initd
+  sha256sums:
+    - a33a505b49088a5d5c8388da03c826e40699694fcbfd22775b15a957a07880dc
+pkgname:
+  - name: lightdm-openrc
+# generated with artixpkg 0.40.1-1-any
