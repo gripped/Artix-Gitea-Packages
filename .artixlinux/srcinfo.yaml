@@ -1,0 +1,34 @@
+---
+version: 20261205-1
+pkgbase:
+  name: metalog-openrc
+  pkgdesc: OpenRC metalog init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/metalog-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - metalog
+  provides:
+    - init-metalog
+  conflicts:
+    - init-metalog
+  backup:
+    - etc/conf.d/metalog
+  source:
+    - metalog.confd
+    - metalog.initd
+  sha256sums:
+    - dd9d30a6c22dca6d072a9c63e1494d3d0a26709a5f045ce5985642933fe24efc
+    - 70d354651aaa7683afc98181b596009fc562c90cc6b6f9d3afd68c58fcf47402
+pkgname:
+  - name: metalog-openrc
+# generated with artixpkg 0.40.1-1-any
