@@ -1,11 +1,11 @@
 ---
-version: 20261205-1
+version: 20261205-2
 pkgbase:
   name: colord-openrc
   pkgdesc: Colord openrc init script
   pkgver: 20261205
-  pkgrel: 1
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  pkgrel: 2
+  url: https://gitea.artixlinux.org/packages/colord-openrc
   arch:
     - any
   groups:

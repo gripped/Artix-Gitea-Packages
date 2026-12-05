@@ -2,10 +2,10 @@
 
 pkgname=colord-openrc
 pkgver=20261205
-pkgrel=1
+pkgrel=2
 arch=('any')
 pkgdesc="Colord openrc init script"
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
+url="https://gitea.artixlinux.org/packages/colord-openrc"
 license=('GPL-2.0-or-later')
 conflicts=('systemd-svsvcompat' 'init-colord')
 provides=('init-colord')
