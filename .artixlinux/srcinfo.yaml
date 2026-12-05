@@ -1,0 +1,31 @@
+---
+version: 20261205-1
+pkgbase:
+  name: cups-openrc
+  pkgdesc: OpenRC cups init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/cups-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - cups
+    - openrc
+    - avahi-openrc
+  provides:
+    - init-cups
+  conflicts:
+    - init-cups
+  source:
+    - cupsd.initd
+  sha256sums:
+    - d808de1c4c21fc5bfbf5d5182d89d31bb6fb1e9e115bcab627d669b964bc7222
+pkgname:
+  - name: cups-openrc
+# generated with artixpkg 0.40.1-1-any
