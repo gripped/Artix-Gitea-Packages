@@ -1,0 +1,37 @@
+---
+version: 20261205-1
+pkgbase:
+  name: clamav-openrc
+  pkgdesc: Clamav openrc init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/clamav-openrc
+  install: clamd.install
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-only
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - acpid-openrc
+    - clamav
+  optdepends:
+    - clamav-unofficial-sigs
+  provides:
+    - init-clamav
+  conflicts:
+    - init-clamav
+  source:
+    - clamd.initd
+    - clamd.confd
+    - clamd.install
+  sha256sums:
+    - 25a490ac731c58b7bc17fa219e7a848250d4015006e34c0716476b5e5954fb0a
+    - 28ebd47810b0568fc7692218867d6804a1df70290681462f5555e230ca817732
+    - 6f3e2dead94b056ff8a85575d3681f63b13c388a11e4b995822a8c09a12fbed8
+pkgname:
+  - name: clamav-openrc
+# generated with artixpkg 0.40.1-1-any

@@ -1,15 +1,16 @@
 # Maintainer: Nathan Owens <ndowens @ artixlinux.org>
 
 pkgname=clamav-openrc
-pkgver=20210506
+pkgver=20261205
 pkgrel=1
 pkgdesc="Clamav openrc init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('APACHE')
+url="https://gitea.artixlinux.org/packages/clamav-openrc"
+license=('GPL-2.0-only')
 groups=('openrc-world')
 provides=('init-clamav')
 depends=('acpid-openrc' 'clamav')
+makedepends=('artix-appstream-generator')
 optdepends=('clamav-unofficial-sigs')
 conflicts=('init-clamav')
 source=('clamd.initd'
@@ -23,4 +24,6 @@ install=clamd.install
 package() {
     install -Dm644 "${srcdir}"/clamd.confd "${pkgdir}"/etc/conf.d/clamd
     install -Dm755 "${srcdir}"/clamd.initd "${pkgdir}"/etc/init.d/clamd
+
+    artix-appstream-generator clamav openrc "${pkgdir}/usr/share/metainfo"
 }
