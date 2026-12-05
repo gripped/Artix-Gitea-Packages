@@ -5,7 +5,7 @@
 
 _name=mime-types
 pkgname=ruby-mime-types
-pkgver=3.7.0
+pkgver=3.7.1
 pkgrel=1
 pkgdesc='MIME Content-Type database'
 arch=('any')
@@ -16,7 +16,7 @@ makedepends=('ruby-rdoc')
 checkdepends=('ruby-rake' 'ruby-hoe' 'ruby-minitest'{,-hooks})
 options=('!emptydirs')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/mime-types/$_name/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('afabe971c4d24a3c1419cb5fdecd541becda8ea6b78c451f410223fb65f33b09')
+sha256sums=('67c5bb338f35f3e1467615874af7f6024960e2f896732c5006517e901fd674f5')
 
 prepare() {
   cd "${pkgname}-${pkgver}"
@@ -29,6 +29,9 @@ prepare() {
 
   # trusted releases don't exist yet
   sed '/trusted_release/d' -i Rakefile
+
+  # check() needs History.txt to succeed but it's called CHANGELOG.md
+  cp CHANGELOG.md History.txt
 }
 
 build() {
@@ -45,32 +48,6 @@ build() {
     --no-user-install \
     --build-root "tmp_install" \
     "${_name}-${pkgver}.gem"
-
-  # remove unrepreducible files
-  rm --force --recursive --verbose \
-    "tmp_install/${_gemdir}/cache/" \
-    "tmp_install/${_gemdir}/gems/${_name}-${pkgver}/vendor/" \
-    "tmp_install/${_gemdir}/doc/${_name}-${pkgver}/ri/ext/"
-
-  find "tmp_install/${_gemdir}/gems/" \
-    -type f \
-    \( \
-      -iname "*.o" -o \
-      -iname "*.c" -o \
-      -iname "*.so" -o \
-      -iname "*.time" -o \
-      -iname "gem.build_complete" -o \
-      -iname "Makefile" \
-    \) \
-    -delete
-
-  find "tmp_install/${_gemdir}/extensions/" \
-    -type f \
-    \( \
-      -iname "mkmf.log" -o \
-      -iname "gem_make.out" \
-    \) \
-    -delete
 }
 
 check() {
