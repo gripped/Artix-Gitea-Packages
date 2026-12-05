@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=alsa-utils-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261205
+pkgrel=1
 pkgdesc="OpenRC alsa-utils init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/alsa-utils-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-alsa-utils')
 depends=('openrc' 'alsa-utils')
+makedepends=('artix-appstream-generator')
 conflicts=('init-alsa-utils')
 backup=('etc/conf.d/alsasound')
 source=("alsasound.confd"
@@ -20,5 +21,6 @@ sha256sums=('d1c55400b701a72dcb8bb85e016b5013fa3eb6a2766ffc20dae278d0ee4c1a43'
 package() {
     install -Dm755 "${srcdir}"/alsasound.initd "${pkgdir}"/etc/init.d/alsasound
     install -Dm644 "${srcdir}"/alsasound.confd "${pkgdir}"/etc/conf.d/alsasound
-}
 
+    artix-appstream-generator acpid openrc "${pkgdir}/usr/share/metainfo"
+}

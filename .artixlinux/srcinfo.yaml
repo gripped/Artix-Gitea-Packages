@@ -1,0 +1,34 @@
+---
+version: 20261205-1
+pkgbase:
+  name: alsa-utils-openrc
+  pkgdesc: OpenRC alsa-utils init script
+  pkgver: 20261205
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/alsa-utils-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - alsa-utils
+  provides:
+    - init-alsa-utils
+  conflicts:
+    - init-alsa-utils
+  backup:
+    - etc/conf.d/alsasound
+  source:
+    - alsasound.confd
+    - alsasound.initd
+  sha256sums:
+    - d1c55400b701a72dcb8bb85e016b5013fa3eb6a2766ffc20dae278d0ee4c1a43
+    - 40c9f0e8d00b88ebd28bba9dcd91323549a77aeda12a5a86c532bddca7dae8d1
+pkgname:
+  - name: alsa-utils-openrc
+# generated with artixpkg 0.40.1-1-any
