@@ -52,7 +52,6 @@ depends=(
   libx11
   libxml2
   libxslt
-  llama-cpp
   opencv
   perl
   perl-image-exiftool
@@ -104,7 +103,7 @@ build() {
     -DENABLE_KFILEMETADATASUPPORT=ON \
     -DENABLE_MEDIAPLAYER=ON \
     -DENABLE_AKONADICONTACTSUPPORT=ON \
-    -DENABLE_NLSEARCH_LLAMACPP=ON \
+    -DENABLE_MYSQLSUPPORT=ON \
     -DENABLE_APPSTYLES=ON
   cmake --build build
 }
