@@ -7,7 +7,7 @@ pkgbase=lib32-nss
 pkgname=(
   lib32-nss
 )
-pkgver=3.134
+pkgver=3.135
 pkgrel=1
 pkgdesc="Network Security Services (32-bit)"
 url="https://firefox-source-docs.mozilla.org/security/nss/index.html"
@@ -30,7 +30,7 @@ source=(
   "hg+https://hg.mozilla.org/projects/nss#tag=NSS_${pkgver//./_}_RTM"
   0001-Hack-mpi_x86.s-to-work-with-fno-plt.patch
 )
-b2sums=('83a82d2ddb3275859e32128c085ef12a94c1de28b293ca38961c8e68fdbc1df82abc5a22ab45b7d29e4bf30c29d3f5c5cbed2c4de46cfe795c270c8cc2ce7bff'
+b2sums=('0b5e2f99a75c663e6f117230e55b5e8b2ad181e666ab354a2be1bb8739659728f4de8051aab8500f63fb47ae223e6908399c5451616436e90b57fa8504022094'
         '6d7bfcfc2b7681ca24b220b8f07d55e305342ee4e3475a221f71d21c83b5a5e998ef9e2779ca1c76d9075a80de0f42a7f97565ab568dc47530ee2accc9eec966')
 
 prepare() {
