@@ -2,7 +2,7 @@
 # Contributor: dec05eba <dec05eba@protonmail.com>
 
 pkgname=gpu-screen-recorder-notification
-pkgver=1.3.9
+pkgver=1.3.11
 pkgrel=1
 pkgdesc='Notification in the style of ShadowPlay'
 arch=(x86_64)
@@ -27,7 +27,7 @@ depends=(
   freetype2
 )
 source=(git+https://repo.dec05eba.com/gpu-screen-recorder-notification#tag=${pkgver})
-sha512sums=('de93cf041b1bac9539a215a5c5f1737b06aa7b44ba5e51bc371ca20d277d1f5a62053ed5e9647d8876f951c4c02ec30f16ec893cefaebf6eb0d75da80b01a344')
+sha512sums=('fb5b6fd648206d7b4ef1c6cfb954a03c8512e2bb16333a3735237dd9e61adad55883c4298c96c610d4308a2736a61ffe821601f8e30659a8a957133d4ba94666')
 
 build() {
   cd "$srcdir"/$pkgname
