@@ -1,0 +1,30 @@
+---
+version: 20261206-1
+pkgbase:
+  name: postfix-openrc
+  pkgdesc: OpenRC postfix init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/postfix-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - postfix
+  provides:
+    - init-postfix
+  conflicts:
+    - init-postfix
+  source:
+    - postfix.initd
+  sha256sums:
+    - cea6c685c6a8f933cbcc0db80cf59b896b1c619863d2c8a8cd4faedbe2704962
+pkgname:
+  - name: postfix-openrc
+# generated with artixpkg 0.40.1-1-any
