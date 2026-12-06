@@ -1,9 +1,9 @@
 ---
-version: 5.6-1
+version: 5.7-1
 pkgbase:
   name: libhx
   pkgdesc: A library providing queue, tree, I/O and utility functions
-  pkgver: 5.6
+  pkgver: 5.7
   pkgrel: 1
   url: https://inai.de/projects/libhx/
   arch:
@@ -16,12 +16,12 @@ pkgbase:
   provides:
     - libHX.so
   source:
-    - https://inai.de/files/libhx/libHX-5.6.tar.zst
-    - https://inai.de/files/libhx/libHX-5.6.tar.asc
+    - https://inai.de/files/libhx/libHX-5.7.tar.zst
+    - https://inai.de/files/libhx/libHX-5.7.tar.asc
   validpgpkeys:
     - 2BDA563E9DDE46AF71CC171DAEB6941A2F9C9944
   sha256sums:
-    - 0e86fedea7552f61cfdc8281f51fa696f4978ee35011780521b9cfd8130b40c8
+    - e923f8c07ead0a2f7bf8a97841ac15b455a11e75e8e37d186e3853e4d9af7b41
     - SKIP
 pkgname:
   - name: libhx
