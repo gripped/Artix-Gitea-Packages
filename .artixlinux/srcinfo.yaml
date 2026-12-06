@@ -1,17 +1,19 @@
 ---
-version: 20260322-1
+version: 20261206-1
 pkgbase:
   name: dnscrypt-proxy-openrc
   pkgdesc: OpenRC dnscrypt-proxy init script
-  pkgver: 20260322
+  pkgver: 20261206
   pkgrel: 1
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  url: https://gitea.artixlinux.org/packages/dnscrypt-proxy-openrc
   arch:
     - any
   groups:
-    - openrc-galaxy
+    - openrc-world
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - dnscrypt-proxy
@@ -27,4 +29,4 @@ pkgbase:
     - 3968d8d4bee545a7c4452c70741b6ad8c500371c14cb989bf938d509dc6576d8
 pkgname:
   - name: dnscrypt-proxy-openrc
-# generated with artixpkg 0.38.2-1-any
+# generated with artixpkg 0.40.1-1-any
