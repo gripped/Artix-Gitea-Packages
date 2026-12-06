@@ -3,7 +3,7 @@
 
 pkgname=hyprlock
 pkgver=0.9.7
-pkgrel=4
+pkgrel=5
 pkgdesc='hyprland’s GPU-accelerated screen locking utility'
 arch=(x86_64 aarch64)
 url="https://github.com/hyprwm/$pkgname"
@@ -25,11 +25,20 @@ depends=(cairo # libcairo.so
          wayland # libwayland-client.so libwayland-egl.so
          wayland-protocols)
 makedepends=(cmake
-             hyprwayland-scanner)
+             hyprwayland-scanner
+             patchutils)
 backup=("etc/pam.d/$pkgname")
 _archive="$pkgname-$pkgver"
-source=("$url/archive/v$pkgver/$_archive.tar.gz")
-sha256sums=('01145790570ffabd31e9b528c517bdccae76f36e72d733f00c2696d9c3bf2c88')
+source=("$url/archive/v$pkgver/$_archive.tar.gz"
+        "$url/commit/1c8367b0.patch")
+sha256sums=('01145790570ffabd31e9b528c517bdccae76f36e72d733f00c2696d9c3bf2c88'
+            'b022346a92833e914991fed659651ba8b4314bbbad0440de3ea27caa7a3fbefd')
+
+prepare() {
+	cd "$_archive"
+	# https://github.com/hyprwm/hyprlock/issues/1113
+	filterdiff -x '*/flake.lock' ../1c8367b0.patch | patch -p1
+}
 
 build() {
 	cd "$_archive"
