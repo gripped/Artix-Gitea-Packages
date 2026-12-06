@@ -1,9 +1,9 @@
 ---
-version: 5.1.12-1
+version: 5.1.13-1
 pkgbase:
   name: fcitx5-unikey
   pkgdesc: Unikey engine support for Fcitx5
-  pkgver: 5.1.12
+  pkgver: 5.1.13
   pkgrel: 1
   url: https://github.com/fcitx/fcitx5-unikey
   arch:
@@ -17,11 +17,11 @@ pkgbase:
   depends:
     - fcitx5-qt
   source:
-    - git+https://github.com/fcitx/fcitx5-unikey.git#tag=5.1.12?signed
+    - git+https://github.com/fcitx/fcitx5-unikey.git#tag=5.1.13?signed
   validpgpkeys:
     - 2CC8A0609AD2A479C65B6D5C8E8B898CBF2412F9
   sha512sums:
-    - 5b4e08e29120a60359fee25e1a1a75b91da5fe0dc0a6f033ecc861df417ab9405edc95d28c7922b39b98188329f79a0d65e0d712f15bc56bdc6ecdea2f805f68
+    - 30a6d82c11d2e1566a3c5ecc13d0204ff61555cb4e0715b1b8328dd2039f59f68ad162a161492bbfc2e4c70673c45ec1ce91d020564af6ab397d18071003dd5f
 pkgname:
   - name: fcitx5-unikey
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
