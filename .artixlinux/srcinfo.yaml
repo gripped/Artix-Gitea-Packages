@@ -1,10 +1,10 @@
 ---
-version: 0.5.7-3
+version: 0.5.8-0
 pkgbase:
   name: openrct2
   pkgdesc: Open source re-implementation of Roller Coaster Tycoon 2 (requires full copy of the game)
-  pkgver: 0.5.7
-  pkgrel: 3
+  pkgver: 0.5.8
+  pkgrel: 0
   url: https://openrct2.io
   arch:
     - x86_64
@@ -35,11 +35,11 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - openrct2-0.5.7.tar.gz::https://github.com/OpenRCT2/OpenRCT2/archive/v0.5.7.tar.gz
+    - openrct2-0.5.8.tar.gz::https://github.com/OpenRCT2/OpenRCT2/archive/v0.5.8.tar.gz
     - googletest-fix-maybe-uninitialized.patch
   sha256sums:
-    - 00b76009e4bb64e7a431ae2c7f0ebcad6e6567a30e79ca07bf9221ac14b19b8b
+    - 5a62a2e18f04603ced27b8f12453e7af23a190f6e4a4e715042808d2eb3eafd6
     - 6c4becab25ec1824883a4c1946d4aa4b45534b9a6199b782db7879b78178ff84
 pkgname:
   - name: openrct2
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

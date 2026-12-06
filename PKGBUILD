@@ -3,8 +3,8 @@
 # Contributor: Graham Edgecombe <graham@grahamedgecombe.com>
 
 pkgname=openrct2
-pkgver=0.5.7
-pkgrel=3
+pkgver=0.5.8
+pkgrel=0
 pkgdesc='Open source re-implementation of Roller Coaster Tycoon 2 (requires full copy of the game)'
 arch=('x86_64')
 url='https://openrct2.io'
@@ -20,7 +20,7 @@ optdepends=('zenity: System dialog box support (GNOME/GTK)'
             'libpulse: PulseAudio audio driver')
 source=($pkgname-$pkgver.tar.gz::https://github.com/OpenRCT2/OpenRCT2/archive/v$pkgver.tar.gz
         googletest-fix-maybe-uninitialized.patch)
-sha256sums=('00b76009e4bb64e7a431ae2c7f0ebcad6e6567a30e79ca07bf9221ac14b19b8b'
+sha256sums=('5a62a2e18f04603ced27b8f12453e7af23a190f6e4a4e715042808d2eb3eafd6'
             '6c4becab25ec1824883a4c1946d4aa4b45534b9a6199b782db7879b78178ff84')
 
 prepare() {
