@@ -1,0 +1,30 @@
+---
+version: 20261206-1
+pkgbase:
+  name: php-fpm-openrc
+  pkgdesc: OpenRC php fpm init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/php-fpm-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - php-fpm
+  provides:
+    - init-php-fpm
+  conflicts:
+    - init-php-fpm
+  source:
+    - php-fpm.initd
+  sha256sums:
+    - 91050aae105de42f55e129d59fc101e5174d2bac2b9c91557786b249e160c370
+pkgname:
+  - name: php-fpm-openrc
+# generated with artixpkg 0.40.1-1-any

@@ -2,19 +2,22 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=php-fpm-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC php fpm init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/php-fpm-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-php-fpm')
 depends=('openrc' 'php-fpm')
+makedepends=('artix-appstream-generator')
 conflicts=('init-php-fpm')
 source=("php-fpm.initd")
 sha256sums=('91050aae105de42f55e129d59fc101e5174d2bac2b9c91557786b249e160c370')
 
 package() {
 	install -Dm755 "$srcdir"/php-fpm.initd "$pkgdir"/etc/init.d/php-fpm
+
+	artix-appstream-generator php-fpm openrc "${pkgdir}/usr/share/metainfo"
 }
