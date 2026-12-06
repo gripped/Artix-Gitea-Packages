@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=syslog-ng-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC syslog-ng init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/syslog-ng-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-syslog-ng')
 depends=('openrc' 'syslog-ng')
+makedepends=('artix-appstream-generator')
 conflicts=('init-syslog-ng')
 backup=('etc/conf.d/syslog-ng')
 source=("syslog-ng".{confd,initd})
@@ -19,4 +20,6 @@ sha256sums=('4d719438e26bb4e156a08e515f6859aeab47e927dc7596914acd836c1f3e9f3d'
 package() {
     install -Dm755 "$srcdir"/syslog-ng.initd "$pkgdir"/etc/init.d/syslog-ng
     install -Dm644 "$srcdir"/syslog-ng.confd "$pkgdir"/etc/conf.d/syslog-ng
+
+    artix-appstream-generator syslog-ng openrc "${pkgdir}/usr/share/metainfo"
 }
