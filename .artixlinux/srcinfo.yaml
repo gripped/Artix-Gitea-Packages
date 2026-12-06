@@ -1,0 +1,35 @@
+---
+version: 20261206-1
+pkgbase:
+  name: wireguard-openrc
+  pkgdesc: OpenRC wireguard init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/wireguard-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - wireguard-tools
+    - resolvconf
+  provides:
+    - init-wireguard
+  conflicts:
+    - init-wireguard
+  backup:
+    - etc/conf.d/wireguard
+  source:
+    - wireguard.initd
+    - wireguard.confd
+  sha256sums:
+    - 62d437ef0c3409b73ef01329ea3265c690a272f1221c9119e3c7a881c2d26bcd
+    - ef2a35db4aeb29a1f2533fedc3b3208ca17cd6c32315a453df55d46e4927b61a
+pkgname:
+  - name: wireguard-openrc
+# generated with artixpkg 0.40.1-1-any

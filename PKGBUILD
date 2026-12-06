@@ -1,15 +1,16 @@
 # Maintainer: Nathan Owens <ndowen@artixlinux.org>
 
 pkgname=wireguard-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC wireguard init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/wireguard-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-wireguard')
 depends=('openrc' 'wireguard-tools' 'resolvconf')
+makedepends=('artix-appstream-generator')
 conflicts=('init-wireguard')
 backup=(etc/conf.d/wireguard)
 source=("wireguard."{initd,confd})
@@ -19,4 +20,6 @@ sha256sums=('62d437ef0c3409b73ef01329ea3265c690a272f1221c9119e3c7a881c2d26bcd'
 package() {
     install -Dm755 "$srcdir"/wireguard.initd "$pkgdir"/etc/init.d/wireguard
     install -Dm644 "$srcdir"/wireguard.confd "$pkgdir"/etc/conf.d/wireguard
+
+    artix-appstream-generator wireguard-tools openrc "${pkgdir}/usr/share/metainfo"
 }
