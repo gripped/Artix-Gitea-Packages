@@ -1,17 +1,19 @@
 ---
-version: 20260912-1
+version: 20261206-1
 pkgbase:
   name: prometheus-openrc
   pkgdesc: OpenRC prometheus init script
-  pkgver: 20260912
+  pkgver: 20261206
   pkgrel: 1
-  url: https://gitweb.gentoo.org/repo/gentoo.git/tree/app-metrics/prometheus
+  url: https://gitea.artixlinux.org/packages/prometheus-openrc
   arch:
     - any
   groups:
     - openrc-world
   license:
     - GPL-2.0-only
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - prometheus
@@ -29,4 +31,4 @@ pkgbase:
     - 76e3b2fea25685dab786dc5f0f3d499f9a84d4cc9c6534af79020b041301bab2
 pkgname:
   - name: prometheus-openrc
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
