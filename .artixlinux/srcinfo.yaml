@@ -1,0 +1,32 @@
+---
+version: 20261206-1
+pkgbase:
+  name: dns-over-https-openrc
+  pkgdesc: dns-over-https OpenRC init
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/dns-over-https-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - dns-over-https
+  provides:
+    - init-dns-over-https
+  conflicts:
+    - init-dns-over-https
+  source:
+    - doh-server.initd
+    - doh-client.initd
+  sha256sums:
+    - fdbf2a6ac4e441eb6c6780cf0aab8a3d3621a03b0b71ca04b68763d6da520019
+    - 6f9bc55be0b770ab15320393677ba9fb2c4f09df62c4f0af2e557907cb0ec484
+pkgname:
+  - name: dns-over-https-openrc
+# generated with artixpkg 0.40.1-1-any
