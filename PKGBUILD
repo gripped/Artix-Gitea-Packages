@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=openvpn-openrc
-pkgver=20210505
-pkgrel=3
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC openvpn init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/openvpn-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-openvpn')
 depends=('openrc' 'openvpn')
+makedepends=('artix-appstream-generator')
 conflicts=('init-openvpn')
 backup=('etc/conf.d/openvpn')
 source=("openvpn".{confd,initd})
@@ -19,4 +20,6 @@ sha256sums=('330149a83684ddabe413d134d4c8efad4c88b18c2ab67165014deff5f7fffad2'
 package() {
     install -Dm755 "${srcdir}"/openvpn.initd "${pkgdir}"/etc/init.d/openvpn
     install -Dm644 "${srcdir}"/openvpn.confd "${pkgdir}"/etc/conf.d/openvpn
+
+    artix-appstream-generator openvpn openrc "${pkgdir}/usr/share/metainfo"
 }

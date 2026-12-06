@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: openvpn-openrc
+  pkgdesc: OpenRC openvpn init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/openvpn-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - openvpn
+  provides:
+    - init-openvpn
+  conflicts:
+    - init-openvpn
+  backup:
+    - etc/conf.d/openvpn
+  source:
+    - openvpn.confd
+    - openvpn.initd
+  sha256sums:
+    - 330149a83684ddabe413d134d4c8efad4c88b18c2ab67165014deff5f7fffad2
+    - 63c437caea0d9568270592e449e2555d0db6e3c5d114189def61a17b49968144
+pkgname:
+  - name: openvpn-openrc
+# generated with artixpkg 0.40.1-1-any
