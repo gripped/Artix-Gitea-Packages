@@ -1,0 +1,30 @@
+---
+version: 20261206-1
+pkgbase:
+  name: ddclient-openrc
+  pkgdesc: OpenRC ddclient init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/ddclient-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - ddclient
+  provides:
+    - init-ddclient
+  conflicts:
+    - init-ddclient
+  source:
+    - ddclient.initd
+  sha256sums:
+    - 61aad153a4ca385089eefb6f03190c0e2629e2f674278e426a34a746f5524695
+pkgname:
+  - name: ddclient-openrc
+# generated with artixpkg 0.40.1-1-any
