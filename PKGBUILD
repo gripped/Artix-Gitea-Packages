@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=xinetd-openrc
-pkgver=20210419
+pkgver=20261206
 pkgrel=1
 pkgdesc="OpenRC xinetd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/xinetd-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-xinetd')
 depends=('openrc' 'xinetd')
+makedepends=('artix-appstream-generator')
 conflicts=('init-xinetd')
 backup=('etc/conf.d/xinetd')
 source=("xinetd.confd"
@@ -20,4 +21,6 @@ sha256sums=('e401e2cf7c0180a170d3dc3e91d7e98002bae7b013df72813b7bcf89b864fb3a'
 package() {
     install -Dm755 "${srcdir}"/xinetd.confd "${pkgdir}"/etc/conf.d/xinetd
     install -Dm755 "${srcdir}"/xinetd.initd "${pkgdir}"/etc/init.d/xinetd
+
+    artix-appstream-generator xinetd openrc "${pkgdir}/usr/share/metainfo"
 }

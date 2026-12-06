@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: xinetd-openrc
+  pkgdesc: OpenRC xinetd init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/xinetd-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - xinetd
+  provides:
+    - init-xinetd
+  conflicts:
+    - init-xinetd
+  backup:
+    - etc/conf.d/xinetd
+  source:
+    - xinetd.confd
+    - xinetd.initd
+  sha256sums:
+    - e401e2cf7c0180a170d3dc3e91d7e98002bae7b013df72813b7bcf89b864fb3a
+    - 0ffbd57316cdb5317b23b4ca33e65eb3da8cdabb0213846b4ae38cf72a119412
+pkgname:
+  - name: xinetd-openrc
+# generated with artixpkg 0.40.1-1-any
