@@ -1,0 +1,30 @@
+---
+version: 20261206-1
+pkgbase:
+  name: sddm-openrc
+  pkgdesc: OpenRC sddm init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/sddm-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - sddm
+    - openrc
+  provides:
+    - init-displaymanager
+  conflicts:
+    - init-displaymanager
+  source:
+    - sddm.initd
+  sha256sums:
+    - 0d24660f022b3e5e1f8196a4022981045d9dd79eb74531d19d6981a5ba735f1e
+pkgname:
+  - name: sddm-openrc
+# generated with artixpkg 0.40.1-1-any
