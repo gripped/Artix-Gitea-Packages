@@ -1,19 +1,20 @@
 ---
-version: 20260805-1
+version: 20261206-1
 pkgbase:
   name: at-openrc
   pkgdesc: OpenRC at init script
-  pkgver: 20260805
+  pkgver: 20261206
   pkgrel: 1
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  url: https://gitea.artixlinux.org/packages/at-openrc
   arch:
     - any
   groups:
-    - openrc-galaxy
+    - openrc-world
   license:
-    - GPL2
+    - GPL-2.0-or-later
   makedepends:
     - git
+    - artix-appstream-generator
   depends:
     - openrc
     - at
@@ -33,4 +34,4 @@ pkgbase:
     - d0a18f3dc45e42074fa071e915a847a5bb84faa1365e5a667bafea607f178526
 pkgname:
   - name: at-openrc
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any

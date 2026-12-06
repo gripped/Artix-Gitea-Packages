@@ -3,16 +3,16 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=at-openrc
-pkgver=20260805
+pkgver=20261206
 pkgrel=1
 pkgdesc="OpenRC at init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/at-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 provides=('init-atd')
 depends=('openrc' 'at')
-makedepends=('git')
+makedepends=('git' 'artix-appstream-generator')
 conflicts=('init-atd')
 backup=('etc/conf.d/atd')
 _alpm_tag=3.0
@@ -26,6 +26,7 @@ package() {
     install -Dm755 "${srcdir}/atd.initd" "${pkgdir}/etc/init.d/atd"
     install -Dm644 "${srcdir}/atd.confd" "${pkgdir}/etc/conf.d/atd"
 
-    cd "${srcdir}"/alpm-hooks
-    make DESTDIR="${pkgdir}" install_openrc_at
+    make -C "${srcdir}"/alpm-hooks DESTDIR="${pkgdir}" install_openrc_at
+
+    artix-appstream-generator at openrc "${pkgdir}/usr/share/metainfo"
 }
