@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: nginx-openrc
+  pkgdesc: OpenRC nginx init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/nginx-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - nginx
+  provides:
+    - init-nginx
+  conflicts:
+    - init-nginx
+  backup:
+    - etc/conf.d/nginx
+  source:
+    - nginx.confd
+    - nginx.initd
+  sha256sums:
+    - 29677faab40d1fff740d743614788fd73c8c2d4167c3bd64d3e8bd4b0eb90d2b
+    - ea7cded47aab69cb930afbda6d8e5f79888e3e5575fe08aee6ecc21cc4fe922c
+pkgname:
+  - name: nginx-openrc
+# generated with artixpkg 0.40.1-1-any

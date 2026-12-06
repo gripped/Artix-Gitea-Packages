@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=nginx-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC nginx init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/nginx-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-nginx')
 depends=('openrc' 'nginx')
+makedepends=('artix-appstream-generator')
 conflicts=('init-nginx')
 backup=('etc/conf.d/nginx')
 source=("nginx".{confd,initd})
@@ -19,4 +20,6 @@ sha256sums=('29677faab40d1fff740d743614788fd73c8c2d4167c3bd64d3e8bd4b0eb90d2b'
 package() {
     install -Dm755 "$srcdir"/nginx.initd "$pkgdir"/etc/init.d/nginx
     install -Dm644 "$srcdir"/nginx.confd "$pkgdir"/etc/conf.d/nginx
+
+    artix-appstream-generator nginx openrc "${pkgdir}/usr/share/metainfo"
 }
