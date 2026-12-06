@@ -1,9 +1,9 @@
 ---
-version: 1.1.7-1
+version: 1.1.8-1
 pkgbase:
   name: libaec
   pkgdesc: Adaptive Entropy Coding library
-  pkgver: 1.1.7
+  pkgver: 1.1.8
   pkgrel: 1
   url: https://gitlab.dkrz.de/k202009/libaec
   arch:
@@ -15,9 +15,9 @@ pkgbase:
   depends:
     - glibc
   source:
-    - https://gitlab.dkrz.de/k202009/libaec/-/archive/v1.1.7/libaec-v1.1.7.tar.bz2
+    - https://gitlab.dkrz.de/k202009/libaec/-/archive/v1.1.8/libaec-v1.1.8.tar.bz2
   b2sums:
-    - 4d7b0ab66d99865eab50f3ffd06c10548e8c26d666b9200061b75390a80f9d86569f4165b3abc7984171318e7c29b75ddbd7dcd770583181d8f5a86581b9e040
+    - 9779438090a4df05d21fbecd1b00795038e58c751c8d49ebac594f191e4fde9b7934401cedd4d082b1d4e6e085774e058c7c1ed8e40af455702c21054ec0920f
 pkgname:
   - name: libaec
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-2.1-any
