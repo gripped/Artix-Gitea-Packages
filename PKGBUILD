@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=nftables-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC nftables init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/nftables-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-nftables')
 depends=('openrc' 'nftables')
+makedepends=('artix-appstream-generator')
 conflicts=('init-nftables')
 backup=('etc/conf.d/nftables'
         'etc/conf.d/nftables-mk')
@@ -29,4 +30,6 @@ package() {
     done
     install -Dm755 "$srcdir"/nftables-mk.sh "$pkgdir"/usr/lib/nftables/nftables-mk.sh
     install -Dm755 "$srcdir"/nftables.sh "$pkgdir"/usr/lib/nftables/nftables.sh
+
+    artix-appstream-generator nftables openrc "${pkgdir}/usr/share/metainfo"
 }
