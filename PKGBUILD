@@ -5,7 +5,7 @@
 # PKGBUILD base; Simper < simonpersson1 AT gmail DOT com >
 
 pkgname=kup
-pkgver=6.8.3
+pkgver=6.8.4
 _dirver=$(echo $pkgver | cut -d. -f1-3)
 pkgrel=1
 pkgdesc='A backup software for helping people to keep up-to-date backups'
@@ -44,7 +44,7 @@ optdepends=('bup: bup backend'
             'rsync: support for synced backups')
 groups=(plasma)
 source=(https://download.kde.org/stable/plasma/$_dirver/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('0ece2b1047e874efaec826a67cefcb6c5ac737e89f43be8f4fbce5c77d1b794a'
+sha256sums=('9762b0c1cff17135cb00a7cbe7af21be2c95a7f1bdc0dfc1269aecd8df47b9b4'
             'SKIP')
 validpgpkeys=('E0A3EB202F8E57528E13E72FD7574483BB57B18D'  # Jonathan Esk-Riddell <jr@jriddell.org>
               '58743C0A93487794BC44ECE873C3D7758E7A544A'  # Bhushan Shah <bshah@kde.org>

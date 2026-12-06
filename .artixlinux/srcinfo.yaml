@@ -1,9 +1,9 @@
 ---
-version: 6.8.3-1
+version: 6.8.4-1
 pkgbase:
   name: kup
   pkgdesc: A backup software for helping people to keep up-to-date backups
-  pkgver: 6.8.3
+  pkgver: 6.8.4
   pkgrel: 1
   url: https://apps.kde.org/kup/
   arch:
@@ -46,15 +46,15 @@ pkgbase:
     - 'bup: bup backend'
     - 'rsync: support for synced backups'
   source:
-    - https://download.kde.org/stable/plasma/6.8.3/kup-6.8.3.tar.xz
-    - https://download.kde.org/stable/plasma/6.8.3/kup-6.8.3.tar.xz.sig
+    - https://download.kde.org/stable/plasma/6.8.4/kup-6.8.4.tar.xz
+    - https://download.kde.org/stable/plasma/6.8.4/kup-6.8.4.tar.xz.sig
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
     - D07BD8662C56CB291B316EB2F5675605C74E02CF
     - 1FA881591C26B276D7A5518EEAAF29B42A678C20
   sha256sums:
-    - 0ece2b1047e874efaec826a67cefcb6c5ac737e89f43be8f4fbce5c77d1b794a
+    - 9762b0c1cff17135cb00a7cbe7af21be2c95a7f1bdc0dfc1269aecd8df47b9b4
     - SKIP
 pkgname:
   - name: kup
