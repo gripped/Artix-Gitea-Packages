@@ -1,9 +1,9 @@
 ---
-version: 6.1.7-1
+version: 6.2.1-1
 pkgbase:
   name: gpu-screen-recorder
   pkgdesc: A shadowplay-like screen recorder for Linux. The fastest screen recorder for Linux
-  pkgver: 6.1.7
+  pkgver: 6.2.1
   pkgrel: 1
   url: https://git.dec05eba.com/gpu-screen-recorder
   install: gpu-screen-recorder.install
@@ -44,9 +44,9 @@ pkgbase:
     - 'intel-media-driver: Required to record your screen on Intel Broadwell or later iGPUs or Intel Arc'
     - 'linux-firmware-intel: Required to record your screen on Intel Skylake or later iGPUs'
   source:
-    - git+https://repo.dec05eba.com/gpu-screen-recorder#tag=6.1.7
+    - git+https://repo.dec05eba.com/gpu-screen-recorder#tag=6.2.1
   sha512sums:
-    - 26b1b3c954c62498c770f1e7b36bae6df132c71a02252fa1809744da6acd321732c4f9b724d1e3816ae7696f359527381c36ec70fe1f8b552cbc7c710f4eb128
+    - faf3251b3ef7060097a3b29c6c0f8e73f00da8e01f05d01b455b36b2076009667b80b40fdcc82151b711975f38b342f3358617b5e423ca8a0ebd47f194a0b0e5
 pkgname:
   - name: gpu-screen-recorder
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
