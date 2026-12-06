@@ -1,0 +1,30 @@
+---
+version: 20261206-1
+pkgbase:
+  name: bolt-openrc
+  pkgdesc: OpenRC script for bolt
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/bolt-openrc
+  arch:
+    - x86_64
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - bolt
+  provides:
+    - init-bolt
+  conflicts:
+    - init-bolt
+  source:
+    - boltd.initd
+  b2sums:
+    - c33db5d1c573ec1dac64feee109e8acd364d949853e95b47a4f4b690d72cfc65178eb82755dcf1c9dc8c84692e25bfb52cd14097fad1f685b55a1aa1728f7758
+pkgname:
+  - name: bolt-openrc
+# generated with artixpkg 0.40.1-1-any
