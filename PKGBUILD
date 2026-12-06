@@ -3,15 +3,16 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=connman-openrc
-pkgver=20210506
+pkgver=20261206
 pkgrel=1
 pkgdesc="OpenRC connman init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/connman-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 provides=('init-connman')
 depends=('openrc' 'connman')
+makedepends=('artix-appstream-generator')
 conflicts=('init-connman')
 backup=('etc/conf.d/connmand')
 source=("connmand.confd"
@@ -22,4 +23,6 @@ sha256sums=('e92c5c58ab45f85b6da4f7b153fd2f7ad9aa95d96f7d684cbffd3779dca647e3'
 package() {
     install -Dm755 "${srcdir}"/connmand.initd "${pkgdir}"/etc/init.d/connmand
     install -Dm644 "${srcdir}"/connmand.confd  "${pkgdir}"/etc/conf.d/connmand
+
+    artix-appstream-generator connman openrc "${pkgdir}/usr/share/metainfo"
 }

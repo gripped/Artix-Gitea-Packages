@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: connman-openrc
+  pkgdesc: OpenRC connman init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/connman-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - connman
+  provides:
+    - init-connman
+  conflicts:
+    - init-connman
+  backup:
+    - etc/conf.d/connmand
+  source:
+    - connmand.confd
+    - connmand.initd
+  sha256sums:
+    - e92c5c58ab45f85b6da4f7b153fd2f7ad9aa95d96f7d684cbffd3779dca647e3
+    - 5cc966e53e0bfe2b6e551b629a777948d8dfd2de8c20ac6979630692a0800791
+pkgname:
+  - name: connman-openrc
+# generated with artixpkg 0.40.1-1-any
