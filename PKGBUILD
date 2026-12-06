@@ -1,7 +1,7 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=openssh-openrc
-pkgver=20261204
+pkgver=20261206
 pkgrel=1
 pkgdesc="OpenRC openssh init script"
 arch=('any')
@@ -17,7 +17,7 @@ source=("sshd.confd"
         "sshd.initd"
         'ssh-agent.initd')
 sha256sums=('15ab26fa1bdad70a5e033eff411539b261dcde9abb0a07564fde7f87c4db2fe7'
-            '28a75ccfcfa849546eab1e3fce7c3548b72b7b32949c72a2463b05558311b1e7'
+            '25849ea5d60dfc9fcdc69e7b7621334cdb8894e6643f58fddd0726fa8e43bb06'
             '3fc84e3cf7c1b43b28c9f5474c0c41639f2d2d78ecbdcbd3500308f1fa965806')
 
 package() {

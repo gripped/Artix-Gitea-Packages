@@ -21,8 +21,10 @@ supervisor="supervise-daemon"
 # Wait one second (length chosen arbitrarily) to see if sshd actually
 # creates a PID file, or if it crashes for some reason like not being
 # able to bind to the address in ListenAddress (bug 617596).
-: ${SSHD_SSD_OPTS:=--wait 1000}
-start_stop_daemon_args="${SSHD_SSD_OPTS}"
+: ${SSHD_SSD_OPTS:-"${SSHD_SSD_OPTS}"}
+
+# start_stop_daemon_args="${SSHD_SSD_OPTS}"
+supervise_daemon_args="${SSHD_SSD_OPTS}"
 
 depend() {
 	# Entropy can be used by ssh-keygen, among other things, but
