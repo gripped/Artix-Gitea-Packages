@@ -1,11 +1,11 @@
 ---
-version: 20250516-1
+version: 20261206-1
 pkgbase:
   name: wireplumber-openrc
   pkgdesc: openrc user service script for wireplumber
-  pkgver: 20250516
+  pkgver: 20261206
   pkgrel: 1
-  url: https://artixlinux.org
+  url: https://gitea.artixlinux.org/packages/wireplumber-openrc
   arch:
     - any
   groups:
@@ -21,4 +21,4 @@ pkgbase:
     - 8a04315fd3a5cc241b62721a056a4a6f4071ed2b1b8abaf2c839daf34091bfb6
 pkgname:
   - name: wireplumber-openrc
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any

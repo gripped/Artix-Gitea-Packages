@@ -1,11 +1,11 @@
 # Maintainer: Artoo <artoo@artixlinux.org>
 
 pkgname=wireplumber-openrc
-pkgver=20250516
+pkgver=20261206
 pkgrel=1
 pkgdesc="openrc user service script for wireplumber"
 arch=('any')
-url="https://artixlinux.org"
+url="https://gitea.artixlinux.org/packages/wireplumber-openrc"
 groups=('openrc-world')
 license=('GPL-2.0-or-later')
 depends=(
