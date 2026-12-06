@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=nvidia-utils-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC nvidia persistence daemon init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/nvidia-utils-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-nvidia-utils')
 depends=('openrc' 'nvidia-utils')
+makedepends=('artix-appstream-generator')
 conflicts=('init-nvidia-utils')
 backup=('etc/conf.d/nvidia-persistenced')
 source=("nvidia-persistenced".{confd,initd})
@@ -19,4 +20,6 @@ sha256sums=('347437868119e8ae12852a574597936e855f534a9ad290fef3f62b4083a38516'
 package() {
     install -Dm755 "$srcdir"/nvidia-persistenced.initd "$pkgdir"/etc/init.d/nvidia-persistenced
     install -Dm644 "$srcdir"/nvidia-persistenced.confd "$pkgdir"/etc/conf.d/nvidia-persistenced
+
+    artix-appstream-generator nvidia-utils openrc "${pkgdir}/usr/share/metainfo"
 }

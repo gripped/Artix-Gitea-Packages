@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: nvidia-utils-openrc
+  pkgdesc: OpenRC nvidia persistence daemon init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/nvidia-utils-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - nvidia-utils
+  provides:
+    - init-nvidia-utils
+  conflicts:
+    - init-nvidia-utils
+  backup:
+    - etc/conf.d/nvidia-persistenced
+  source:
+    - nvidia-persistenced.confd
+    - nvidia-persistenced.initd
+  sha256sums:
+    - 347437868119e8ae12852a574597936e855f534a9ad290fef3f62b4083a38516
+    - f23eef640cb5a5e499a74bc25cec22a8497d3f8e5853c68264f28a205cdcc7ea
+pkgname:
+  - name: nvidia-utils-openrc
+# generated with artixpkg 0.40.1-1-any
