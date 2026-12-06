@@ -1,15 +1,16 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=qemu-guest-agent-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC qemu-guest-agent init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/qemu-guest-agent-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-qemu-guest-agent')
 depends=('openrc' 'qemu-guest-agent')
+makedepends=('artix-appstream-generator')
 conflicts=('init-qemu-guest-agent')
 backup=("etc/conf.d/qemu-guest-agent")
 source=("qemu-guest-agent".{initd,confd})
@@ -21,5 +22,7 @@ b2sums=('84d29653f4d426ace39dbc7da849372bd4d9fccbdad74d8db0f26420dcffab343b5f154
 package() {
     install -Dm755 "$srcdir"/qemu-guest-agent.initd "$pkgdir"/etc/init.d/qemu-guest-agent
     install -Dm644 "$srcdir"/qemu-guest-agent.confd "$pkgdir"/etc/conf.d/qemu-guest-agent
+
+    artix-appstream-generator qemu-guest-agent openrc "${pkgdir}/usr/share/metainfo"
 }
 
