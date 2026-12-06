@@ -1,10 +1,10 @@
 ---
-version: 5.1.15-2
+version: 5.1.16-1
 pkgbase:
   name: fcitx5-chinese-addons
   pkgdesc: Addons related to Chinese, including IME previous bundled inside fcitx4
-  pkgver: 5.1.15
-  pkgrel: 2
+  pkgver: 5.1.16
+  pkgrel: 1
   url: https://github.com/fcitx/fcitx5-chinese-addons
   arch:
     - x86_64
@@ -31,15 +31,15 @@ pkgbase:
     - py_stroke-20250329.tar.gz
     - py_table-20121124.tar.gz
   source:
-    - git+https://github.com/fcitx/fcitx5-chinese-addons.git#tag=5.1.15?signed
+    - git+https://github.com/fcitx/fcitx5-chinese-addons.git#tag=5.1.16?signed
     - https://download.fcitx-im.org/data/py_stroke-20250329.tar.gz
     - https://download.fcitx-im.org/data/py_table-20121124.tar.gz
   validpgpkeys:
     - 2CC8A0609AD2A479C65B6D5C8E8B898CBF2412F9
   sha512sums:
-    - 8d7e8b409695100f3353e61a4074329655c998f7b15a7be0748fa9bc0bbd13590dc0c2af5b4c23edd5306525b0000fc920715035c796de01f753679861812228
+    - 4680fb8f04cb89cdf1f30934796c2807f91919cc5ed212fc2ac955118f88bdb49b57add20869e5005a066554a891ac42ca30a13c5ee95fd2315870ca1d5e5693
     - 0b69b008e00a246dd8ff56d6c1e2a3402a2f26e957623e2927b919ac8a90e99861c3f525e3ccf166ba27ac2e44cdbd68fb0dac234f7e4e8e26d7e23ab6ff9144
     - 0fa72ce6820a316e9729bc0d7a08af5ca3468134de9ff1bf0c559a398846a7bcf7313a3609d943e6bab637d930cf45ad9acfe25a8d3df078a774b071a7296486
 pkgname:
   - name: fcitx5-chinese-addons
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
