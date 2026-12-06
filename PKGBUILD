@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=ntp-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC ntp init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/ntp-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-timed' 'init-ntp')
 depends=('openrc' 'ntp')
+makedepends=('artix-appstream-generator')
 conflicts=('init-timed' 'init-ntp')
 backup=('etc/conf.d/ntpd'
         'etc/conf.d/ntp-client'
@@ -29,4 +30,6 @@ package() {
         install -Dm755 "$srcdir/$_i.initd" "$pkgdir/etc/init.d/$_i"
         install -Dm644 "$srcdir/$_i.confd" "$pkgdir/etc/conf.d/$_i"
     done
+
+    artix-appstream-generator ntp openrc "${pkgdir}/usr/share/metainfo"
 }
