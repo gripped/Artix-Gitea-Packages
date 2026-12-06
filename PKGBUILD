@@ -3,13 +3,13 @@
 
 pkgname=openrc-settingsd
 pkgver=1.5.0
-pkgrel=1
+pkgrel=2
 pkgdesc="System settings D-Bus service for OpenRC"
 arch=('x86_64')
 url="https://gitlab.com/postmarketOS/openrc-settingsd"
 license=('GPL-1.0-only')
 groups=('openrc-world')
-depends=('gcc-libs' 'glibc' 'glib2' 'libdaemon' 'dbus' 'polkit'
+depends=('libgcc' 'glibc' 'glib2' 'libdaemon' 'dbus' 'polkit'
         'nss-myhostname' 'openrc')
 makedepends=('meson' 'python-packaging' 'glib2-devel')
 backup=('etc/conf.d/openrc-settingsd')
