@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: spamassassin-openrc
+  pkgdesc: OpenRC spamassassin init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/spamassassin-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - spamassassin
+  provides:
+    - init-spamassassin
+  conflicts:
+    - init-spamassassin
+  backup:
+    - etc/conf.d/spamassassin
+  source:
+    - spamassassin.confd
+    - spamassassin.initd
+  sha256sums:
+    - 94214cef86c5eb6664e5b0af1e31763568caa168941d29a683ce8073510e0b07
+    - 0e523efd1efe3171b97f33555e35bacfcc51a05944c457a76864ea4169f39721
+pkgname:
+  - name: spamassassin-openrc
+# generated with artixpkg 0.40.1-1-any
