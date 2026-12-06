@@ -5,7 +5,7 @@
 
 pkgname=hplip
 pkgver=3.26.10
-pkgrel=1
+pkgrel=2
 epoch=2
 pkgdesc="Drivers for HP DeskJet, OfficeJet, Photosmart, Business Inkjet and some LaserJet"
 arch=('x86_64')
@@ -46,7 +46,9 @@ source=(https://downloads.sourceforge.net/${pkgname}/$pkgname-$pkgver.tar.gz #{,
         # use the one from Fedora
         reproducible-gzip.patch
         hplip-no-urlopener.patch
-        fix-hp-scan-size-crash.patch)
+        fix-hp-scan-size-crash.patch
+        # https://bugs.launchpad.net/hplip/+bug/2169330
+        hplip-scan-exceed-buf.patch)
 sha512sums=('037779209c5dced850cbdc6ba592322034d947adadbb8f63ee274bc0e4ddc311bea2c0a07f8bc9abc99d4ee0a742f17def9e7d3ad34a75b989dfc2f17c43c6aa'
             'a12aaeece5285ffb86bdbc24871bf512fbc1f29da44ae51ded314378032662074a42b8aca23bebb378bf78ed15bb7f99da59bfb4cd456f3458e7a5ef42a900f8'
             'f79b3f09d022178099f38b9eae1792396e730eb5352a03d088e6610d92b3895f3f65bb92089ce7f5b21d794f9716ceb176d29ca7283e8a48bb04cf6aba305a2f'
@@ -57,7 +59,8 @@ sha512sums=('037779209c5dced850cbdc6ba592322034d947adadbb8f63ee274bc0e4ddc311bea
             'e31f7802ba527217f5d3e80b924229b62bf884ea7f864d39dbdd25776c1c3ac452e086cbfae41fc04608ad01c0132d8552a1532cc3ac28a5c03f6cbdd5b5c49f'
             '379fcbe9dc2986da828a174a0ac4e71a1da43a98408894d5e713e09d7d9cba1e9fac30f9602b81d48d992abe6b65b6402b8a07664efe97400c5d839be33cf15f'
             '006a14ef2444fa7e09c940af25aa789c1b6482912fe289dd7c81d85ef0dcb665d249f2a14f9aa2d92b271ea002a5a1b0a52fae1528689d2e859fd30785d5707c'
-            '5013de60fde0e0a6798ccae1b90da3322e69b034e8e701da64d8b6401a4066ae4f74a432becfaef5bc9323f64cb6289b5db96394976969c7ba5e08c8483ae1ee')
+            '5013de60fde0e0a6798ccae1b90da3322e69b034e8e701da64d8b6401a4066ae4f74a432becfaef5bc9323f64cb6289b5db96394976969c7ba5e08c8483ae1ee'
+            'efcfa33b0c08e6dd63a0551998d487b1baa778bb7362b2c32a532013104e4253218425bca0396a429adb64865661ced0bd8b8f37c885b870d50a92e163b43fba')
 # validpgpkeys=('4ABA2F66DBD5A95894910E0673D770CDA59047B9') # HPLIP (HP Linux Imaging and Printing) <hplip@hp.com>
 # unknown public key 5E4E4D24A34ECD57 - used to sign hplip-<version>.run
 # (https://developers.hp.com/hp-linux-imaging-and-printing/hplipDigitalCertificate.html) 
@@ -91,6 +94,8 @@ prepare() {
  patch -Np1 -i ../fix-hp-scan-size-crash.patch
  # fix ipp-usb qirks installation #11
  patch -Np1 -i ../hplip-ipp-usb-quirks-install.patch
+ # fix scanning
+ patch -Np1 -i ../hplip-scan-exceed-buf.patch
 
  export AUTOMAKE='automake --foreign'
  autoreconf --force --install

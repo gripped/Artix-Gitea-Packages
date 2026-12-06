@@ -49,9 +49,9 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
-    version: 2:3.26.10-1
+    version: 2:3.26.10-2
     packages:
-      - hplip-2:3.26.10-1-x86_64.pkg.tar.zst
+      - hplip-2:3.26.10-2-x86_64.pkg.tar.zst
     debug: []
   galaxy:
     version: 2:3.26.6-2
