@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: distcc-openrc
+  pkgdesc: OpenRC distcc init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/distcc-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - distcc
+  provides:
+    - init-distcc
+  conflicts:
+    - init-distcc
+  backup:
+    - etc/conf.d/distcc
+  source:
+    - distcc.initd
+    - distcc.confd
+  sha256sums:
+    - e9c8fdf5607f8bc9691e080b2a7bd22aebfbde9f1b41aafbbf8ab3471551e4c2
+    - 4ce65bb986c4d97c22f03246488a1f1104b4cba5ea2f5eca649109b7af2ee0c1
+pkgname:
+  - name: distcc-openrc
+# generated with artixpkg 0.40.1-1-any
