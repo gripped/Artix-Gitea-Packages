@@ -1,15 +1,16 @@
 # Maintainer: Artoo <artoo@artixlinux.org>
 
 pkgname=valkey-openrc
-pkgver=20250511
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="openrc script for valkey"
 arch=('x86_64')
-url="https://gitea.artixlinux.org/artixlinux/packages"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/valkey-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-valkey'  'init-redis')
 depends=('openrc' 'valkey')
+makedepends=('artix-appstream-generator')
 conflicts=('init-valkey' 'init-redis')
 source=(
     "valkey."{initd,confd}
@@ -35,4 +36,6 @@ package() {
     install -Dm755 "$srcdir"/valkey-sentinel.initd "$pkgdir"/etc/init.d/valkey-sentinel
 
     install -Dm644 "$srcdir"/valkey.logrotate "${pkgdir}"/etc/logrotate.d/valkey
+
+    artix-appstream-generator valkey openrc "${pkgdir}/usr/share/metainfo"
 }

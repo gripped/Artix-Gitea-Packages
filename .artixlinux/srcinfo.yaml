@@ -1,17 +1,19 @@
 ---
-version: 20250511-2
+version: 20261206-1
 pkgbase:
   name: valkey-openrc
   pkgdesc: openrc script for valkey
-  pkgver: 20250511
-  pkgrel: 2
-  url: https://gitea.artixlinux.org/artixlinux/packages
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/valkey-openrc
   arch:
     - x86_64
   groups:
     - openrc-world
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - valkey
@@ -41,4 +43,4 @@ pkgbase:
     - a9c33689aa2da85fb8939b7c0f0f5a3fc31738c3a6f955484f80556a662946976858a9a41c628a9e30304cb666d4fb100f98220cdd6ad6f052ec897c7465a2fc
 pkgname:
   - name: valkey-openrc
-# generated with artixpkg 0.36.1-1-any
+# generated with artixpkg 0.40.1-1-any
