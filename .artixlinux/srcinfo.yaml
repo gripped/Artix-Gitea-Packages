@@ -1,0 +1,30 @@
+---
+version: 20261206-1
+pkgbase:
+  name: xdm-openrc
+  pkgdesc: OpenRC xdm init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/xdm-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - xorg-xdm
+    - openrc
+  provides:
+    - init-xdm
+  conflicts:
+    - init-xdm
+  source:
+    - xdm.initd
+  sha256sums:
+    - d0ec3cf9ca3a010e3ef6e36b66c98bbb1102d9f203a595b642c554952f71d467
+pkgname:
+  - name: xdm-openrc
+# generated with artixpkg 0.40.1-1-any
