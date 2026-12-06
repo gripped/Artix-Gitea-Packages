@@ -1,0 +1,32 @@
+---
+version: 20261206-1
+pkgbase:
+  name: backuppc-openrc
+  pkgdesc: OpenRC backuppc init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/backuppc-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - backuppc
+  provides:
+    - init-backuppc
+  conflicts:
+    - init-backuppc
+  source:
+    - backuppc.initd
+    - backuppc.confd
+  sha256sums:
+    - 3eb6eac6f2f377febe10192076a1ef280332cf04a3778815bf55a82368f3344c
+    - 84b934a34f1ddcff027c9695e6d93a9d2f4de068fa074310ed0d5bc5d21e7f97
+pkgname:
+  - name: backuppc-openrc
+# generated with artixpkg 0.40.1-1-any
