@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=postgresql-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC postgresql init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/postgresql-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-postgresql')
 depends=('openrc' 'postgresql')
+makedepends=('artix-appstream-generator')
 conflicts=('init-postgresql')
 source=("postgresql".{confd,initd})
 sha256sums=('e462e04a18020be379b5466e98a889292f2f8240701c5bc6e742d1e74352d393'
@@ -18,4 +19,6 @@ sha256sums=('e462e04a18020be379b5466e98a889292f2f8240701c5bc6e742d1e74352d393'
 package() {
 	install -Dm755 "$srcdir"/postgresql.initd "$pkgdir"/etc/init.d/postgresql
 	install -Dm644 "$srcdir"/postgresql.confd "$pkgdir"/etc/conf.d/postgresql
+
+	artix-appstream-generator postgresql openrc "${pkgdir}/usr/share/metainfo"
 }
