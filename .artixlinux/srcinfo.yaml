@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: containerd-openrc
+  pkgdesc: OpenRC containerd init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/containerd-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - containerd
+  provides:
+    - init-containerd
+  conflicts:
+    - init-containerd
+  backup:
+    - etc/conf.d/containerd
+  source:
+    - containerd.confd
+    - containerd.initd
+  sha256sums:
+    - f458b12e00a88af03dea82457b62d138f7e15d35f5014bc12f3a5b3e8848d225
+    - fa7745acb489b610e16e3c9890709493f8171a836fe9ff566c23385d5883d7b8
+pkgname:
+  - name: containerd-openrc
+# generated with artixpkg 0.40.1-1-any
