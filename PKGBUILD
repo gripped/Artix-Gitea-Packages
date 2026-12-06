@@ -2,12 +2,12 @@
 
 pkgname=mpd-openrc
 pkgver=20261206
-pkgrel=1
+pkgrel=2
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
 url="https://gitea.artixlinux.org/packages/mpd-openrc"
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
+groups=('openrc-galaxy')
 provides=('init-mpd')
 depends=('openrc' 'mpd')
 makedepends=('artix-appstream-generator')
