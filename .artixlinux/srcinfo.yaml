@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: sane-openrc
+  pkgdesc: OpenRC sane init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/sane-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - sane
+  provides:
+    - init-sane
+  conflicts:
+    - init-sane
+  backup:
+    - etc/conf.d/saned
+  source:
+    - saned.confd
+    - saned.initd
+  sha256sums:
+    - 197e44ba1f438a18f5f7d9f5858feb19c1ece4286d82a5e63caf9be5b964aa76
+    - 5a3f1c09991ebab593eb6d2075bb6461029f98ec1794aa832d0ee9f234d7e437
+pkgname:
+  - name: sane-openrc
+# generated with artixpkg 0.40.1-1-any
