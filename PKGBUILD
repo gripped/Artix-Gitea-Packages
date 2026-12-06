@@ -1,15 +1,16 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=transmission-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC transmission init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/transmission-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-transmission')
 depends=('openrc' 'transmission-cli')
+makedepends=('artix-appstream-generator')
 conflicts=('init-transmission')
 backup=("etc/conf.d/transmission")
 source=("transmission".{confd,initd})
@@ -21,5 +22,7 @@ b2sums=('52cd64646a30ab09926c406022c819f75deb182b04006082d9aa49c91c129f31dd9c9e4
 package() {
     install -Dm755 "$srcdir"/transmission.initd "$pkgdir"/etc/init.d/transmission
     install -Dm644 "$srcdir"/transmission.confd "$pkgdir"/etc/conf.d/transmission
+
+    artix-appstream-generator transmission-cli openrc "${pkgdir}/usr/share/metainfo"
 }
 
