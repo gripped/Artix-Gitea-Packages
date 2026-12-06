@@ -3,15 +3,16 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=boinc-openrc
-pkgver=20210506
+pkgver=20261206
 pkgrel=1
 pkgdesc="OpenRC boinc init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/boinc-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 provides=('init-boinc')
 depends=('openrc' 'boinc')
+makedepends=('artix-appstream-generator')
 conflicts=('init-boinc')
 backup=('etc/conf.d/boinc')
 source=("boinc.confd"
@@ -22,4 +23,6 @@ sha256sums=('8919784d5212d187d50b4766bb75de9a5687f72bd42dab0dff86267313539c18'
 package() {
     install -Dm755 "${srcdir}/boinc.initd" "${pkgdir}/etc/init.d/boinc"
     install -Dm644 "${srcdir}/boinc.confd" "${pkgdir}/etc/conf.d/boinc"
+
+    artix-appstream-generator boinc openrc "${pkgdir}/usr/share/metainfo"
 }

@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: boinc-openrc
+  pkgdesc: OpenRC boinc init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/boinc-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - boinc
+  provides:
+    - init-boinc
+  conflicts:
+    - init-boinc
+  backup:
+    - etc/conf.d/boinc
+  source:
+    - boinc.confd
+    - boinc.initd
+  sha256sums:
+    - 8919784d5212d187d50b4766bb75de9a5687f72bd42dab0dff86267313539c18
+    - 87ab351a4215318d913518f68927847839d5fcf012724d7a81d12bc5b518128c
+pkgname:
+  - name: boinc-openrc
+# generated with artixpkg 0.40.1-1-any
