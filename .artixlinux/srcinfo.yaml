@@ -1,17 +1,17 @@
 ---
-version: 20260624-1.1
+version: 20260624-2
 pkgbase:
   name: limine-snapper-sync-openrc
   pkgdesc: OpenRC limine-snapper-sync init script
   pkgver: 20260624
-  pkgrel: 1.1
-  url: https://artixlinux.org
+  pkgrel: 2
+  url: https://gitea.artixlinux.org/packages/limine-snapper-sync-openrc
   arch:
     - any
   groups:
-    - openrc-world
+    - openrc-galaxy
   license:
-    - BSD
+    - GPL-2.0-or-later
   depends:
     - limine-snapper-sync
   source:
@@ -20,4 +20,4 @@ pkgbase:
     - 629609dbd1f369daf68a6ed60b05781948b0fbe349d7f883462b8843af81e961
 pkgname:
   - name: limine-snapper-sync-openrc
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
