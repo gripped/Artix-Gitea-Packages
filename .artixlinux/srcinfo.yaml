@@ -1,0 +1,32 @@
+---
+version: 20261206-1
+pkgbase:
+  name: apcupsd-openrc
+  pkgdesc: OpenRC apcupsd init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/apcupsd-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - apcupsd
+  provides:
+    - init-apcupsd
+  conflicts:
+    - init-apcupsd
+  source:
+    - apcupsd.initd
+    - apcupsd.powerfail.initd
+  sha256sums:
+    - 5fd474027ddb56c0c5974d4d7ca0e568f3167b90fbd40001f6cb85035d4e7481
+    - ca6c0f83d239b98a3cf75dea01dce2bbd01cee244e1e47cf983c1ff101b65e49
+pkgname:
+  - name: apcupsd-openrc
+# generated with artixpkg 0.40.1-1-any
