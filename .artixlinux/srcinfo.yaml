@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: subversion-openrc
+  pkgdesc: OpenRC svnserve init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/subversion-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - subversion
+    - openrc
+  provides:
+    - init-subversion
+  conflicts:
+    - init-subversion
+  backup:
+    - etc/conf.d/svnserve
+  source:
+    - svnserve.confd
+    - svnserve.initd
+  sha256sums:
+    - b69b09112f2aefe88cb5e84ae35f7f365c72758ede7edadf245acf6a9f266da6
+    - 9725301066a9ffcadd2391834a1e1f5205d77693e9cc55d875f77b9ae125bcb8
+pkgname:
+  - name: subversion-openrc
+# generated with artixpkg 0.40.1-1-any

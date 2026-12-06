@@ -1,15 +1,16 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=subversion-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC svnserve init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url="https://gitea.artixlinux.org/packages/subversion-openrc"
+license=('GPL-2.0-or-later')
 groups=('openrc-world')
 provides=('init-subversion')
 depends=('subversion' 'openrc')
+makedepends=('artix-appstream-generator')
 conflicts=('init-subversion')
 backup=('etc/conf.d/svnserve')
 source=("svnserve".{confd,initd})
@@ -19,4 +20,6 @@ sha256sums=('b69b09112f2aefe88cb5e84ae35f7f365c72758ede7edadf245acf6a9f266da6'
 package() {
     install -Dm755 "$srcdir"/svnserve.initd "$pkgdir"/etc/init.d/svnserve
     install -Dm644 "$srcdir"/svnserve.confd "$pkgdir"/etc/conf.d/svnserve
+
+    artix-appstream-generator subversion openrc "${pkgdir}/usr/share/metainfo"
 }
