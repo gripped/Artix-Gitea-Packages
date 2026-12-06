@@ -1,15 +1,16 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=chrony-openrc
-pkgver=20210506
-pkgrel=2
+pkgver=20261206
+pkgrel=1
 pkgdesc="OpenRC chrony init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/chrony-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 provides=('init-chrony' 'init-timed')
 depends=('openrc' 'chrony')
+makedepends=('artix-appstream-generator')
 conflicts=('init-chrony' 'init-timed')
 backup=('etc/conf.d/chrony')
 source=("chrony.confd"
@@ -23,4 +24,6 @@ b2sums=('496483539b15a55c15287178b7df730fe33fe8d7ceda164f362c0dd6cd833bbee84a0a0
 package() {
     install -Dm755 "${srcdir}"/chrony.initd "${pkgdir}"/etc/init.d/chrony
     install -Dm644 "${srcdir}"/chrony.confd "${pkgdir}"/etc/conf.d/chrony
+
+    artix-appstream-generator chrony openrc "${pkgdir}/usr/share/metainfo"
 }
