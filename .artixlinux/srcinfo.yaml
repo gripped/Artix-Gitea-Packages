@@ -1,9 +1,9 @@
 ---
-version: 0.7.0-1
+version: 0.8.0-1
 pkgbase:
   name: hyprgraphics
   pkgdesc: hyprland graphics resources and utilities
-  pkgver: 0.7.0
+  pkgver: 0.8.0
   pkgrel: 1
   url: https://github.com/hyprwm/hyprgraphics
   arch:
@@ -38,9 +38,9 @@ pkgbase:
   provides:
     - libhyprgraphics.so
   source:
-    - https://github.com/hyprwm/hyprgraphics/archive/v0.7.0/hyprgraphics-0.7.0.tar.gz
+    - https://github.com/hyprwm/hyprgraphics/archive/v0.8.0/hyprgraphics-0.8.0.tar.gz
   sha256sums:
-    - fea19225b0bf46912e8a78f3ab35aa1680f5517c6c207b997ac4b4f088de1a02
+    - 5e460b1d9750b5345d4a8510bcbe91c89d30489c7f8ca29787a980d88874cd91
 pkgname:
   - name: hyprgraphics
 # generated with artixpkg 0.40.1-1-any
