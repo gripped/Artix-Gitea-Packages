@@ -3,7 +3,7 @@
 
 pkgname=gnome-builder
 pkgver=50.0
-pkgrel=3
+pkgrel=4
 pkgdesc="An IDE for writing GNOME-based software"
 url="https://apps.gnome.org/Builder/"
 arch=(x86_64)
@@ -89,6 +89,11 @@ prepare() {
 
   # Fix start with libdex 1.2.0
   git cherry-pick -n 4dc88803f84ea11caaac78a39d2084ac6f1313d3
+
+  # Fix project tree with recent GTK
+  # https://gitlab.archlinux.org/archlinux/packaging/packages/gnome-builder/-/work_items/8
+  git cherry-pick -n 575165309ff39335e9b9efd20e86723870c0dbda
+  git cherry-pick -n b4ca2591bf7d9616d175bb67ff857a97e3a1d69c
 }
 
 build() {
