@@ -1,0 +1,34 @@
+---
+version: 20261206-1
+pkgbase:
+  name: cpupower-openrc
+  pkgdesc: OpenRC cpupower init script
+  pkgver: 20261206
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/cpupower-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - cpupower
+  provides:
+    - init-cpupower
+  conflicts:
+    - init-cpupower
+  backup:
+    - etc/conf.d/cpupower
+  source:
+    - cpupower.confd
+    - cpupower.initd
+  sha256sums:
+    - 9ab6f022d2b2948660decf5e383984e6ddb9e9e5e6e2761c3031378ddd87e947
+    - 5c3917556d86f7a0583b99a88825260ac4cae2619c69e35abe9f11c737906078
+pkgname:
+  - name: cpupower-openrc
+# generated with artixpkg 0.40.1-1-any
