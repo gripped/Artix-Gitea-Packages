@@ -1,14 +1,15 @@
 # Maintainer: nous@artixlinux.org
 
 pkgname=darkhttpd-openrc
-pkgver=20210505
+pkgver=20261206
 pkgrel=1
 pkgdesc="OpenRC darkhttpd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/darkhttpd-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 depends=('openrc' 'darkhttpd')
+makedepends=('artix-appstream-generator')
 provides=('init-darkhttpd')
 conflicts=('init-darkhttpd')
 backup=('etc/conf.d/darkhttpd')
@@ -20,4 +21,6 @@ sha256sums=('b3a0ce03aea8b6bc658b4234aedce8a0595db2669d147d4bdfdfd578bb4ed9ba'
 package() {
 	install -Dm755 "$srcdir/darkhttpd.initd" "$pkgdir/etc/init.d/darkhttpd"
 	install -Dm644 "$srcdir/darkhttpd.confd" "$pkgdir/etc/conf.d/darkhttpd"
+
+	artix-appstream-generator darkhttpd openrc "${pkgdir}/usr/share/metainfo"
 }
