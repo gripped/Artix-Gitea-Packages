@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: udpxy-openrc
+  pkgdesc: udpxy OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/udpxy-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - udpxy
+  provides:
+    - init-udpxy
+  conflicts:
+    - init-udpxy
+  source:
+    - udpxy.initd
+  sha256sums:
+    - d4321636be4b1fe138b700f496082261cc44a745276d7f0ccaa656a7912a9068
+pkgname:
+  - name: udpxy-openrc
+# generated with artixpkg 0.40.1-1-any
