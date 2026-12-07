@@ -1,10 +1,10 @@
 ---
-version: 0.1.2-4
+version: 0.1.2-5
 pkgbase:
   name: hyprshutdown
   pkgdesc: A graceful shutdown utility for Hyprland
   pkgver: 0.1.2
-  pkgrel: 4
+  pkgrel: 5
   url: https://github.com/hyprwm/hyprshutdown
   arch:
     - x86_64
