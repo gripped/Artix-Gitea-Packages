@@ -1,17 +1,17 @@
 ---
-version: 20260828-2
+version: 20261207-1
 pkgbase:
   name: i2pd-openrc
   pkgdesc: i2pd OpenRC init script
-  pkgver: 20260828
-  pkgrel: 2
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/i2pd-openrc
   arch:
     - any
-  groups:
-    - openrc-galaxy
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - i2pd
@@ -29,4 +29,4 @@ pkgbase:
     - 8bc1c1ccc404b5f39b173d839c8f55a6ec0d589bee7b5bacff7c7a554d6a83d00976e66de1acc879433762ec442257dae996661c16899ef3e16fe98f9732e5cd
 pkgname:
   - name: i2pd-openrc
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
