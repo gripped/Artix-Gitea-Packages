@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: matterbridge-openrc
+  pkgdesc: OpenRC script for matterbridge
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/matterbridge-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - matterbridge
+  provides:
+    - init-matterbridge
+  conflicts:
+    - init-matterbridge
+  source:
+    - matterbridge.initd
+  b2sums:
+    - eef7511d82fa5e549fa3297b59e29543a9328d07de5ef7e9effb41694d4a6cdf2a9f03b2156c553867d9d88579f14dc89b17b381f24a6673418a27a1b100abff
+pkgname:
+  - name: matterbridge-openrc
+# generated with artixpkg 0.40.1-1-any

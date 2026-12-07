@@ -1,14 +1,14 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=matterbridge-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC script for matterbridge"
-arch=('x86_64')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+arch=('any')
+url='https://gitea.artixlinux.org/packages/matterbridge-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'matterbridge')
+makedepends=('artix-appstream-generator')
 provides=('init-matterbridge')
 conflicts=('init-matterbridge')
 source=('matterbridge.initd')
@@ -17,6 +17,8 @@ b2sums=('eef7511d82fa5e549fa3297b59e29543a9328d07de5ef7e9effb41694d4a6cdf2a9f03b
 package() {
   cd "$srcdir"
   install -Dm755 matterbridge.initd "$pkgdir"/etc/init.d/matterbridge
+
+  artix-appstream-generator matterbridge openrc "${pkgdir}/usr/share/metainfo"
 }
 
 # vim:set ts=2 sw=2 et:
