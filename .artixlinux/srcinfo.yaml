@@ -1,0 +1,34 @@
+---
+version: 20261207-1
+pkgbase:
+  name: dropbear-openrc
+  pkgdesc: dropbear OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/dropbear-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - dropbear
+  provides:
+    - init-dropbear
+  conflicts:
+    - init-dropbear
+  backup:
+    - etc/conf.d/dropbear
+  source:
+    - dropbear.initd
+    - dropbear.confd
+  sha256sums:
+    - 38bc266fb5b1e55f710c0c349fde677c0cb9d313eb76bd84d87a68515f459f44
+    - e891255a49d408eb11514662faa4d724a1df27cc2ee90268507dbd2573b67334
+pkgname:
+  - name: dropbear-openrc
+# generated with artixpkg 0.40.1-1-any
