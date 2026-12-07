@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: minio-openrc
+  pkgdesc: minio OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/minio-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - minio
+  provides:
+    - init-minio
+  conflicts:
+    - init-minio
+  backup:
+    - etc/conf.d/minio
+  source:
+    - minio.initd
+    - minio.confd
+  sha256sums:
+    - caaa30e4941ace881dc68f26634a685eb12d3c7ca13f151fae96a4ac704a9bc3
+    - 06ef74dd3d7ae9f670a205ccf12506322052c749080431f85c277766884a6215
+pkgname:
+  - name: minio-openrc
+# generated with artixpkg 0.40.1-1-any
