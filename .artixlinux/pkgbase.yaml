@@ -29,11 +29,11 @@ repos:
     packages: []
     debug: []
   world:
-    version: 2026.9.28-1
+    version: 2026.11.30-1
     packages:
-      - ntfs-3g-2026.9.28-1-x86_64.pkg.tar.zst
-      - ntfsprogs-2026.9.28-1-x86_64.pkg.tar.zst
-      - libntfs-3g-2026.9.28-1-x86_64.pkg.tar.zst
+      - ntfs-3g-2026.11.30-1-x86_64.pkg.tar.zst
+      - ntfsprogs-2026.11.30-1-x86_64.pkg.tar.zst
+      - libntfs-3g-2026.11.30-1-x86_64.pkg.tar.zst
     debug: []
   lib32-goblins:
     version: null

@@ -1,9 +1,9 @@
 ---
-version: 2026.9.28-1
+version: 2026.11.30-1
 pkgbase:
   name: ntfs-3g
   pkgdesc: NTFS filesystem driver and utilities
-  pkgver: 2026.9.28
+  pkgver: 2026.11.30
   pkgrel: 1
   url: https://www.tuxera.com/community/open-source-ntfs-3g/
   arch:
@@ -18,9 +18,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/tuxera/ntfs-3g.git#tag=2026.9.28
+    - git+https://github.com/tuxera/ntfs-3g.git#tag=2026.11.30
   sha256sums:
-    - 20101fda5df9c3e9883dcaa42cc386ec656ba05ea74ec62f31281f471607a991
+    - a5c8424a2675086e13afafb49dc4fe96509c61ab44c4435dd02313f03b43c4e3
 pkgname:
   - name: ntfs-3g
     pkgdesc: NTFS FUSE driver
@@ -41,4 +41,4 @@ pkgname:
       - util-linux-libs
   - name: libntfs-3g
     pkgdesc: NTFS-3G core library
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
