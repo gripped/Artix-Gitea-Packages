@@ -1,9 +1,9 @@
 ---
-version: 1.76.0-1
+version: 1.84.0-1
 pkgbase:
   name: tmuxp
   pkgdesc: Tmux session manager built on libtmux
-  pkgver: 1.76.0
+  pkgver: 1.84.0
   pkgrel: 1
   url: https://tmuxp.git-pull.com/en/latest/
   arch:
@@ -34,11 +34,11 @@ pkgbase:
     - 'python-prompt_toolkit: for alternative CLI'
     - 'bpython: for alternative CLI'
   source:
-    - tmuxp-1.76.0.tar.gz::https://github.com/tmux-python/tmuxp/archive/refs/tags/v1.76.0.tar.gz
+    - tmuxp-1.84.0.tar.gz::https://github.com/tmux-python/tmuxp/archive/refs/tags/v1.84.0.tar.gz
   sha512sums:
-    - 3174629fb98f2b1893d34b15cdfe159220514c9d9f06bd57c32227d081ede436411d16feb6c772a04dbdcfa072f0b19ec1bb3ee3d3abbb047e02a23c0e61f598
+    - 5f9f20eb1719bb83e772a3b0922ccc2c47cb6a1733a5c08ff226f677a73f983aace70009a60a7feb36ada8ca90c0598c81aa95ac8151eda821ce843cde72f6bb
   b2sums:
-    - c1b2c0dd2c4979f38340bd5b43d022b10cb055ba37c92e98d14d4d3242bb64ba733c0172aec0ae868baaa8c10adfd20dd417c724bc8af5946d18800cf05f4644
+    - 557b3cfa9f51e7c17722a0c6a394392a04f9ee2ea7cc3a8e462857f679708e698e7c8e5827dcebd60c2f008acc0d2b6677e31930e7eec3b5e414f626b372a4d4
 pkgname:
   - name: tmuxp
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

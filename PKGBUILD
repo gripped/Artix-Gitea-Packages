@@ -1,7 +1,7 @@
 # Maintainer: David Runge <dvzrv@archlinux.org>
 
 pkgname=tmuxp
-pkgver=1.76.0
+pkgver=1.84.0
 pkgrel=1
 pkgdesc="Tmux session manager built on libtmux"
 arch=(any)
@@ -37,8 +37,8 @@ optdepends=(
   # TODO: package ptpython for additional alternative CLI
 )
 source=($pkgname-$pkgver.tar.gz::$_url/archive/refs/tags/v$pkgver.tar.gz)
-sha512sums=('3174629fb98f2b1893d34b15cdfe159220514c9d9f06bd57c32227d081ede436411d16feb6c772a04dbdcfa072f0b19ec1bb3ee3d3abbb047e02a23c0e61f598')
-b2sums=('c1b2c0dd2c4979f38340bd5b43d022b10cb055ba37c92e98d14d4d3242bb64ba733c0172aec0ae868baaa8c10adfd20dd417c724bc8af5946d18800cf05f4644')
+sha512sums=('5f9f20eb1719bb83e772a3b0922ccc2c47cb6a1733a5c08ff226f677a73f983aace70009a60a7feb36ada8ca90c0598c81aa95ac8151eda821ce843cde72f6bb')
+b2sums=('557b3cfa9f51e7c17722a0c6a394392a04f9ee2ea7cc3a8e462857f679708e698e7c8e5827dcebd60c2f008acc0d2b6677e31930e7eec3b5e414f626b372a4d4')
 
 build() {
   local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
