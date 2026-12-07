@@ -1,0 +1,30 @@
+---
+version: 20261207-1
+pkgbase:
+  name: tailscale-openrc
+  pkgdesc: OpenRC init script for tailscale
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/tailscale-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - tailscale
+    - openrc
+  provides:
+    - init-tailscale
+  conflicts:
+    - init-tailscale
+  source:
+    - tailscaled
+    - tailscaled.confd
+  sha256sums:
+    - 3e064cd38f3b832887eed86f440d650af2445ad9d8bc74600d259cd910d8e4bb
+    - 06f04d9add861580c420b6207525bfc21112d9b1c9ad9e55caf77fc06f278095
+pkgname:
+  - name: tailscale-openrc
+# generated with artixpkg 0.40.1-1-any
