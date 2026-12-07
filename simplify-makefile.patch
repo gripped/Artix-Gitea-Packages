@@ -2,14 +2,14 @@
 +++ b/AStyle/build/gcc/Makefile
 @@ -38,7 +38,7 @@ objdir = obj
  ipath=$(prefix)/bin
- CBASEFLAGS = -Wall -Wextra -fno-rtti -fno-exceptions -std=c++11
+ CBASEFLAGS = -Wall -Wextra -fno-rtti -fno-exceptions -std=c++17
  JAVAINCS   = -I$(JAVA_HOME)/include -I$(JAVA_HOME)/include/linux
 -INSTALL=install -o $(USER) -g $(USER)
 +INSTALL=install
  
  # Library's major version number -- Increment in case of incompatible API
  # change.
-@@ -209,23 +209,18 @@ cleanobj:
+@@ -209,24 +209,18 @@ cleanobj:
  	rm -f $(objdir)/*.o
  
  install:
@@ -26,7 +26,8 @@
 -                  install.html \
 -                  news.html \
 -                  notes.html \
--                  styles.css; \
+-                  styles.css \
+-                  theme.js; \
 -	do \
 -		$(INSTALL)  -m 644  ../../doc/$$files  $(SYSCONF_PATH)/html; \
 -	done
