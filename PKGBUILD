@@ -3,14 +3,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=unbound-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC unbound init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/unbound-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'unbound')
+makedepends=('artix-appstream-generator')
 provides=('init-unbound')
 conflicts=('init-unbound')
 backup=('etc/conf.d/unbound')
@@ -22,4 +22,6 @@ sha256sums=('7be43d80f0caf6448048a0278615617e0eaffd2e8e23468576149af8cece465f'
 package() {
     install -Dm755 "$srcdir/unbound.initd" "$pkgdir/etc/init.d/unbound"
     install -Dm644 "$srcdir/unbound.confd" "$pkgdir/etc/conf.d/unbound"
+
+    artix-appstream-generator unbound openrc "${pkgdir}/usr/share/metainfo"
 }

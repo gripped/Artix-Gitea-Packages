@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: unbound-openrc
+  pkgdesc: OpenRC unbound init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/unbound-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - unbound
+  provides:
+    - init-unbound
+  conflicts:
+    - init-unbound
+  backup:
+    - etc/conf.d/unbound
+  source:
+    - unbound.confd
+    - unbound.initd
+  sha256sums:
+    - 7be43d80f0caf6448048a0278615617e0eaffd2e8e23468576149af8cece465f
+    - cb40465590249b9fe14e435944ce308ba1adf5853dfd8f90080232155a82144c
+pkgname:
+  - name: unbound-openrc
+# generated with artixpkg 0.40.1-1-any
