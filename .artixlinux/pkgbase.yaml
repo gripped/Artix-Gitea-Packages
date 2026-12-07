@@ -54,7 +54,7 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 5.6.0-1
+    version: 5.6.0-2
     packages:
-      - noctalia-5.6.0-1-x86_64.pkg.tar.zst
+      - noctalia-5.6.0-2-x86_64.pkg.tar.zst
     debug: []

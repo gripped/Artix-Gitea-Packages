@@ -1,21 +1,21 @@
 ---
-version: 5.6.0-1
+version: 5.6.0-2
 pkgbase:
   name: noctalia
   pkgdesc: A sleek, customizable desktop shell crafted for Wayland
   pkgver: 5.6.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/noctalia-dev/noctalia
   arch:
     - x86_64
-    - aarch64
   license:
     - MIT
+  checkdepends:
+    - pipewire
+    - ttf-dejavu
   makedepends:
     - meson
-    - ninja
     - nlohmann-json
-    - pkgconf
     - stb
     - wayland-protocols
   depends:
@@ -57,9 +57,14 @@ pkgbase:
     - 'power-profiles-daemon: power profile management'
     - 'upower: battery and power device integration'
   source:
-    - noctalia-5.6.0.tar.gz::https://github.com/noctalia-dev/noctalia/archive/refs/tags/v5.6.0.tar.gz
+    - git+https://github.com/noctalia-dev/noctalia.git#tag=v5.6.0?signed
+    - fix_test_with_latest_toml++.patch::https://github.com/noctalia-dev/noctalia/commit/455d753c5f9bf4d067bd346ebf41e4d46738042d.patch?full_index=1
+  validpgpkeys:
+    - 5ED4FA03AA76CA17D2D50CEC19AE90196D0BA986
+    - 4F5283A4B2B96ED8FE4E3E38C07C158BA51C22AA
   sha256sums:
-    - c2f0fcc30bae289ecc39ab495ae68120c5882902371cde14f4f08b8bf14210a1
+    - 13d4dce1adecf523a4b4f40beaff02d6e4a95001bb9957c1a88aa44e5c51d63a
+    - 44ffa85251e02c25c2f31eabab3bbece2b5fddedf3c1c3f20ee38ef4dd132bf0
 pkgname:
   - name: noctalia
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
