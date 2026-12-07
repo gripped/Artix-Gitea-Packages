@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: tlp-openrc
+  pkgdesc: OpenRC tlp init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/tlp-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - tlp
+  provides:
+    - init-tlp
+  conflicts:
+    - init-tlp
+  source:
+    - tlp.initd
+  sha256sums:
+    - 4fc771f1ce9423b1f5facc006845d3ab5cbce3bfdf1aa0737b2ed8e7d6f8c3ac
+pkgname:
+  - name: tlp-openrc
+# generated with artixpkg 0.40.1-1-any
