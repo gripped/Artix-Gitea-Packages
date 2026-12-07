@@ -3,14 +3,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=vsftpd-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC vsftpd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/vsftpd-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'vsftpd')
+makedepends=('artix-appstream-generator')
 provides=('init-vsftpd')
 conflicts=('init-vsftpd')
 source=("vsftpd.initd"
@@ -24,5 +24,7 @@ package() {
 
     install -Dm755 "${srcdir}/vsftpd-checkconfig.sh" \
 	"${pkgdir}/usr/lib/vsftpd-checkconfig.sh"
+
+	artix-appstream-generator vsftpd openrc "${pkgdir}/usr/share/metainfo"
 }
 

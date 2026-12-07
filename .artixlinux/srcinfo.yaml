@@ -1,0 +1,30 @@
+---
+version: 20261207-1
+pkgbase:
+  name: vsftpd-openrc
+  pkgdesc: OpenRC vsftpd init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/vsftpd-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - vsftpd
+  provides:
+    - init-vsftpd
+  conflicts:
+    - init-vsftpd
+  source:
+    - vsftpd.initd
+    - vsftpd-checkconfig.sh
+  sha256sums:
+    - 2198e04a52071d0f1b6880bce8d2360bede25c2ee590a28b0057a959ccb5921e
+    - 866865419c3c82f0e56bdc2d38950d453791032255c39a5700a795a670a579ba
+pkgname:
+  - name: vsftpd-openrc
+# generated with artixpkg 0.40.1-1-any
