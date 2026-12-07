@@ -1,0 +1,34 @@
+---
+version: 20261207-1
+pkgbase:
+  name: exim-openrc
+  pkgdesc: exim OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/exim-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - exim
+  provides:
+    - init-exim
+  conflicts:
+    - init-exim
+  backup:
+    - etc/conf.d/exim
+  source:
+    - exim.confd
+    - exim.initd
+  sha256sums:
+    - db711754c48dfb7e3810009a1c6ffa331625c9d74d00dc8fa8256d9fa2c353f0
+    - fac5a60e64f5e04e19ef65029bc3064af26626b8986f91356d305630714340e3
+pkgname:
+  - name: exim-openrc
+# generated with artixpkg 0.40.1-1-any

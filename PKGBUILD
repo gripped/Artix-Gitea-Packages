@@ -1,14 +1,15 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=exim-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/PackagesE/exim-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/exim-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 depends=('openrc' 'exim')
+makedepends=('artix-appstream-generator')
 provides=('init-exim')
 conflicts=('init-exim')
 backup=("etc/conf.d/${pkgname/-openrc/}")
@@ -20,4 +21,6 @@ sha256sums=('db711754c48dfb7e3810009a1c6ffa331625c9d74d00dc8fa8256d9fa2c353f0'
 package() {
   install -Dm644 "$srcdir"/exim.confd "$pkgdir"/etc/conf.d/exim
   install -Dm755 "$srcdir"/exim.initd "$pkgdir"/etc/init.d/exim
+
+  artix-appstream-generator exim openrc "${pkgdir}/usr/share/metainfo"
 }
