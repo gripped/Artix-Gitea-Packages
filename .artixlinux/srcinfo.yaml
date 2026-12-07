@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: nsd-openrc
+  pkgdesc: nsd OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/nsd-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - nsd
+  provides:
+    - init-nsd
+  conflicts:
+    - init-nsd
+  source:
+    - nsd.initd
+  b2sums:
+    - 140eb3b09656b1069165d2415970f6df5fca86d613f453be6d3fe3a1c1c6c3504a574d343dd4f5e253f13d1506f1b0d2d03657a982c22560cd5a8b0564460b89
+pkgname:
+  - name: nsd-openrc
+# generated with artixpkg 0.40.1-1-any
