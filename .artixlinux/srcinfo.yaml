@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: sslh-openrc
+  pkgdesc: OpenRC sslh init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/sslh-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - sslh
+  provides:
+    - init-sslh
+  conflicts:
+    - init-sslh
+  backup:
+    - etc/conf.d/sslh
+  source:
+    - sslh.confd
+    - sslh.initd
+  sha256sums:
+    - a4437487e4adf9463280384e8b83d52ac82ea3909c03ce1cf214008e680ca1c0
+    - 70c03d5aa4498e757561af2394fe09f4927e5b336889ebac63729a441666ec20
+pkgname:
+  - name: sslh-openrc
+# generated with artixpkg 0.40.1-1-any
