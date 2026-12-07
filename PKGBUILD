@@ -4,14 +4,14 @@
 # Contributor: nous <nous@artixlinux.org>
 
 pkgname=libvirt-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC libvirt init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/libvirt-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'libvirt')
+makedepends=('artix-appstream-generator')
 provides=('init-libvirt')
 conflicts=('init-libvirt')
 backup=('etc/conf.d/libvirtd')
@@ -37,5 +37,7 @@ package() {
 	for _i in libvirtd virtlockd virtlogd libvirt-guests ; do
 		install -Dm755 "$srcdir/$_i.initd" "$pkgdir/etc/init.d/$_i"
 	done
+
+	artix-appstream-generator libvirt openrc "${pkgdir}/usr/share/metainfo"
 }
 
