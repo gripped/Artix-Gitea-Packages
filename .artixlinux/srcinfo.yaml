@@ -1,0 +1,30 @@
+---
+version: 20261207-1
+pkgbase:
+  name: pcsclite-openrc
+  pkgdesc: OpenRC pcsclite init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/pcsclite-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - pcsclite
+  provides:
+    - init-pcsclite
+  conflicts:
+    - init-pcsclite
+  source:
+    - pcscd.initd
+    - pcscd.confd
+  sha256sums:
+    - dddd871d0e41718c06ab9cdd4454bdac335e11967d0a73d85f73003dcc671f11
+    - 75c38f3d60fc6506d6bccdefeace24143cae2786b5665770ec69aed3140407d4
+pkgname:
+  - name: pcsclite-openrc
+# generated with artixpkg 0.40.1-1-any

@@ -1,14 +1,14 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=pcsclite-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC pcsclite init script"
 arch=('any')
-url="https://gitea.artlxinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/pcsclite-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'pcsclite')
+makedepends=('artix-appstream-generator')
 provides=('init-pcsclite')
 conflicts=('init-pcsclite')
 source=("pcscd.initd"
@@ -19,4 +19,6 @@ sha256sums=('dddd871d0e41718c06ab9cdd4454bdac335e11967d0a73d85f73003dcc671f11'
 package() {
 	install -Dm755 "$srcdir/pcscd.initd" "$pkgdir/etc/init.d/pcscd"
 	install -Dm644 "$srcdir/pcscd.confd" "$pkgdir/etc/conf.d/pcscd"
+
+	artix-appstream-generator pcsclite openrc "${pkgdir}/usr/share/metainfo"
 }
