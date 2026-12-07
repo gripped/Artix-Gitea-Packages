@@ -3,14 +3,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=sshguard-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261207
+pkgrel=1
 pkgdesc="OpenRC SSHGuard init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/sshguard-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'sshguard')
+makedepends=('artix-appstream-generator')
 provides=('init-sshguard')
 conflicts=('init-sshguard')
 backup=('etc/conf.d/sshguard')
@@ -22,4 +22,6 @@ sha256sums=('ee121f8c4c045ba1cfa67a173040358b1ea5c0561427d64dbd1092a24f068519'
 package() {
     install -Dm755 "$srcdir/sshguard.initd" "$pkgdir/etc/init.d/sshguard"
     install -Dm644 "$srcdir/sshguard.confd" "$pkgdir/etc/conf.d/sshguard"
+
+    artix-appstream-generator sshguard openrc "${pkgdir}/usr/share/metainfo"
 }

@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: sshguard-openrc
+  pkgdesc: OpenRC SSHGuard init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/sshguard-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - sshguard
+  provides:
+    - init-sshguard
+  conflicts:
+    - init-sshguard
+  backup:
+    - etc/conf.d/sshguard
+  source:
+    - sshguard.confd
+    - sshguard.initd
+  sha256sums:
+    - ee121f8c4c045ba1cfa67a173040358b1ea5c0561427d64dbd1092a24f068519
+    - de00e9f6cc42542b185e975a23229bddcb31d59c5593ea31f36210119c26f9c9
+pkgname:
+  - name: sshguard-openrc
+# generated with artixpkg 0.40.1-1-any
