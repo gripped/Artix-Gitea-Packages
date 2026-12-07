@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: spotifyd-openrc
+  pkgdesc: OpenRC script for spotifyd
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/spotifyd-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - spotifyd
+  provides:
+    - init-spotifyd
+  conflicts:
+    - init-spotifyd
+  source:
+    - spotifyd
+  b2sums:
+    - 502fa16d4ddff7cda201d9413519b520c5628dfe19f56c4ab75edeff4840f8722fedca1b6898ca46f374f1eac79ee853d965b80022cccad0e4dbc701a661df12
+pkgname:
+  - name: spotifyd-openrc
+# generated with artixpkg 0.40.1-1-any
