@@ -3,15 +3,15 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=fcron-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261207
+pkgrel=1
 pkgdesc="OpenRC fcron init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/fcron-openrc'
+license=('GPL-2.0-or-later')
 provides=('init-fcron' 'init-cron')
 depends=('openrc' 'fcron')
+makedepends=('artix-appstream-generator')
 conflicts=('cronie' 'init-fcron' 'init-cron')
 source=("fcron".{initd,confd})
 sha256sums=('b7b7a3cc390fe8ab7eb2b9b7baa5a3f3aac085dde831be3516d0677b4f11da2b'
@@ -20,4 +20,6 @@ sha256sums=('b7b7a3cc390fe8ab7eb2b9b7baa5a3f3aac085dde831be3516d0677b4f11da2b'
 package() {
     install -Dm755 "$srcdir/fcron.initd" "$pkgdir/etc/init.d/fcron"
     install -Dm644 "$srcdir/fcron.confd" "$pkgdir/etc/conf.d/fcron"
+
+    artix-appstream-generator fcron openrc "${pkgdir}/usr/share/metainfo"
 }

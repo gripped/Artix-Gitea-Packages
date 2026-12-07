@@ -1,0 +1,33 @@
+---
+version: 20261207-1
+pkgbase:
+  name: fcron-openrc
+  pkgdesc: OpenRC fcron init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/fcron-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - fcron
+  provides:
+    - init-fcron
+    - init-cron
+  conflicts:
+    - cronie
+    - init-fcron
+    - init-cron
+  source:
+    - fcron.initd
+    - fcron.confd
+  sha256sums:
+    - b7b7a3cc390fe8ab7eb2b9b7baa5a3f3aac085dde831be3516d0677b4f11da2b
+    - cf64be3aed14f6649df3b8d2100e097baca4117d81e0a3b93c42f9a65082921c
+pkgname:
+  - name: fcron-openrc
+# generated with artixpkg 0.40.1-1-any
