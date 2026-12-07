@@ -4,14 +4,14 @@
 # Contributor: nous <nous@artixlinux.org>
 
 pkgname=squid-openrc
-pkgver=20220313
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC squid init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/squid-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'squid')
+makedepends=('artix-appstream-generator')
 provides=('init-squid')
 conflicts=('init-squid')
 backup=('etc/conf.d/squid')
@@ -23,4 +23,6 @@ sha256sums=('dd0b7ae99f8c409d4bfe3de21d84ce9c4adde8477e1e3ab5c114e7976666ed9c'
 package() {
     install -Dm755 "$srcdir/squid.initd" "$pkgdir/etc/init.d/squid"
     install -Dm644 "$srcdir/squid.confd" "$pkgdir/etc/conf.d/squid"
+
+    artix-appstream-generator squid openrc "${pkgdir}/usr/share/metainfo"
 }
