@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: spice-vdagent-openrc
+  pkgdesc: spice-vdagent OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/spice-vdagent-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - spice-vdagent
+  provides:
+    - init-spice-vdagent
+  conflicts:
+    - init-spice-vdagent
+  backup:
+    - etc/conf.d/spice-vdagent
+  source:
+    - spice-vdagent.initd
+    - spice-vdagent.confd
+  sha256sums:
+    - 9f4475d1974d4f8d3368001464929ba2b237f8e93c79b84524df343e39bee088
+    - 50dc90de28c68dc95000b88c9e00d01dc9d3fc338c93dc9540e0b01d40b90ae6
+pkgname:
+  - name: spice-vdagent-openrc
+# generated with artixpkg 0.40.1-1-any
