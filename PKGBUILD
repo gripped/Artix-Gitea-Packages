@@ -2,14 +2,14 @@
 # Contributor: capezotte <capezotte @ artixlinux.org>
 
 pkgname=stubby-openrc
-pkgver=20260418
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC Stubby init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/stubby-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'stubby')
+makedepends=('artix-appstream-generator')
 provides=('init-stubby')
 conflicts=('init-stubby')
 backup=('etc/conf.d/stubby')
@@ -24,4 +24,6 @@ package() {
 	install -Dm755 "$srcdir/stubby.initd" "$pkgdir/etc/init.d/stubby"
 	install -Dm644 "$srcdir/stubby.confd" "$pkgdir/etc/conf.d/stubby"
 	install -Dm644 "$srcdir/stubby.logrotate" "$pkgdir/etc/logrotate.d/stubby"
+
+	artix-appstream-generator stubby openrc "${pkgdir}/usr/share/metainfo"
 }

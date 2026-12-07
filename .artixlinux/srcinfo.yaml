@@ -1,17 +1,17 @@
 ---
-version: 20260418-1
+version: 20261207-1
 pkgbase:
   name: stubby-openrc
   pkgdesc: OpenRC Stubby init script
-  pkgver: 20260418
+  pkgver: 20261207
   pkgrel: 1
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  url: https://gitea.artixlinux.org/packages/stubby-openrc
   arch:
     - any
-  groups:
-    - openrc-galaxy
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - stubby
@@ -31,4 +31,4 @@ pkgbase:
     - 73140697520a1ccdf2096cb2044aacc32ad1c5238973a93d781755c9c8bb6a0d
 pkgname:
   - name: stubby-openrc
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
