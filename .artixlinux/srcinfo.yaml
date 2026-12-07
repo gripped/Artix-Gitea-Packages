@@ -1,10 +1,10 @@
 ---
-version: 6.0.0-1.1
+version: 6.0.0-2
 pkgbase:
   name: libkrunfw
   pkgdesc: A dynamic library bundling the guest payload consumed by libkrun
   pkgver: 6.0.0
-  pkgrel: 1.1
+  pkgrel: 2
   url: https://github.com/containers/libkrunfw
   arch:
     - x86_64
@@ -18,15 +18,15 @@ pkgbase:
   depends:
     - glibc
   noextract:
-    - linux-7.3.6.tar.xz
+    - libkrunfw-linux-7.3.x.tar.gz
   options:
     - '!debug'
   source:
     - https://github.com/containers/libkrunfw/archive/refs/tags/v6.0.0/libkrunfw-6.0.0.tar.gz
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.6.tar.xz
+    - https://github.com/libkrun/linux/archive/refs/heads/libkrunfw-linux-7.3.x.tar.gz
   sha256sums:
     - 1844142c8f79beac0dd47ae700b8a3d756d4d5d2338f9f53967c419d1e7ff4c7
-    - 8183d475a76a0faffa92d6cd500af421f589dfd0300a0f1060bb875e11d45723
+    - 48c99c7297aedd18e1c5014a1a056b810c7d477acd3894cd8312dd0a6d7ac7f1
 pkgname:
   - name: libkrunfw
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
