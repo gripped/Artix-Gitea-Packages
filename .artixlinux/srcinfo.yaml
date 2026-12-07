@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: thermald-openrc
+  pkgdesc: OpenRC thermald init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/thermald-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - dbus-openrc
+    - thermald
+  provides:
+    - init-thermald
+  conflicts:
+    - init-thermald
+  source:
+    - thermald.initd
+  sha256sums:
+    - c53e318a6da1e3abd758f864e870f3186ebfe49c729fe65b0f2dd94168e65892
+pkgname:
+  - name: thermald-openrc
+# generated with artixpkg 0.40.1-1-any
