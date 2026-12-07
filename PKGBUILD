@@ -1,14 +1,14 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=matrix-synapse-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/PackagesM/matrix-synapse-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/matrix-synapse-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'matrix-synapse')
+makedepends=('artix-appstream-generator')
 provides=('init-matrix-synapse')
 conflicts=('init-matrix-synapse')
 backup=("etc/conf.d/${pkgname/-openrc/}")
@@ -23,4 +23,6 @@ package() {
     install -Dm755 matrix-synapse.initd "$pkgdir"/etc/init.d/matrix-synapse
     install -Dm644 matrix-synapse.confd "$pkgdir"/etc/conf.d/matrix-synapse
     install -Dm644 "$srcdir/matrix_log_config" "$pkgdir/etc/synapse/matrix.log.config"
+
+    artix-appstream-generator matrix-synapse openrc "${pkgdir}/usr/share/metainfo"
 }
