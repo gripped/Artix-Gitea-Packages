@@ -1,9 +1,9 @@
 ---
-version: 2026_10_02.cba3570-1
+version: 2026_12_04.a39d958-1
 pkgbase:
   name: passt
   pkgdesc: Plug A Simple Socket Transport
-  pkgver: 2026_10_02.cba3570
+  pkgver: 2026_12_04.a39d958
   pkgrel: 1
   url: https://passt.top/passt/about/
   arch:
@@ -16,11 +16,11 @@ pkgbase:
   optdepends:
     - 'sh: for demo script'
   source:
-    - https://passt.top/passt/snapshot/passt-2026_10_02.cba3570.tar.zst
+    - https://passt.top/passt/snapshot/passt-2026_12_04.a39d958.tar.zst
   sha512sums:
-    - 9b81a50d213ad5b5c2751d880b87afd815186c0a0ff5626cf07ddcc9ff2eae4cf78d5be5dfde4744460d7430eb682b7e7a43557f32b6757890c2009a8776eead
+    - 9e99412cd7bb37389db2470b5dfc5137ecfce27973acfe6ea4fe3f3da03817f7f964df22869137e5cfec92f1a40d12053ca9a856e1ac9d84d11e46f7ec51d030
   b2sums:
-    - 98a1b90c561c585d7d217d327c6e3e13ac4c909189bcfced6a9a48e78e8d80d58353201358b35d8272f2516f52ea1d800cb5714b923f15f67c7f375a8a7fd315
+    - 914fc068aa3ae95023375170f45d4a58ec5b12ec355ac483dd1172b1ad1cf79235d9d828a2740a9a36c966ab049a45168c5548ed5d76253fca7ed96488821d0a
 pkgname:
   - name: passt
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
