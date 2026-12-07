@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: webhook-openrc
+  pkgdesc: webhook OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/webhook-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - webhook
+  provides:
+    - init-webhook
+  conflicts:
+    - init-webhook
+  source:
+    - webhook.initd
+  sha256sums:
+    - 109d9b223cfd497301f46c73c30b485ad44e3af5c32ddddff5b20219bb851535
+pkgname:
+  - name: webhook-openrc
+# generated with artixpkg 0.40.1-1-any
