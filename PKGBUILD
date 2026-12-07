@@ -1,14 +1,15 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=ejabberd-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/ejabberd-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 depends=('openrc' 'ejabberd')
+makedepends=('artix-appstream-generator')
 provides=('init-ejabberd')
 conflicts=('init-ejabberd')
 backup=("etc/conf.d/${pkgname/-openrc/}")
@@ -20,4 +21,6 @@ sha256sums=('e866e279da009486f2072b33c38662be96032ab7845f28a8a7ca123f8e361c3b'
 package() {
 	install -Dm755 "$srcdir/ejabberd.initd" "$pkgdir/etc/init.d/ejabberd"
 	install -Dm644 "$srcdir/ejabberd.confd" "$pkgdir/etc/conf.d/ejabberd"
+
+	artix-appstream-generator ejabberd openrc "${pkgdir}/usr/share/metainfo"
 }
