@@ -3,7 +3,7 @@
 # Contributor: Anton Leontiev <bunder /at/ t-25.ru>
 
 pkgname=perl-business-isbn-data
-pkgver=20261126.001
+pkgver=20261128.001
 pkgrel=1
 pkgdesc='Data pack for Business::ISBN'
 arch=(any)
@@ -15,8 +15,8 @@ checkdepends=(perl-test-pod)
 optdepends=('perl-libwww: for access to the xISBN service')
 options=(purge !emptydirs)
 source=("$pkgname::git+$url#tag=release-${pkgver}")
-sha512sums=('91f42eea22cbbce360219fadeb847e1649f5b9133ca0fd45bdc5f6f1732e554966545ddc0a34d7ab177fe31a360025227695c9d76f3edf303ac150d2e1e736b5')
-b2sums=('070251459d78fd7807fd66bea9469082f63098d8a7de4b90ebd4bb8979c9edded1c66c198e8552d8ac987a3aa2a19d048839c808745d47fd47a6eb933f1bab35')
+sha512sums=('837086254b9b01a3e6d954d3f9beeb011d0102b61007b41dc29bcdd84fcb1d4da83b1fb27ef59b7bcdea5c4a1aa29b5d8d416bb345a386cce4a6f0a12a44e2ba')
+b2sums=('ff04441a7e2e1b0bc325b34df555a6c79e4800fb38592024c7fc4870ea547ba36bccfbd7fa207122054824d3e7ca0370968793b3788b16d883775478227bdedc')
 
 build() {
   cd "$pkgname"

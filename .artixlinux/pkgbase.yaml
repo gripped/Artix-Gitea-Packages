@@ -54,7 +54,7 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 20261126.001-1
+    version: 20261128.001-1
     packages:
-      - perl-business-isbn-data-20261126.001-1-any.pkg.tar.zst
+      - perl-business-isbn-data-20261128.001-1-any.pkg.tar.zst
     debug: []
