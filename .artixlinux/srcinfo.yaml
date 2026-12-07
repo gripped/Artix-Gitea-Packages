@@ -1,0 +1,29 @@
+---
+version: 20261207-1
+pkgbase:
+  name: shairport-sync-openrc
+  pkgdesc: OpenRC script for shairport-sync
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/shairport-sync-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - shairport-sync
+    - avahi-openrc
+  provides:
+    - init-shairport-sync
+  conflicts:
+    - init-shairport-sync
+  source:
+    - shairport-sync
+  b2sums:
+    - 51284d6beff69162511e66f3d4181f82d877fbf4ae424ff1755a18e38de6470cfbf0eaae00ad0fb9a1c9164121a917ac4a07b5328e275866b482e1f86bb22aaf
+pkgname:
+  - name: shairport-sync-openrc
+# generated with artixpkg 0.40.1-1-any
