@@ -1,0 +1,34 @@
+---
+version: 20261207-1
+pkgbase:
+  name: espeakup-openrc
+  pkgdesc: OpenRC espeakup init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/espeakup-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - espeakup
+  provides:
+    - init-espeakup
+  conflicts:
+    - init-espeakup
+  backup:
+    - etc/conf.d/espeakup
+  source:
+    - espeakup.confd
+    - espeakup.initd
+  sha256sums:
+    - 32e6de11417ebb199a7bf46eb8cf77054b1af1c9f4bcc80b856b34758830eb9f
+    - 4027b49ccb9f42517e81aa9897a31c81fc89c32ae3162631040b218aa8b0e222
+pkgname:
+  - name: espeakup-openrc
+# generated with artixpkg 0.40.1-1-any
