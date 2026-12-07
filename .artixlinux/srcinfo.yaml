@@ -1,0 +1,30 @@
+---
+version: 20261207-1
+pkgbase:
+  name: earlyoom-openrc
+  pkgdesc: earlyoom openrc init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  arch:
+    - any
+  groups:
+    - openrc-world
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - earlyoom
+  provides:
+    - init-earlyoom
+  conflicts:
+    - init-earlyoom
+  source:
+    - earlyoom.initd
+  b2sums:
+    - 9b13d41b7f6fd24f9eb27c34c95d263890440a832b2fabda491e61846adc4ad5acbbcd3f055e0d433c7f4b0ef04741c601a99fb49ca4f9a9695998a827a97aa9
+pkgname:
+  - name: earlyoom-openrc
+# generated with artixpkg 0.40.1-1-any
