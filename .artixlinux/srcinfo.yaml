@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: radicale-openrc
+  pkgdesc: radicale OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/radicale-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - radicale
+  provides:
+    - init-radicale
+  conflicts:
+    - init-radicale
+  source:
+    - radicale.initd
+  sha256sums:
+    - a04ee36d917e3062ddef74d50a9568f482f74e13a57ec817337b54442495ed56
+pkgname:
+  - name: radicale-openrc
+# generated with artixpkg 0.40.1-1-any
