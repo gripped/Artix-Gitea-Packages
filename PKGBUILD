@@ -1,14 +1,14 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=opensips-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/opensips-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'opensips')
+makedepends=('artix-appstream-generator')
 provides=('init-opensips')
 conflicts=('init-opensips')
 backup=("etc/conf.d/${pkgname/-openrc/}")
@@ -20,4 +20,6 @@ b2sums=('d264df7ecbc9aaa4e1b2da2bc270f365ca8b5266791b9ff93d683b5d6892c1a9bfccfcd
 package() {
 	install -Dm755 "$srcdir/opensips.initd" "$pkgdir/etc/init.d/opensips"
 	install -Dm644 "$srcdir/opensips.confd" "$pkgdir/etc/conf.d/opensips"
+
+	artix-appstream-generator opensips openrc "${pkgdir}/usr/share/metainfo"
 }
