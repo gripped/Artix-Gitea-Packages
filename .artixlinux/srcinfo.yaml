@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: mailman-openrc
+  pkgdesc: OpenRC mailman init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/mailman-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - mailman
+  provides:
+    - init-mailman
+  conflicts:
+    - init-mailman
+  source:
+    - mailman.initd
+  sha256sums:
+    - 870d52074566fd25dda39dc424b3f33122dbe7bd609c891f70c91ee67344dc82
+pkgname:
+  - name: mailman-openrc
+# generated with artixpkg 0.40.1-1-any
