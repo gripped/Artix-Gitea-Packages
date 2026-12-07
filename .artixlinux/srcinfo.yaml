@@ -1,9 +1,9 @@
 ---
-version: 1.77.2-1
+version: 1.77.4-1
 pkgbase:
   name: ublock-origin
   pkgdesc: Efficient blocker add-on for various browsers. Fast, potent, and lean
-  pkgver: 1.77.2
+  pkgver: 1.77.4
   pkgrel: 1
   url: https://github.com/gorhill/uBlock
   arch:
@@ -16,11 +16,11 @@ pkgbase:
     - strip-nondeterminism
     - zip
   source:
-    - git+https://github.com/gorhill/uBlock.git#commit=1.77.2?signed
+    - git+https://github.com/gorhill/uBlock.git#commit=1.77.4?signed
   validpgpkeys:
     - 91BFC93FDEC1D00C365C061EF5630CAE62A14316
   b2sums:
-    - 2c66cc97d30ab0706d80a0907a3661565a13cbecd344f33d1d929324610c4b1fffcecb50785ea683b1762e41b33eadfe1f6f73d35fba3328f6c162a6d982549e
+    - 24eb6ac9fa25f3a135ed4177927a663695a5206c46ba851d597a905ae192c74820cef88f3beaa19c6a4d15147dcc4d94b7cac71b10d6c10b2c39b75426eb0308
 pkgname:
   - name: firefox-ublock-origin
     groups:
@@ -34,4 +34,4 @@ pkgname:
       - chromium-ublock-origin
     replaces:
       - chromium-ublock-origin
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
