@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: xl2tpd-openrc
+  pkgdesc: openrc script for xl2tpd
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/xl2tpd-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - xl2tpd
+  provides:
+    - init-xl2tpd
+  conflicts:
+    - init-xl2tpd
+  source:
+    - xl2tpd.initd
+  b2sums:
+    - 5ec046542d59bbc80a4e1b7f98c97ae59fe9e06b87f12827388ede578846ce8ad8248df61495bbb9dd0c8662bb539068d9e155860a631c931de6e1d8a8efa66b
+pkgname:
+  - name: xl2tpd-openrc
+# generated with artixpkg 0.40.1-1-any
