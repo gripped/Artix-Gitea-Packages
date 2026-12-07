@@ -1,0 +1,30 @@
+---
+version: 20261207-1
+pkgbase:
+  name: knot-openrc
+  pkgdesc: OpenRC knot init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/knot-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - knot
+  provides:
+    - init-knot
+  conflicts:
+    - init-knot
+  source:
+    - knot.confd
+    - knot.initd
+  sha256sums:
+    - ff384d428c9e67139ed21b0c78eabf6a26d96f31775f6143ce0c4f9c4f6beaf3
+    - 71386b03cb4df4b05b12a023603e308c57122568de2290004ea480f48696550a
+pkgname:
+  - name: knot-openrc
+# generated with artixpkg 0.40.1-1-any
