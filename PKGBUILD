@@ -1,14 +1,14 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=unrealircd-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/unrealircd-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'unrealircd')
+makedepends=('artix-appstream-generator')
 provides=('init-unrealircd')
 conflicts=('init-unrealircd')
 source=("${pkgname/-openrc/}.initd")
@@ -16,4 +16,6 @@ sha256sums=('d4ddaaad898ccb7ca711cce1baf0ce145804731ee3acb18f21a43c5f3af6bea7')
 
 package() {
   install -Dm755 "$srcdir/unrealircd.initd" "$pkgdir/etc/init.d/unrealircd"
+
+  artix-appstream-generator unrealircd openrc "${pkgdir}/usr/share/metainfo"
 }

@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: unrealircd-openrc
+  pkgdesc: unrealircd OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/unrealircd-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - unrealircd
+  provides:
+    - init-unrealircd
+  conflicts:
+    - init-unrealircd
+  source:
+    - unrealircd.initd
+  sha256sums:
+    - d4ddaaad898ccb7ca711cce1baf0ce145804731ee3acb18f21a43c5f3af6bea7
+pkgname:
+  - name: unrealircd-openrc
+# generated with artixpkg 0.40.1-1-any
