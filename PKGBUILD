@@ -3,14 +3,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=ufw-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC ufw init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/ufw-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'ufw')
+makedepends=('artix-appstream-generator')
 provides=('init-ufw')
 conflicts=('init-ufw')
 backup=('etc/conf.d/ufw')
@@ -22,4 +22,6 @@ sha256sums=('069aa7382b40aecebf26ef53f3f4c49890314e0357925c84b3c15f1d0b913be0'
 package() {
     install -Dm755 "$srcdir/ufw.initd" "$pkgdir/etc/init.d/ufw"
     install -Dm644 "$srcdir/ufw.confd" "$pkgdir/etc/conf.d/ufw"
+
+    artix-appstream-generator ufw openrc "${pkgdir}/usr/share/metainfo"
 }

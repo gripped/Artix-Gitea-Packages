@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: ufw-openrc
+  pkgdesc: OpenRC ufw init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/ufw-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - ufw
+  provides:
+    - init-ufw
+  conflicts:
+    - init-ufw
+  backup:
+    - etc/conf.d/ufw
+  source:
+    - ufw.confd
+    - ufw.initd
+  sha256sums:
+    - 069aa7382b40aecebf26ef53f3f4c49890314e0357925c84b3c15f1d0b913be0
+    - ce4f6c0246a5356a84762d192039d717918da4e75133233a741e299775adccca
+pkgname:
+  - name: ufw-openrc
+# generated with artixpkg 0.40.1-1-any
