@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: trojan-openrc
+  pkgdesc: OpenRC script for trojan
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/trojan-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - trojan
+  provides:
+    - init-trojan
+  conflicts:
+    - init-trojan
+  source:
+    - trojan.initd
+  b2sums:
+    - 8c021142a6c59dc2fde43bdc75d80c784600583aa997d4bc74539963ec41bdb7a15e57eb7b31ff4ea69e6d3f0034df8bf04fa3f971ca927d306bd9fe12ef9ab5
+pkgname:
+  - name: trojan-openrc
+# generated with artixpkg 0.40.1-1-any
