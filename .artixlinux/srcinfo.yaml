@@ -1,17 +1,19 @@
 ---
-version: 20250822-1
+version: 20261207-1
 pkgbase:
   name: docker-openrc
   pkgdesc: OpenRC docker init script
-  pkgver: 20250822
+  pkgver: 20261207
   pkgrel: 1
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  url: https://gitea.artixlinux.org/packages/docker-openrc
   arch:
     - any
   groups:
-    - openrc-galaxy
+    - openrc-world
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - containerd-openrc
     - docker
@@ -29,4 +31,4 @@ pkgbase:
     - 17e5e181d6f36d33bd067f124159654ac53214dda60bea50b697923ad9f39055
 pkgname:
   - name: docker-openrc
-# generated with artixpkg 0.36.5-1-any
+# generated with artixpkg 0.40.1-1-any
