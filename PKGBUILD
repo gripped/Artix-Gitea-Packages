@@ -1,14 +1,14 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=stunnel-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="openrc script for stunnel"
-arch=('x86_64')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+arch=('any')
+url='https://gitea.artixlinux.org/packages/stunnel-openrc'
+license=('GPL-2.0-or-later')
 depends=('stunnel' 'openrc')
+makedepends=('artix-appstream-generator')
 provides=('init-stunnel')
 conflicts=('init-stunnel')
 source=('stunnel.initd'
@@ -20,6 +20,8 @@ package() {
   cd "$srcdir"
   install -Dm755 stunnel.initd "$pkgdir"/etc/init.d/stunnel
   install -Dm644 stunnel.confd "$pkgdir"/etc/conf.d/stunnel
+
+  artix-appstream-generator stunnel openrc "${pkgdir}/usr/share/metainfo"
 }
 
 # vim:set ts=2 sw=2 et:
