@@ -1,23 +1,21 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=openfire-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://codeberg.org/ndowens/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/openfire-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'openfire')
+makedepends=('artix-appstream-generator')
 provides=('init-openfire')
 conflicts=('init-openfire')
 source=("${pkgname/-openrc/}.initd")
-md5sums=('c4a52db8e28d6fc3aed6d25bbde28a76')
-
-_inst_initd(){
-    install -Dm755 ${srcdir}/$1.initd ${pkgdir}/etc/init.d/$1
-}
+sha256sums=('63fe720f06ac584b7925c580efd391b9607cbcd74f98dbba7bab24296a48090e')
 
 package() {
-    _inst_initd "${pkgname/-openrc/}"
+    install -Dm755 "${srcdir}"/openfire.initd "${pkgdir}"/etc/init.d/openfire
+
+    artix-appstream-generator openfire openrc "${pkgdir}/usr/share/metainfo"
 }

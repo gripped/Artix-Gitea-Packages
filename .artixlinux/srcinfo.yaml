@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: openfire-openrc
+  pkgdesc: openfire OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/openfire-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - openfire
+  provides:
+    - init-openfire
+  conflicts:
+    - init-openfire
+  source:
+    - openfire.initd
+  sha256sums:
+    - 63fe720f06ac584b7925c580efd391b9607cbcd74f98dbba7bab24296a48090e
+pkgname:
+  - name: openfire-openrc
+# generated with artixpkg 0.40.1-1-any
