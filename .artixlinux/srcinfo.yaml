@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: motion-openrc
+  pkgdesc: motion OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/motion-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - motion
+  provides:
+    - init-motion
+  conflicts:
+    - init-motion
+  backup:
+    - etc/conf.d/motion
+  source:
+    - motion.initd
+    - motion.confd
+  b2sums:
+    - 791a4a840edfcfaedbd38e21cea3d2db2c6048fb23f2b1d97ee82b715aa4c5580e11b5994ed099a639e0da458802098ade645372626fba892957c22f75d45676
+    - fcca520f610cf7a1925c7bbc418c484e209afa1e034b3b6b6f67823385c196d96b89646a729a6b91455be90f0a01d5da92db72dd62153e81d4b277f7d4675dde
+pkgname:
+  - name: motion-openrc
+# generated with artixpkg 0.40.1-1-any

@@ -1,14 +1,14 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=motion-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/PackagesM/motion-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/motion-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'motion')
+makedepends=('artix-appstream-generator')
 provides=('init-motion')
 conflicts=('init-motion')
 backup=(etc/conf.d/motion)
@@ -20,4 +20,6 @@ b2sums=('791a4a840edfcfaedbd38e21cea3d2db2c6048fb23f2b1d97ee82b715aa4c5580e11b59
 package() {
     install -Dm755 ${srcdir}/motion.initd ${pkgdir}/etc/init.d/motion
     install -Dm644 ${srcdir}/motion.confd ${pkgdir}/etc/conf.d/motion
+
+    artix-appstream-generator motion openrc "${pkgdir}/usr/share/metainfo"
 }
