@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: uptimed-openrc
+  pkgdesc: OpenRC uptimed init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/uptimed-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - uptimed
+  provides:
+    - init-uptimed
+  conflicts:
+    - init-uptimed
+  source:
+    - uptimed.initd
+  sha256sums:
+    - 3bc0a693a2d09fe7e884c961dde6d37cdb67abad29df3594e43bf016bb288855
+pkgname:
+  - name: uptimed-openrc
+# generated with artixpkg 0.40.1-1-any
