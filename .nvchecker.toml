@@ -1,0 +1,5 @@
+[libkrunfw5]
+source = "git"
+git = "https://github.com/containers/libkrunfw.git"
+prefix = "v"
+exclude_regex = "^v6.*"

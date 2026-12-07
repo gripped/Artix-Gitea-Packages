@@ -1,0 +1,36 @@
+---
+version: 5.6.4-2
+pkgbase:
+  name: libkrunfw5
+  pkgdesc: A dynamic library bundling the guest payload consumed by libkrun (v5)
+  pkgver: 5.6.4
+  pkgrel: 2
+  url: https://github.com/containers/libkrunfw
+  arch:
+    - x86_64
+  license:
+    - GPL-2.0-only
+    - LGPL-2.1-only
+  makedepends:
+    - bc
+    - python-pyelftools
+    - cpio
+  depends:
+    - glibc
+  provides:
+    - libkrunfw=5.6.4
+  conflicts:
+    - libkrunfw
+  noextract:
+    - linux-5.6.4-6.12.115.tar.gz
+  options:
+    - '!debug'
+  source:
+    - https://github.com/containers/libkrunfw/archive/refs/tags/v5.6.4/libkrunfw-5.6.4.tar.gz
+    - https://github.com/libkrun/linux/archive/refs/tags/v5.6.4-6.12.115.tar.gz
+  sha256sums:
+    - 5b92b6f2a5ee6a16583bd37014a37794451a00d120fceee104f84404118757d0
+    - 050fcea96b607e49f135f270472bc95346c172c9d6df5f9256aeb6f7972675d5
+pkgname:
+  - name: libkrunfw5
+# generated with artixpkg 0.40.1-1-any
