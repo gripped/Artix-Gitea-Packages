@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: pdnsd-openrc
+  pkgdesc: OpenRC pdnsd init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/pdnsd-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - pdnsd
+  provides:
+    - init-pdnsd
+  conflicts:
+    - init-pdnsd
+  source:
+    - pdnsd.initd
+  sha256sums:
+    - 8ae0dc4373fe99e3880b9b9b9b32e4853b04d8bb47eff759626db56b19dac8e0
+pkgname:
+  - name: pdnsd-openrc
+# generated with artixpkg 0.40.1-1-any
