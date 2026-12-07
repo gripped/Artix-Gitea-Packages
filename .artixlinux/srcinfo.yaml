@@ -1,9 +1,9 @@
 ---
-version: 5.6.9-1
+version: 5.7.0-1
 pkgbase:
   name: scite
   pkgdesc: Editor with facilities for building and running programs
-  pkgver: 5.6.9
+  pkgver: 5.7.0
   pkgrel: 1
   url: https://www.scintilla.org/SciTE.html
   arch:
@@ -24,11 +24,11 @@ pkgbase:
   backup:
     - usr/share/scite/SciTEGlobal.properties
   source:
-    - https://www.scintilla.org/scite569.tgz
+    - https://www.scintilla.org/scite570.tgz
     - SciTE.appdata.xml
   b2sums:
-    - 5092c393d51d92cdd80f75ae45beab15cfd6199752b88d43014feb9c501a64a33bb3a15c6d68b23a4080ef8845cef487d4dbfcbdd92c45ccac91afaa78cd6c79
+    - 7299219815e4ced86d4fee8f4b8062c0f4a500995c97844b5c2c59e0f9e26ef219cb110f91ecfb9625fe1228946a2d521325347174b0cf086ced08f3559af6af
     - 684e8072881bb507dcdb47159ce69b0c9de017512f80d2bce1efc721ff73afdd503dac69c9e8f8ba9c55ce7dac68a6cf7815b4d7c2638c1a18506ad51edfd58d
 pkgname:
   - name: scite
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

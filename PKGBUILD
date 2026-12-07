@@ -7,7 +7,7 @@
 # Contributor: Daniel J Griffiths <ghost1227@archlinux.us>
 
 pkgname=scite
-pkgver=5.6.9
+pkgver=5.7.0
 pkgrel=1
 pkgdesc='Editor with facilities for building and running programs'
 arch=(x86_64)
@@ -30,10 +30,8 @@ source=(
   "https://www.scintilla.org/${pkgname}${pkgver//./}.tgz"
   SciTE.appdata.xml
 )
-b2sums=(
-  5092c393d51d92cdd80f75ae45beab15cfd6199752b88d43014feb9c501a64a33bb3a15c6d68b23a4080ef8845cef487d4dbfcbdd92c45ccac91afaa78cd6c79
-  684e8072881bb507dcdb47159ce69b0c9de017512f80d2bce1efc721ff73afdd503dac69c9e8f8ba9c55ce7dac68a6cf7815b4d7c2638c1a18506ad51edfd58d
-)
+b2sums=('7299219815e4ced86d4fee8f4b8062c0f4a500995c97844b5c2c59e0f9e26ef219cb110f91ecfb9625fe1228946a2d521325347174b0cf086ced08f3559af6af'
+        '684e8072881bb507dcdb47159ce69b0c9de017512f80d2bce1efc721ff73afdd503dac69c9e8f8ba9c55ce7dac68a6cf7815b4d7c2638c1a18506ad51edfd58d')
 
 prepare() {
   sed -i 's/xdg-open/gio open/' scite/src/*.properties
