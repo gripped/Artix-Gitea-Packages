@@ -4,14 +4,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=grafana-openrc
-pkgver=20260912
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC grafana init script"
 arch=('any')
-url="https://gitweb.gentoo.org/repo/gentoo.git/tree/www-apps/grafana-bin"
-license=('GPL-2.0-only')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/grafana-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'grafana')
+makedepends=('artix-appstream-generator')
 provides=('init-grafana')
 conflicts=('init-grafana')
 backup=('etc/conf.d/grafana')
@@ -23,4 +23,6 @@ sha256sums=('cfe4a2f32d7ad8ed4c2f09f0cb29f3a133a32eac4eb2d36a8442702b620b23a8'
 package() {
     install -Dm755 "$srcdir/grafana.initd" "$pkgdir/etc/init.d/grafana"
     install -Dm644 "$srcdir/grafana.confd" "$pkgdir/etc/conf.d/grafana"
+
+    artix-appstream-generator grafana openrc "${pkgdir}/usr/share/metainfo"
 }

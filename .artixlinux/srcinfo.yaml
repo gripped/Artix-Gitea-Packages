@@ -1,17 +1,17 @@
 ---
-version: 20260912-1
+version: 20261207-1
 pkgbase:
   name: grafana-openrc
   pkgdesc: OpenRC grafana init script
-  pkgver: 20260912
+  pkgver: 20261207
   pkgrel: 1
-  url: https://gitweb.gentoo.org/repo/gentoo.git/tree/www-apps/grafana-bin
+  url: https://gitea.artixlinux.org/packages/grafana-openrc
   arch:
     - any
-  groups:
-    - openrc-galaxy
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - grafana
@@ -29,4 +29,4 @@ pkgbase:
     - 75eadb20b0db712ef82b48dce6a08cafd348f53016812aed0fb9faad5dee93f1
 pkgname:
   - name: grafana-openrc
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
