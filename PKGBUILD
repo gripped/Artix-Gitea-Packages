@@ -3,14 +3,15 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=dovecot-openrc
-pkgver=20210529
-pkgrel=2
+pkgver=20261207
+pkgrel=1
 pkgdesc="OpenRC dovecot init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url="https://gitea.artixlinux.org/packages/dovecot-openrc"
+license=('GPL-2.0-or-later')
+groups=('openrc-world')
 depends=('openrc' 'dovecot')
+makedepends=('artix-appstream-generator')
 provides=('init-dovecot')
 conflicts=('init-dovecot')
 backup=('etc/conf.d/dovecot')
@@ -21,4 +22,6 @@ sha256sums=('2aa928e26d529bc34dc430991b717f31621c688d79af6142a52257d33ea852ba'
 package() {
     install -Dm755 "$srcdir/dovecot.initd" "$pkgdir/etc/init.d/dovecot"
     install -Dm644 "$srcdir/dovecot.confd" "$pkgdir/etc/conf.d/dovecot"
+
+    artix-appstream-generator dovecot openrc "${pkgdir}/usr/share/metainfo"
 }
