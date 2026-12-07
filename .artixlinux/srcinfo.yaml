@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: fcgiwrap-openrc
+  pkgdesc: fcgiwrap OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/fcgiwrap-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - fcgiwrap
+  provides:
+    - init-fcgiwrap
+  conflicts:
+    - init-fcgiwrap
+  backup:
+    - etc/conf.d/fcgiwrap
+  source:
+    - fcgiwrap.initd
+    - fcgiwrap.confd
+  sha256sums:
+    - 99db01d25c39d0a0f7de679eef25fe6504d2d9c6322d7cd88b4a4508b7e7a0f1
+    - 22bf354841c0486bdf5e7909adc47092690fb09520841f8aa2f11ef4e0ee651d
+pkgname:
+  - name: fcgiwrap-openrc
+# generated with artixpkg 0.40.1-1-any
