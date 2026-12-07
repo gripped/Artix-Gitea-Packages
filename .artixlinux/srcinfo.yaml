@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: fwknop-openrc
+  pkgdesc: OpenRC fwknop init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/fwknop-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - fwknop
+  provides:
+    - init-fwknop
+  conflicts:
+    - init-fwknop
+  backup:
+    - etc/conf.d/fwknop
+  source:
+    - fwknop.confd
+    - fwknop.initd
+  sha256sums:
+    - 818366d8012cf50771ab427bcf645de697e7d05e4bb80d5eb2f98291e071d510
+    - 798e7100e8f7e78df46d33fa34c54ea6f81284cb7db46253592a8315ca452a6a
+pkgname:
+  - name: fwknop-openrc
+# generated with artixpkg 0.40.1-1-any

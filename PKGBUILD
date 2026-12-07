@@ -3,14 +3,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=fwknop-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC fwknop init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/fwknop-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'fwknop')
+makedepends=('artix-appstream-generator')
 provides=('init-fwknop')
 conflicts=('init-fwknop')
 backup=('etc/conf.d/fwknop')
@@ -21,4 +21,6 @@ sha256sums=('818366d8012cf50771ab427bcf645de697e7d05e4bb80d5eb2f98291e071d510'
 package() {
     install -Dm755 "$srcdir/fwknop.initd" "$pkgdir/etc/init.d/fwknop"
     install -Dm644 "$srcdir/fwknop.confd" "$pkgdir/etc/conf.d/fwknop"
+
+    artix-appstream-generator fwknop openrc "${pkgdir}/usr/share/metainfo"
 }
