@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: fail2ban-openrc
+  pkgdesc: OpenRC fail2ban init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/fail2ban-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - fail2ban
+  provides:
+    - init-fail2ban
+  conflicts:
+    - init-fail2ban
+  backup:
+    - etc/conf.d/fail2ban
+  source:
+    - fail2ban.initd
+    - fail2ban.confd
+  sha256sums:
+    - 42ead317212f93fd179c4504e068d08dbfa163b30909c497c5a731c8eb640b46
+    - 4a4fe009c575e9f1dd09ee33d8dc048019e0443106d0dd7fb53eac3834526cf1
+pkgname:
+  - name: fail2ban-openrc
+# generated with artixpkg 0.40.1-1-any
