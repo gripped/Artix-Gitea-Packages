@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: powerdns-recursor-openrc
+  pkgdesc: powerdns-recursor OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/powerdns-recursor-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - powerdns-recursor
+  provides:
+    - init-powerdns-recursor
+  conflicts:
+    - init-powerdns-recursor
+  source:
+    - pdns-recursor.initd
+  b2sums:
+    - 4fe41e467978a0c5d8a260e7fd718ccbbcfa0e4193bec8694683a51f22105aeb335d909ec7419461c063989d6b57a1f89b229abe8eaafbad2b440ca2bd83fe5e
+pkgname:
+  - name: powerdns-recursor-openrc
+# generated with artixpkg 0.40.1-1-any
