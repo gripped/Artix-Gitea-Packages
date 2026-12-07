@@ -3,14 +3,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=rng-tools-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC rng-tools init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/rng-tools-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'rng-tools')
+makedepends=('artix-appstream-generator')
 provides=('init-rng-tools')
 conflicts=('init-rng-tools')
 source=("rngd.confd"
@@ -21,4 +21,6 @@ sha256sums=('4023c9020947db0bb9572ed739797c297791ac45dbc2d04808a332d907583a59'
 package() {
     install -Dm755 "$srcdir/rngd.initd" "$pkgdir/etc/init.d/rngd"
     install -Dm644 "$srcdir/rngd.confd" "$pkgdir/etc/conf.d/rngd"
+
+    artix-appstream-generator rng-tools openrc "${pkgdir}/usr/share/metainfo"
 }

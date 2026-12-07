@@ -1,0 +1,30 @@
+---
+version: 20261207-1
+pkgbase:
+  name: rng-tools-openrc
+  pkgdesc: OpenRC rng-tools init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/rng-tools-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - rng-tools
+  provides:
+    - init-rng-tools
+  conflicts:
+    - init-rng-tools
+  source:
+    - rngd.confd
+    - rngd.initd
+  sha256sums:
+    - 4023c9020947db0bb9572ed739797c297791ac45dbc2d04808a332d907583a59
+    - 8932f4536154e821aa82e38c133c64462dca0cd5db968de10d9ada54865420a2
+pkgname:
+  - name: rng-tools-openrc
+# generated with artixpkg 0.40.1-1-any
