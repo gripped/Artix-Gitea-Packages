@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: vnstat-openrc
+  pkgdesc: OpenRC vnstat init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/vnstat-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - vnstat
+  provides:
+    - init-vnstat
+  conflicts:
+    - init-vnstat
+  backup:
+    - etc/conf.d/vnstatd
+  source:
+    - vnstatd.confd
+    - vnstatd.initd
+  sha256sums:
+    - e5820c6557cd578faf31c6d5060606e9fe4c024d5f91a90e9b4701c4677fbb5f
+    - e6bd8872705d0a31cb138b4ef9cdba62a7a52f113c486bc3ffacba397b12324b
+pkgname:
+  - name: vnstat-openrc
+# generated with artixpkg 0.40.1-1-any
