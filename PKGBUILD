@@ -1,14 +1,14 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=sndio-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/sndio-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'sndio')
+makedepends=('artix-appstream-generator')
 provides=('init-sndio')
 conflicts=('init-sndio')
 backup=("etc/conf.d/${pkgname/-openrc/}d")
@@ -20,4 +20,6 @@ b2sums=('20bb100720dc1b9805d4a1cafb321eb997af65fd98c8ba89f8912723ae22d655458cdfd
 package() {
   install -Dm755 "$srcdir/sndiod.initd" "$pkgdir/etc/init.d/sndiod"
   install -Dm644 "$srcdir/sndiod.confd" "$pkgdir/etc/conf.d/sndiod"
+
+  artix-appstream-generator sndio openrc "${pkgdir}/usr/share/metainfo"
 }
