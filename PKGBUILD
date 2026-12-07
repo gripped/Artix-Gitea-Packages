@@ -2,14 +2,14 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=freeradius-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC freeradius init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/freeradius-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'freeradius')
+makedepends=('artix-appstream-generator')
 provides=('init-freeradius')
 conflicts=('init-freeradius')
 backup=('etc/conf.d/freeradiusd')
@@ -21,4 +21,6 @@ sha256sums=('156e2e4ba8f92a903456a61bfcf4be765e7e2264e947399a9fd886f099f189af'
 package() {
 	install -Dm755 "${srcdir}"/freeradius.initd "${pkgdir}"/etc/init.d/freeradiusd
 	install -Dm644 "${srcdir}"/freeradius.confd "${pkgdir}"/etc/conf.d/freeradiusd
+
+	artix-appstream-generator freeradius openrc "${pkgdir}/usr/share/metainfo"
 }
