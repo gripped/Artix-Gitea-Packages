@@ -3,14 +3,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=redis-openrc
-pkgver=20210505
-pkgrel=2
+pkgver=20261207
+pkgrel=1
 pkgdesc="OpenRC redis init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/redis-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'redis')
+makedepends=('artix-appstream-generator')
 provides=('init-redis')
 conflicts=('init-redis')
 backup=('etc/conf.d/redis')
@@ -22,4 +22,6 @@ sha256sums=('840b93372ca0622eb3b67b1e0e64f15e1711632ea404d365425eeff68e005d38'
 package() {
     install -Dm755 "${srcdir}"/redis.initd "${pkgdir}"/etc/init.d/redis
     install -Dm644 "${srcdir}"/redis.confd "${pkgdir}"/etc/conf.d/redis
+
+    artix-appstream-generator redis openrc "${pkgdir}/usr/share/metainfo"
 }
