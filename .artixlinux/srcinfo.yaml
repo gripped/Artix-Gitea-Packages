@@ -1,9 +1,9 @@
 ---
-version: 0.5.3-1
+version: 0.5.4-1
 pkgbase:
   name: chawan
   pkgdesc: A text-mode web browser and pager for Unix-like systems
-  pkgver: 0.5.3
+  pkgver: 0.5.4
   pkgrel: 1
   url: https://chawan.net/
   arch:
@@ -20,11 +20,11 @@ pkgbase:
     - openssl
     - sh
   source:
-    - chawan::git+https://git.sr.ht/~bptato/chawan#tag=v0.5.3
+    - chawan::git+https://git.sr.ht/~bptato/chawan#tag=v0.5.4
   sha512sums:
-    - ab8bd4209b233580910c4483df41b7554f2a300df3caff1b337239c350715eecfb2e9516169cff375f4d700ebdc905011d6de9eea363e180449585200c01b076
+    - 2d8d75c14a1084dc8e032f171b9f23fe95726858a00797a081a951b72a0bf3ef72b57f282b94171a68a4779967cfaabad3ce3b158e311b92f7a657e676d22b40
   b2sums:
-    - 9dbabbf3af8361f441887f2a195b7051b4efde9e820cfc2a76f46463f09b2ded91de5e5c80985b8e5ddefef8ddabb95c9c5aca581d5c3c7f8b8046388bba1a0b
+    - 7a3647f1c5d5196f185bb3e8479242d0d3bd8ff6a885343338428b712047b276ceb9357e86af9d2db28723747f0b9700e354339690419856b1b7501f6f3ebff6
 pkgname:
   - name: chawan
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
