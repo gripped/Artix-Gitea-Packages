@@ -1,0 +1,35 @@
+---
+version: 20261207-1
+pkgbase:
+  name: openntpd-openrc
+  pkgdesc: OpenRC openntpd init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/openntpd-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - openntpd
+  provides:
+    - init-openntpd
+    - init-timed
+  conflicts:
+    - ntp
+    - init-timed
+    - init-openntpd
+  backup:
+    - etc/conf.d/ntpd
+  source:
+    - ntpd.confd
+    - ntpd.initd
+  sha256sums:
+    - 91fb1497b3a6ef0bb3a3d5baefdff801d8ff1cba27aaf742303415550814a09b
+    - 6aca75ce5a686e4ae5907fa16ca5ea9db43ba28690fb8e581721a22a31b02aaf
+pkgname:
+  - name: openntpd-openrc
+# generated with artixpkg 0.40.1-1-any

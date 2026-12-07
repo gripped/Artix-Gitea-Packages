@@ -3,15 +3,15 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=openntpd-openrc
-pkgver=20210505
-pkgrel=3
+pkgver=20261207
+pkgrel=1
 pkgdesc="OpenRC openntpd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/openntpd-openrc'
+license=('GPL-2.0-or-later')
 provides=('init-openntpd' 'init-timed')
 depends=('openrc' 'openntpd')
+makedepends=('artix-appstream-generator')
 conflicts=('ntp' 'init-timed' 'init-openntpd')
 backup=('etc/conf.d/ntpd')
 source=("ntpd".{confd,initd})
@@ -21,4 +21,6 @@ sha256sums=('91fb1497b3a6ef0bb3a3d5baefdff801d8ff1cba27aaf742303415550814a09b'
 package() {
     install -Dm755 "$srcdir"/ntpd.initd "$pkgdir"/etc/init.d/ntpd
     install -Dm644 "$srcdir"/ntpd.confd "$pkgdir"/etc/conf.d/ntpd
+
+    artix-appstream-generator openntpd openrc "${pkgdir}/usr/share/metainfo"
 }
