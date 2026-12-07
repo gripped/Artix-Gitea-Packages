@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: veracrypt-openrc
+  pkgdesc: OpenRC veracrypt init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/veracrypt-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - veracrypt
+  provides:
+    - init-veracrypt
+  conflicts:
+    - init-veracrypt
+  source:
+    - veracrypt.initd
+  sha256sums:
+    - 9d36240b698b97d6384ea3d4b282b1765f301adb71c5e80e190aa0e985ca1e53
+pkgname:
+  - name: veracrypt-openrc
+# generated with artixpkg 0.40.1-1-any
