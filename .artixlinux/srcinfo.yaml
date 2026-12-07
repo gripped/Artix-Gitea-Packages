@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: tor-openrc
+  pkgdesc: OpenRC tor init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/tor-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - tor
+  provides:
+    - init-tor
+  conflicts:
+    - init-tor
+  backup:
+    - etc/conf.d/tor
+  source:
+    - tor.confd
+    - tor.initd
+  sha256sums:
+    - ff97bcf48d7e1bb95a71ab8953c8f719a8c0e0da45b231ef538968340291066e
+    - 943e544b1e70600da1fdfa653b48356929ad69c0f1b1dde7b2aab1e02eca4bf7
+pkgname:
+  - name: tor-openrc
+# generated with artixpkg 0.40.1-1-any
