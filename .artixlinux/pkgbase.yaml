@@ -1,7 +1,7 @@
 ---
 team: galaxy
 actions:
-  addRepo: galaxy-gremlins
+  addRepo: galaxy
   removeRepo: null
   triggersBuild: true
   triggersRebuild: false
@@ -56,8 +56,8 @@ repos:
       - python-cudnn-frontend-1.33.0-1-x86_64.pkg.tar.zst
     debug: []
   galaxy:
-    version: 1.32.3-1
+    version: 1.34.0-1
     packages:
-      - cudnn-frontend-1.32.3-1-x86_64.pkg.tar.zst
-      - python-cudnn-frontend-1.32.3-1-x86_64.pkg.tar.zst
+      - cudnn-frontend-1.34.0-1-x86_64.pkg.tar.zst
+      - python-cudnn-frontend-1.34.0-1-x86_64.pkg.tar.zst
     debug: []
