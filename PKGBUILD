@@ -1,26 +1,25 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=strongswan-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc//} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/PackagesS/strongswan-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/strongswan-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'strongswan')
+makedepends=('artix-appstream-generator')
 provides=('init-strongswan')
 conflicts=('init-strongswan')
 source=("strongswan.initd"
-	"charon.initd")
-md5sums=('9c0557cbd2caff7262e9ad31d904aa14'
-         '48a259254c4a3fd110aab60542703f2f')
-
-_inst_initd(){
-   install -Dm755 ${srcdir}/charon.initd ${pkgdir}/etc/init.d/charon
-   install -Dm755 ${srcdir}/strongswan.initd ${pkgdir}/etc/init.d/strongswan
-}
+        "charon.initd")
+sha256sums=('8346bb14cf8ffe07933d2f71efc5f97a0459f1a5f110e77e3434e0222874e302'
+            'c4e71912693cd2e675f8b515d090dd80ade848d1b63f499375b3d9804b365043')
 
 package() {
-    _inst_initd "${pkgname/-openrc/}"
+    install -Dm755 "${srcdir}"/charon.initd "${pkgdir}"/etc/init.d/charon
+    install -Dm755 "${srcdir}"/strongswan.initd "${pkgdir}"/etc/init.d/strongswan
+
+    artix-appstream-generator strongswan openrc "${pkgdir}/usr/share/metainfo"
 }
+

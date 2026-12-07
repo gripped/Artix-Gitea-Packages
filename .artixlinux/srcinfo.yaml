@@ -1,0 +1,30 @@
+---
+version: 20261207-1
+pkgbase:
+  name: strongswan-openrc
+  pkgdesc: strongswan/ OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/strongswan-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - strongswan
+  provides:
+    - init-strongswan
+  conflicts:
+    - init-strongswan
+  source:
+    - strongswan.initd
+    - charon.initd
+  sha256sums:
+    - 8346bb14cf8ffe07933d2f71efc5f97a0459f1a5f110e77e3434e0222874e302
+    - c4e71912693cd2e675f8b515d090dd80ade848d1b63f499375b3d9804b365043
+pkgname:
+  - name: strongswan-openrc
+# generated with artixpkg 0.40.1-1-any
