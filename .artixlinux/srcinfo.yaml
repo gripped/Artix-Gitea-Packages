@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: mopidy-openrc
+  pkgdesc: mopidy OpenRC init
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/mopidy-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - mopidy
+  provides:
+    - init-mopidy
+  conflicts:
+    - init-mopidy
+  backup:
+    - etc/conf.d/mopidy
+  source:
+    - mopidy.initd
+    - mopidy.confd
+  sha256sums:
+    - 93c6339920deb46e26c3a8039f747f49721a4b99a123618d95cdf59de0b75a66
+    - 8f5d00a3865e6b7a2596010ebdbd4adf5ec06cf9f823693d4cfba0fa4f04c28e
+pkgname:
+  - name: mopidy-openrc
+# generated with artixpkg 0.40.1-1-any
