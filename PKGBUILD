@@ -1,14 +1,14 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=pptpd-openrc
-pkgver=20210505
+pkgver=20261207
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/pptpd-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'pptpd')
+makedepends=('artix-appstream-generator')
 provides=('init-pptpd')
 conflicts=('init-pptpd')
 backup=("etc/conf.d/${pkgname/-openrc/}")
@@ -19,4 +19,6 @@ sha256sums=('2d1fbfd5df2ac7b532ea76d15b7209ab238f4f524d75e1a397cf951fd0d4fc80'
 package() {
   install -Dm755 "$srcdir/pptpd.initd" "$pkgdir/etc/init.d/pptpd"
   install -Dm644 "$srcdir/pptpd.confd" "$pkgdir/etc/conf.d/pptpd"
+
+  artix-appstream-generator pptpd openrc "${pkgdir}/usr/share/metainfo"
 }
