@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: prosody-openrc
+  pkgdesc: OpenRC prosody init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/prosody-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - prosody
+  provides:
+    - init-prosody
+  conflicts:
+    - init-prosody
+  source:
+    - prosody.initd
+  sha256sums:
+    - cf15eb2852b2f6cd75794a7444df49c75fb1cb99afa19e0fe35d60a7a648e4ca
+pkgname:
+  - name: prosody-openrc
+# generated with artixpkg 0.40.1-1-any
