@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: syncthing-relaysrv-openrc
+  pkgdesc: OpenRC syncthing-relaysrv init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/syncthing-relaysrv-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - syncthing-relaysrv
+  provides:
+    - init-syncthing-relaysrv
+  conflicts:
+    - init-syncthing-relaysrv
+  backup:
+    - etc/conf.d/strelaysrv
+  source:
+    - strelaysrv.initd
+    - strelaysrv.confd
+  sha256sums:
+    - 9e9c5e7c84f092a7086e323c6a3ae07942edfb9157314d414b95dfe351087a05
+    - 8ae5fb440478f93a9450a723249729b814056e9447b2ea8db1c32b9eb8ccee47
+pkgname:
+  - name: syncthing-relaysrv-openrc
+# generated with artixpkg 0.40.1-1-any
