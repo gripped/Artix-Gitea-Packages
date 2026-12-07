@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: tigervnc-openrc
+  pkgdesc: OpenRC tigervnc init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/tigervnc-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - tigervnc
+  provides:
+    - init-tigervnc
+  conflicts:
+    - init-tigervnc
+  backup:
+    - etc/conf.d/tigervnc
+  source:
+    - tigervnc.initd
+    - tigervnc.confd
+  sha256sums:
+    - 3f78b39961a0b65d4352166e7ca5081feece56f3d864a9dc58c342dae07c3190
+    - 48b6ae4f3e9e528b3cd4bc1349ceed3cd1a403ab0f3a2a8dd57a4769f88ceafc
+pkgname:
+  - name: tigervnc-openrc
+# generated with artixpkg 0.40.1-1-any

@@ -1,14 +1,14 @@
 # Maintainer: nous@artixlinux.org
 
 pkgname=tigervnc-openrc
-pkgver=20240824
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC tigervnc init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/tigervnc-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'tigervnc')
+makedepends=('artix-appstream-generator')
 provides=('init-tigervnc')
 conflicts=('init-tigervnc')
 backup=('etc/conf.d/tigervnc')
@@ -20,4 +20,6 @@ sha256sums=('3f78b39961a0b65d4352166e7ca5081feece56f3d864a9dc58c342dae07c3190'
 package() {
 	install -Dm755 "$srcdir/tigervnc.initd" "$pkgdir/etc/init.d/tigervnc"
 	install -Dm644 "$srcdir/tigervnc.confd" "$pkgdir/etc/conf.d/tigervnc"
+
+	artix-appstream-generator tigervnc openrc "${pkgdir}/usr/share/metainfo"
 }
