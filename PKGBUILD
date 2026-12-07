@@ -3,14 +3,14 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=syncthing-openrc
-pkgver=20250814
+pkgver=20261207
 pkgrel=1
 pkgdesc="OpenRC syncthing init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
-groups=('openrc-galaxy')
+url='https://gitea.artixlinux.org/packages/syncthing-openrc'
+license=('GPL-2.0-or-later')
 depends=('openrc' 'syncthing')
+makedepends=('artix-appstream-generator')
 provides=('init-syncthing')
 conflicts=('init-syncthing')
 backup=('etc/conf.d/syncthing')
@@ -22,4 +22,6 @@ package() {
   cd "$srcdir"
   install -Dm755 syncthing.initd "$pkgdir"/etc/init.d/syncthing
   install -Dm644 syncthing.confd "$pkgdir"/etc/conf.d/syncthing
+
+  artix-appstream-generator syncthing openrc "${pkgdir}/usr/share/metainfo"
 }

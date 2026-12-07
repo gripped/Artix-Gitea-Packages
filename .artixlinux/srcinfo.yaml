@@ -1,17 +1,17 @@
 ---
-version: 20250814-1
+version: 20261207-1
 pkgbase:
   name: syncthing-openrc
   pkgdesc: OpenRC syncthing init script
-  pkgver: 20250814
+  pkgver: 20261207
   pkgrel: 1
-  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  url: https://gitea.artixlinux.org/packages/syncthing-openrc
   arch:
     - any
-  groups:
-    - openrc-galaxy
   license:
-    - GPL2
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - openrc
     - syncthing
@@ -29,4 +29,4 @@ pkgbase:
     - 7592b3be5a8adc1e6a8f488797f569e62422956ade8625ca9e43a09bbaf01d7d
 pkgname:
   - name: syncthing-openrc
-# generated with artixpkg 0.36.4-1-any
+# generated with artixpkg 0.40.1-1-any
