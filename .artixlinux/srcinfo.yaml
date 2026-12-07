@@ -1,0 +1,32 @@
+---
+version: 20261207-1
+pkgbase:
+  name: postgrey-openrc
+  pkgdesc: OpenRC postgrey init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/postgrey-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - postgrey
+  provides:
+    - init-postgrey
+  conflicts:
+    - init-postgrey
+  backup:
+    - etc/conf.d/postgrey
+  source:
+    - postgrey.confd
+    - postgrey.initd
+  sha256sums:
+    - c4c5bfe68b99513152669443ee268186989a89f9846e7fd560841d4cb47fb031
+    - f4b3a47fd2550d6b36cf1e93f7452c98f06aff05b165a4e3cd6b9014ff2cbca5
+pkgname:
+  - name: postgrey-openrc
+# generated with artixpkg 0.40.1-1-any
