@@ -1,0 +1,28 @@
+---
+version: 20261207-1
+pkgbase:
+  name: privoxy-openrc
+  pkgdesc: OpenRC privoxy init script
+  pkgver: 20261207
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/privoxy-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - privoxy
+  provides:
+    - init-privoxy
+  conflicts:
+    - init-privoxy
+  source:
+    - privoxy.initd
+  sha256sums:
+    - e40431d539b9a1738c77dbeebea7c7b02e6b8e8952d5fa6d2a28415dc8ab7e47
+pkgname:
+  - name: privoxy-openrc
+# generated with artixpkg 0.40.1-1-any
