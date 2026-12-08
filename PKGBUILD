@@ -1,13 +1,12 @@
 # Maintainer: nous@artixlinux.org
 
 pkgname=darkhttpd-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC darkhttpd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/darkhttpd-openrc"
+url='https://gitea.artixlinux.org/packages/darkhttpd-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'darkhttpd')
 makedepends=('artix-appstream-generator')
 provides=('init-darkhttpd')
