@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: pdnsd-dinit
+  pkgdesc: dinit service scripts for pdnsd
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - pdnsd
+    - dinit
+  provides:
+    - init-pdnsd
+  conflicts:
+    - init-pdnsd
+  source:
+    - pdnsd
+  sha256sums:
+    - fe6ef47b40d4bce8d05271f678044ee7209d3dee45f4d8f021893f19c0ee3c63
+pkgname:
+  - name: pdnsd-dinit
+# generated with artixpkg 0.40.1-1-any
