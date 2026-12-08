@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: atftp-dinit
+  pkgdesc: dinit service scripts for atftp
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - atftp
+    - dinit
+  provides:
+    - init-atftp
+  conflicts:
+    - init-atftp
+  source:
+    - atftpd
+  sha256sums:
+    - 6c1d2fc1f177376c7996ad15bc344221485326dc9180dd801e6a91ce83f9817c
+pkgname:
+  - name: atftp-dinit
+# generated with artixpkg 0.40.1-1-any
