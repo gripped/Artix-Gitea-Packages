@@ -3,8 +3,8 @@
 # Contributor: T.J. Townsend <blakkheim@archlinux.org>
 
 pkgname=minisign
-pkgver=0.12
-pkgrel=2
+pkgver=2.0.0
+pkgrel=1
 pkgdesc="A dead-simple tool to sign files and verify digital signatures"
 arch=('x86_64')
 url="https://github.com/jedisct1/minisign"
@@ -16,16 +16,9 @@ makedepends=(
   'git'
   'zig'
 )
-source=("git+https://github.com/jedisct1/minisign.git?signed#tag=$pkgver"
-        zig-0.14.patch::https://github.com/jedisct1/minisign/commit/428c18e08a3fa704348e0c437747e4d4dd6612a9.diff)
-sha512sums=('cd14bab2bdf384f410012b6f3a9149554fb367eafae187f11d02f4dd66b301a065e47215f95cd29150dce9b59a04d319b3b84c70bb555b60c8ebf6dd8bf25e55'
-            'c19ea87ae57f2f1c950ee79644ebd9211c7bb23f1951240fe9a59ca60c2e8f86e67a90e6c1242567e791cc6410e036954d126cebe1679ede13175b76e7b89a3d')
+source=("git+https://github.com/jedisct1/minisign.git?signed#tag=$pkgver")
+sha512sums=('af0270e69b8a77a7c43e716158142f819336b916aff26db668b3fab90f41d2c5b3ed023a0d82ccdcc3c8e1b800f4777747f5a257981206b5c12c3f6d783934ee')
 validpgpkeys=(54A2B8892CC3D6A597B92B6C210627AABA709FE1) # Frank Denis
-
-prepare() {
-  cd "$pkgname"
-  patch -Np1 -i ../zig-0.14.patch
-}
 
 build() {
   cd "$pkgname"
@@ -34,10 +27,17 @@ build() {
 
 check() {
   cd "$pkgname"
-  zig-out/bin/minisign -GW -p test.pub -s test.sec
   echo 'ohai!' > msg.txt
-  zig-out/bin/minisign -S -s test.sec -m msg.txt
-  zig-out/bin/minisign -V -p test.pub -m msg.txt -x msg.txt.minisig
+
+  # SLH-DSA
+  zig-out/bin/minisign -GW -p test.slh-dsa.pub -s test.slh-dsa.sec
+  zig-out/bin/minisign -S -s test.slh-dsa.sec -m msg.txt
+  zig-out/bin/minisign -V -p test.slh-dsa.pub -m msg.txt -x msg.txt.minisig2
+
+  # Ed25519
+  zig-out/bin/minisign -GWE -p test.ed25519.pub -s test.ed25519.sec
+  zig-out/bin/minisign -S -s test.ed25519.sec -m msg.txt
+  zig-out/bin/minisign -V -p test.ed25519.pub -m msg.txt -x msg.txt.minisig
 }
 
 package() {
