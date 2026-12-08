@@ -1,9 +1,9 @@
 ---
-version: 1.11.2-1
+version: 1.11.2-2
 pkgbase:
   name: handbrake
   pkgver: 1.11.2
-  pkgrel: 1
+  pkgrel: 2
   url: https://handbrake.fr/
   arch:
     - x86_64
@@ -30,7 +30,8 @@ pkgbase:
     - libva
     - numactl
     - bzip2
-    - gcc-libs
+    - libgcc
+    - libstdc++
     - zlib
     - xz
     - libjpeg-turbo
@@ -65,7 +66,8 @@ pkgname:
       - libva
       - numactl
       - bzip2
-      - gcc-libs
+      - libgcc
+      - libstdc++
       - zlib
       - xz
       - libjpeg-turbo
@@ -94,11 +96,12 @@ pkgname:
       - libva
       - numactl
       - bzip2
-      - gcc-libs
+      - libgcc
+      - libstdc++
       - zlib
       - xz
       - libjpeg-turbo
     optdepends:
       - 'intel-media-sdk: Intel QuickSync support'
       - 'libdvdcss: for decoding encrypted DVDs'
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
