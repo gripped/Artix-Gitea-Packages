@@ -4,13 +4,12 @@
 
 
 pkgname=acpid-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC acpid init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/acpid-openrc"
+url='https://gitea.artixlinux.org/packages/acpid-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-acpid')
 depends=('openrc' 'acpid')
 makedepends=('artix-appstream-generator')
