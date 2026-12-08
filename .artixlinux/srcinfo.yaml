@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: postgrey-runit
+  pkgdesc: Runit service script for postgrey
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - postgrey
+    - runit
+  provides:
+    - init-postgrey
+  conflicts:
+    - init-postgrey
+  source:
+    - postgrey.run
+  sha256sums:
+    - d836bd175f008fc3479801a621a17dec6ca988bb537f59d66619b01fdfa2e9f1
+pkgname:
+  - name: postgrey-runit
+# generated with artixpkg 0.40.1-1-any
