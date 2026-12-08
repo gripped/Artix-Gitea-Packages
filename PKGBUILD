@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=mdadm-openrc
-pkgver=20261204
-pkgrel=2
+pkgver=20261208
+pkgrel=1
 pkgdesc="OpenRC mdadm init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/mdadm-openrc"
+url='https://gitea.artixlinux.org/packages/mdadm-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-mdadm')
 depends=('openrc' 'mdadm')
 makedepends=('artix-appstream-generator')

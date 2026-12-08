@@ -13,9 +13,9 @@ repos:
     packages: []
     debug: []
   system-gremlins:
-    version: 20261204-2
+    version: 20261208-1
     packages:
-      - mdadm-openrc-20261204-2-any.pkg.tar.zst
+      - mdadm-openrc-20261208-1-any.pkg.tar.zst
     debug: []
   system:
     version: 20210505-2
