@@ -1,9 +1,9 @@
 ---
-version: 2026.11.23-1
+version: 2026.12.06-1
 pkgbase:
   name: yt-dlp
   pkgdesc: A youtube-dl fork with additional features and fixes
-  pkgver: 2026.11.23
+  pkgver: 2026.12.06
   pkgrel: 1
   url: https://github.com/yt-dlp/yt-dlp
   arch:
@@ -38,9 +38,9 @@ pkgbase:
     - 'python-pyxattr: for writing xattr metadata (alternative option)'
     - 'python-secretstorage: For -cookies-from-browser to access the GNOME keyring while decrypting cookies of Chromium-based browsers'
   source:
-    - yt-dlp-2026.11.23.tar.gz::https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.tar.gz
+    - yt-dlp-2026.12.06.tar.gz::https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz
   sha256sums:
-    - 8f757547e94c723415fd82bb5da857d8e1b24be2e34218890dfaac134907723e
+    - cab73de8438ec1e56bd7bc50d7924e56cce46a75927cd58c5ea9ca8ad0676e4f
 pkgname:
   - name: yt-dlp
 # generated with artixpkg 0.40.1-1-any
