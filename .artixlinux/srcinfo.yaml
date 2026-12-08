@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: freeradius-dinit
+  pkgdesc: dinit service scripts for freeradius
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - freeradius
+    - dinit
+  provides:
+    - init-freeradius
+  conflicts:
+    - init-freeradius
+  source:
+    - radiusd
+  sha256sums:
+    - 5c7d3207f4b6220d8146754ce5fba8d59075a06e810cc6dbf86fbd9d48941c45
+pkgname:
+  - name: freeradius-dinit
+# generated with artixpkg 0.40.1-1-any
