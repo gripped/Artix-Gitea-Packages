@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: freeradius-runit
+  pkgdesc: Runit service script for freeradius
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - freeradius
+    - runit
+  provides:
+    - init-freeradius
+  conflicts:
+    - init-freeradius
+  source:
+    - radiusd.run
+  sha256sums:
+    - a5f52dbeaaf637a1437234b997ef6178ee054cad267e8a28a089e0c1c1e4445a
+pkgname:
+  - name: freeradius-runit
+# generated with artixpkg 0.40.1-1-any
