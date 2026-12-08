@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=krb5-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC krb5 init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/krb5-openrc"
+url='https://gitea.artixlinux.org/packages/krb5-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-krb5')
 depends=('openrc' 'krb5')
 makedepends=('artix-appstream-generator')
