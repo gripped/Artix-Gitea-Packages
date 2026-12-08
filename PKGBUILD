@@ -3,13 +3,12 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=connman-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC connman init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/connman-openrc"
+url='https://gitea.artixlinux.org/packages/connman-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-connman')
 depends=('openrc' 'connman')
 makedepends=('artix-appstream-generator')
