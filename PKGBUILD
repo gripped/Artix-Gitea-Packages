@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=openldap-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC openldap init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/openldap-openrc"
+url='https://gitea.artixlinux.org/packages/openldap-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-openldap')
 depends=('openrc' 'openldap')
 makedepends=('artix-appstream-generator')
