@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: motion-dinit
+  pkgdesc: dinit service scripts for motion
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - motion
+    - dinit
+  provides:
+    - init-motion
+  conflicts:
+    - init-motion
+  source:
+    - motion
+  sha256sums:
+    - f724ddb85c4a98455373e002b21cbecdc0d473a819ee40cae192fbca5948affa
+pkgname:
+  - name: motion-dinit
+# generated with artixpkg 0.40.1-1-any
