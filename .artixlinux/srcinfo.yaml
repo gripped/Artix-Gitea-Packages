@@ -17,7 +17,7 @@ pkgbase:
     - libnl>=3.0.0
     - libnl<4.0.0
     - libva
-    - systemd-libs
+    - libudev
   depends:
     - glibc
     - intel-gmmlib
@@ -30,7 +30,6 @@ pkgbase:
     - 'libnl>=3.0.0: for using Fabric related APIs in Level Zero'
     - 'libnl<4.0.0: for using Fabric related APIs in Level Zero'
     - 'libva: for cl_intel_va_api_media_sharing OpenCL extension'
-    - 'systemd-libs: for using Sysman events API in Level Zero'
   provides:
     - level-zero-driver
     - opencl-driver

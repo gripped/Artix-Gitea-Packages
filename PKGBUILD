@@ -22,14 +22,13 @@ makedepends=(
     'libnl>=3.0.0'
     'libnl<4.0.0'
     'libva'
-    'systemd-libs')
+    'libudev')
 optdepends=(
     'igsc<2.0.0: for discrete GPU firmware enumeration through Level Zero' # libigsc.so.1
     'libdrm: for cl_intel_va_api_media_sharing OpenCL extension'
     'libnl>=3.0.0: for using Fabric related APIs in Level Zero' # libnl-genl-3.so.200
     'libnl<4.0.0: for using Fabric related APIs in Level Zero' # libnl-genl-3.so.200
     'libva: for cl_intel_va_api_media_sharing OpenCL extension'
-    'systemd-libs: for using Sysman events API in Level Zero' # libudev.so
 )
 provides=(
     'level-zero-driver'
