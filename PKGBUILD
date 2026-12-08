@@ -4,7 +4,7 @@
 # Contributor: nous <nous@artixlinux.org>
 
 pkgname=squid-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC squid init script"
 arch=('any')
