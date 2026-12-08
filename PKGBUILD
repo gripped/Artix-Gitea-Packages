@@ -1,6 +1,6 @@
 pkgname=caja-gtkhash
 pkgver=1.5
-pkgrel=3
+pkgrel=4
 pkgdesc="A GTK+ utility for computing message digests or checksums (Gtkhash with Caja filemanager plugin)"
 arch=('x86_64')
 url="https://github.com/tristanheaven/gtkhash"
@@ -24,7 +24,6 @@ makedepends=(
 provides=(
   gtkhash
   gtkhash-caja
-  ${pkgname}
 )
 conflicts=(
   gtkhash
@@ -33,7 +32,7 @@ conflicts=(
   gtkhash-nemo
   gtkhash-thunar
 )
-replaces=(caja-gtkhash)
+replaces=(gtkhash-caja)
 source=("${url}/releases/download/v$pkgver/gtkhash-$pkgver.tar.xz"
 nettle4.patch)
 sha256sums=('7102a192eca3e82ed67a8252a6850440e50c1dbea7c6364bda154ec80f8ff005'

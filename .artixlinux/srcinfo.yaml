@@ -1,10 +1,10 @@
 ---
-version: 1.5-3
+version: 1.5-4
 pkgbase:
   name: caja-gtkhash
   pkgdesc: A GTK+ utility for computing message digests or checksums (Gtkhash with Caja filemanager plugin)
   pkgver: 1.5
-  pkgrel: 3
+  pkgrel: 4
   url: https://github.com/tristanheaven/gtkhash
   arch:
     - x86_64
@@ -26,7 +26,6 @@ pkgbase:
   provides:
     - gtkhash
     - gtkhash-caja
-    - caja-gtkhash
   conflicts:
     - gtkhash
     - gtkhash-caja
@@ -34,7 +33,7 @@ pkgbase:
     - gtkhash-nemo
     - gtkhash-thunar
   replaces:
-    - caja-gtkhash
+    - gtkhash-caja
   source:
     - https://github.com/tristanheaven/gtkhash/releases/download/v1.5/gtkhash-1.5.tar.xz
     - nettle4.patch
