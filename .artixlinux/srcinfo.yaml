@@ -1,0 +1,30 @@
+---
+version: 20230906-2
+pkgbase:
+  name: espeakup-dinit
+  pkgdesc: dinit service scripts for espeakup
+  pkgver: 20230906
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - espeakup
+    - dinit
+  provides:
+    - init-espeakup
+  conflicts:
+    - init-espeakup
+  source:
+    - espeakup
+    - espeakup-pre
+  sha256sums:
+    - 1857169c0dfb65d348ec9d284bfdfc9803b27236236400cc5ebe6632a03c003a
+    - 5aa8445c965619d103817f7409e76a9ecc25df84e8a1e140b2035b4e39c48ec4
+pkgname:
+  - name: espeakup-dinit
+# generated with artixpkg 0.40.1-1-any
