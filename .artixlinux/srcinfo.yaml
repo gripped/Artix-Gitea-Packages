@@ -1,9 +1,9 @@
 ---
-version: 1:4.2.5-1
+version: 1:5.2.1-1
 pkgbase:
   name: python-urwid
   pkgdesc: Curses-based user interface library
-  pkgver: 4.2.5
+  pkgver: 5.2.1
   pkgrel: 1
   epoch: 1
   url: https://urwid.org/
@@ -38,11 +38,11 @@ pkgbase:
     - 'python-trio: for trio integration'
     - 'python-twisted: for twisted integration'
   source:
-    - git+https://github.com/urwid/urwid.git#tag=4.2.5
+    - git+https://github.com/urwid/urwid.git#tag=5.2.1
   sha512sums:
-    - 4410abc6ef392b085bff508e01f46a6015f830233d6fbd580a63bdc6d44f2e8fa2ff11937cbaaf03ee1ccccf0e6aeb4608b80673077686ec2f8e734b04dd7d20
+    - 3bf69a105448b151c9595d958056e1843dbe71f9244d7b658430094f93f3f835a71db86e575dac982c4f7583d345b7874a6c41694d433996bbca196c5d73e33f
   b2sums:
-    - 70e4659c88b077a5b09a50c0f648c9dd1b17b8b5a4ae1008edfafaf93c1887344e214abd965d21bf072faf4a4c01500141ff2e0bcd677793735f8c0597e271a9
+    - 76d017eaf438055c7d1b127c3cab78e68337f5d70118dce2acfcb63887939295c63ea896ca2f28c0830aba045e38c71a4941254384d09113f29b19580abbc669
 pkgname:
   - name: python-urwid
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
