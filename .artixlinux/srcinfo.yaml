@@ -1,0 +1,28 @@
+---
+version: 20200614-2
+pkgbase:
+  name: znc-runit
+  pkgdesc: Runit service script for znc
+  pkgver: 20200614
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - znc
+    - runit
+  provides:
+    - init-znc
+  conflicts:
+    - init-znc
+  source:
+    - znc.run
+  sha256sums:
+    - ad40a43e00c9a1c2892d8d3394ae4b8dde078f20e1cd10e7dbd38ecaea1ef9dc
+pkgname:
+  - name: znc-runit
+# generated with artixpkg 0.40.1-1-any
