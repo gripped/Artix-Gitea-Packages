@@ -1,9 +1,9 @@
 ---
-version: 10.18.3-1
+version: 10.18.4-1
 pkgbase:
   name: python-pikepdf
   pkgdesc: Read and write PDFs with Python, powered by qpdf
-  pkgver: 10.18.3
+  pkgver: 10.18.4
   pkgrel: 1
   url: https://github.com/pikepdf/pikepdf
   arch:
@@ -34,9 +34,9 @@ pkgbase:
     - python-referencing
     - qpdf
   source:
-    - git+https://github.com/pikepdf/pikepdf#tag=v10.18.3
+    - git+https://github.com/pikepdf/pikepdf#tag=v10.18.4
   sha256sums:
-    - d242d2244ec6f61c747a868e8243f59001e2711acaa8e47ab23bdca6d8bbfc6e
+    - 9537c038c4eeb8afc1d76173030b60dbcba242212343825f9e133d26dbaca560
 pkgname:
   - name: python-pikepdf
 # generated with artixpkg 0.40.1-1-any

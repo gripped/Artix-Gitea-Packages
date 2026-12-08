@@ -3,7 +3,7 @@
 # Contributor: Stephan Eisvogel <eisvogel at embinet dot de>
 
 pkgname=python-pikepdf
-pkgver=10.18.3
+pkgver=10.18.4
 pkgrel=1
 pkgdesc='Read and write PDFs with Python, powered by qpdf'
 arch=(x86_64)
@@ -30,7 +30,7 @@ checkdepends=(python-hypothesis
               python-psutil
               python-pytest-xdist)
 source=(git+https://github.com/pikepdf/pikepdf#tag=v$pkgver)
-sha256sums=('d242d2244ec6f61c747a868e8243f59001e2711acaa8e47ab23bdca6d8bbfc6e')
+sha256sums=('9537c038c4eeb8afc1d76173030b60dbcba242212343825f9e133d26dbaca560')
 
 build() {
   cd pikepdf
