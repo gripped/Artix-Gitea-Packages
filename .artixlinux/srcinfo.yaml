@@ -1,0 +1,30 @@
+---
+version: 20200425-3
+pkgbase:
+  name: dns-over-https-runit
+  pkgdesc: runit service scripts for dns-over-https
+  pkgver: 20200425
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - dns-over-https
+    - runit
+  provides:
+    - init-dns-over-https
+  conflicts:
+    - init-dns-over-https
+  source:
+    - doh-client.run
+    - doh-server.run
+  sha256sums:
+    - bb78ea4722819a7cc1397ed5c8d603e0eb9b0e4e85beb9e6662ab36b1382ead7
+    - a3d5caaab67c2533af7416b14619e7fc60f1d37e4604099e69961cd90d089d75
+pkgname:
+  - name: dns-over-https-runit
+# generated with artixpkg 0.40.1-1-any
