@@ -1,13 +1,12 @@
 #Maintainer: Nathan Owens <ndowens @ artixlinux.org>
 
 pkgname=backuppc-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC backuppc init script"
-url="https://gitea.artixlinux.org/packages/backuppc-openrc"
+url='https://gitea.artixlinux.org/packages/backuppc-openrc'
 arch=('any')
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'backuppc')
 makedepends=('artix-appstream-generator')
 provides=('init-backuppc')
