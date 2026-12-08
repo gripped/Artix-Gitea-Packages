@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=avahi-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC avahi init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/avahi-openrc"
+url='https://gitea.artixlinux.org/packages/avahi-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-avahi')
 depends=('avahi' 'openrc')
 makedepends=('artix-appstream-generator')
