@@ -1,0 +1,30 @@
+---
+version: 20211101-2
+pkgbase:
+  name: intel-undervolt-dinit
+  pkgdesc: dinit service scripts for intel-undervolt
+  pkgver: 20211101
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - intel-undervolt
+    - dinit
+  provides:
+    - init-intel-undervolt
+  conflicts:
+    - init-intel-undervolt
+  source:
+    - intel-undervolt
+    - intel-undervolt-loop
+  sha256sums:
+    - 93cab8d9322539968f856c0ff58f1223dd9f793237a4fdc55825dfae16686757
+    - bc585dc37f06c32013c5ef230094fd49adeb6b38a029646745c45dd306faf822
+pkgname:
+  - name: intel-undervolt-dinit
+# generated with artixpkg 0.40.1-1-any
