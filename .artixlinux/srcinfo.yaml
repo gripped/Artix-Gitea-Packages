@@ -1,10 +1,10 @@
 ---
-version: 20261207-1
+version: 20261207-2
 pkgbase:
   name: tigervnc-openrc
   pkgdesc: OpenRC tigervnc init script
   pkgver: 20261207
-  pkgrel: 1
+  pkgrel: 2
   url: https://gitea.artixlinux.org/packages/tigervnc-openrc
   arch:
     - any

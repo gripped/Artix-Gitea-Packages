@@ -2,7 +2,7 @@
 
 pkgname=tigervnc-openrc
 pkgver=20261207
-pkgrel=1
+pkgrel=2
 pkgdesc="OpenRC tigervnc init script"
 arch=('any')
 url='https://gitea.artixlinux.org/packages/tigervnc-openrc'
