@@ -1,0 +1,30 @@
+---
+version: 20211102-4
+pkgbase:
+  name: nsd-dinit
+  pkgdesc: dinit service scripts for nsd
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - nsd
+    - dinit
+  provides:
+    - init-nsd
+  conflicts:
+    - init-nsd
+  source:
+    - nsd
+    - nsd-pre
+  sha256sums:
+    - 1536f9919e939123d88cd9153e79321f43eabc1614a2c5c0ecddfebdcab5d2a8
+    - a0aee81ab1de8b648a98ed0d854b800990e44393a10bf05e24e4b6aa898d581d
+pkgname:
+  - name: nsd-dinit
+# generated with artixpkg 0.40.1-1-any
