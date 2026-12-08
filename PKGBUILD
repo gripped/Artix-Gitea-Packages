@@ -3,7 +3,7 @@
 
 pkgname=spotify-launcher
 pkgver=0.6.7
-pkgrel=1
+pkgrel=2
 pkgdesc="Client for spotify's apt repository in Rust for Arch Linux"
 url='https://github.com/kpcyrd/spotify-launcher'
 arch=('x86_64')
@@ -17,6 +17,7 @@ depends=(
   'hicolor-icon-theme'
   'libayatana-appindicator'
   'libayatana-indicator'
+  'libcrypto-awslc' 'libcrypto-awslc.so'
   'libcurl-gnutls'
   'libgcc' 'libgcc_s.so'
   'libsm'
