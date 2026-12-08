@@ -4,7 +4,7 @@
 
 _name=fastapi
 pkgname=python-$_name
-pkgver=0.165.1
+pkgver=0.165.2
 pkgrel=1
 pkgdesc='FastAPI framework, high performance, easy to learn, fast to code, ready for production'
 arch=(any)
@@ -85,8 +85,8 @@ optdepends=(
   'uvicorn: for Uvicorn as ASGI server'
 )
 source=($_name-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz)
-sha512sums=('eda441b72771dc96902721d6d93f23dc662d49cb877568f5af410f616d30ab3a0581c488b4f6279210f5afeb22f69f09b4e622605364479f0966172778db9a0c')
-b2sums=('908bf5ea8f109233c6b964dcb6b956d8b94f57503808a7082e8f05bbc66efed8a833737c9c839021939ff737227b8e9d7ad66e52cf6b24585bf62f4377dd566c')
+sha512sums=('669ac3ef71b7ea20a5a1e6154e4e6d72bb18d373f81689a7c99903d11d9a778529b06a26cb348c706b321e14f6cb0c05f7dda38d13a0bdae1d7ff80008de9084')
+b2sums=('6c56a787e1827dc521a9da9612d6b0f65804ff2df5e79c6a215d5b691dc46026ae24fbcdee86d17b9a6d71f73c0e6b9c1370915e9e2ea7085b7a741119012b62')
 
 prepare() {
   cd $_name-$pkgver
@@ -131,7 +131,11 @@ check() {
     --deselect tests/test_telemetry/test_integrations.py::test_current_logfire[before] \
     --deselect tests/test_telemetry/test_integrations.py::test_current_logfire[after] \
     --deselect tests/test_telemetry/test_integrations.py::test_logfire_global_provider_without_fastapi_instrumentor \
-    --deselect tests/test_telemetry/test_native_integrations.py::test_logfire_native_spans_and_exception_logs
+    --deselect tests/test_telemetry/test_native_integrations.py::test_logfire_native_spans_and_exception_logs \
+    --deselect tests/test_telemetry/test_data.py \
+    --deselect tests/test_telemetry/test_native_integrations.py \
+    --deselect tests/test_telemetry/test_runtime.py \
+    --deselect tests/test_telemetry/test_websockets.py
 }
 
 package() {

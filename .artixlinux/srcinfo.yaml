@@ -1,9 +1,9 @@
 ---
-version: 0.165.1-1
+version: 0.165.2-1
 pkgbase:
   name: python-fastapi
   pkgdesc: FastAPI framework, high performance, easy to learn, fast to code, ready for production
-  pkgver: 0.165.1
+  pkgver: 0.165.2
   pkgrel: 1
   url: https://github.com/fastapi/fastapi
   arch:
@@ -76,11 +76,11 @@ pkgbase:
     - 'python-ujson: for faster JSON parsing and UJSONResponse'
     - 'uvicorn: for Uvicorn as ASGI server'
   source:
-    - fastapi-0.165.1.tar.gz::https://github.com/fastapi/fastapi/archive/0.165.1.tar.gz
+    - fastapi-0.165.2.tar.gz::https://github.com/fastapi/fastapi/archive/0.165.2.tar.gz
   sha512sums:
-    - eda441b72771dc96902721d6d93f23dc662d49cb877568f5af410f616d30ab3a0581c488b4f6279210f5afeb22f69f09b4e622605364479f0966172778db9a0c
+    - 669ac3ef71b7ea20a5a1e6154e4e6d72bb18d373f81689a7c99903d11d9a778529b06a26cb348c706b321e14f6cb0c05f7dda38d13a0bdae1d7ff80008de9084
   b2sums:
-    - 908bf5ea8f109233c6b964dcb6b956d8b94f57503808a7082e8f05bbc66efed8a833737c9c839021939ff737227b8e9d7ad66e52cf6b24585bf62f4377dd566c
+    - 6c56a787e1827dc521a9da9612d6b0f65804ff2df5e79c6a215d5b691dc46026ae24fbcdee86d17b9a6d71f73c0e6b9c1370915e9e2ea7085b7a741119012b62
 pkgname:
   - name: python-fastapi
 # generated with artixpkg 0.40.1-1-any
