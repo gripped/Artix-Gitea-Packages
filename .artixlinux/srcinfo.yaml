@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: v2ray-dinit
+  pkgdesc: dinit service scripts for v2ray
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - v2ray
+    - dinit
+  provides:
+    - init-v2ray
+  conflicts:
+    - init-v2ray
+  source:
+    - v2ray
+  sha256sums:
+    - ed25ce280b27ce955cc5fb17c322a2a1d8389dc6cc38e1e44af23a9bf082c9ef
+pkgname:
+  - name: v2ray-dinit
+# generated with artixpkg 0.40.1-1-any
