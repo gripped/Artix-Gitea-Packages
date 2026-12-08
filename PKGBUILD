@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-filelock
-pkgver=4.2.0
+pkgver=4.2.2
 pkgrel=1
 pkgdesc="A platform-independent file lock"
 arch=('any')
@@ -26,15 +26,14 @@ checkdepends=(
   'python-virtualenv'
 )
 source=("git+$url.git#tag=$pkgver")
-b2sums=('5d4b7267f0fd581081a71835a83e2412b4aaaa8e43ea399271456c6d50a283cc6523626276267801fa84c3d4657031ff5898e4ca04bbb272d5df24780a5df456')
+b2sums=('c0f39583d22edd53973dd9001482b04ec4b3223f16ba481cf892f40f2d6351c2c2a679f8c48dcad5b9e85f08853425bbbc62e44339bb125e56c58274c6366c31')
 
 prepare() {
   cd ${pkgname#python-}
 
   # Scope fstat mocks to lock descriptors so pytest can read its capture files.
   # https://github.com/tox-dev/filelock/pull/893
-  git show --format= 65f5ea039c30ac6a77f09a88c1920503bff10a82 -- \
-    tests/test_fork_backends.py tests/test_soft_stale.py | git apply
+  git cherry-pick -n 65f5ea039c30ac6a77f09a88c1920503bff10a82
 }
 
 build() {
