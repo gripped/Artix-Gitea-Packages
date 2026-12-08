@@ -1,0 +1,28 @@
+---
+version: 20240312-2
+pkgbase:
+  name: fail2ban-dinit
+  pkgdesc: dinit service scripts for fail2ban
+  pkgver: 20240312
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - fail2ban
+    - dinit
+  provides:
+    - init-fail2ban
+  conflicts:
+    - init-fail2ban
+  source:
+    - fail2ban
+  sha256sums:
+    - 83699ea04a3549e315d7eba9861bb59d03e61b55001cf4dd59be0a3891e847b2
+pkgname:
+  - name: fail2ban-dinit
+# generated with artixpkg 0.40.1-1-any
