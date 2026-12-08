@@ -1,0 +1,24 @@
+---
+version: 20231002-2
+pkgbase:
+  name: turnstile-openrc
+  pkgdesc: OpenRC turnstile init script
+  pkgver: 20231002
+  pkgrel: 2
+  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  arch:
+    - any
+  groups:
+    - turnstile-experimental
+  license:
+    - BSD
+  depends:
+    - turnstile
+    - openrc
+  source:
+    - turnstile.initd
+  sha256sums:
+    - b7e428f7a7075e23f0baa57a61112648cf48a501526022ea24fdb199ae0f9d60
+pkgname:
+  - name: turnstile-openrc
+# generated with artixpkg 0.40.1-1-any
