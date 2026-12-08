@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=git-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC git-daemon init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/git-openrc"
+url='https://gitea.artixlinux.org/packages/git-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-git')
 depends=('git' 'openrc')
 makedepends=('artix-appstream-generator')
