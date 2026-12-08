@@ -1,0 +1,28 @@
+---
+version: 20230501-1
+pkgbase:
+  name: v2ray-runit
+  pkgdesc: Runit service script for v2ray
+  pkgver: 20230501
+  pkgrel: 1
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - v2ray
+    - runit
+  provides:
+    - init-v2ray
+  conflicts:
+    - init-v2ray
+  source:
+    - v2ray.run
+  sha256sums:
+    - c3d87d35564aaa7fc84c2a957ca0af35955c06fbbe68673c9a9da9b6ef9e237c
+pkgname:
+  - name: v2ray-runit
+# generated with artixpkg 0.40.1-1-any
