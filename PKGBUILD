@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=bluez-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC bluez init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/bluez-openrc"
+url='https://gitea.artixlinux.org/packages/bluez-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-bluez')
 depends=('bluez' 'openrc')
 makedepends=('artix-appstream-generator')
