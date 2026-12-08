@@ -3,7 +3,7 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=tor-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC tor init script"
 arch=('any')
