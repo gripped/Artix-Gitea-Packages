@@ -1,15 +1,15 @@
 ---
-version: 20261208-1
+version: 1.5.0-3
 pkgbase:
   name: openrc-settingsd
   pkgdesc: System settings D-Bus service for OpenRC
-  pkgver: 20261208
-  pkgrel: 1
+  pkgver: 1.5.0
+  pkgrel: 3
   url: https://gitea.artixlinux.org/packages/openrc-settingsd
   arch:
     - any
   license:
-    - GPL-2.0-or-later
+    - GPL-1.0-only
   makedepends:
     - meson
     - python-packaging
@@ -26,7 +26,7 @@ pkgbase:
   backup:
     - etc/conf.d/openrc-settingsd
   source:
-    - https://gitlab.com/postmarketOS/openrc-settingsd/-/archive/v20261208/openrc-settingsd-v20261208.tar.gz
+    - https://gitlab.com/postmarketOS/openrc-settingsd/-/archive/v1.5.0/openrc-settingsd-v1.5.0.tar.gz
   sha256sums:
     - f4a74262e0012783047ec1d12dfdf4ef3a983e9abaeb436e17703d6881f72292
 pkgname:

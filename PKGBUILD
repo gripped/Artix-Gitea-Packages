@@ -2,12 +2,12 @@
 # Contributor: williamh <williamh@gentoo.org>
 
 pkgname=openrc-settingsd
-pkgver=20261208
-pkgrel=1
+pkgver=1.5.0
+pkgrel=3
 pkgdesc="System settings D-Bus service for OpenRC"
 arch=('any')
 url='https://gitea.artixlinux.org/packages/openrc-settingsd'
-license=('GPL-2.0-or-later')
+license=('GPL-1.0-only')
 depends=('libgcc' 'glibc' 'glib2' 'libdaemon' 'dbus' 'polkit'
         'nss-myhostname' 'openrc')
 makedepends=('meson' 'python-packaging' 'glib2-devel')
