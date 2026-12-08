@@ -1,0 +1,28 @@
+---
+version: 20200704-2
+pkgbase:
+  name: radicale-runit
+  pkgdesc: runit service scripts for radicale
+  pkgver: 20200704
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - radicale
+    - runit
+  provides:
+    - init-radicale
+  conflicts:
+    - init-radicale
+  source:
+    - radicale.run
+  sha256sums:
+    - 7298d40d9e4a3c8f2ba5e7f1432a15bd2cbaa24bbb522e877fbac0c59542d867
+pkgname:
+  - name: radicale-runit
+# generated with artixpkg 0.40.1-1-any
