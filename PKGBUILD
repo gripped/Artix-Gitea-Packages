@@ -4,13 +4,12 @@
 # Contributor: capezotte <capezotte@artixlinux.org>
 
 pkgname=prometheus-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC prometheus init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/prometheus-openrc"
-license=('GPL-2.0-only')
-groups=('openrc-world')
+url='https://gitea.artixlinux.org/packages/prometheus-openrc'
+license=('GPL-2.0-or-later')
 provides=('init-prometheus')
 depends=('openrc' 'prometheus')
 makedepends=('artix-appstream-generator')
