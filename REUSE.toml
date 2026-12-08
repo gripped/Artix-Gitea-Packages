@@ -26,9 +26,7 @@ SPDX-License-Identifier = "0BSD"
 
 [[annotations]]
 path = [
-    "fix-vigra-version-check.patch",
     "ignore_gzip_timestamps.patch",
-    "swig-4.5.patch",
 ]
 SPDX-FileCopyrightText = "hugin contributors"
 SPDX-License-Identifier = "GPL-2.0-only"
