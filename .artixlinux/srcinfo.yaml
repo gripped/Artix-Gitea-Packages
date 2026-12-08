@@ -1,0 +1,28 @@
+---
+version: 20200704-2
+pkgbase:
+  name: pptpd-runit
+  pkgdesc: runit service scripts for pptpd
+  pkgver: 20200704
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - pptpd
+    - runit
+  provides:
+    - init-pptpd
+  conflicts:
+    - init-pptpd
+  source:
+    - pptpd.run
+  sha256sums:
+    - 5e867c1f20a40cbbf6c13c20bd291f4f6e3d4d69b45aa97b7d8163a7c473b5fc
+pkgname:
+  - name: pptpd-runit
+# generated with artixpkg 0.40.1-1-any
