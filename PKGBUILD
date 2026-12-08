@@ -1,13 +1,12 @@
 # Maintainer: Artoo <artoo@artixlinux.org>
 
 pkgname=valkey-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="openrc script for valkey"
-arch=('x86_64')
-url="https://gitea.artixlinux.org/packages/valkey-openrc"
+arch=('any')
+url='https://gitea.artixlinux.org/packages/valkey-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-valkey'  'init-redis')
 depends=('openrc' 'valkey')
 makedepends=('artix-appstream-generator')
