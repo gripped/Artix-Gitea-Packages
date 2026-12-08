@@ -1,0 +1,28 @@
+---
+version: 20180314-4
+pkgbase:
+  name: ddclient-runit
+  pkgdesc: Runit service script for ddclient
+  pkgver: 20180314
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - ddclient
+    - runit
+  provides:
+    - init-ddclient
+  conflicts:
+    - init-ddclient
+  source:
+    - ddclient.run
+  sha256sums:
+    - fdb34321691aa5fbe78ea5d93f1cca6ad170fb7f4e4984a4da21c497b8fb53ea
+pkgname:
+  - name: ddclient-runit
+# generated with artixpkg 0.40.1-1-any
