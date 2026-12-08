@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=openssh-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC openssh init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/openssh-openrc"
+url='https://gitea.artixlinux.org/packages/openssh-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-openssh')
 depends=('openrc' 'openssh')
 makedepends=('artix-appstream-generator')

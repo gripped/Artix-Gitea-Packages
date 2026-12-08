@@ -1,15 +1,13 @@
 ---
-version: 20261206-1
+version: 20261208-1
 pkgbase:
   name: openssh-openrc
   pkgdesc: OpenRC openssh init script
-  pkgver: 20261206
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/openssh-openrc
   arch:
     - any
-  groups:
-    - openrc-system
   license:
     - GPL-2.0-or-later
   makedepends:
