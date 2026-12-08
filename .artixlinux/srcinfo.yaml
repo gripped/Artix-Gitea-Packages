@@ -1,11 +1,11 @@
 ---
-version: 2:9.0.38-1
+version: 1:9.0.45-2
 pkgbase:
   name: libphonenumber
   pkgdesc: Google's common library for parsing, formatting, and validating international phone numbers
-  pkgver: 9.0.38
-  pkgrel: 1
-  epoch: 2
+  pkgver: 9.0.45
+  pkgrel: 2
+  epoch: 1
   url: https://github.com/googlei18n/libphonenumber
   arch:
     - x86_64
@@ -24,15 +24,13 @@ pkgbase:
     - libstdc++
     - protobuf
   source:
-    - git+https://github.com/googlei18n/libphonenumber#tag=v9.0.38
+    - git+https://github.com/googlei18n/libphonenumber#tag=v9.0.45
     - 0001-Use-find_package-for-protobuf.patch
-    - 0002-Remove-Werror.patch
-    - 0003-Fix-BUILD_STATIC_LIB-OFF.patch
+    - 0002-Fix-BUILD_STATIC_LIB-OFF.patch
   b2sums:
-    - ba2fb7716e829c09116d0256366e2fd167b913033df046fa4e4e1047b5ec0c96eee1d084fbe54897a36ca4769668cd8efa1dd43ab4cfee66b90ba2a9324d0f9a
-    - 44be662cd62d87f4f0ceedc7c98cf4dedd1428bc5792288a4a861022e31a03a231b513bde125a95437871e69d3f7aba08db17b601dd6806b502cfe03bfda2f4b
-    - 24854002196053b9758705b251a6dc2763fa6db5055c2b8ee0c7bd6a0adcb64eecab7f03ebec4fade42c4f19671e85ee4ca6450c13a9581118705c983f5d3a00
-    - 190e9f1d452542fe11ae3800747dd786cb1481a728531f41b5605084fe378584f2df46438c9e24042d0e9effa09eface4e28f8d6e75b66692629fa353f318eeb
+    - 7963a19b682dcf5848dcfe2ca7549fba7ac6e3d5768a50741b5e8546f23a539021474f8f752ae160dfb7ead3e9020c6e473d40dad6be5e337b606553a6ad76db
+    - 5cee7329e96900534a0267b5e2abb4edc6a4211ca7d103fecffaf83ddd191f5a0df6f111ec429354d3ec74648d40638ad7f205de4e505ccdefa1fb6eeeb0a23d
+    - 55d7a0fa4ce5bcfc79f4989f8bd5290033c691a72910da29c188f5ea72c8f2f6a9e3353a426228ef274a0ef836dd827434cb0e32a45c9c81e64e17b93451b1c5
 pkgname:
   - name: libphonenumber
     depends:
@@ -48,4 +46,4 @@ pkgname:
     provides:
       - libgeocoding.so
       - libphonenumber.so
-# generated with artixpkg 0.39.1
+# generated with artixpkg 0.40.1-1-any
