@@ -2,7 +2,7 @@
 # Contributor: capezotte <capezotte @ artixlinux.org>
 
 pkgname=stubby-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC Stubby init script"
 arch=('any')
