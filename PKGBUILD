@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=lightdm-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC lightdm init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/lightdm-openrc"
+url='https://gitea.artixlinux.org/packages/lightdm-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-displaymanager')
 depends=('lightdm' 'openrc')
 makedepends=('artix-appstream-generator')
