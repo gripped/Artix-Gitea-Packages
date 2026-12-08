@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=chrony-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC chrony init"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/chrony-openrc"
+url='https://gitea.artixlinux.org/packages/chrony-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-chrony' 'init-timed')
 depends=('openrc' 'chrony')
 makedepends=('artix-appstream-generator')
