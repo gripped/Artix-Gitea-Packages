@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=sane-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC sane init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/sane-openrc"
+url='https://gitea.artixlinux.org/packages/sane-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'sane')
 makedepends=('artix-appstream-generator')
 provides=('init-sane')
