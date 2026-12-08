@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: minidlna-dinit
+  pkgdesc: dinit service scripts for minidlna
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - minidlna
+    - dinit
+  provides:
+    - init-minidlna
+  conflicts:
+    - init-minidlna
+  source:
+    - minidlnad
+  sha256sums:
+    - e758be7560a4b172704a436d0ae8211b59255190e2b1fca48b02c8c015f17698
+pkgname:
+  - name: minidlna-dinit
+# generated with artixpkg 0.40.1-1-any
