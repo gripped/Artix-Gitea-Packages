@@ -1,0 +1,28 @@
+---
+version: 20230907-2
+pkgbase:
+  name: opensips-dinit
+  pkgdesc: dinit service scripts for opensips
+  pkgver: 20230907
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - opensips
+    - dinit
+  provides:
+    - init-opensips
+  conflicts:
+    - init-opensips
+  source:
+    - opensips
+  sha256sums:
+    - fa1e1fff47190e8a1aac312c284bd5eac042b8f2f61173d520946b2075c163f2
+pkgname:
+  - name: opensips-dinit
+# generated with artixpkg 0.40.1-1-any
