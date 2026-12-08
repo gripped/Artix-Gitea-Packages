@@ -1,13 +1,14 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=seatd-openrc
-pkgver=20220726
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC seatd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
-license=('GPL2')
+url='https://gitea.artixlinux.org/artixlinux/packages-openrc'
+license=('GPL-2.0-or-later')
 depends=('seatd' 'dbus-openrc')
+makedepends=('artix-appstream-generator')
 provides=('init-logind')
 conflicts=('init-logind' 'init-elogind')
 source=("seatd.initd")
@@ -18,4 +19,6 @@ package() {
 
     install -d "${pkgdir}"/etc/runlevels/boot
     ln -sf /etc/init.d/seatd "${pkgdir}"/etc/runlevels/boot/seatd
+
+    artix-appstream-generator seatd openrc "${pkgdir}/usr/share/metainfo"
 }

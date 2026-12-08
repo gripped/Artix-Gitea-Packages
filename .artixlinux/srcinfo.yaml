@@ -1,0 +1,29 @@
+---
+version: 20261208-1
+pkgbase:
+  name: seatd-openrc
+  pkgdesc: OpenRC seatd init script
+  pkgver: 20261208
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/artixlinux/packages-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - seatd
+    - dbus-openrc
+  provides:
+    - init-logind
+  conflicts:
+    - init-logind
+    - init-elogind
+  source:
+    - seatd.initd
+  sha256sums:
+    - ab534a61e1d481e838f0563805692c90283882012e2da8e7d22dff973b59498c
+pkgname:
+  - name: seatd-openrc
+# generated with artixpkg 0.40.1-1-any
