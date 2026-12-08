@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: toxcore-dinit
+  pkgdesc: dinit service scripts for toxcore
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - toxcore
+    - dinit
+  provides:
+    - init-toxcore
+  conflicts:
+    - init-toxcore
+  source:
+    - toxbootstrapd
+  sha256sums:
+    - e0d611f7bd1be0da1ae68080661492790a62f24ffd21d64a243e659e5fff9747
+pkgname:
+  - name: toxcore-dinit
+# generated with artixpkg 0.40.1-1-any
