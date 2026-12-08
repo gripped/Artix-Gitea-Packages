@@ -1,0 +1,29 @@
+---
+version: 20210504-1
+pkgbase:
+  name: sshguard-runit
+  pkgdesc: Runit service script for sshguard (using socklog)
+  pkgver: 20210504
+  pkgrel: 1
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - sshguard
+    - socklog
+    - iptables-runit
+  provides:
+    - init-sshguard
+  conflicts:
+    - init-sshguard
+  source:
+    - sshguard-socklog.run
+  sha256sums:
+    - e32bb88d9f54323b355d96ec451f0462c2a5475e46e66dde6bb6b0669f0e34c6
+pkgname:
+  - name: sshguard-runit
+# generated with artixpkg 0.40.1-1-any
