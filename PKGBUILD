@@ -1,13 +1,12 @@
 # Maintainer: nous@artixlinux.org
 
 pkgname=distcc-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC distcc init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/distcc-openrc"
+url='https://gitea.artixlinux.org/packages/distcc-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'distcc')
 makedepends=('artix-appstream-generator')
 provides=('init-distcc')
