@@ -4,7 +4,7 @@
 # Contributor: PiC0 <guill.p.linux@gmail.com>
 
 pkgname=python-xmltodict
-pkgver=1.0.5
+pkgver=1.1.0
 pkgrel=1
 pkgdesc='Python module that makes working with XML feel like you are working with JSON'
 arch=(any)
@@ -20,8 +20,8 @@ makedepends=(
 )
 checkdepends=(python-pytest)
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('d0bc535c51edc195e907ab218012f0b939c7ba17b2ac48800572136474f2ec009b0963a4bc41f950cd40dac7a8c28cb81ae654929b7562a10d9385ae2553a738')
-b2sums=('4930d8afbb6508847cfefdb95bd634b5e7e283921490069b57147558f7c5cc305d5e6ede2de942aa971e9b0b59e9a07648ca2f5051361d086fae7ab147f08c6c')
+sha512sums=('af3b447f6d0d0b7839dd8a0d859dcaa94a2d846a34fffb6fe4c820a819a92d9a12cea44a95067314253981e5779f0d5a3edec9278f18b20dcc9306c551ddcdca')
+b2sums=('a5343dcd2571c7f55991ac251e0930b02960411ba73a9008fc6b4d0933a39e1d77d9d4852eb36a848425c654c043531be0ad624449d8dfa1f483d1b1be6307b2')
 
 build() {
   cd "$pkgname"
