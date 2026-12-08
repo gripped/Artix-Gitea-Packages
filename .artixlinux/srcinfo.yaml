@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: grafana-dinit
+  pkgdesc: dinit service scripts for grafana
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - grafana
+    - dinit
+  provides:
+    - init-grafana
+  conflicts:
+    - init-grafana
+  source:
+    - grafana
+  sha256sums:
+    - 733c44d00bb3af1d3166bd9206dd2dadb611601c13782cba238e609d2d675d2e
+pkgname:
+  - name: grafana-dinit
+# generated with artixpkg 0.40.1-1-any
