@@ -3,13 +3,12 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=boinc-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC boinc init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/boinc-openrc"
+url='https://gitea.artixlinux.org/packages/boinc-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-boinc')
 depends=('openrc' 'boinc')
 makedepends=('artix-appstream-generator')
