@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens @ artixlinux.org>
 
 pkgname=clamav-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="Clamav openrc init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/clamav-openrc"
-license=('GPL-2.0-only')
-groups=('openrc-world')
+url='https://gitea.artixlinux.org/packages/clamav-openrc'
+license=('GPL-2.0-or-later')
 provides=('init-clamav')
 depends=('acpid-openrc' 'clamav')
 makedepends=('artix-appstream-generator')
