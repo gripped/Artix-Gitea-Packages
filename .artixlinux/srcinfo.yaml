@@ -1,0 +1,28 @@
+---
+version: 20200704-3
+pkgbase:
+  name: matrix-synapse-runit
+  pkgdesc: runit service scripts for matrix-synapse
+  pkgver: 20200704
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - matrix-synapse
+    - runit
+  provides:
+    - init-matrix-synapse
+  conflicts:
+    - init-matrix-synapse
+  source:
+    - matrix-synapse-srv.run
+  sha256sums:
+    - 43e155b6e81c1c04599cf39a6d70bb5c5d00979ab1653d4b80391d86300ef8ac
+pkgname:
+  - name: matrix-synapse-runit
+# generated with artixpkg 0.40.1-1-any
