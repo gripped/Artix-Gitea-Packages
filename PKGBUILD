@@ -1,13 +1,12 @@
 # Contributor: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=deluge-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="${pkgname/-openrc//} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/deluge-openrc"
+url='https://gitea.artixlinux.org/packages/deluge-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-deluge')
 depends=('openrc' 'deluge')
 makedepends=('artix-appstream-generator')
