@@ -4,7 +4,7 @@
 
 pkgname=noctalia
 pkgver=5.6.0
-pkgrel=2
+pkgrel=2.1
 pkgdesc='A sleek, customizable desktop shell crafted for Wayland'
 arch=('x86_64')
 url='https://github.com/noctalia-dev/noctalia'
