@@ -1,9 +1,9 @@
 ---
-version: 0.7.1-1
+version: 0.9.0-1
 pkgbase:
   name: logalize
   pkgdesc: Fast and extensible log colorizer. Alternative to ccze.
-  pkgver: 0.7.1
+  pkgver: 0.9.0
   pkgrel: 1
   url: https://github.com/deponian/logalize
   arch:
@@ -25,9 +25,9 @@ pkgbase:
   backup:
     - etc/logalize/logalize.yaml
   source:
-    - git+https://github.com/deponian/logalize.git#tag=v0.7.1
+    - git+https://github.com/deponian/logalize.git#tag=v0.9.0
   sha256sums:
-    - 8f3c36e8546a041b308788dbc172619fc94641f8d231887a5bca3655e94494ae
+    - 94cb65151f49b32d129cfac5c452406c3a8b85dd94ce7894a1a2b33e7834be23
 pkgname:
   - name: logalize
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.38.5-1-any

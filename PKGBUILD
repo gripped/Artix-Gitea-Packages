@@ -1,6 +1,6 @@
 # Maintainer: Rufus Deponian <rufus at deponian dot com>
 pkgname=logalize
-pkgver=0.7.1
+pkgver=0.9.0
 pkgrel=1
 pkgdesc="Fast and extensible log colorizer. Alternative to ccze."
 arch=('i686' 'pentium4' 'x86_64' 'arm' 'armv7h' 'armv6h' 'aarch64' 'riscv64')
@@ -10,7 +10,7 @@ depends=('glibc')
 makedepends=('git' 'go>=1.22')
 backup=('etc/logalize/logalize.yaml')
 source=("git+https://github.com/deponian/logalize.git#tag=v${pkgver}")
-sha256sums=('8f3c36e8546a041b308788dbc172619fc94641f8d231887a5bca3655e94494ae')
+sha256sums=('94cb65151f49b32d129cfac5c452406c3a8b85dd94ce7894a1a2b33e7834be23')
 
 build() {
   cd "${pkgname}"
