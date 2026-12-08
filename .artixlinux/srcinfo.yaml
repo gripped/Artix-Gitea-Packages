@@ -1,0 +1,28 @@
+---
+version: 20200425-3
+pkgbase:
+  name: unrealircd-runit
+  pkgdesc: Runit service script for unrealircd
+  pkgver: 20200425
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - unrealircd
+    - runit
+  provides:
+    - init-unrealircd
+  conflicts:
+    - init-unrealircd
+  source:
+    - unrealircd.run
+  sha256sums:
+    - 8ca7261a092135f377d74e353b0c9cb4dd467a65e99247a3b5f4678237abc4bb
+pkgname:
+  - name: unrealircd-runit
+# generated with artixpkg 0.40.1-1-any
