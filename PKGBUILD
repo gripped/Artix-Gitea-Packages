@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=alsa-utils-openrc
-pkgver=20261205
-pkgrel=2
+pkgver=20261208
+pkgrel=1
 pkgdesc="OpenRC alsa-utils init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/alsa-utils-openrc"
+url='https://gitea.artixlinux.org/packages/alsa-utils-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-alsa-utils')
 depends=('openrc' 'alsa-utils')
 makedepends=('artix-appstream-generator')
