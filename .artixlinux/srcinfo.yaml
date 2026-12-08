@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: udpxy-dinit
+  pkgdesc: dinit service scripts for udpxy
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - udpxy
+    - dinit
+  provides:
+    - init-udpxy
+  conflicts:
+    - init-udpxy
+  source:
+    - udpxy
+  sha256sums:
+    - deb10705485b32cd3b3bba0444ff4548e5c73c8b5e67173d7aa62b86bda31af6
+pkgname:
+  - name: udpxy-dinit
+# generated with artixpkg 0.40.1-1-any
