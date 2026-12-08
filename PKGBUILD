@@ -1,7 +1,7 @@
 # Maintainer: Dudemanguy <dudemanguy@artixlinux.org>
 
 pkgname=artix-appstream-generator
-pkgver=1.2
+pkgver=1.2.1
 pkgrel=1
 pkgdesc='Tool to generate appstream files for Artix init scripts'
 url='https://gitea.artixlinux.org/artix/artix-appstream-generator'
@@ -10,7 +10,7 @@ depends=('bash')
 makedepends=('git')
 groups=('artix-tools')
 source=("git+https://gitea.artixlinux.org/artix/artix-appstream-generator#tag=$pkgver")
-sha512sums=('24aaaa2a49b70f7a68bfb3d317bb559d5a0cbefa4dba2e0cb7398cd316373f3ac9ea435f43ae983f1ced1e993d35c5ae573c822227c20fe53173cf643bd60159')
+sha512sums=('7fe1fe3e8a6f8b729bd4b81ee73c42fc29a99393963d24465113e55a375722c0adb419e4aaf47d1c61f4def62571c886b7fe35bd9197c7d8912c114d62df3889')
 
 package() {
   DESTDIR="$pkgdir" PREFIX=/usr make -C artix-appstream-generator
