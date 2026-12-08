@@ -8,7 +8,7 @@
 
 pkgbase=xapian-core
 pkgname=(xapian-core{,-docs})
-pkgver=2.2.0
+pkgver=2.2.1
 pkgrel=1
 epoch=1
 pkgdesc='Open source search engine library'
@@ -17,9 +17,9 @@ url="https://www.xapian.org/"
 license=('GPL-2.0-or-later')
 makedepends=('util-linux' 'zlib')
 source=("https://oligarchy.co.uk/xapian/${pkgver}/${pkgname}-${pkgver}.tar.xz"{,.asc})
-sha512sums=('917c54d27245438b6eb8e0b0270af4f8f7a788a48cdfe7a3ff84325fda954f9b2ec873c472d675d5cc7c239276f4a367d093d14cb65df2e22b80c70d60ea774b'
+sha512sums=('b5fc2f18806c645e42f0060319e9730b247facd255d3d1d4050bcc3ef1a810a35f3ff6a25c2892b98ca0afc61caf8c296355d5b0670d230b6282722996d28b32'
             'SKIP')
-b2sums=('115ac45396b4f79bd3ac7c2d739583eaafaf5053d6897fd82ce959131eb24822072801e48b7c7d80f3cd6262f4307d8a6234200c6febfd49e0cdec55a7709c1f'
+b2sums=('394c5febccd578d04b34ef8096d12b7e95252c140febb254da247443df495c05b6ce29d9edf0d91246014750e3ef7c31a2cad7468a3033fa2760783b5a290372'
         'SKIP')
 validpgpkeys=('08E2400FF7FE8FEDE3ACB52818147B073BAD2B07') # Olly Betts <olly@debian.org>
 
