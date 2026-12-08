@@ -1,0 +1,32 @@
+---
+version: 2.6.11-1
+pkgbase:
+  name: fwknop
+  pkgdesc:
+    FireWall KNock OPerator: Single Packet Authorization and Port Knocking
+  pkgver: 2.6.11
+  pkgrel: 1
+  url: https://www.cipherdyne.org/fwknop
+  arch:
+    - x86_64
+  license:
+    - GPL-2.0-only
+  depends:
+    - gpgme
+    - iptables
+    - libpcap
+    - wget
+  backup:
+    - etc/fwknop/access.conf
+    - etc/fwknop/fwknopd.conf
+  source:
+    - https://cipherdyne.org/fwknop/download/fwknop-2.6.11.tar.bz2
+    - https://cipherdyne.org/fwknop/download/fwknop-2.6.11.tar.bz2.asc
+  validpgpkeys:
+    - 4D6644A9DA036904BDA2CB90E6C9E3350D3E7410
+  sha512sums:
+    - 79ce0585d075dffe77143b4d6ec3f8653ddad5f46cfb596e9f373be0065bdace7efdfe9cd341ebfaa7232d39f905affa81325b569635c8a44095fd551debadd7
+    - SKIP
+pkgname:
+  - name: fwknop
+# generated with artixpkg 0.40.1-1-any
