@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=cryptsetup-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC cryptsetup init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/cryptsetup-openrc"
+url='https://gitea.artixlinux.org/packages/cryptsetup-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-cryptsetup')
 depends=('device-mapper-openrc' 'cryptsetup')
 makedepends=('artix-appstream-generator')
