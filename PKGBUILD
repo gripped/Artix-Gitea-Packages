@@ -1,13 +1,12 @@
 # Maintainer: nous@artixlinux.org
 
 pkgname=spamassassin-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC spamassassin init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/spamassassin-openrc"
+url='https://gitea.artixlinux.org/packages/spamassassin-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-spamassassin')
 depends=('openrc' 'spamassassin')
 makedepends=('artix-appstream-generator')
