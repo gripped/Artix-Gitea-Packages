@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=usbguard-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="openrc script for usbguard"
-arch=('x86_64')
-url="https://gitea.artixlinux.org/packages/usbguard-openrc"
+arch=('any')
+url='https://gitea.artixlinux.org/packages/usbguard-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-usbguard')
 depends=('openrc' 'usbguard')
 makedepends=('artix-appstream-generator')
