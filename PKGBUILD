@@ -10,11 +10,9 @@ url='https://github.com/intel/igsc/'
 license=('Apache-2.0')
 depends=(
     'glibc'
-    'intel-metee'
-    'systemd-libs')
+    'intel-metee')
 makedepends=(
-    'cmake'
-    'systemd')
+    'cmake')
 provides=('libigsc.so')
 source=("https://github.com/intel/igsc/archive/V${pkgver}/${pkgname}-${pkgver}.tar.gz")
 sha256sums=('21437abbf95d448068f0004bc2f30f02c0a81b6e57eb8e9792a91f501ecb662b')
