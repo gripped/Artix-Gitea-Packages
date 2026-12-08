@@ -1,9 +1,9 @@
 ---
-version: 1.3.2-1
+version: 1.3.3-1
 pkgbase:
   name: igsc
   pkgdesc: Intel graphics system controller firmware update library
-  pkgver: 1.3.2
+  pkgver: 1.3.3
   pkgrel: 1
   url: https://github.com/intel/igsc/
   arch:
@@ -12,15 +12,17 @@ pkgbase:
     - Apache-2.0
   makedepends:
     - cmake
+    - systemd
   depends:
     - glibc
     - intel-metee
+    - systemd-libs
   provides:
     - libigsc.so
   source:
-    - https://github.com/intel/igsc/archive/V1.3.2/igsc-1.3.2.tar.gz
+    - https://github.com/intel/igsc/archive/V1.3.3/igsc-1.3.3.tar.gz
   sha256sums:
-    - 4b0c443ad3ce5037e844d9d3837538dae87f00ceb4c57222c662eec290b0be73
+    - 21437abbf95d448068f0004bc2f30f02c0a81b6e57eb8e9792a91f501ecb662b
 pkgname:
   - name: igsc
 # generated with artixpkg 0.40.1-1-any

@@ -2,7 +2,7 @@
 # Maintainer: Daniel Bermond <dbermond@archlinux.org>
 
 pkgname=igsc
-pkgver=1.3.2
+pkgver=1.3.3
 pkgrel=1
 pkgdesc='Intel graphics system controller firmware update library'
 arch=('x86_64')
@@ -10,12 +10,14 @@ url='https://github.com/intel/igsc/'
 license=('Apache-2.0')
 depends=(
     'glibc'
-    'intel-metee')
+    'intel-metee'
+    'systemd-libs')
 makedepends=(
-    'cmake')
+    'cmake'
+    'systemd')
 provides=('libigsc.so')
 source=("https://github.com/intel/igsc/archive/V${pkgver}/${pkgname}-${pkgver}.tar.gz")
-sha256sums=('4b0c443ad3ce5037e844d9d3837538dae87f00ceb4c57222c662eec290b0be73')
+sha256sums=('21437abbf95d448068f0004bc2f30f02c0a81b6e57eb8e9792a91f501ecb662b')
 
 build() {
     cmake -B build -S "${pkgname}-${pkgver}" \
