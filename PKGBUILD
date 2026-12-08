@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-configupdater
-pkgver=4.1.1
+pkgver=4.2
 pkgrel=1
 pkgdesc="Parser like ConfigParser but for updating configuration files"
 url="https://github.com/pyscaffold/configupdater"
@@ -11,7 +11,7 @@ depends=('python')
 makedepends=('git' 'python-hatchling' 'python-hatch-vcs' 'python-build' 'python-installer')
 checkdepends=('python-pytest')
 source=("git+https://github.com/pyscaffold/configupdater.git#tag=v$pkgver")
-sha512sums=('d1b10cf97677dd668c8fcd51eba71db5d6b4ab1ee7964f5f854735d1f9d817484f4934ba19a6e027d1c69a551bfce96b0a0a19a299cde5836fd3169536f095ef')
+sha512sums=('74f3d26fd2f6c956411ef9473928c71304096a1f703ac3abc9db975465b8e686ca2cace84e90328e36f4bb92c27a613e2b6efd01b4c42bd926ccd7872160d77c')
 
 build() {
   cd configupdater
