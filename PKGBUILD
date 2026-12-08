@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=bind-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC bind init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/bind-openrc"
+url='https://gitea.artixlinux.org/packages/bind-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-named' 'init-bind')
 depends=('openrc' 'bind')
 makedepends=('artix-appstream-generator')
