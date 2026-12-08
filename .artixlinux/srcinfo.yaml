@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: fwknop-dinit
+  pkgdesc: dinit service scripts for fwknop
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - fwknop
+    - dinit
+  provides:
+    - init-fwknop
+  conflicts:
+    - init-fwknop
+  source:
+    - fwknopd
+  sha256sums:
+    - 7367fc145a2f4a84b631fb56314eb366528a0002a48d87128d5155040c6a4c97
+pkgname:
+  - name: fwknop-dinit
+# generated with artixpkg 0.40.1-1-any
