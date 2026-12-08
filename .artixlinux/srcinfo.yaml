@@ -1,0 +1,28 @@
+---
+version: 20180314-4
+pkgbase:
+  name: pdnsd-runit
+  pkgdesc: Runit service script for pdnsd
+  pkgver: 20180314
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - pdnsd
+    - runit
+  provides:
+    - init-pdnsd
+  conflicts:
+    - init-pdnsd
+  source:
+    - pdnsd.run
+  sha256sums:
+    - e446480c35f08e98dee6f31820237e1655e54f586e89315a02e1b83e66a8fd00
+pkgname:
+  - name: pdnsd-runit
+# generated with artixpkg 0.40.1-1-any
