@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: spotifyd-runit
+  pkgdesc: Runit service script for spotifyd
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - spotifyd
+    - runit
+  provides:
+    - init-spotifyd
+  conflicts:
+    - init-spotifyd
+  source:
+    - spotifyd.run
+  sha256sums:
+    - dd99b7d53d9cd28fee0f99493ee6b9054c64bbc63d05bb67170a2da73d59f285
+pkgname:
+  - name: spotifyd-runit
+# generated with artixpkg 0.40.1-1-any
