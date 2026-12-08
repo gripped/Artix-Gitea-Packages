@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: vnstat-dinit
+  pkgdesc: dinit service scripts for vnstat
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - vnstat
+    - dinit
+  provides:
+    - init-vnstat
+  conflicts:
+    - init-vnstat
+  source:
+    - vnstatd
+  sha256sums:
+    - 401745fc873711a39797cb66d73d6b6b6d13185993e793362bc3659fe28d6481
+pkgname:
+  - name: vnstat-dinit
+# generated with artixpkg 0.40.1-1-any
