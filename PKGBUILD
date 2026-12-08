@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=net-snmp-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="net-snmp OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/net-snmp-openrc"
+url='https://gitea.artixlinux.org/packages/net-snmp-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'net-snmp')
 provides=('init-net-snmp')
 makedepends=('artix-appstream-generator')
