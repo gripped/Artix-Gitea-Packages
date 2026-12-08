@@ -3,13 +3,12 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=ddclient-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC ddclient init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/ddclient-openrc"
+url='https://gitea.artixlinux.org/packages/ddclient-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'ddclient')
 makedepends=('artix-appstream-generator')
 provides=('init-ddclient')
