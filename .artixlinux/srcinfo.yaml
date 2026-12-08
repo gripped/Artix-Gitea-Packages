@@ -1,0 +1,26 @@
+---
+version: 20261208-1
+pkgbase:
+  name: ly-openrc
+  pkgdesc: OpenRC ly init script
+  pkgver: 20261208
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/ly-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  depends:
+    - ly
+    - openrc
+  provides:
+    - init-displaymanager
+  conflicts:
+    - init-displaymanager
+  source:
+    - ly.initd
+  sha256sums:
+    - d5d6ed360a2af92dfd3431ae57cfd2746ac66c13b10bf02615e2df7dc902ca06
+pkgname:
+  - name: ly-openrc
+# generated with artixpkg 0.40.1-1-any

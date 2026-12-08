@@ -1,13 +1,12 @@
 # Maintainer: artist for Artix Linux
 
 pkgname=ly-openrc
-pkgver=20240824
-pkgrel=2
+pkgver=20261208
+pkgrel=1
 pkgdesc="OpenRC ly init script"
 arch=('any')
-url="https://artixlinux.org"
-license=('BSD')
-groups=('openrc-world')
+url='https://gitea.artixlinux.org/packages/ly-openrc'
+license=('GPL-2.0-or-later')
 provides=('init-displaymanager')
 depends=('ly' 'openrc')
 conflicts=('init-displaymanager')
