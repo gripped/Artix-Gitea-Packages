@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: rspamd-dinit
+  pkgdesc: dinit service scripts for rspamd
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - rspamd
+    - dinit
+  provides:
+    - init-rspamd
+  conflicts:
+    - init-rspamd
+  source:
+    - rspamd
+  sha256sums:
+    - daef5f49f6da579205397091bc53fbac161daa8837ee05d0fc3fa1f4e1bc4025
+pkgname:
+  - name: rspamd-dinit
+# generated with artixpkg 0.40.1-1-any
