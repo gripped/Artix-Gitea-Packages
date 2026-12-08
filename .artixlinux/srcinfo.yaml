@@ -1,0 +1,28 @@
+---
+version: 20180314-4
+pkgbase:
+  name: bumblebee-runit
+  pkgdesc: Runit service script for bumblebee
+  pkgver: 20180314
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - bumblebee
+    - runit
+  provides:
+    - init-bumblebee
+  conflicts:
+    - init-bumblebee
+  source:
+    - bumblebeed.run
+  sha256sums:
+    - df2290d8e9bd9fa57cf80143758d8524f61af81a7e6197fc0678cf4067df3c2a
+pkgname:
+  - name: bumblebee-runit
+# generated with artixpkg 0.40.1-1-any
