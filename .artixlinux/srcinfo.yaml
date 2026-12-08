@@ -1,0 +1,28 @@
+---
+version: 20211105-4
+pkgbase:
+  name: pptpd-dinit
+  pkgdesc: dinit service scripts for pptpd
+  pkgver: 20211105
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - pptpd
+    - dinit
+  provides:
+    - init-pptpd
+  conflicts:
+    - init-pptpd
+  source:
+    - pptpd
+  sha256sums:
+    - 200943f8bc1cfb483db8630db5041272a4d4444a97898c839016c8ce67da0b68
+pkgname:
+  - name: pptpd-dinit
+# generated with artixpkg 0.40.1-1-any
