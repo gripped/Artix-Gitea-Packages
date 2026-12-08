@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=postfix-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC postfix init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/postfix-openrc"
+url='https://gitea.artixlinux.org/packages/postfix-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-postfix')
 depends=('openrc' 'postfix')
 makedepends=('artix-appstream-generator')
