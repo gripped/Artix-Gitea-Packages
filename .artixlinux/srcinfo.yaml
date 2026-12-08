@@ -1,0 +1,28 @@
+---
+version: 20200803-3
+pkgbase:
+  name: mopidy-runit
+  pkgdesc: Runit service script for mopidy
+  pkgver: 20200803
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - mopidy
+    - runit
+  provides:
+    - init-mopidy
+  conflicts:
+    - init-mopidy
+  source:
+    - mopidy.run
+  sha256sums:
+    - 429b0530140da15fdfc4bcc0c37abb38409dfdd4240b03a0a3d24ca900caaf59
+pkgname:
+  - name: mopidy-runit
+# generated with artixpkg 0.40.1-1-any
