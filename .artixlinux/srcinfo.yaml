@@ -1,0 +1,28 @@
+---
+version: 20200704-2
+pkgbase:
+  name: openfire-runit
+  pkgdesc: runit service scripts for openfire
+  pkgver: 20200704
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - openfire
+    - runit
+  provides:
+    - init-openfire
+  conflicts:
+    - init-openfire
+  source:
+    - openfire.run
+  sha256sums:
+    - e65dd9352edee9171facedd614e3910e572782cc23030d33737ef528f5d93af1
+pkgname:
+  - name: openfire-runit
+# generated with artixpkg 0.40.1-1-any
