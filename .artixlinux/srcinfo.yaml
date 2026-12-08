@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: matterbridge-runit
+  pkgdesc: Runit service script for matterbridge
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - matterbridge
+    - runit
+  provides:
+    - init-matterbridge
+  conflicts:
+    - init-matterbridge
+  source:
+    - matterbridge.run
+  sha256sums:
+    - a74191fca9f17bf9d5a3d8bbcb51a9bd3e763ee59568b6a8805848f6e848e693
+pkgname:
+  - name: matterbridge-runit
+# generated with artixpkg 0.40.1-1-any
