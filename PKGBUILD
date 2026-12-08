@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=postgresql-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC postgresql init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/postgresql-openrc"
+url='https://gitea.artixlinux.org/packages/postgresql-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-postgresql')
 depends=('openrc' 'postgresql')
 makedepends=('artix-appstream-generator')
