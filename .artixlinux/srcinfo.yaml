@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: webhook-dinit
+  pkgdesc: dinit service scripts for webhook
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - webhook
+    - dinit
+  provides:
+    - init-webhook
+  conflicts:
+    - init-webhook
+  source:
+    - webhook
+  sha256sums:
+    - e04b05040dce96039d66d60a0bac8bd0e2a34a5a69d4fe48c3519b4363acf7e6
+pkgname:
+  - name: webhook-dinit
+# generated with artixpkg 0.40.1-1-any
