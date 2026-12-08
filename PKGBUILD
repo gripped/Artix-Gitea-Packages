@@ -4,7 +4,7 @@
 
 pkgname=python-nbxmpp
 pkgdesc="XMPP Python library"
-pkgver=7.5.0
+pkgver=7.6.0
 pkgrel=1
 url="https://gitlab.com/gajim/python-nbxmpp"
 arch=('any')
@@ -12,8 +12,8 @@ license=('GPL-3.0-only')
 depends=('libsoup3' 'python' 'python-gobject' 'python-idna' 'python-precis_i18n' 'python-packaging')
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools')
 source=("${url}/-/archive/${pkgver}/${pkgname}-${pkgver}.tar.gz")
-sha256sums=('d5f3ba2f73b00a1dc6a4e064b366b151f32a93170dd33f632b5d21c4cf9198cc')
-b2sums=('6c714bff1dc1323f6d14b06aec89bbb4f69c32408237a3d40224901a3cc647bf3e662c904d7014f509d865b2e57aeb3292f4974995f9b4423a845d822f8c8a18')
+sha256sums=('0a3706160434353ca845fa8aaaab046d8c34a9379a7a3cde08e7568630231d6b')
+b2sums=('19cbf87723f16ba7ecf58b004b1069ac0cb396b97c6be2a37b0a3f1e0285735a834d4b039571b51c23405cf58af3639a917f3edbb3d4c3accbbcf5b5bc4f3dd9')
 
 build() {
 	cd "${pkgname}-${pkgver}"
