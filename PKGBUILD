@@ -4,7 +4,7 @@
 # Contributor: nous <nous@artixlinux.org>
 
 pkgname=minidlna-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC minidlna init script"
 arch=('any')
