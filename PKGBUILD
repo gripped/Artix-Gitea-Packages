@@ -6,13 +6,14 @@
 pkgbase=ruff
 pkgname=("$pkgbase" "python-$pkgbase")
 pkgver=0.17.6
-pkgrel=1
+pkgrel=2
 pkgdesc='An extremely fast Python linter, written in Rust'
 arch=(x86_64)
 url=https://github.com/astral-sh/$pkgbase
 license=(MIT)
 depends=(
   glibc
+  jemalloc
   libgcc
 )
 makedepends=(
@@ -34,6 +35,8 @@ _srcenv() {
   export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=1
   export CARGO_PROFILE_RELEASE_OPT_LEVEL=3
   CFLAGS+=' -ffat-lto-objects'
+  export JEMALLOC_OVERRIDE=/usr/lib/libjemalloc.so
+  export CARGO_FEATURE_UNPREFIXED_MALLOC_ON_SUPPORTED_PLATFORMS=1
 }
 
 prepare() {
@@ -45,11 +48,8 @@ build() {
   local target=$(rustc --print host-tuple)
   local target_binary=target/$target/release/$pkgbase
 
-  # https://github.com/gnzlbg/jemallocator/issues/170
-  [[ $CARCH == "aarch64" ]] && export JEMALLOC_SYS_WITH_LG_PAGE=16
-
   _srcenv
-  maturin build --locked --release --all-features --target "$target" --strip
+  maturin build --locked --release --all-features --target "$target" --strip --compatibility linux
 
   for completion in bash elvish fish nushell zsh; do
     $target_binary generate-shell-completion $completion > $completion-completions
