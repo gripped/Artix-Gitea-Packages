@@ -17,7 +17,7 @@ sha256sums=('870d52074566fd25dda39dc424b3f33122dbe7bd609c891f70c91ee67344dc82')
 package() {
     install -Dm755 "${srcdir}"/mailman.initd "${pkgdir}"/etc/init.d/mailman
 
-	artix-appstream-generator mailman openrc "${pkgdir}/usr/share/metainfo"
+	artix-appstream-generator mailman3 openrc "${pkgdir}/usr/share/metainfo"
 }
 
 
