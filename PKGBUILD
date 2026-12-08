@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=apparmor-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC apparmor init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/apparmor-openrc"
+url='https://gitea.artixlinux.org/packages/apparmor-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-apparmor')
 depends=('openrc' 'apparmor')
 makedepends=('artix-appstream-generator')
