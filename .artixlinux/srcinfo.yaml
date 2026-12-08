@@ -1,0 +1,30 @@
+---
+version: 20180314-5
+pkgbase:
+  name: privoxy-runit
+  pkgdesc: Runit service script for privoxy
+  pkgver: 20180314
+  pkgrel: 5
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - privoxy
+    - runit
+  provides:
+    - init-privoxy
+  conflicts:
+    - init-privoxy
+  source:
+    - privoxy.run
+    - logprivoxy.run
+  sha256sums:
+    - 5cb2368923b02c24d89a3a60ee5ebca41dfe60c975129d220f2f792529cc5731
+    - bc71f18b949e684213fd29096ba176accdca3213769d88e5daea638cabf5a316
+pkgname:
+  - name: privoxy-runit
+# generated with artixpkg 0.40.1-1-any
