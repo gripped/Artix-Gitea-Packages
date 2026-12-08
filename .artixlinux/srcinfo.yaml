@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: shairport-sync-runit
+  pkgdesc: Runit service script for shairport-sync
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - shairport-sync
+    - runit
+  provides:
+    - init-shairport-sync
+  conflicts:
+    - init-shairport-sync
+  source:
+    - shairport-sync.run
+  sha256sums:
+    - 0022a2d69776ed0b2064d40890a007ab49ba2fc91f05563ae3b86273e725bda1
+pkgname:
+  - name: shairport-sync-runit
+# generated with artixpkg 0.40.1-1-any
