@@ -1,0 +1,28 @@
+---
+version: 20190309-3
+pkgbase:
+  name: xl2tpd-runit
+  pkgdesc: Runit service script for xl2tpd
+  pkgver: 20190309
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - xl2tpd
+    - runit
+  provides:
+    - init-xl2tpd
+  conflicts:
+    - init-xl2tpd
+  source:
+    - xl2tpd.run
+  sha256sums:
+    - 18ef70e705c3b76b8ead4b760623bd93f6be8959039037803b315d1a70a7bbf8
+pkgname:
+  - name: xl2tpd-runit
+# generated with artixpkg 0.40.1-1-any
