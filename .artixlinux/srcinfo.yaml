@@ -1,0 +1,30 @@
+---
+version: 20230907-2
+pkgbase:
+  name: powerdns-recursor-dinit
+  pkgdesc: dinit service scripts for powerdns-recursor
+  pkgver: 20230907
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - powerdns-recursor
+    - dinit
+  provides:
+    - init-powerdns-recursor
+  conflicts:
+    - init-powerdns-recursor
+  source:
+    - pdns-recursor
+    - pdns-recursor-pre
+  sha256sums:
+    - 1be85038510cfc422faa752dde1645c88b9a962f522e0e19a5c106d44f4b9e00
+    - 445373ee9d8581075c38df6dead2d44ef76f57759c30c647807d51de1618f9fb
+pkgname:
+  - name: powerdns-recursor-dinit
+# generated with artixpkg 0.40.1-1-any
