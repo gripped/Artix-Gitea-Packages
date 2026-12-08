@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: ddclient-dinit
+  pkgdesc: dinit service scripts for ddclient
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - ddclient
+    - dinit
+  provides:
+    - init-ddclient
+  conflicts:
+    - init-ddclient
+  source:
+    - ddclient
+  sha256sums:
+    - 1210f923784c1a71b5166d14ee8225a59437e60ce5c31cbefc85d476251ca205
+pkgname:
+  - name: ddclient-dinit
+# generated with artixpkg 0.40.1-1-any
