@@ -1,7 +1,7 @@
 # Maintainer: nous@artixlinux.org
 
 pkgname=uptimed-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC uptimed init script"
 arch=('any')
