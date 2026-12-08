@@ -3,7 +3,7 @@
 # Maintainer: Torsten Keßler <tpkessler@archlinux.org>
 
 pkgname=intel-compute-runtime
-pkgver=26.40.40196.8
+pkgver=26.44.40734.8
 pkgrel=1
 pkgdesc='Intel(R) Graphics Compute Runtime for oneAPI Level Zero and OpenCL(TM) Driver'
 arch=('x86_64')
@@ -22,21 +22,22 @@ makedepends=(
     'libnl>=3.0.0'
     'libnl<4.0.0'
     'libva'
-    'libudev')
+    'systemd-libs')
 optdepends=(
     'igsc<2.0.0: for discrete GPU firmware enumeration through Level Zero' # libigsc.so.1
     'libdrm: for cl_intel_va_api_media_sharing OpenCL extension'
     'libnl>=3.0.0: for using Fabric related APIs in Level Zero' # libnl-genl-3.so.200
     'libnl<4.0.0: for using Fabric related APIs in Level Zero' # libnl-genl-3.so.200
     'libva: for cl_intel_va_api_media_sharing OpenCL extension'
+    'systemd-libs: for using Sysman events API in Level Zero' # libudev.so
 )
 provides=(
     'level-zero-driver'
     'opencl-driver')
 source=("https://github.com/intel/compute-runtime/archive/${pkgver}/${pkgname}-${pkgver}.tar.gz"
         '010-intel-compute-runtime-disable-werror.patch')
-sha256sums=('4e543ecef2d2842b42811795120bc3e2f4b8d17f088bb87456104653ab5e274f'
-            'df9794f17f30ff8d7567a8bc4a953b2aeb0a5ebec393ff552a3a958b186fe304')
+sha256sums=('3c4ed09220a23548d15f364e6034a434cd5ecd4189de8452490407b3d54a591c'
+            '9bb9e911feeef3a195b977c65648a24a59c7bbb47387ac34bdb6d6cdece9548b')
 
 prepare() {
     patch -d "compute-runtime-${pkgver}" -Np1 -i "${srcdir}/010-intel-compute-runtime-disable-werror.patch"
@@ -53,7 +54,7 @@ build() {
     export CXXFLAGS="${CXXFLAGS/-Wp,-D_FORTIFY_SOURCE=?/}"
     
     # opencl-headers supported by upstream are already in the source tree
-    # https://github.com/intel/compute-runtime/blob/26.40.40196.8/third_party/opencl_headers/.version#L2
+    # https://github.com/intel/compute-runtime/blob/26.44.40734.8/third_party/opencl_headers/.version#L2
     local _opencl_headers_dir="${srcdir}/compute-runtime-${pkgver}/third_party/opencl_headers"
     export CXXFLAGS+=" -isystem${_opencl_headers_dir}"
     
@@ -77,5 +78,5 @@ package() {
     DESTDIR="$pkgdir" cmake --install build
     install -D -m644 "compute-runtime-${pkgver}/LICENSE.md" -t "${pkgdir}/usr/share/licenses/${pkgname}"
     
-    ln -s "$(find "${pkgdir}/usr/lib" -regex '.*libze_intel_gpu.so.[0-9]*' -exec basename {} \;)" "${pkgdir}/usr/lib/libze_intel_gpu.so"
+    ln -s "$(find "${pkgdir}/usr/lib" -regex '.*libze_intel_gpu.so.[0-9]+' -exec basename {} \;)" "${pkgdir}/usr/lib/libze_intel_gpu.so"
 }

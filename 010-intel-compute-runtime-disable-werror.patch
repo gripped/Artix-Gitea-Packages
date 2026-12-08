@@ -1,6 +1,6 @@
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -860,7 +860,7 @@ endif()
+@@ -859,7 +859,7 @@ endif()
  
  # Compiler warning flags
  if(NOT MSVC)
