@@ -4,7 +4,7 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=grafana-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC grafana init script"
 arch=('any')
