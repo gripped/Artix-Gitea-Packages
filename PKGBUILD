@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=lm_sensors-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC lm_sensors init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/lm_sensors-openrc"
+url='https://gitea.artixlinux.org/packages/lm_sensors-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-lm_sensors')
 depends=('openrc' 'lm_sensors')
 makedepends=('artix-appstream-generator')
