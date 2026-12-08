@@ -1,0 +1,28 @@
+---
+version: 20200928-2
+pkgbase:
+  name: powerdns-recursor-runit
+  pkgdesc: Runit service script for powerdns-recursor
+  pkgver: 20200928
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - powerdns-recursor
+    - runit
+  provides:
+    - init-powerdns-recursor
+  conflicts:
+    - init-powerdns-recursor
+  source:
+    - powerdns-recursor.run
+  sha256sums:
+    - fc3eda4125252f2c1571478c9006a6dd48f28e86ce280d0d62afe8c114615120
+pkgname:
+  - name: powerdns-recursor-runit
+# generated with artixpkg 0.40.1-1-any
