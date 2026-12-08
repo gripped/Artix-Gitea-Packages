@@ -2,13 +2,12 @@
 # Maintainer: nous <nous@artixlinux.org>
 
 pkgname=gitea-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC Gitea init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/gitea-openrc"
+url='https://gitea.artixlinux.org/packages/gitea-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'gitea')
 makedepends=('artix-appstream-generator')
 provides=('init-gitea')
