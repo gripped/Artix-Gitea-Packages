@@ -1,8 +1,8 @@
 # Maintainer: Andreas Radke <andyrtr@archlinux.org>
 
 pkgname=claws-mail
-pkgver=4.4.0
-pkgrel=7
+pkgver=4.4.1
+pkgrel=1
 pkgdesc="A GTK based e-mail client"
 arch=('x86_64')
 license=('GPL-3.0-or-later')
@@ -38,17 +38,14 @@ optdepends=('python:            needed for some tools'
 provides=('claws')
 install=$pkgname.install
 source=(https://www.claws-mail.org/download.php?file=releases/claws-mail-$pkgver.tar.xz{,.asc}
-        bash_completion
-        libical-4.patch)
-sha256sums=('03e0549d5f0fcd7a59804186524105d05ebb5e534d42a4b86a9a90f729ca255b'
+        bash_completion)
+sha256sums=('80eca8a0797a151288a845716d61ddff43b5385afe7989140d7ed6111289ad52'
             'SKIP'
-            '3f6c248b8658cd7a62186bff572cce2525712a498f363cbbda1ed459021c28cb'
-            'f4dcf9d877b4c85801fcfba06fb781b0eadda75c889f22213594eef440fe7bc0')
+            '3f6c248b8658cd7a62186bff572cce2525712a498f363cbbda1ed459021c28cb')
 validpgpkeys=('D04526CE8C87436EBBC51588E0E355F76BE234CA') # Paul <paul@claws-mail.org>
 
 prepare() {
   cd $pkgname-$pkgver
-  patch -p1 -i ../libical-4.patch # Fix build with libical 4
   sed -i 's/ayatana-appindicator/appindicator/' configure.ac src/plugins/notification/notification_ayatana_indicator.c # Use libappindicator
   autoreconf -fiv
 }
