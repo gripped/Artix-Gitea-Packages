@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=bolt-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC script for bolt"
-arch=('x86_64')
-url="https://gitea.artixlinux.org/packages/bolt-openrc"
+arch=('any')
+url='https://gitea.artixlinux.org/packages/bolt-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-bolt')
 depends=('openrc' 'bolt')
 makedepends=('artix-appstream-generator')
