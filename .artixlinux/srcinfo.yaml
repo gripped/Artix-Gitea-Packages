@@ -1,0 +1,28 @@
+---
+version: 20190504-3
+pkgbase:
+  name: toxcore-runit
+  pkgdesc: Runit service script for toxcore
+  pkgver: 20190504
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - toxcore
+    - runit
+  provides:
+    - init-toxcore
+  conflicts:
+    - init-toxcore
+  source:
+    - toxbootstrapd.run
+  sha256sums:
+    - 15ed2f156f469f688764a2a491750e55edf90bf3a8611af46d1a531a2728b694
+pkgname:
+  - name: toxcore-runit
+# generated with artixpkg 0.40.1-1-any
