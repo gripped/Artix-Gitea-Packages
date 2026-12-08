@@ -1,0 +1,28 @@
+---
+version: 20200704-2
+pkgbase:
+  name: prosody-runit
+  pkgdesc: runit service scripts for prosody
+  pkgver: 20200704
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - prosody
+    - runit
+  provides:
+    - init-prosody
+  conflicts:
+    - init-prosody
+  source:
+    - prosody.run
+  sha256sums:
+    - e87a6c69896f00bc73b312c6bbc9c926ad44f313252d6e138ae7d70ddb697c40
+pkgname:
+  - name: prosody-runit
+# generated with artixpkg 0.40.1-1-any
