@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: unrealircd-dinit
+  pkgdesc: dinit service scripts for unrealircd
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - unrealircd
+    - dinit
+  provides:
+    - init-unrealircd
+  conflicts:
+    - init-unrealircd
+  source:
+    - unrealircd
+  sha256sums:
+    - 8c8786d5ef33f3444c5a75475974f90eabccbed9522840f1f48c4f0604858b10
+pkgname:
+  - name: unrealircd-dinit
+# generated with artixpkg 0.40.1-1-any
