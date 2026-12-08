@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=dhcpcd-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC dhcpcd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/dhcpcd-openrc"
+url='https://gitea.artixlinux.org/packages/dhcpcd-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-dhcpcd')
 depends=('openrc' 'dhcpcd')
 makedepends=('artix-appstream-generator')
