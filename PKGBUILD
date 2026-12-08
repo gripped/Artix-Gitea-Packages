@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=samba-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC samba init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/samba-openrc"
+url='https://gitea.artixlinux.org/packages/samba-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-samba')
 depends=('openrc' 'samba')
 makedepends=('artix-appstream-generator')
