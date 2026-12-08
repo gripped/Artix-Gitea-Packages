@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: mopidy-dinit
+  pkgdesc: dinit service scripts for mopidy
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - mopidy
+    - dinit
+  provides:
+    - init-mopidy
+  conflicts:
+    - init-mopidy
+  source:
+    - mopidy
+  sha256sums:
+    - 35d5ac601b709c82aeee966766ad2329f756045e914ac759613007cf27554168
+pkgname:
+  - name: mopidy-dinit
+# generated with artixpkg 0.40.1-1-any
