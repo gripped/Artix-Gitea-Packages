@@ -1,11 +1,11 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=device-mapper-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC device-mapper init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/device-mapper-openrc"
+url='https://gitea.artixlinux.org/packages/device-mapper-openrc'
 license=('GPL-2.0-or-later')
 provides=('init-device-mapper')
 depends=('device-mapper' 'openrc')
