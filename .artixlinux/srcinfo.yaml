@@ -1,15 +1,13 @@
 ---
-version: 20261205-1
+version: 20261208-1
 pkgbase:
   name: mariadb-openrc
   pkgdesc: OpenRC mariadb init script
-  pkgver: 20261205
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/mariadb-openrc
   arch:
     - any
-  groups:
-    - openrc-world
   license:
     - GPL-2.0-or-later
   makedepends:

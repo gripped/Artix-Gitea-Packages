@@ -1,13 +1,12 @@
 # Maintainer: nous <nous@artixlinux.org>
 
 pkgname=mariadb-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC mariadb init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/mariadb-openrc"
+url='https://gitea.artixlinux.org/packages/mariadb-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('mysql-openrc' 'init-mariadb')
 depends=('mariadb' 'openrc')
 makedepends=('artix-appstream-generator')
