@@ -1,0 +1,30 @@
+---
+version: 20210513-2
+pkgbase:
+  name: dnscrypt-proxy-runit
+  pkgdesc: runit service scripts for dnscrypt-proxy
+  pkgver: 20210513
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - dnscrypt-proxy
+    - runit
+  provides:
+    - init-dnscrypt-proxy
+  conflicts:
+    - init-dnscrypt-proxy
+  source:
+    - dnscrypt-proxy.run
+    - logdnscrypt-proxy.run
+  sha256sums:
+    - 996bd42e23210cfadb1e9b5d8454ae52fc22ad0d86944afcc50790592a38fbfa
+    - bc789e33bd2571cf1d964764f6208136f525aa1eee3b406959df7f06b65089f6
+pkgname:
+  - name: dnscrypt-proxy-runit
+# generated with artixpkg 0.40.1-1-any
