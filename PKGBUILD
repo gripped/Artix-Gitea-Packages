@@ -3,13 +3,12 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=bumblebee-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC bumblebee init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/bumblebee-openrc"
+url='https://gitea.artixlinux.org/packages/bumblebee-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('bumblebee-init')
 depends=('openrc' 'bumblebee')
 makedepends=('artix-appstream-generator')
