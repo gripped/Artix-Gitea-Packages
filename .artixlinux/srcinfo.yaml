@@ -1,9 +1,9 @@
 ---
-version: 1.61-1
+version: 1.62-1
 pkgbase:
   name: libgpg-error
   pkgdesc: Support library for libgcrypt
-  pkgver: 1.61
+  pkgver: 1.62
   pkgrel: 1
   url: https://www.gnupg.org
   arch:
@@ -17,14 +17,16 @@ pkgbase:
     - glibc
     - sh
   source:
-    - https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.61.tar.bz2
-    - https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.61.tar.bz2.sig
+    - https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2
+    - https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2.sig
+    - libgpg-error-1.62-posix-threads-from-libc.patch
   validpgpkeys:
     - 6DAA6E64A76D2840571B4902528897B826403ADA
     - AC8E115BF73E2D8D47FA9908E98E9B2D19C6C8BD
   sha256sums:
-    - 7a85413f2bc354f4f8aa832b718af122e48965e9e0eb9012ee659c13c6385c93
+    - d83366a8b18ed79fcd8225bf5711bf7091edde40728b6a490b8ad0a7c012efd7
     - SKIP
+    - c159bbcaeccf606a9b8cd640ca0bac1c8b38f53e0a63311ae3f995d674d600be
 pkgname:
   - name: libgpg-error
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
