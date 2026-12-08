@@ -1,0 +1,34 @@
+---
+version: 20220807-1
+pkgbase:
+  name: boinc-runit
+  pkgdesc: Runit service script for boinc
+  pkgver: 20220807
+  pkgrel: 1
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - boinc
+    - runit
+  provides:
+    - init-boinc
+  conflicts:
+    - init-boinc
+  backup:
+    - etc/runit/sv/boinc/conf
+  source:
+    - boinc.run
+    - boinc.log.run
+    - boinc.conf
+  sha256sums:
+    - 6faf5951862d0b93a86d4a9a191ea7112f7693093bfe5d6dbc36e66331493455
+    - c8183a22c8cb56d87157107d258cf93498dc7a341b155a442957b3ee64dd9726
+    - 83b90c123205da8d4aadd3e761691bec25204109544e654f1d4cab659ed35537
+pkgname:
+  - name: boinc-runit
+# generated with artixpkg 0.40.1-1-any
