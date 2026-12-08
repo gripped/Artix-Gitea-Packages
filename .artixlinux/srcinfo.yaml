@@ -1,9 +1,9 @@
 ---
-version: 3.3.0-1
+version: 3.4.0-1
 pkgbase:
   name: python-termcolor
   pkgdesc: ANSI Color formatting for output in terminal
-  pkgver: 3.3.0
+  pkgver: 3.4.0
   pkgrel: 1
   url: https://github.com/termcolor/termcolor
   arch:
@@ -12,17 +12,19 @@ pkgbase:
     - MIT
   checkdepends:
     - python-pytest
+    - python-pytest-benchmark
     - python-coverage
   makedepends:
+    - git
     - python-build
     - python-installer
     - python-hatch-vcs
   depends:
     - python
   source:
-    - https://pypi.python.org/packages/source/t/termcolor/termcolor-3.3.0.tar.gz
+    - git+https://github.com/termcolor/termcolor.git#tag=3.4.0
   sha256sums:
-    - 348871ca648ec6a9a983a13ab626c0acce02f515b9e1983332b17af7979521c5
+    - de1deee185f28fbcd0e44ea28b9696686a52e0ea8a3991fab1ab85e693d822fb
 pkgname:
   - name: python-termcolor
-# generated with artixpkg 0.37.6-1-any
+# generated with artixpkg 0.40.1-1-any
