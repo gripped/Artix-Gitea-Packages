@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: spotifyd-dinit
+  pkgdesc: dinit service scripts for spotifyd
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - spotifyd
+    - dinit
+  provides:
+    - init-spotifyd
+  conflicts:
+    - init-spotifyd
+  source:
+    - spotifyd
+  sha256sums:
+    - 97ca33c1247c6f4960746b6b4199660901ab4ec1ff006a0d695aa64ef39a26c7
+pkgname:
+  - name: spotifyd-dinit
+# generated with artixpkg 0.40.1-1-any
