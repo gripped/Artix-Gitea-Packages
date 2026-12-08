@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: trojan-runit
+  pkgdesc: Runit service script for trojan
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - trojan
+    - runit
+  provides:
+    - init-trojan
+  conflicts:
+    - init-trojan
+  source:
+    - trojan.run
+  sha256sums:
+    - 2842d1af45632e2ade7a902fc7e0e8355d2fc5994808d8bfb0410a03630ac160
+pkgname:
+  - name: trojan-runit
+# generated with artixpkg 0.40.1-1-any
