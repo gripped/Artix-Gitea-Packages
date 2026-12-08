@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: openfire-dinit
+  pkgdesc: dinit service scripts for openfire
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - openfire
+    - dinit
+  provides:
+    - init-openfire
+  conflicts:
+    - init-openfire
+  source:
+    - openfire
+  sha256sums:
+    - 06cfb82e3256f359edcd28d2c44c7f84ddbcd9d1158b4beb614300613bbe4991
+pkgname:
+  - name: openfire-dinit
+# generated with artixpkg 0.40.1-1-any
