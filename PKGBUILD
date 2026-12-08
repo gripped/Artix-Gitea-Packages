@@ -3,7 +3,7 @@
 _pkg=geopandas
 pkgname=python-${_pkg}
 pkgver=1.1.4
-pkgrel=1
+pkgrel=2
 pkgdesc="Python tools for geographic data"
 arch=(any)
 url="https://geopandas.org"
@@ -52,8 +52,16 @@ checkdepends=(
 )
 # No tests data in Pypi
 #source=(https://files.pythonhosted.org/packages/source/${_pkg::1}/${_pkg}/${_pkg}-${pkgver}.tar.gz)
-source=(https://github.com/geopandas/geopandas/archive/refs/tags/v${pkgver}/${pkgname}-${pkgver}.tar.gz)
-sha256sums=('9c169dda2977bc6bd5d365cb5993aebcf3cef971ca713f9b6dea43b795369b03')
+source=(https://github.com/geopandas/geopandas/archive/refs/tags/v${pkgver}/${pkgname}-${pkgver}.tar.gz
+        geos-3.15.patch)
+sha256sums=('9c169dda2977bc6bd5d365cb5993aebcf3cef971ca713f9b6dea43b795369b03'
+            'f3abd00ac5db63de48db23b1ff2606f4f1b4ea6df6ed0fed51a8dd2637582fdb')
+
+prepare() {
+  cd ${_pkg}-${pkgver}
+  # Adapt test expectations to GEOS 3.15
+  patch -Np1 -i ../geos-3.15.patch
+}
 
 build() {
   cd ${_pkg}-${pkgver}

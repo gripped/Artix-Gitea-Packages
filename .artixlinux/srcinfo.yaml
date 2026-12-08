@@ -1,10 +1,10 @@
 ---
-version: 1.1.4-1
+version: 1.1.4-2
 pkgbase:
   name: python-geopandas
   pkgdesc: Python tools for geographic data
   pkgver: 1.1.4
-  pkgrel: 1
+  pkgrel: 2
   url: https://geopandas.org
   arch:
     - any
@@ -45,8 +45,10 @@ pkgbase:
     - 'python-matplotlib: plotting'
   source:
     - https://github.com/geopandas/geopandas/archive/refs/tags/v1.1.4/python-geopandas-1.1.4.tar.gz
+    - geos-3.15.patch
   sha256sums:
     - 9c169dda2977bc6bd5d365cb5993aebcf3cef971ca713f9b6dea43b795369b03
+    - f3abd00ac5db63de48db23b1ff2606f4f1b4ea6df6ed0fed51a8dd2637582fdb
 pkgname:
   - name: python-geopandas
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

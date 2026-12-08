@@ -1,0 +1,44 @@
+Adapt test expectations to GEOS 3.15:
+- make_valid(method="linework") now returns a LineString for contiguous linework
+- build_area output rings start at a different vertex
+
+--- a/geopandas/tests/test_geom_methods.py	2026-12-06 11:37:27.074689405 -0500
++++ b/geopandas/tests/test_geom_methods.py	2026-12-06 11:37:27.076313260 -0500
+@@ -1114,7 +1114,12 @@
+         expected = GeoSeries([expected])
+         assert not series.is_valid.all()
+         result = series.make_valid(method=method, keep_collapsed=keep_collapsed)
+-        assert_geoseries_equal(result, expected, check_geom_type=True)
++        # GEOS >= 3.15 merges the contiguous 'linework' output into a single
++        # LineString instead of a MultiLineString; the geometries are still
++        # compared for (topological) equality.
++        assert_geoseries_equal(
++            result, expected, check_geom_type=method != "linework"
++        )
+         assert result.is_valid.all()
+ 
+     @pytest.mark.skipif(SHAPELY_GE_21, reason="test for Shapely<2.1")
+@@ -2455,7 +2460,10 @@
+             crs=4326,
+             name="polygons",
+         )
+-        assert_geoseries_equal(noded, s2.build_area(node=True), check_less_precise=True)
++        # GEOS >= 3.15 starts the output rings at a different vertex
++        assert_geoseries_equal(
++            noded, s2.build_area(node=True), check_less_precise=True, normalize=True
++        )
+ 
+         non_noded = GeoSeries.from_wkt(
+             [
+@@ -2466,7 +2474,10 @@
+             name="polygons",
+         )
+         assert_geoseries_equal(
+-            non_noded, s2.build_area(node=False), check_less_precise=True
++            non_noded,
++            s2.build_area(node=False),
++            check_less_precise=True,
++            normalize=True,
+         )
+ 
+     @pytest.mark.skipif(
