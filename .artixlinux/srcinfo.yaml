@@ -1,0 +1,26 @@
+---
+version: 20191211-4
+pkgbase:
+  name: dropbear-runit
+  pkgdesc: Runit service script for dropbear
+  pkgver: 20191211
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  depends:
+    - dropbear
+    - runit
+  provides:
+    - init-dropbear
+  conflicts:
+    - init-dropbear
+  source:
+    - dropbear.run
+  sha256sums:
+    - 74185d398ea3d99c7e44443d3c60f3dc2ec6ffa6a501f9e95db9e1ab58ea9d31
+pkgname:
+  - name: dropbear-runit
+# generated with artixpkg 0.40.1-1-any
