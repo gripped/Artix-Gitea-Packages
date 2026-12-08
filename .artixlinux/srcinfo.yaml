@@ -1,0 +1,30 @@
+---
+version: 20230907-2
+pkgbase:
+  name: spice-vdagent-dinit
+  pkgdesc: dinit service scripts for spice-vdagent
+  pkgver: 20230907
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - spice-vdagent
+    - dinit
+  provides:
+    - init-spice-vdagent
+  conflicts:
+    - init-spice-vdagent
+  source:
+    - spice-vdagentd
+    - spice-vdagentd-pre
+  sha256sums:
+    - ff3132c262a4b8d7cbe6e2fa763ac2345857891ec33fabaee6a7341ffde5e93c
+    - 886a96e9276d1d06142e8ebbd6131fe32655fb92b951779eaf05c5910f81401b
+pkgname:
+  - name: spice-vdagent-dinit
+# generated with artixpkg 0.40.1-1-any
