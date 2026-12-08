@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=bftpd-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC init script for bftpd"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/bftpd-openrc"
+url='https://gitea.artixlinux.org/packages/bftpd-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-bftpd')
 depends=('openrc' 'bftpd')
 makedepends=('artix-appstream-generator')
