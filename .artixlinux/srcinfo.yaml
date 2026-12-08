@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: sslh-dinit
+  pkgdesc: dinit service scripts for sslh
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - sslh
+    - dinit
+  provides:
+    - init-sslh
+  conflicts:
+    - init-sslh
+  source:
+    - sslh
+  sha256sums:
+    - 0f418235e954626e2a9817b1985f5fb880d048f873660bba3029637895bb058b
+pkgname:
+  - name: sslh-dinit
+# generated with artixpkg 0.40.1-1-any
