@@ -1,0 +1,28 @@
+---
+version: 20200607-3
+pkgbase:
+  name: ejabberd-runit
+  pkgdesc: runit service scripts for ejabberd
+  pkgver: 20200607
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - ejabberd
+    - runit
+  provides:
+    - init-ejabberd
+  conflicts:
+    - init-ejabberd
+  source:
+    - ejabberd.run
+  sha256sums:
+    - 8f489fa13039fbd34b6d0934411921fc7d26c5e169e4bee396c44bd23ad71784
+pkgname:
+  - name: ejabberd-runit
+# generated with artixpkg 0.40.1-1-any
