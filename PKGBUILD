@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=transmission-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC transmission init"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/transmission-openrc"
+url='https://gitea.artixlinux.org/packages/transmission-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-transmission')
 depends=('openrc' 'transmission-cli')
 makedepends=('artix-appstream-generator')
