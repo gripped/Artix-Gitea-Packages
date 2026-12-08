@@ -1,0 +1,28 @@
+---
+version: 20200925-2
+pkgbase:
+  name: nsd-runit
+  pkgdesc: Runit service script for nsd
+  pkgver: 20200925
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - nsd
+    - runit
+  provides:
+    - init-nsd
+  conflicts:
+    - init-nsd
+  source:
+    - nsd.run
+  sha256sums:
+    - bfc149acad08695d3bc6d67fd7067f554d189bf4a93d429cf7c9ce9774775f21
+pkgname:
+  - name: nsd-runit
+# generated with artixpkg 0.40.1-1-any
