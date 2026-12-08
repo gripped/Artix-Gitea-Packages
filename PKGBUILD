@@ -14,7 +14,7 @@ pkgname=(
   'python-opentelemetry-exporter-otlp-proto-grpc'
   'python-opentelemetry-exporter-otlp-proto-http'
 )
-pkgver=1.45.3
+pkgver=1.46.1
 pkgrel=1
 pkgdesc="OpenTelemetry Python API, SDK and exporters"
 arch=('any')
@@ -35,6 +35,7 @@ checkdepends=(
   'python-mocket'
   'python-protobuf'
   'python-psutil'
+  'python-pysocks'
   'python-pytest'
   'python-pytest-benchmark'
   'python-requests'
@@ -42,7 +43,7 @@ checkdepends=(
   'python-urllib3'
 )
 source=("git+https://github.com/open-telemetry/opentelemetry-python.git#tag=v$pkgver")
-sha256sums=('ba9f18153babc99345cb19edb9d746ac7f8ba61a43713670ebf88c0811d3a151')
+sha256sums=('5c21704964989142e3f639251a1963609a3be9281c95fd8d1037d2874ccd942e')
 
 _components=(
   opentelemetry-api
