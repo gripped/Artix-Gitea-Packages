@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: fail2ban-runit
+  pkgdesc: Runit service script for fail2ban
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - fail2ban
+    - runit
+  provides:
+    - init-fail2ban
+  conflicts:
+    - init-fail2ban
+  source:
+    - fail2ban.run
+  sha256sums:
+    - 4f4731208bb5e0e76c42a08f7d6f19ab773d3db050ddbbe1e4d25309c88ebdbf
+pkgname:
+  - name: fail2ban-runit
+# generated with artixpkg 0.40.1-1-any
