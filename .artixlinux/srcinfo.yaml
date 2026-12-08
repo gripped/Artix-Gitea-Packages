@@ -1,0 +1,28 @@
+---
+version: 20200425-4
+pkgbase:
+  name: atftp-runit
+  pkgdesc: Runit service script for atftp
+  pkgver: 20200425
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - atftp
+    - runit
+  provides:
+    - init-atftp
+  conflicts:
+    - init-atftp
+  source:
+    - atftp.run
+  sha256sums:
+    - ebc76c76f863810c4604fdd6f6fb1fd457c4ae6b62f99db261b13e4e5116f29b
+pkgname:
+  - name: atftp-runit
+# generated with artixpkg 0.40.1-1-any
