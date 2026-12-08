@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: dropbear-dinit
+  pkgdesc: dinit service scripts for dropbear
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - dropbear
+    - dinit
+  provides:
+    - init-dropbear
+  conflicts:
+    - init-dropbear
+  source:
+    - dropbear
+  sha256sums:
+    - 7f4ff2c1a94143b513ffd7bde539a6ffeadfc974c6d75a23ec858bffbdcf5fbd
+pkgname:
+  - name: dropbear-dinit
+# generated with artixpkg 0.40.1-1-any
