@@ -1,9 +1,9 @@
 ---
-version: 20261207-1
+version: 20261208-1
 pkgbase:
   name: hostapd-openrc
   pkgdesc: OpenRC hostapd init script
-  pkgver: 20261207
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/hostapd-openrc
   arch:
