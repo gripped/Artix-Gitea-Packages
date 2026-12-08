@@ -1,0 +1,4 @@
+[python-pytest-remaster]
+source = "git"
+git = "https://github.com/Pierre-Sassoulas/pytest-remaster.git"
+prefix = "v"
