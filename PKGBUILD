@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=rsync-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC rsync init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/rsync-openrc"
+url='https://gitea.artixlinux.org/packages/rsync-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-rsync')
 depends=('openrc' 'rsync')
 makedepends=('artix-appstream-generator')
