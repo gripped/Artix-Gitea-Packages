@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: matrix-synapse-dinit
+  pkgdesc: dinit service scripts for matrix-synapse
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - matrix-synapse
+    - dinit
+  provides:
+    - init-matrix-synapse
+  conflicts:
+    - init-matrix-synapse
+  source:
+    - matrix-synapse
+  sha256sums:
+    - 540a3103c81b22ec5b47da527042665ac383315253b715de00f97dc87ce5863b
+pkgname:
+  - name: matrix-synapse-dinit
+# generated with artixpkg 0.40.1-1-any
