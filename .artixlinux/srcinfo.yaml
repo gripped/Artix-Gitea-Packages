@@ -1,0 +1,28 @@
+---
+version: 20210407-3
+pkgbase:
+  name: intel-undervolt-runit
+  pkgdesc: Runit service script for intel-undervolt
+  pkgver: 20210407
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - intel-undervolt
+    - runit
+  provides:
+    - init-intel-undervolt
+  conflicts:
+    - init-intel-undervolt
+  source:
+    - intel-undervolt.run
+  sha256sums:
+    - a8fcfca709b46b5755c9897efe4566e9b932f87957b5f660ae6ee8fd535da8dc
+pkgname:
+  - name: intel-undervolt-runit
+# generated with artixpkg 0.40.1-1-any
