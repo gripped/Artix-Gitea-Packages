@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: znc-dinit
+  pkgdesc: dinit service scripts for znc
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - znc
+    - dinit
+  provides:
+    - init-znc
+  conflicts:
+    - init-znc
+  source:
+    - znc
+  sha256sums:
+    - 6ce1849d35f8f90b1b4cafd195e22b30d0be4bb70445b8bd05f4a7cef017f7d0
+pkgname:
+  - name: znc-dinit
+# generated with artixpkg 0.40.1-1-any
