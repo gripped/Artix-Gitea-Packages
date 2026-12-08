@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=lighttpd-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC lighttpd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/lighttpd-openrc"
+url='https://gitea.artixlinux.org/packages/lighttpd-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-lighttpd')
 depends=('openrc' 'lighttpd')
 makedepends=('artix-appstream-generator')
