@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: motion-runit
+  pkgdesc: Runit service script for motion
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - motion
+    - runit
+  provides:
+    - init-motion
+  conflicts:
+    - init-motion
+  source:
+    - motion.run
+  sha256sums:
+    - 126819394dc2f6eccaf68a6438199408a3a92ecb38cef4151857b1761f6f9fc9
+pkgname:
+  - name: motion-runit
+# generated with artixpkg 0.40.1-1-any
