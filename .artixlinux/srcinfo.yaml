@@ -1,9 +1,9 @@
 ---
-version: 1.18.1-1
+version: 1.18.2-1
 pkgbase:
   name: python-hatch
   pkgdesc: A modern project, package, and virtual env manager
-  pkgver: 1.18.1
+  pkgver: 1.18.2
   pkgrel: 1
   url: https://github.com/pypa/hatch
   arch:
@@ -43,9 +43,9 @@ pkgbase:
     - python-uv
     - python-virtualenv
   source:
-    - https://github.com/pypa/hatch/archive/hatch-v1.18.1.tar.gz
+    - https://github.com/pypa/hatch/archive/hatch-v1.18.2.tar.gz
   b2sums:
-    - d428518b049d69891ccd26e69d0b712a4b35fd55bdbc3e3547cacf0b7c4dbe3682dd1be336c392b530a5be22a8fd2edbe723ad4fbf3f5fe7587c8e234d6a0cc1
+    - deb2e0fa7a25ad39eea38b0134f182ecc61e9e5d9dec669bdf76d1465baff5b4edd0f876e6920accad68d0961bc3b02f8e9f9635194f20e89b08ea938482f2bf
 pkgname:
   - name: python-hatch
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any

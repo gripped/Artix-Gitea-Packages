@@ -4,7 +4,7 @@
 # Contributor: Phillip A. (flying-sheep)
 
 pkgname=python-hatch
-pkgver=1.18.1
+pkgver=1.18.2
 pkgrel=1
 pkgdesc="A modern project, package, and virtual env manager"
 arch=('any')
@@ -46,7 +46,7 @@ checkdepends=(
   'rust'
 )
 source=("$url/archive/hatch-v$pkgver.tar.gz")
-b2sums=('d428518b049d69891ccd26e69d0b712a4b35fd55bdbc3e3547cacf0b7c4dbe3682dd1be336c392b530a5be22a8fd2edbe723ad4fbf3f5fe7587c8e234d6a0cc1')
+b2sums=('deb2e0fa7a25ad39eea38b0134f182ecc61e9e5d9dec669bdf76d1465baff5b4edd0f876e6920accad68d0961bc3b02f8e9f9635194f20e89b08ea938482f2bf')
 
 build() {
   cd hatch-hatch-v$pkgver
