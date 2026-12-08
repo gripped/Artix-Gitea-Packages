@@ -1,0 +1,28 @@
+---
+version: 20200425-3
+pkgbase:
+  name: stunnel-runit
+  pkgdesc: Runit service script for stunnel
+  pkgver: 20200425
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - stunnel
+    - runit
+  provides:
+    - init-stunnel
+  conflicts:
+    - init-stunnel
+  source:
+    - stunnel.run
+  sha256sums:
+    - 94663605fc959304e5da9e6b54abede89cf19625076e2d4482d5de6c49f3c046
+pkgname:
+  - name: stunnel-runit
+# generated with artixpkg 0.40.1-1-any
