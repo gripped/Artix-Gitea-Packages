@@ -1,15 +1,13 @@
 ---
-version: 20261205-1
+version: 20261208-1
 pkgbase:
   name: cups-openrc
   pkgdesc: OpenRC cups init script
-  pkgver: 20261205
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/cups-openrc
   arch:
     - any
-  groups:
-    - openrc-world
   license:
     - GPL-2.0-or-later
   makedepends:

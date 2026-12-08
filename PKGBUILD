@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=cups-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC cups init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/cups-openrc"
+url='https://gitea.artixlinux.org/packages/cups-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-cups')
 depends=('cups' 'openrc' 'avahi-openrc')
 makedepends=('artix-appstream-generator')
