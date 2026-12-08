@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=iptables-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC iptables init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/iptables-openrc"
+url='https://gitea.artixlinux.org/packages/iptables-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-iptables' 'ebtables-openrc')
 depends=('openrc' 'iptables')
 makedepends=('artix-appstream-generator')
