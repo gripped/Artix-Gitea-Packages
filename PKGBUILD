@@ -3,7 +3,7 @@
 # Contributor: shadyabhi <abhijeet.1989@gmail.com>
 
 pkgname=python-google-api-python-client
-pkgver=2.203.0
+pkgver=2.204.0
 pkgrel=1
 pkgdesc="Google API Client Library for Python"
 arch=('any')
@@ -13,7 +13,7 @@ depends=('python-google-api-core' 'python-google-auth-httplib2' 'python-httplib2
 optdepends=('python-oauth2client: optional backend')
 makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 source=("google-api-python-client-${pkgver}.tar.gz::https://github.com/google/google-api-python-client/archive/v${pkgver}.tar.gz")
-sha256sums=('e049d7268996c3c55d9121f00c030da28b6fae090d513c4ecfda201026c871bc')
+sha256sums=('3e0bc9ed9549032ca042944c59027558137bd688e732910f0e72f44699c80865')
 
 build() {
   cd "google-api-python-client-${pkgver}"
