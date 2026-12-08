@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: rspamd-runit
+  pkgdesc: Runit service script for rspamd
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - rspamd
+    - runit
+  provides:
+    - init-rspamd
+  conflicts:
+    - init-rspamd
+  source:
+    - rspamd.run
+  sha256sums:
+    - 02561f0e340ebf4768f5736cca59db0b81f0955304e8a93bf9c0b69a1d43c547
+pkgname:
+  - name: rspamd-runit
+# generated with artixpkg 0.40.1-1-any
