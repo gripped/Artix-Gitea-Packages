@@ -1,13 +1,12 @@
 # Contributor: linuxer <linuxer@artixlinux.org>
 
 pkgname=earlyoom-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
-url="https://gitea.artixlinux.org/artixlinux/packages-openrc"
+url='https://gitea.artixlinux.org/packages/earlyoom-openrc'
 pkgdesc="earlyoom openrc init script"
 arch=('any')
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 makedepends=('artix-appstream-generator')
 provides=('init-earlyoom')
 depends=('openrc' 'earlyoom')
