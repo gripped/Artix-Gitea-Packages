@@ -3,13 +3,12 @@
 _alpm_tag=3.0
 
 pkgname=cronie-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC cronie init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/cronie-openrc"
+url='https://gitea.artixlinux.org/packages/cronie-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-cronie' 'init-cron')
 depends=('openrc' 'cronie')
 makedepends=('git' 'artix-appstream-generator')
