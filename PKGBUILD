@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=dns-over-https-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/dns-over-https-openrc"
+url='https://gitea.artixlinux.org/packages/dns-over-https-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'dns-over-https')
 makedepends=('artix-appstream-generator')
 provides=('init-dns-over-https')
