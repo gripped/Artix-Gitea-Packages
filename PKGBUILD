@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=dhcp-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC dhcp init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/dhcp-openrc"
+url='https://gitea.artixlinux.org/packages/dhcp-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-dhcp')
 depends=('openrc' 'dhcp')
 makedepends=('artix-appstream-generator')
