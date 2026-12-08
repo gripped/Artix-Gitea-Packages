@@ -1,0 +1,28 @@
+---
+version: 20200814-2
+pkgbase:
+  name: sslh-runit
+  pkgdesc: Runit service script for sslh
+  pkgver: 20200814
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - sslh
+    - runit
+  provides:
+    - init-sslh
+  conflicts:
+    - init-sslh
+  source:
+    - sslh.run
+  sha256sums:
+    - 48e4a13befb3eae0dd8f36284d6717a17c4c4004d3c93eb0f02a3b936292d5df
+pkgname:
+  - name: sslh-runit
+# generated with artixpkg 0.40.1-1-any
