@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=power-profiles-daemon-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC power-profiles-daemon init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/power-profiles-daemon-openrc"
+url='https://gitea.artixlinux.org/packages/power-profiles-daemon-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-power-profiles-daemon')
 depends=('openrc' 'power-profiles-daemon')
 makedepends=('artix-appstream-generator')
