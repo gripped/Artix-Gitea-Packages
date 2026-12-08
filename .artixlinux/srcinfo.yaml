@@ -1,10 +1,10 @@
 ---
-version: 0.25.0-3
+version: 0.26.0-1
 pkgbase:
   name: python-zstandard
   pkgdesc: Python bindings to the Zstandard (zstd) compression library
-  pkgver: 0.25.0
-  pkgrel: 3
+  pkgver: 0.26.0
+  pkgrel: 1
   url: https://github.com/indygreg/python-zstandard
   arch:
     - x86_64
@@ -24,9 +24,9 @@ pkgbase:
   optdepends:
     - python-cffi
   source:
-    - python-zstandard-0.25.0.tar.gz::https://github.com/indygreg/python-zstandard/archive/0.25.0.tar.gz
+    - python-zstandard-0.26.0.tar.gz::https://github.com/indygreg/python-zstandard/archive/0.26.0.tar.gz
   sha256sums:
-    - 851846ffe25681f7936ab2fd89130acf62b214a77b8c54e4319824f3510ab395
+    - 580e1f6791906f9d5455fe0e803bce0f92a428670990fa2d564217db2c6b2ae5
 pkgname:
   - name: python-zstandard
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
