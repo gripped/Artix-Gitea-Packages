@@ -14,7 +14,7 @@ pkgbase:
     - artix-appstream-generator
   depends:
     - openrc
-    - mailman
+    - mailman3
   provides:
     - init-mailman
   conflicts:
