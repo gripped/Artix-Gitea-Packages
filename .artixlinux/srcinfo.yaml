@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: matterbridge-dinit
+  pkgdesc: dinit service scripts for matterbridge
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - matterbridge
+    - dinit
+  provides:
+    - init-matterbridge
+  conflicts:
+    - init-matterbridge
+  source:
+    - matterbridge
+  sha256sums:
+    - c0756433c4bbdce9276837af23b5749c075ad07d6e4b0cb0e196516cf493027a
+pkgname:
+  - name: matterbridge-dinit
+# generated with artixpkg 0.40.1-1-any
