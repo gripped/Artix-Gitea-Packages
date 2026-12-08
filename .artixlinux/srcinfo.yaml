@@ -1,0 +1,28 @@
+---
+version: 20180314-5
+pkgbase:
+  name: vnstat-runit
+  pkgdesc: Runit service script for vnstat
+  pkgver: 20180314
+  pkgrel: 5
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - vnstat
+    - runit
+  provides:
+    - init-vnstat
+  conflicts:
+    - init-vnstat
+  source:
+    - vnstatd.run
+  sha256sums:
+    - 31911b3ae4dec76c0c36b7a6998e53b77f00cfa9a3ec8548033b284746385b36
+pkgname:
+  - name: vnstat-runit
+# generated with artixpkg 0.40.1-1-any
