@@ -1,7 +1,7 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=stunnel-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="openrc script for stunnel"
 arch=('any')
