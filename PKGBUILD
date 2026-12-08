@@ -1,14 +1,14 @@
 # Maintainer: artist for Artix Linux
 
 pkgname=evisum
-pkgver=0.6.6
+pkgver=2.0.20
 pkgrel=1
 pkgdesc="Process monitor like top based on EFL"
 arch=('x86_64')
 url="https://www.enlightenment.org/about-evisum"
-license=('BSD')
+license=('ISC')
 depends=('efl')
-makedepends=('meson' 'ninja' 'gcc' 'binutils' 'git')
+makedepends=('meson' 'ninja' 'gcc' 'binutils' 'git' 'librsvg' 'ffmpeg')
 #source=("https://download.enlightenment.org/rel/apps/${pkgname}/${pkgname}-${pkgver}.tar.xz")
 source=("${pkgname}-${pkgver}::git+https://git.enlightenment.org/enlightenment/evisum.git")
 

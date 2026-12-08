@@ -1,27 +1,29 @@
 ---
-version: 0.6.6-1
+version: 2.0.20-1
 pkgbase:
   name: evisum
   pkgdesc: Process monitor like top based on EFL
-  pkgver: 0.6.6
+  pkgver: 2.0.20
   pkgrel: 1
   url: https://www.enlightenment.org/about-evisum
   arch:
     - x86_64
   license:
-    - BSD
+    - ISC
   makedepends:
     - meson
     - ninja
     - gcc
     - binutils
     - git
+    - librsvg
+    - ffmpeg
   depends:
     - efl
   source:
-    - evisum-0.6.6::git+https://git.enlightenment.org/enlightenment/evisum.git
+    - evisum-2.0.20::git+https://git.enlightenment.org/enlightenment/evisum.git
   sha256sums:
     - SKIP
 pkgname:
   - name: evisum
-# generated with artixpkg 0.38.4-1-any
+# generated with artixpkg 0.40.1-1-any
