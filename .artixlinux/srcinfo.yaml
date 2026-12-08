@@ -1,0 +1,28 @@
+---
+version: 20200820-3
+pkgbase:
+  name: coturn-runit
+  pkgdesc: Runit service script for coturn
+  pkgver: 20200820
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - coturn
+    - runit
+  provides:
+    - init-coturn
+  conflicts:
+    - init-coturn
+  source:
+    - coturn.run
+  sha256sums:
+    - 038b118f3303f4cfd2945f250b7090a414ec389a10303d4f60aa53a685398606
+pkgname:
+  - name: coturn-runit
+# generated with artixpkg 0.40.1-1-any
