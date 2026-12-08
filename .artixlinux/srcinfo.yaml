@@ -1,9 +1,9 @@
 ---
-version: 20261205-1
+version: 20261207-1
 pkgbase:
   name: greetd-openrc
   pkgdesc: OpenRC greetd init script
-  pkgver: 20261205
+  pkgver: 20261207
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/greetd-openrc
   arch:
@@ -12,6 +12,8 @@ pkgbase:
     - openrc-world
   license:
     - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
   depends:
     - greetd
     - openrc
