@@ -2,13 +2,12 @@
 # Maintainer: nous <nous@artixlinux.org>
 
 pkgname=haveged-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC haveged init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/haveged-openrc"
+url='https://gitea.artixlinux.org/packages/haveged-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-haveged')
 depends=('openrc' 'haveged')
 makedepends=('artix-appstream-generator')
