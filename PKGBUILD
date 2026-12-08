@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowen@artixlinux.org>
 
 pkgname=wireguard-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC wireguard init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/wireguard-openrc"
+url='https://gitea.artixlinux.org/packages/wireguard-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-wireguard')
 depends=('openrc' 'wireguard-tools' 'resolvconf')
 makedepends=('artix-appstream-generator')
