@@ -1,0 +1,30 @@
+---
+version: 20211208-1
+pkgbase:
+  name: fcgiwrap-runit
+  pkgdesc: runit service scripts for fcgiwrap
+  pkgver: 20211208
+  pkgrel: 1
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - fcgiwrap
+    - runit
+  provides:
+    - init-fcgiwrap
+  conflicts:
+    - init-fcgiwrap
+  source:
+    - fcgiwrap.run
+    - fcgiwrap.finish
+  sha256sums:
+    - d2e7a07902d826d257817ffc673f2ae607aa8ba3a51c0d384e95fb14e55fb82d
+    - d33604ec38f125fc86b948d1332756994e674ae833f49f7315b954f7cb9cf131
+pkgname:
+  - name: fcgiwrap-runit
+# generated with artixpkg 0.40.1-1-any
