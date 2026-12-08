@@ -3,13 +3,12 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=consul-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC consul init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/consul-openrc"
+url='https://gitea.artixlinux.org/packages/consul-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'consul')
 makedepends=('artix-appstream-generator')
 provides=('init-consul')
