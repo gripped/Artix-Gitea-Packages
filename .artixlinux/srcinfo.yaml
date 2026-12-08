@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: strongswan-dinit
+  pkgdesc: dinit service scripts for strongswan
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - strongswan
+    - dinit
+  provides:
+    - init-strongswan
+  conflicts:
+    - init-strongswan
+  source:
+    - strongswan
+  sha256sums:
+    - b5c923e13c7524a2974fd00623304d02d73997345e15aecda633948b91320cc3
+pkgname:
+  - name: strongswan-dinit
+# generated with artixpkg 0.40.1-1-any
