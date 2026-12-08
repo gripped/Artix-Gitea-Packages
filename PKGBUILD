@@ -2,7 +2,7 @@
 # Contributor: capezotte <capezotte@artixlinux.org>
 
 pkgname=i2pd-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="i2pd OpenRC init script"
 arch=('any')
