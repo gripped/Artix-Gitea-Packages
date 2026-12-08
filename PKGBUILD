@@ -3,7 +3,7 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=fcron-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC fcron init script"
 arch=('any')
