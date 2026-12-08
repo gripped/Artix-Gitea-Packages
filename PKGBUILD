@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=hdparm-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC hdparm init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/hdparm-openrc"
+url='https://gitea.artixlinux.org/packages/hdparm-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-hdparm')
 depends=('openrc' 'hdparm')
 makedepends=('artix-appstream-generator')
