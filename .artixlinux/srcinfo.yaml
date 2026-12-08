@@ -1,15 +1,13 @@
 ---
-version: 20261206-1
+version: 20261208-1
 pkgbase:
   name: apcupsd-openrc
   pkgdesc: OpenRC apcupsd init script
-  pkgver: 20261206
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/apcupsd-openrc
   arch:
     - any
-  groups:
-    - openrc-world
   license:
     - GPL-2.0-or-later
   makedepends:
