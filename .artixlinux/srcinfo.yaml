@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: bumblebee-dinit
+  pkgdesc: dinit service scripts for bumblebee
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - bumblebee
+    - dinit
+  provides:
+    - init-bumblebee
+  conflicts:
+    - init-bumblebee
+  source:
+    - bumblebeed
+  sha256sums:
+    - 84a78ebb59ac609eaefcffedd9472c763cb8cdaf8042fc143feb8bdfff8e06c9
+pkgname:
+  - name: bumblebee-dinit
+# generated with artixpkg 0.40.1-1-any
