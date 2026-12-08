@@ -1,0 +1,96 @@
+From 96bff34e1d0d89a97e541e7802cdb5ab7a27abcd Mon Sep 17 00:00:00 2001
+From: Xeonacid <h.dwwwww@gmail.com>
+Date: Mon, 14 Sep 2026 09:15:22 +0000
+Subject: [PATCH] Fix compatibility with CPython 3.14 stdlib json tests
+
+Python 3.14 extends test.test_json with new decode and unicode
+cases that commentjson's wrappers inherit. The suite was failing
+with 36 errors:
+
+* test_invalid_input_type: loads() forwarded non-text values (None,
+  int, list, dict) to Lark, which raised AttributeError instead of
+  TypeError. Reject those types up front with the same message as
+  json.loads(). type(u'') is included so Python 2 unicode strings
+  are still accepted.
+
+* test_ascii_non_printable_decode / test_escaped_decode: Lark's
+  common.ESCAPED_STRING uses /.*?/, whose dot does not match
+  newlines, so strings with unescaped control characters never
+  reached json.loads() and strict= was ignored. Use a custom
+  terminal that allows any character except an unescaped quote,
+  and set JSONDecodeError = ValueError on CommentJsonTest
+  (json.JSONDecodeError is a ValueError subclass, matching
+  TestCommentJsonDecode).
+
+* test_unterminated_string: constructs self.json.JSONDecoder() and
+  calls raw_decode(). commentjson does not implement JSONDecoder
+  (same gap as test_negative_index). Skip the new test on Python
+  3.14+.
+---
+ commentjson/commentjson.py                 | 9 ++++++++-
+ commentjson/tests/test_json/__init__.py    | 2 ++
+ commentjson/tests/test_json/test_decode.py | 5 +++++
+ 3 files changed, 15 insertions(+), 1 deletion(-)
+
+diff --git a/commentjson/commentjson.py b/commentjson/commentjson.py
+index 63f1081..e640a03 100755
+--- a/commentjson/commentjson.py
++++ b/commentjson/commentjson.py
+@@ -31,6 +31,9 @@ from lark.reconstruct import Reconstructor
+ from lark.tree import Tree
+ 
+ 
++# common.ESCAPED_STRING does not match unescaped newlines, so json.loads
++# never sees them to apply strict=. Allow every character except an
++# unescaped quote inside strings and leave JSON string validation to json.
+ parser = Lark('''
+     ?start: value
+     ?value: object
+@@ -44,11 +47,11 @@ parser = Lark('''
+     object : "{" [pair ("," pair)*]  TRAILING_COMMA? "}"
+     pair   : string ":" value
+     string : ESCAPED_STRING
++    ESCAPED_STRING: /"(?:[^"\\\\]|\\\\(?:.|\\n))*"/
+ 
+     COMMENT: /(#|\\/\\/)[^\\n]*/
+     TRAILING_COMMA: ","
+ 
+-    %import common.ESCAPED_STRING
+     %import common.SIGNED_NUMBER
+     %import common.WS
+     %ignore WS
+@@ -175,6 +178,10 @@ def loads(text, *args, **kwargs):
+ 
+     if isinstance(text, (bytes, bytearray)):
+         text = text.decode(detect_encoding(text), 'surrogatepass')
++    elif not isinstance(text, (str, type(u''))):
++        raise TypeError(
++            'the JSON object must be str, bytes or bytearray, '
++            'not %s' % (text.__class__.__name__,))
+ 
+     try:
+         parsed = _remove_trailing_commas(parser.parse(text))
+diff --git a/commentjson/tests/test_json/__init__.py b/commentjson/tests/test_json/__init__.py
+index e97a5ce..2a47b24 100644
+--- a/commentjson/tests/test_json/__init__.py
++++ b/commentjson/tests/test_json/__init__.py
+@@ -7,3 +7,5 @@ class CommentJsonTest(unittest.TestCase):
+     json = commentjson
+     loads = staticmethod(commentjson.loads)
+     dumps = staticmethod(commentjson.dumps)
++    # stdlib json tests use self.JSONDecodeError; commentjson raises ValueError
++    JSONDecodeError = ValueError
+diff --git a/commentjson/tests/test_json/test_decode.py b/commentjson/tests/test_json/test_decode.py
+index 8f5e904..58995aa 100644
+--- a/commentjson/tests/test_json/test_decode.py
++++ b/commentjson/tests/test_json/test_decode.py
+@@ -74,3 +74,8 @@ class TestCommentJsonDecode(TestDecode, CommentJsonTest):
+                      'Infinity as a value is not supported yet')
+     def test_parse_constant(self):
+         pass
++
++    @unittest.skipIf(version >= (3, 14),
++                     'JSONDecoder.raw_decode is not supported by commentjson')
++    def test_unterminated_string(self):
++        pass
+

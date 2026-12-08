@@ -25,6 +25,8 @@ SPDX-License-Identifier = "0BSD"
 path = [
     "python3-12-test-infinity-skip.patch",
     "python-commentjson-rename-lark.patch",
+    "python-commentjson-0.9.0-fix-stdlib-tests.patch",
+    "python-commentjson-0.9.0-drop-six.patch",
 ]
 SPDX-FileCopyrightText = "python-commentjson contributors"
 SPDX-License-Identifier = "MIT"
