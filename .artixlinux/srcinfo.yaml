@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: hostapd-dinit
+  pkgdesc: dinit service scripts for hostapd
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - hostapd
+    - dinit
+  provides:
+    - init-hostapd
+  conflicts:
+    - init-hostapd
+  source:
+    - hostapd
+  sha256sums:
+    - 24108dd2593b6248cdf533690d7e0e356d2ad3f563aee9ea8332fb7f27a88b67
+pkgname:
+  - name: hostapd-dinit
+# generated with artixpkg 0.40.1-1-any
