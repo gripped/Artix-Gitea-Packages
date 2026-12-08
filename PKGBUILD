@@ -4,7 +4,7 @@
 # Contributor: nous <nous@artixlinux.org>
 
 pkgname=libvirt-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC libvirt init script"
 arch=('any')
