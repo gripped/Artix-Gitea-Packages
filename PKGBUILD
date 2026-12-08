@@ -2,7 +2,7 @@
 # Maintainer: Artoo <artoos@artixlinux.org>
 
 pkgname=veracrypt-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC veracrypt init script"
 arch=('any')
