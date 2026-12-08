@@ -1,9 +1,9 @@
 ---
-version: 0.17.6-1
+version: 0.17.7-1
 pkgbase:
   name: neovide
   pkgdesc: No Nonsense Neovim Client in Rust
-  pkgver: 0.17.6
+  pkgver: 0.17.7
   pkgrel: 1
   url: https://github.com/neovide/neovide
   arch:
@@ -45,9 +45,9 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - https://github.com/neovide/neovide/archive/0.17.6/neovide-0.17.6.tar.gz
+    - https://github.com/neovide/neovide/archive/0.17.7/neovide-0.17.7.tar.gz
   sha256sums:
-    - f6d5a58506444e292363a156369368345141bc1a0c1b2882e394ec1e72d2ed99
+    - 073da250168ecc2330ebc39aa0be6059fcc2a19b522d09368b95b4a618dc46d4
 pkgname:
   - name: neovide
 # generated with artixpkg 0.40.1-1-any
