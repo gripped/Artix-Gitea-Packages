@@ -4,7 +4,7 @@
 
 pkgname=libkrun
 pkgver=1.19.8
-pkgrel=3
+pkgrel=3.1
 pkgdesc="A dynamic library providing Virtualization-based process isolation capabilities"
 url='https://github.com/containers/libkrun'
 arch=('x86_64')
