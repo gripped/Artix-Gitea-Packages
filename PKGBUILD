@@ -2,7 +2,7 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=freeradius-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC freeradius init script"
 arch=('any')
