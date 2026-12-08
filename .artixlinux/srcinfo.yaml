@@ -1,9 +1,9 @@
 ---
-version: 1:2.2.0-1
+version: 1:2.2.1-1
 pkgbase:
   name: python-xapian
   pkgdesc: Python bindings for Xapian
-  pkgver: 2.2.0
+  pkgver: 2.2.1
   pkgrel: 1
   epoch: 1
   url: https://xapian.org/docs/bindings/python/
@@ -13,22 +13,22 @@ pkgbase:
     - GPL-2.0-or-later
   makedepends:
     - python-sphinx
-    - xapian-core=1:2.2.0
+    - xapian-core=1:2.2.1
   depends:
     - libgcc
     - libstdc++
     - glibc
     - python
   source:
-    - https://oligarchy.co.uk/xapian/2.2.0/xapian-bindings-2.2.0.tar.xz
-    - https://oligarchy.co.uk/xapian/2.2.0/xapian-bindings-2.2.0.tar.xz.asc
+    - https://oligarchy.co.uk/xapian/2.2.1/xapian-bindings-2.2.1.tar.xz
+    - https://oligarchy.co.uk/xapian/2.2.1/xapian-bindings-2.2.1.tar.xz.asc
   validpgpkeys:
     - 08E2400FF7FE8FEDE3ACB52818147B073BAD2B07
   sha512sums:
-    - a61ecce99b3c52cbe0dc972939b37275318c5364d45cb0aa09908c287c8ab7d8c8ef02b400ca93bce96d236ce0dc0274a949bc613b71d69f22cfb8d37257221f
+    - 35731cd5b526a46e3e0a98f2187b04cb5fe7bbba33a068ff536bb6c3082761dd8e0e6f99b7e1f50be4b9069630ba43424d48c36eccf03cf8a020752baf143e79
     - SKIP
   b2sums:
-    - a91bd3d8fc89c586f8d6fd750ff2526a4647e18cd63013df3e0766c5ab579419f1010f4c2072a7f410dd5acc2addd22c8cd6319b741cbb39ebe3ddbefc36516d
+    - c861e678c0035646e09adf819f9595c4d7363907ca1c2fa2374bc58a4fbe4433348758b2214290759639948083e54e51e2cd52065fe2519a4742975e139f9a8d
     - SKIP
 pkgname:
   - name: python-xapian

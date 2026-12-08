@@ -5,7 +5,7 @@
 
 pkgname=python-xapian
 _name=xapian-bindings
-pkgver=2.2.0
+pkgver=2.2.1
 pkgrel=1
 epoch=1
 pkgdesc="Python bindings for Xapian"
@@ -23,9 +23,9 @@ makedepends=(
   "xapian-core=$epoch:$pkgver"
 )
 source=(https://oligarchy.co.uk/xapian/$pkgver/$_name-$pkgver.tar.xz{,.asc})
-sha512sums=('a61ecce99b3c52cbe0dc972939b37275318c5364d45cb0aa09908c287c8ab7d8c8ef02b400ca93bce96d236ce0dc0274a949bc613b71d69f22cfb8d37257221f'
+sha512sums=('35731cd5b526a46e3e0a98f2187b04cb5fe7bbba33a068ff536bb6c3082761dd8e0e6f99b7e1f50be4b9069630ba43424d48c36eccf03cf8a020752baf143e79'
             'SKIP')
-b2sums=('a91bd3d8fc89c586f8d6fd750ff2526a4647e18cd63013df3e0766c5ab579419f1010f4c2072a7f410dd5acc2addd22c8cd6319b741cbb39ebe3ddbefc36516d'
+b2sums=('c861e678c0035646e09adf819f9595c4d7363907ca1c2fa2374bc58a4fbe4433348758b2214290759639948083e54e51e2cd52065fe2519a4742975e139f9a8d'
         'SKIP')
 validpgpkeys=('08E2400FF7FE8FEDE3ACB52818147B073BAD2B07') # Olly Betts <olly@debian.org>
 
