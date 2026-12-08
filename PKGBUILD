@@ -1,13 +1,12 @@
 # Maintainer: artist for Artix Linux
 
 pkgname=greetd-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC greetd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/greetd-openrc"
+url='https://gitea.artixlinux.org/packages/greetd-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-displaymanager')
 depends=('greetd' 'openrc')
 makedepends=('artix-appstream-generator')
