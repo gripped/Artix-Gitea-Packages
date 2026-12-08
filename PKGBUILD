@@ -1,7 +1,7 @@
 # Maintainer: Jelle van der Waa <jelle@archlinux.org>
 
 pkgname=python-pika
-pkgver=1.4.4
+pkgver=1.5.1
 pkgrel=1
 pkgdesc="Pure Python RabbitMQ/AMQP 0-9-1 client library"
 arch=(any)
@@ -14,7 +14,7 @@ optdepends=('python-tornado: use with Tornado I/O loop'
             'python-twisted: use with Twisted I/O loop'
             'python-gevent: use with Gevent I/O loop')
 source=("git+https://github.com/pika/pika.git#tag=${pkgver}")
-sha256sums=('e4d854f85a9e9b9654e53bd12e301a0247369a110519fb46a4a27272974b9236')
+sha256sums=('6c08e7cab3e2a7ed783897b6aabcfc398879aa551421c1e74636ddc8c36274a8')
 
 build() {
   cd pika

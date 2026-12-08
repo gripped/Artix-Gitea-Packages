@@ -1,9 +1,9 @@
 ---
-version: 1.4.4-1
+version: 1.5.1-1
 pkgbase:
   name: python-pika
   pkgdesc: Pure Python RabbitMQ/AMQP 0-9-1 client library
-  pkgver: 1.4.4
+  pkgver: 1.5.1
   pkgrel: 1
   url: https://github.com/pika/pika/
   arch:
@@ -23,9 +23,9 @@ pkgbase:
     - 'python-twisted: use with Twisted I/O loop'
     - 'python-gevent: use with Gevent I/O loop'
   source:
-    - git+https://github.com/pika/pika.git#tag=1.4.4
+    - git+https://github.com/pika/pika.git#tag=1.5.1
   sha256sums:
-    - e4d854f85a9e9b9654e53bd12e301a0247369a110519fb46a4a27272974b9236
+    - 6c08e7cab3e2a7ed783897b6aabcfc398879aa551421c1e74636ddc8c36274a8
 pkgname:
   - name: python-pika
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
