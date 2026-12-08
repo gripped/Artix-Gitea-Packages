@@ -1,8 +1,8 @@
 # Maintainer: Eric Bélanger <eric@archlinux.org>
 
 pkgname=fluxbox
-_commit='a4287bd28d68d8bdb4dc6595f01c8e2b0c21dbea'
-pkgver=1.3.7+268+ga4287bd2
+_commit='f4ba3552be69f2a9d088ffdb88901ab82ac0d081'
+pkgver=1.3.7+356+gf4ba3552
 pkgrel=1
 pkgdesc='A lightweight and highly-configurable window manager'
 arch=('x86_64')
@@ -29,7 +29,7 @@ optdepends=('xorg-xmessage: for using the fbsetbg and fluxbox-generate_menu util
 options=('!makeflags')
 source=("git+https://github.com/fluxbox/fluxbox.git#commit=${_commit}"
         'fluxbox.desktop')
-sha256sums=('24d8b66a8e2bdac7c8f28ac0b06c9dc3f499bc18f8015067a7f9c10d144b857c'
+sha256sums=('810c48bbe0957fec5cf8578c82046c49cf3cc599e837ae43247ad4ef5fcf12d4'
             '2148a90aca653b596e9632264dbdbd8c7e673d732e4b04eee66a8ac1e68b3c5d')
 
 pkgver() {
