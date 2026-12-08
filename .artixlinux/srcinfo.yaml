@@ -1,0 +1,28 @@
+---
+version: 20211103-4
+pkgbase:
+  name: xl2tpd-dinit
+  pkgdesc: dinit service scripts for xl2tpd
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - xl2tpd
+    - dinit
+  provides:
+    - init-xl2tpd
+  conflicts:
+    - init-xl2tpd
+  source:
+    - xl2tpd
+  sha256sums:
+    - 86287b87d7a42db49070c432479f08a8b1817ca8cda9468fa204a9b8cf244bc0
+pkgname:
+  - name: xl2tpd-dinit
+# generated with artixpkg 0.40.1-1-any
