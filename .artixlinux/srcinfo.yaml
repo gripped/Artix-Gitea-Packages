@@ -1,9 +1,9 @@
 ---
-version: 20261204-1
+version: 20261208-1
 pkgbase:
   name: elogind-openrc
   pkgdesc: OpenRC elogind init script
-  pkgver: 20261204
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/elogind-openrc
   arch:

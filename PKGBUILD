@@ -1,11 +1,11 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=elogind-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC elogind init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/elogind-openrc"
+url='https://gitea.artixlinux.org/packages/elogind-openrc'
 license=('GPL-2.0-or-later')
 depends=('elogind' 'dbus-openrc')
 makedepends=('artix-appstream-generator')
