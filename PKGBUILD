@@ -4,7 +4,7 @@
 
 pkgname=gnome-music
 pkgver=51.0
-pkgrel=2
+pkgrel=3
 epoch=1
 pkgdesc="Music player and management application"
 url="https://apps.gnome.org/Music/"
@@ -21,6 +21,7 @@ depends=(
   gst-plugins-base
   gst-plugins-base-libs
   gst-plugins-good
+  gst-python
   gstreamer
   gtk4
   hicolor-icon-theme
