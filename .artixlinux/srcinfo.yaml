@@ -1,0 +1,31 @@
+---
+version: 0.4.3-2
+pkgbase:
+  name: stubby
+  pkgdesc: DNS Privacy stub resolver
+  pkgver: 0.4.3
+  pkgrel: 2
+  url: https://dnsprivacy.org/wiki/display/DP/DNS+Privacy+Daemon+-+Stubby
+  arch:
+    - x86_64
+  license:
+    - BSD
+  makedepends:
+    - cmake
+    - git
+  depends:
+    - getdns
+    - libyaml
+  backup:
+    - etc/stubby/stubby.yml
+  source:
+    - git+https://github.com/getdnsapi/stubby.git?signed#tag=b9a56ea629b9abdc2aaaf5aa7d7b568143b3d9c7
+    - stubby-sysusers.conf
+  validpgpkeys:
+    - DC34EE5DB2417BCC151E5100E5F8F8212F77A498
+  sha256sums:
+    - 1f2dc0bf8e6c5b8f2a94c7d0658c053aed6932b47a3adee798cb28115f774057
+    - 2b67c70aab850b76187d73d0d5ecde6bc0de182f9fcc76108d82729757183596
+pkgname:
+  - name: stubby
+# generated with artixpkg 0.40.1-1-any
