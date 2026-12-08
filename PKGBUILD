@@ -3,7 +3,7 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=fwknop-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC fwknop init script"
 arch=('any')
