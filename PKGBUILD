@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=nvidia-utils-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC nvidia persistence daemon init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/nvidia-utils-openrc"
+url='https://gitea.artixlinux.org/packages/nvidia-utils-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-nvidia-utils')
 depends=('openrc' 'nvidia-utils')
 makedepends=('artix-appstream-generator')
