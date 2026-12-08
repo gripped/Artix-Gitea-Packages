@@ -1,9 +1,9 @@
 ---
-version: 2:5.2.0-1
+version: 2:5.4.1-1
 pkgbase:
   name: simdjson
   pkgdesc: A C++ library to see how fast we can parse JSON with complete validation.
-  pkgver: 5.2.0
+  pkgver: 5.4.1
   pkgrel: 1
   epoch: 2
   url: https://github.com/simdjson/simdjson
@@ -17,9 +17,9 @@ pkgbase:
     - libgcc
     - libstdc++
   source:
-    - simdjson-5.2.0.tar.gz::https://github.com/simdjson/simdjson/archive/v5.2.0.tar.gz
+    - simdjson-5.4.1.tar.gz::https://github.com/simdjson/simdjson/archive/v5.4.1.tar.gz
   sha256sums:
-    - 499176afd4b32fbe6f65551ef573b880407280072e1c19e22df0b45da58cdf64
+    - 69441a278d01f834d3af21b6298ed7943afebfd04053b3830d584b2c4149f646
 pkgname:
   - name: simdjson
 # generated with artixpkg 0.40.1-1-any
