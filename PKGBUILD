@@ -3,13 +3,12 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=at-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC at init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/at-openrc"
+url='https://gitea.artixlinux.org/packages/at-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-atd')
 depends=('openrc' 'at')
 makedepends=('git' 'artix-appstream-generator')
