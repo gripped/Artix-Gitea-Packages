@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=containerd-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC containerd init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/containerd-openrc"
+url='https://gitea.artixlinux.org/packages/containerd-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'containerd')
 makedepends=('artix-appstream-generator')
 provides=('init-containerd')
