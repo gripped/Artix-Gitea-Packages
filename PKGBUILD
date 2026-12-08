@@ -3,7 +3,7 @@
 # Contributor: judd <jvinet@zeroflux.org>
 
 pkgname=flex
-pkgver=2.7.15
+pkgver=2.7.17
 pkgrel=1
 pkgdesc="A tool for generating text-scanning programs"
 arch=('x86_64')
@@ -13,7 +13,7 @@ depends=('glibc' 'm4' 'sh')
 makedepends=('help2man')
 checkdepends=('git')
 source=("https://github.com/westes/flex/releases/download/v$pkgver/flex-$pkgver.tar.gz"{,.sig})
-sha256sums=('662a46fe197e40ce32b88ee562f06e407237b6c45c3b8650008c3d0326be3aa3'
+sha256sums=('5b3d69694b28bbbe74563a3075fadfceae0c9f8ac2a092b1aaee5a70e067cdcd'
             'SKIP')
 validpgpkeys=('56D664C70CC2364CF5164914B7DFE8BB6C241FED'  # Flex Releases
               '56C67868E93390AA1039AD1CE4B29C8D64885307') # Will Estes
