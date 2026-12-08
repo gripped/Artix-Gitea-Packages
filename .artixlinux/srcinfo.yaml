@@ -1,10 +1,10 @@
 ---
-version: 2.1.10-1
+version: 2.1.10-2
 pkgbase:
   name: fwupd
   pkgdesc: Simple daemon to allow session software to update firmware
   pkgver: 2.1.10
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/fwupd/fwupd
   arch:
     - x86_64
@@ -16,7 +16,14 @@ pkgbase:
     - git
     - gnu-efi-libs
     - gobject-introspection
-    - libdrm
+    - libcurl.so
+    - libmbim
+    - libmbim-glib.so
+    - libmm-glib
+    - libmm-glib.so
+    - libpassim.so
+    - libqmi
+    - libqmi-glib.so
     - meson
     - noto-fonts
     - noto-fonts-cjk
@@ -39,10 +46,7 @@ pkgbase:
     - libdrm
     - libgcc
     - libusb
-    - libmbim
-    - libmm-glib
     - libmnl
-    - libqmi
     - libxmlb
     - passim
     - polkit
@@ -81,10 +85,7 @@ pkgname:
       - libdrm
       - libgcc
       - libusb
-      - libmbim
-      - libmm-glib
       - libmnl
-      - libqmi
       - libxmlb
       - passim
       - polkit
@@ -96,13 +97,10 @@ pkgname:
       - zlib
       - curl
       - libcurl.so
-      - libmm-glib
-      - libmm-glib.so
       - passim
       - libpassim.so
-      - libqmi
-      - libqmi-glib.so
     optdepends:
+      - 'fwupd-modemmanager: Update modem firmware'
       - 'python-dbus: Firmware packaging tools'
       - 'python-gobject: Firmware packaging tools'
     provides:
@@ -115,4 +113,19 @@ pkgname:
   - name: fwupd-docs
     pkgdesc: Simple daemon to allow session software to update firmware - documentation
     depends: []
+  - name: fwupd-modemmanager
+    pkgdesc: ModemManager plugin for fwupd
+    depends:
+      - fwupd=2.1.10-2
+      - glib2
+      - glibc
+      - libgcc
+      - libmbim
+      - libmbim-glib.so
+      - libmm-glib
+      - libmm-glib.so
+      - libqmi
+      - libqmi-glib.so
+      - libxmlb
+    optdepends: []
 # generated with artixpkg 0.40.1-1-any
