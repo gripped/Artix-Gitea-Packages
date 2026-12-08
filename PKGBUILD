@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=gpm-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC gpm init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/gpm-openrc"
+url='https://gitea.artixlinux.org/packages/gpm-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-gpm')
 depends=('openrc' 'gpm')
 makedepends=('artix-appstream-generator')

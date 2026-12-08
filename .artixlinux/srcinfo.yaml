@@ -1,15 +1,13 @@
 ---
-version: 20261204-1
+version: 20261208-1
 pkgbase:
   name: gpm-openrc
   pkgdesc: OpenRC gpm init script
-  pkgver: 20261204
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/gpm-openrc
   arch:
     - any
-  groups:
-    - openrc-system
   license:
     - GPL-2.0-or-later
   makedepends:
