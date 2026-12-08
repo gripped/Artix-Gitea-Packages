@@ -1,15 +1,13 @@
 ---
-version: 20261207-1
+version: 20261208-1
 pkgbase:
   name: espeakup-openrc
   pkgdesc: OpenRC espeakup init script
-  pkgver: 20261207
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/espeakup-openrc
   arch:
     - any
-  groups:
-    - openrc-world
   license:
     - GPL-2.0-or-later
   makedepends:

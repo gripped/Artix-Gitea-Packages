@@ -3,13 +3,12 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=espeakup-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC espeakup init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/espeakup-openrc"
+url='https://gitea.artixlinux.org/packages/espeakup-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'espeakup')
 makedepends=('artix-appstream-generator')
 provides=('init-espeakup')
