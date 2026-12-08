@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: shairport-sync-dinit
+  pkgdesc: dinit service scripts for shairport-sync
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - shairport-sync
+    - dinit
+  provides:
+    - init-shairport-sync
+  conflicts:
+    - init-shairport-sync
+  source:
+    - shairport-sync
+  sha256sums:
+    - a89a1dd1088882193014ea20d70b62b1a222c400f28fd6d108c52c30655ce667
+pkgname:
+  - name: shairport-sync-dinit
+# generated with artixpkg 0.40.1-1-any
