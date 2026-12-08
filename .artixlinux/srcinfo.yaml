@@ -1,9 +1,9 @@
 ---
-version: 2.5.4-1
+version: 2.5.5-1
 pkgbase:
   name: pcsclite
   pkgdesc: PC/SC Architecture smartcard middleware library
-  pkgver: 2.5.4
+  pkgver: 2.5.5
   pkgrel: 1
   url: https://pcsclite.apdu.fr/
   arch:
@@ -31,13 +31,13 @@ pkgbase:
   backup:
     - etc/default/pcscd
   source:
-    - git+https://github.com/LudovicRousseau/PCSC.git?signed#tag=2.5.4
+    - git+https://github.com/LudovicRousseau/PCSC.git?signed#tag=2.5.5
     - pcsclite-sysusers.patch
   validpgpkeys:
     - F5E11B9FFE911146F41D953D78A1B4DFE8F9C57E
   sha256sums:
-    - ca20712dfd41f1384a2a933c34b00f69001ed2a7271e93398c5906fa557301ec
+    - ea3a15257e02680b247e7ad60c4f91c8bd520a112b2fd70539c239607f21556b
     - 0c222b26b3e82c1209644980f1bcfc308e5e787bd1ccdf43a80de321c4bcfdfc
 pkgname:
   - name: pcsclite
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
