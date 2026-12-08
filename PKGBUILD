@@ -3,8 +3,8 @@
 
 pkgname=python-pytoolconfig
 _name=${pkgname#python-}
-pkgver=1.3.1
-pkgrel=4
+pkgver=1.4.0
+pkgrel=1
 pkgdesc="Manage configuration for python tools, such as black and rope."
 arch=('any')
 url="https://github.com/bagel897/pytoolconfig"
@@ -19,7 +19,7 @@ optdepends=(
 	'python-tabulate: for tables in documentation'
 )
 source=("$_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('07eaa7e66f25c9fda089c4f4ac306faea0794f65df9cabd9d4755a6b9e0ed8e3')
+sha256sums=('c390c314c9dfcdd876552273e4fe8b4709ccaeb495785a9b123e81f33db5a5a0')
 
 build() {
 	cd "$_name-$pkgver"
