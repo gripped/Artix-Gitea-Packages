@@ -1,0 +1,28 @@
+---
+version: 20180706-5
+pkgbase:
+  name: stubby-runit
+  pkgdesc: Runit service script for stubby
+  pkgver: 20180706
+  pkgrel: 5
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - runit
+    - stubby
+  provides:
+    - init-stubby
+  conflicts:
+    - init-stubby
+  source:
+    - stubby.run
+  sha256sums:
+    - c3652819d3b78036022ec89b805936a12647924fde6b49c928d601b31798ea06
+pkgname:
+  - name: stubby-runit
+# generated with artixpkg 0.40.1-1-any
