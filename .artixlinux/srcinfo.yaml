@@ -1,0 +1,30 @@
+---
+version: 20211103-4
+pkgbase:
+  name: stunnel-dinit
+  pkgdesc: dinit service scripts for stunnel
+  pkgver: 20211103
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - stunnel
+    - dinit
+  provides:
+    - init-stunnel
+  conflicts:
+    - init-stunnel
+  source:
+    - stunnel
+    - stunnel.script
+  sha256sums:
+    - c808605c0599d6e043bab4290855a9518b3426fe7e40711773bad163fcc67e05
+    - d138a4506abb5c088398a2d241c4dda2fbf03a43b5c18a580c3395101195174e
+pkgname:
+  - name: stunnel-dinit
+# generated with artixpkg 0.40.1-1-any
