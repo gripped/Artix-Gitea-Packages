@@ -1,9 +1,9 @@
 ---
-version: 20261207-1
+version: 20261208-1
 pkgbase:
   name: lxd-openrc
   pkgdesc: lxd OpenRC init
-  pkgver: 20261207
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/lxd-openrc
   arch:
