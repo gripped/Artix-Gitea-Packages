@@ -1,0 +1,28 @@
+---
+version: 20200425-4
+pkgbase:
+  name: strongswan-runit
+  pkgdesc: Runit service script for strongswan
+  pkgver: 20200425
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - strongswan
+    - runit
+  provides:
+    - init-strongswan
+  conflicts:
+    - init-strongswan
+  source:
+    - strongswan.run
+  sha256sums:
+    - e5519ca41b57b5ee19cda98f18ba4c7b0f29718623a79df504dc01c8da5cae83
+pkgname:
+  - name: strongswan-runit
+# generated with artixpkg 0.40.1-1-any
