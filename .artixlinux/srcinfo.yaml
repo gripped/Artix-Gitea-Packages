@@ -1,9 +1,9 @@
 ---
-version: 4.0.8-1
+version: 4.0.9-1
 pkgbase:
   name: libical
   pkgdesc: An open source reference implementation of the icalendar data type and serialization format
-  pkgver: 4.0.8
+  pkgver: 4.0.9
   pkgrel: 1
   url: https://github.com/libical/libical
   arch:
@@ -29,9 +29,9 @@ pkgbase:
     - libstdc++
     - libxml2
   source:
-    - git+https://github.com/libical/libical#tag=v4.0.8
+    - git+https://github.com/libical/libical#tag=v4.0.9
   sha512sums:
-    - adf6d9c248d3f523d94fb3bfac462912306477af7406699341c6175b63bdc64d8c45dc84ded4395840ae3924f3ae63818bef1d6d637b9849b91d92a97f5d1b71
+    - 058c3339338b1fc7f0a116ab0f062734288b43c85637be1d29d925f06835bfc1b25d2a8999442a9d22563954b4686021f906043a3528090c6d1ccf1156a99d98
 pkgname:
   - name: libical
   - name: libical-docs
