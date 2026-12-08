@@ -3,13 +3,12 @@
 # Contributor: Rafli Akmal <rafliakmaltejakusuma@gmail.com>
 
 pkgname=docker-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC docker init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/docker-openrc"
+url='https://gitea.artixlinux.org/packages/docker-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('containerd-openrc' 'docker')
 provides=('init-docker')
 makedepends=('artix-appstream-generator')
