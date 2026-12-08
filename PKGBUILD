@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=wpa_supplicant-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC wpa_supplicant init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/wpa_supplicant-openrc"
+url='https://gitea.artixlinux.org/packages/wpa_supplicant-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-system')
 provides=('init-wpa_supplicant')
 depends=('openrc' 'wpa_supplicant')
 makedepends=('artix-appstream-generator')
