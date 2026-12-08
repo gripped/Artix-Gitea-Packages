@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: boinc-dinit
+  pkgdesc: dinit service scripts for boinc
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - boinc
+    - dinit
+  provides:
+    - init-boinc
+  conflicts:
+    - init-boinc
+  source:
+    - boinc
+  sha256sums:
+    - dbd78b2a88d66aea72a3fa284f239dc573b48414c1688d11735a37ff87b3b7ca
+pkgname:
+  - name: boinc-dinit
+# generated with artixpkg 0.40.1-1-any
