@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=atftp-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC script for atftp"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/atftp-openrc"
+url='https://gitea.artixlinux.org/packages/atftp-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-atftp')
 depends=('openrc' 'atftp')
 makedepends=('artix-appstream-generator')
