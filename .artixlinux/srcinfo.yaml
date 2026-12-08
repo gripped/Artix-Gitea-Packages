@@ -1,0 +1,30 @@
+---
+version: 20230906-2
+pkgbase:
+  name: dovecot-dinit
+  pkgdesc: dinit service scripts for dovecot
+  pkgver: 20230906
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - dovecot
+    - dinit
+  provides:
+    - init-dovecot
+  conflicts:
+    - init-dovecot
+  source:
+    - dovecot
+    - dovecot-pre
+  sha256sums:
+    - cb2cb33d179a93bc1b6ad9b55b9d8e8f1870f0963efee175723ee52486124b82
+    - 4abe52e16cf5df19b8ae9db718e3967ecd54796ca4dad8813e2814fe296c1115
+pkgname:
+  - name: dovecot-dinit
+# generated with artixpkg 0.40.1-1-any
