@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=coturn-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="${pkgname/-openrc//} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/coturn-openrc"
+url='https://gitea.artixlinux.org/packages/coturn-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 makedepends=('artix-appstream-generator')
 depends=('openrc' 'coturn')
 provides=('init-coturn')
