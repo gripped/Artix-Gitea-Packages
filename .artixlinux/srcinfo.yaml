@@ -1,0 +1,30 @@
+---
+version: 20230915-2
+pkgbase:
+  name: prosody-dinit
+  pkgdesc: dinit service scripts for prosody
+  pkgver: 20230915
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - prosody
+    - dinit
+  provides:
+    - init-prosody
+  conflicts:
+    - init-prosody
+  source:
+    - prosody
+    - prosody-pre
+  sha256sums:
+    - 97b5a82692dcef89fd75c0feb3c84125652f6fd030e2b11ed3076c7f6cb5ce0b
+    - 5d321816d00949c20da1f493cd9fc49806eed7eed8b0387e9bc2e0b305edc07e
+pkgname:
+  - name: prosody-dinit
+# generated with artixpkg 0.40.1-1-any
