@@ -4,7 +4,7 @@
 # Contributor: Nate Simon <aurpkg (at natesimon.net)>
 
 pkgname=xapp
-pkgver=3.4.3
+pkgver=3.4.4
 pkgrel=1
 pkgdesc="Common library for X-Apps project"
 arch=(x86_64)
@@ -42,8 +42,8 @@ provides=(xapps)
 conflicts=(xapps)
 replaces=(xapps)
 source=("git+https://github.com/linuxmint/xapp.git#tag=$pkgver")
-sha256sums=('b9e4f2dcdaf4bfde541b67591bb48b9fdfa439e14b0ca6e50dedfb608fb0ba41')
-b2sums=('e9c589c95e0d39b9201e1eda950231a59cd06b5a5bf456ee6cda58bce06c54ee0d6864896c797270c2ecd414e2f5bd62ca5e40821f83c04b86563fdd3d417bcc')
+sha256sums=('98214ddc330f07030ab5b8b37aecdb9e76711cfe51652e01f640a44acc1f6d09')
+b2sums=('dd0ca89d44a516940f7d0a1ed1e36912ef8e8de0214690250b46833bf0e1f4bdff799628c4909aec4f754e0ea857f9d68873962b0d6b1221113197e44fb7deac')
 
 build() {
   artix-meson $pkgname build \
