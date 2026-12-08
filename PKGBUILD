@@ -1,13 +1,12 @@
 # Maintainer: Nathan Owens <ndowens@artixlinux.org>
 
 pkgname=exim-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="${pkgname/-openrc/} OpenRC init"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/exim-openrc"
+url='https://gitea.artixlinux.org/packages/exim-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'exim')
 makedepends=('artix-appstream-generator')
 provides=('init-exim')
