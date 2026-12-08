@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: privoxy-dinit
+  pkgdesc: dinit service scripts for privoxy
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - privoxy
+    - dinit
+  provides:
+    - init-privoxy
+  conflicts:
+    - init-privoxy
+  source:
+    - privoxy
+  sha256sums:
+    - 3093ea61003714f435e33128a13a74a2311a7f2f79df9550650d7913cf6f45c1
+pkgname:
+  - name: privoxy-dinit
+# generated with artixpkg 0.40.1-1-any
