@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=sddm-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC sddm init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/sddm-openrc"
+url='https://gitea.artixlinux.org/packages/sddm-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-displaymanager')
 depends=('sddm' 'openrc')
 makedepends=('artix-appstream-generator')
