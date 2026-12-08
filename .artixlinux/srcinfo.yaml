@@ -1,0 +1,28 @@
+---
+version: 20211025-4
+pkgbase:
+  name: dnscrypt-proxy-dinit
+  pkgdesc: dinit service scripts for dnscrypt-proxy
+  pkgver: 20211025
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - dnscrypt-proxy
+    - dinit
+  provides:
+    - init-dnscrypt-proxy
+  conflicts:
+    - init-dnscrypt-proxy
+  source:
+    - dnscrypt-proxy
+  sha256sums:
+    - 641230e11e495a65318c3575bc8d7dbb95934f304fa06dda2bc42bfc76cd85e1
+pkgname:
+  - name: dnscrypt-proxy-dinit
+# generated with artixpkg 0.40.1-1-any
