@@ -1,15 +1,13 @@
 ---
-version: 20261204-2
+version: 20261208-1
 pkgbase:
   name: lvm2-openrc
   pkgdesc: OpenRC lvm2 init script
-  pkgver: 20261204
-  pkgrel: 2
+  pkgver: 20261208
+  pkgrel: 1
   url: https://gitea.artixlinux.org/packages/lvm2-openrc
   arch:
     - any
-  groups:
-    - openrc-system
   license:
     - GPL-2.0-or-later
   makedepends:
