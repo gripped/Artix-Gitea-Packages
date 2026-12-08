@@ -1,13 +1,12 @@
 # Maintainer: artist for Artix Linux
 
 pkgname=apache-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC apache init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/apache-openrc"
+url='https://gitea.artixlinux.org/packages/apache-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=('init-apache')
 depends=('apache' 'openrc')
 makedepends=('artix-appstream-generator')
