@@ -1,15 +1,13 @@
 ---
-version: 20261205-1
+version: 20261208-1
 pkgbase:
   name: cyrus-sasl-openrc
   pkgdesc: OpenRC cyrus-sasl init script
-  pkgver: 20261205
+  pkgver: 20261208
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/cyrus-sasl-openrc
   arch:
     - any
-  groups:
-    - openrc-world
   license:
     - GPL-2.0-or-later
   makedepends:
