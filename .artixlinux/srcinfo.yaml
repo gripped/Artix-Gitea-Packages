@@ -1,10 +1,10 @@
 ---
-version: 0.2-16
+version: 0.2-17
 pkgbase:
   name: python-fastpbkdf2
   pkgdesc: A faster implementation of PBKDF2
   pkgver: 0.2
-  pkgrel: 16
+  pkgrel: 17
   url: https://github.com/Ayrx/python-fastpbkdf2
   arch:
     - x86_64
@@ -20,11 +20,10 @@ pkgbase:
     - python-wheel
   depends:
     - python-cffi
-    - python-six
   source:
     - git+https://github.com/Ayrx/python-fastpbkdf2.git#tag=v0.2
   sha512sums:
     - 2feea3934cb69cb6fa627d8fe79b3f09b75a5e11c4c9374e860787d5c5a63ad148f024b017de48c9421f25445e76ddb6f42adeb075e6c5bf3e9127c3c2bda673
 pkgname:
   - name: python-fastpbkdf2
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
