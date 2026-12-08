@@ -1,0 +1,28 @@
+---
+version: 20211102-3
+pkgbase:
+  name: sshguard-dinit
+  pkgdesc: dinit service scripts for sshguard
+  pkgver: 20211102
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - sshguard
+    - dinit
+  provides:
+    - init-sshguard
+  conflicts:
+    - init-sshguard
+  source:
+    - sshguard
+  sha256sums:
+    - 0b638e26c174b4e0e66ee5cf68e83c56d078535ffc9f861426a0b1466ad51508
+pkgname:
+  - name: sshguard-dinit
+# generated with artixpkg 0.40.1-1-any
