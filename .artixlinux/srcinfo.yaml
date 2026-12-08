@@ -1,0 +1,30 @@
+---
+version: 20211101-4
+pkgbase:
+  name: dns-over-https-dinit
+  pkgdesc: dinit service scripts for dns-over-https
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - dns-over-https
+    - dinit
+  provides:
+    - init-dns-over-https
+  conflicts:
+    - init-dns-over-https
+  source:
+    - doh-client
+    - doh-server
+  sha256sums:
+    - 80fc800168f7e6acd71b9b2a674189d1f7669e98a53c6cc4c5ad528ea62e1265
+    - 090169184ac7372647f90c05e2ad63a31ee14c2ec5c0b0ac952c4ec15021b26a
+pkgname:
+  - name: dns-over-https-dinit
+# generated with artixpkg 0.40.1-1-any
