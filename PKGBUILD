@@ -3,13 +3,12 @@
 # Contributor: Oscar Campos <damnwidget@artixlinux.org>
 
 pkgname=cpupower-openrc
-pkgver=20261206
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC cpupower init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/cpupower-openrc"
+url='https://gitea.artixlinux.org/packages/cpupower-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 depends=('openrc' 'cpupower')
 makedepends=('artix-appstream-generator')
 provides=('init-cpupower')
