@@ -5,7 +5,7 @@
 
 pkgname=python-openai
 _name=openai-python
-pkgver=3.14.1
+pkgver=3.16.0
 pkgrel=1
 pkgdesc="Python client library for the OpenAI API"
 arch=('any')
@@ -57,7 +57,7 @@ optdepends=(
 source=(
   "git+${url}.git#tag=v${pkgver}"
 )
-b2sums=('dc758fa776a4e6fdab9c6b6fe79effb6889aba7dc8736eb5de4bd340767606d22f5ae9d2594bbd9dc587bbf6061661a21bc5e4f5fccd8e8cde7e9027df4227b4')
+b2sums=('e43d0720f8a073dcf1729e82331ec9c5609f46901d2d2b1fef90471f533acfbcd8c24429b275dcaa66b8dc1991110b4d37d72da95556c259185e5553842fb8dd')
 
 build() {
   cd "${_name}"
@@ -79,7 +79,9 @@ check() {
   # Randomly generated mock API key
   export OPENAI_API_KEY=sk-dBAe8c5a9bc4294cca9bed292cd61e0ff9030bB94647adfb
   # websockets >= 16 follows sync redirects; upstream supports < 16.
+  # The sync connection deprecation is fixed upstream in https://github.com/openai/openai-python/pull/4359.
   pytest -W ignore::DeprecationWarning:pytest_asyncio.plugin \
+    -W 'ignore:connect() must be used as a context manager:DeprecationWarning' \
     --deselect tests/lib/chat/test_completions.py::test_parse_method_in_sync \
     --deselect tests/lib/chat/test_completions_streaming.py::test_stream_method_in_sync \
     --deselect tests/lib/test_assistants.py::test_create_and_run_poll_method_definition_in_sync \
