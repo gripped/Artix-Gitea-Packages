@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: postgrey-dinit
+  pkgdesc: dinit service scripts for postgrey
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - postgrey
+    - dinit
+  provides:
+    - init-postgrey
+  conflicts:
+    - init-postgrey
+  source:
+    - postgrey
+  sha256sums:
+    - 1a7fefbc3b169a7970fab1d0fef9688fc43728cbf3a581e1b9f92cbd38f7bfc6
+pkgname:
+  - name: postgrey-dinit
+# generated with artixpkg 0.40.1-1-any
