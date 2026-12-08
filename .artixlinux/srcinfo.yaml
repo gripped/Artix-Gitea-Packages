@@ -1,0 +1,31 @@
+---
+version: 20211025-4
+pkgbase:
+  name: openntpd-dinit
+  pkgdesc: dinit service scripts for openntpd
+  pkgver: 20211025
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - openntpd
+    - dinit
+  provides:
+    - init-openntpd
+    - init-timed
+  conflicts:
+    - init-openntpd
+    - init-timed
+    - ntp
+  source:
+    - ntpd
+  sha256sums:
+    - bd2658aebb50886d3b5a5e78f683d0348b366805bfa39e9c0b7602206dc045fa
+pkgname:
+  - name: openntpd-dinit
+# generated with artixpkg 0.40.1-1-any
