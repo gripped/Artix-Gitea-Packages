@@ -3,11 +3,11 @@
 _alpm_tag=3.0
 
 pkgname=dbus-openrc
-pkgver=20261204
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC dbus init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/dbus-openrc"
+url='https://gitea.artixlinux.org/packages/dbus-openrc'
 license=('GPL-2.0-or-later')
 depends=(
     'dbus'
