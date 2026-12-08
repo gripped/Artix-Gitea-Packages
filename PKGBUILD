@@ -3,14 +3,14 @@
 
 pkgbase=pipewire-openrc
 pkgname=(pipewire-openrc pipewire-pulse-openrc)
-pkgver=20260426
-pkgrel=2
+pkgver=20261208
+pkgrel=1
 pkgdesc="openrc user service script for pipewire"
 arch=('any')
-url="https://artixlinux.org"
-groups=('openrc-world')
+url='https://gitea.artixlinux.org/packages/pipewire-openrc'
 license=('GPL-2.0-or-later')
 makedepends=(
+    'artix-appstream-generator'
     'avahi-openrc'
     'dbus-openrc'
     'pipewire'
@@ -29,6 +29,8 @@ package_pipewire-openrc() {
     )
 
     install -Dm755 pipewire.user.initd "$pkgdir"/etc/user/init.d/pipewire
+
+    artix-appstream-generator pipewire openrc "${pkgdir}/usr/share/metainfo"
 }
 
 package_pipewire-pulse-openrc() {
@@ -39,4 +41,6 @@ package_pipewire-pulse-openrc() {
     )
 
     install -Dm755 pipewire-pulse.user.initd "$pkgdir"/etc/user/init.d/pipewire-pulse
+
+    artix-appstream-generator pipewire-pulse openrc "${pkgdir}/usr/share/metainfo"
 }

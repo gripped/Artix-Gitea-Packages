@@ -1,18 +1,17 @@
 ---
-version: 20260426-2
+version: 20261208-1
 pkgbase:
   name: pipewire-openrc
   pkgdesc: openrc user service script for pipewire
-  pkgver: 20260426
-  pkgrel: 2
-  url: https://artixlinux.org
+  pkgver: 20261208
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/pipewire-openrc
   arch:
     - any
-  groups:
-    - openrc-world
   license:
     - GPL-2.0-or-later
   makedepends:
+    - artix-appstream-generator
     - avahi-openrc
     - dbus-openrc
     - pipewire
@@ -33,4 +32,4 @@ pkgname:
       - pipewire-openrc
       - pipewire-pulse
       - avahi-openrc
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
