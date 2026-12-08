@@ -1,0 +1,28 @@
+---
+version: 20211102-4
+pkgbase:
+  name: knot-dinit
+  pkgdesc: dinit service scripts for knot
+  pkgver: 20211102
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - knot
+    - dinit
+  provides:
+    - init-knot
+  conflicts:
+    - init-knot
+  source:
+    - knotd
+  sha256sums:
+    - 7eb22b14a01f5b6ec6268ff86f9de661e8e8aaaf3e0b12efb7f502cb60772ede
+pkgname:
+  - name: knot-dinit
+# generated with artixpkg 0.40.1-1-any
