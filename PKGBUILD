@@ -2,16 +2,22 @@
 
 pkgname=python-ddt
 pkgver=1.7.2
-pkgrel=5
+pkgrel=6
 pkgdesc="Data-Driven/Decorated Tests"
 arch=('any')
 license=('MIT')
 url="https://github.com/txels/ddt"
 depends=('python')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel')
-checkdepends=('python-pytest' 'python-aiounittest' 'python-six' 'python-yaml')
+checkdepends=('python-pytest' 'python-aiounittest' 'python-yaml')
 source=("git+https://github.com/txels/ddt.git#tag=$pkgver")
 sha512sums=('d4c93fcb3fb44c265a5cf879d5bf90f46049960a6ec7e263e1f2b91f767934b92bd1f7168158e89c3b08fc22376eed3d4e4d2b22f743c8b582b9a0fd0f2647b5')
+
+prepare() {
+  cd ddt
+  # Remove python-six dependency
+  git cherry-pick -n 08e9d4585149c824867ba5c2fe363ee2187052f8
+}
 
 build() {
   cd ddt
