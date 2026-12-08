@@ -1,7 +1,7 @@
 # Maintainer: nous@artixlinux.org
 
 pkgname=fail2ban-openrc
-pkgver=20261207
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC fail2ban init script"
 arch=('any')
