@@ -1,0 +1,28 @@
+---
+version: 20210407-2
+pkgbase:
+  name: opensips-runit
+  pkgdesc: Runit service script for opensips
+  pkgver: 20210407
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - opensips
+    - runit
+  provides:
+    - init-opensips
+  conflicts:
+    - init-opensips
+  source:
+    - opensips.run
+  sha256sums:
+    - 147b1da3f87f05d6ed25afc23189470ffbebca702e5e6fff1499fc23217f2aaf
+pkgname:
+  - name: opensips-runit
+# generated with artixpkg 0.40.1-1-any
