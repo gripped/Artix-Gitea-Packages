@@ -1,13 +1,12 @@
 # Maintainer: artoo <artoo@artixlinux.org>
 
 pkgname=gitea-runner-openrc
-pkgver=20261205
+pkgver=20261208
 pkgrel=1
 pkgdesc="OpenRC gitea-runner init script"
 arch=('any')
-url="https://gitea.artixlinux.org/packages/gitea-runner-openrc"
+url='https://gitea.artixlinux.org/packages/gitea-runner-openrc'
 license=('GPL-2.0-or-later')
-groups=('openrc-world')
 provides=(
     'init-gitea-runner'
     'init-act-runner'
