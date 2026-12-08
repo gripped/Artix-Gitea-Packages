@@ -1,0 +1,28 @@
+---
+version: 20201004-2
+pkgbase:
+  name: grafana-runit
+  pkgdesc: Runit service script for grafana
+  pkgver: 20201004
+  pkgrel: 2
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD
+  depends:
+    - grafana
+    - runit
+  provides:
+    - init-grafana
+  conflicts:
+    - init-grafana
+  source:
+    - grafana.run
+  sha256sums:
+    - 25d37e6838548be568e3f897fc0c48b68c1d6707162fa574ca07889ae1e5acfe
+pkgname:
+  - name: grafana-runit
+# generated with artixpkg 0.40.1-1-any
