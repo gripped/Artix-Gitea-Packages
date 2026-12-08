@@ -1,0 +1,28 @@
+---
+version: 20220424-3
+pkgbase:
+  name: fcgiwrap-dinit
+  pkgdesc: dinit service scripts for fcgiwrap
+  pkgver: 20220424
+  pkgrel: 3
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - fcgiwrap
+    - dinit
+  provides:
+    - init-fcgiwrap
+  conflicts:
+    - init-fcgiwrap
+  source:
+    - fcgiwrap
+  sha256sums:
+    - f28c5da1695a4097232ef74df4d4cf5f69dc1659b59e2f7c4eeafdb643c8962e
+pkgname:
+  - name: fcgiwrap-dinit
+# generated with artixpkg 0.40.1-1-any
