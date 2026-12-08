@@ -12,7 +12,7 @@ pkgdesc="Firefox ESR fork with increased security, privacy, and customizability"
 url="https://konform-browser.codeberg.page"
 _l10n_commit=2727528d7a299d3d8f6d1b4f5cbbcb23a4c848c7
 
-pkgver=153.9.0.100rc2
+pkgver=153.9.0.100rc3
 
 pkgrel=1
 _ffbuild=1
@@ -139,7 +139,7 @@ source=(
   "${__pkgname}.desktop"
   "default192x192.png"
 )
-sha256sums=('3bc7ae98c18995d7100820c189586f6c628cfdba2fe6ab0f7197d30bbf918dc8'
+sha256sums=('0e499ad5f49744bc3c7bb376a1190dd595d35eb5034450eae4e1caf494b58696'
             'ddfc6ee6a3c1ee1af70630a09e1273325dfaec3de3ee42dd56e0c5397b04fd56'
             'SKIP'
             '8c3a8581a4a5974d60afbe2d84e402da13da03a68ab66beb6eeee23f18cf68f4'
