@@ -10,7 +10,7 @@
 
 pkgname=nodejs
 pkgver=26.14.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Evented I/O for V8 javascript ("Current" release)'
 arch=('x86_64')
 url='https://nodejs.org/'
@@ -121,7 +121,8 @@ check() {
   # https://github.com/nodejs/node/issues/63914
   rm test/parallel/test-snapshot-reproducible.js
 
-  make test-only
+  # Several REPL tests assume a non-dumb terminal (TERM=dumb makes readline skip line splitting)
+  env -u TERM make test-only
 }
 
 package() {
