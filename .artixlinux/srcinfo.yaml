@@ -1,0 +1,28 @@
+---
+version: 20211101-4
+pkgbase:
+  name: coturn-dinit
+  pkgdesc: dinit service scripts for coturn
+  pkgver: 20211101
+  pkgrel: 4
+  url: https://artixlinux.org
+  arch:
+    - any
+  groups:
+    - dinit-world
+  license:
+    - BSD
+  depends:
+    - coturn
+    - dinit
+  provides:
+    - init-coturn
+  conflicts:
+    - init-coturn
+  source:
+    - coturn
+  sha256sums:
+    - 69e5ef6d46d7d5a6cf9666bd55b86a5e8415cdd2641bcbb5990533e49472247e
+pkgname:
+  - name: coturn-dinit
+# generated with artixpkg 0.40.1-1-any
