@@ -3,13 +3,13 @@
 # Contributor: Eric Bélanger <eric@archlinux.org>
 
 pkgname=gajim
-pkgver=2.7.0
-pkgrel=1.1
+pkgver=2.8.0
+pkgrel=1
 pkgdesc="Full featured and easy to use XMPP (Jabber) client"
 url="https://gajim.org/"
 arch=('any')
 license=('GPL-3.0-only')
-depends=('gtk4' 'gtksourceview5' 'gstreamer' 'libadwaita' 'python-cairo' 'python-gobject' 'python-keyring' 'python-nbxmpp' 'python-cryptography' 'python-precis_i18n' 'python-css-parser' 'python-distro' 'hicolor-icon-theme' 'python-pillow' 'python-gssapi' 'python-netifaces' 'python-qrcode' 'python-omemo-dr' 'python-packaging' 'pango' 'sqlite' 'python-sqlalchemy' 'python-emoji' 'python-httpx2' 'python-truststore' 'python-h2' 'python-socksio' 'emoji-font' 'python-pysequoia')
+depends=('gtk4' 'glycin-gtk4' 'gtksourceview5' 'gstreamer' 'libadwaita' 'python-cairo' 'python-gobject' 'python-keyring' 'python-nbxmpp' 'python-cryptography' 'python-precis_i18n' 'python-css-parser' 'python-distro' 'hicolor-icon-theme' 'python-pillow' 'python-gssapi' 'python-netifaces' 'python-qrcode' 'python-omemo-dr' 'python-packaging' 'pango' 'sqlite' 'python-sqlalchemy' 'python-httpx2' 'python-truststore' 'python-h2' 'python-socksio' 'emoji-font' 'python-pysequoia')
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools')
 optdepends=('python-dbus: to have gajim-remote working'
             'python-sentry_sdk: for Sentry error reporting (users decide whether to send reports or not)'
@@ -27,8 +27,8 @@ optdepends=('python-dbus: to have gajim-remote working'
             'libxss: for idle time checking on X11'
             'python-gpgme: encrypting chat messages with OpenPGP')
 source=("https://gitlab.com/gajim/gajim/-/archive/${pkgver}/gajim-${pkgver}.tar.gz")
-sha512sums=('a6082e9911da2621c51b8f40447ffa0d73f596106df9c5fcf554aa1777fa457aa122c75dd40c1b69669edd68a65b56f03661e5a71db4f34866ce0e108d16d4f8')
-b2sums=('963c7e05b69c83274b6a98a0cefff398c66edd5b9c7695a94972015714081a8415c0ab679c5d8c44922337bd74a55a7477ff37343eee3f8006b1f8593d1be1e1')
+sha512sums=('7dbcc0a24951eeb938f4f2e7df967dcbe9d429d4948a36664a93e9c74404a5c6e864b4dad1e902af7ca43c2157174c8b07f5fc2c6e8fd437d35e1315aaa50eac')
+b2sums=('fbabc8c4cde3bd7a54525aa07ad53f69d2d3df6d2e1c6ea21d8e6278b94275c1a2ded43b8bd3d338cf2ad8eca994b1bf0ecfe5e1c26c7abcde8515a400b240a1')
 
 
 build() {
@@ -39,11 +39,11 @@ build() {
 
 check() {
 	cd "${pkgname}-${pkgver}"
-	# python -m installer --destdir=tmp_install dist/*.whl
-	# local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
-	# export PATH="$PWD/tmp_install/usr/bin:$PATH"
-	# export PYTHONPATH="$PWD/tmp_install/$site_packages"
-	# python -m unittest discover -s tests
+	python -m installer --destdir=tmp_install dist/*.whl
+	local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
+	export PATH="$PWD/tmp_install/usr/bin:$PATH"
+	export PYTHONPATH="$PWD/tmp_install/$site_packages"
+	python -m unittest discover -s tests
 }
 
 package() {
