@@ -4,9 +4,9 @@
 # Contributor: Alucryd <alucryd at gmail dot com>
 
 pkgname=android-tools
-pkgver=37.0.0.p1
+pkgver=37.0.1
 _tag="${pkgver/.p/p}"
-pkgrel=2
+pkgrel=1
 pkgdesc='Android platform tools'
 arch=(x86_64)
 url='https://developer.android.com/tools'
@@ -16,7 +16,7 @@ makedepends=(corrosion cmake gtest ninja)
 optdepends=('python: {mk,unpack_,repack_}bootimg and mkdtboimg support'
 	    'android-udev: optional additional device udev rules')
 source=(https://github.com/nmeum/android-tools/releases/download/${_tag}/android-tools-${_tag}.tar.xz)
-sha256sums=('2c6de1abe16b211c7d9f59276217e14fd9e0e18b20e331d3c84358f5dffd576e')
+sha256sums=('bf9647dd9cdfebf9540765c075c002b4a562bae911d226ef47be4db38a37cc03')
 
 build() {
 	cd "android-tools-${_tag}"
