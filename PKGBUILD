@@ -3,7 +3,7 @@
 # Contributor: Tobias Powalowski <tpowa@archlinux.org>
 
 pkgname=libindi
-pkgver=2.2.6
+pkgver=2.2.6.1
 pkgrel=1
 pkgdesc='A distributed control protocol designed to operate astronomical instrumentation'
 url='https://www.indilib.org/index.php?title=Main_Page'
@@ -31,7 +31,7 @@ makedepends=(cmake
              qt6-base)
 optdepends=('qt6-base: Qt client library')
 source=(git+https://github.com/indilib/indi#tag=v$pkgver)
-sha256sums=('1de701ff8c5780e822741e935c2ea96c47039688b5bb8ec12ec9e46896ea8dc2')
+sha256sums=('de5e2a4c9d3703b6ac85200f372062de37f7f5ef9535b8fd25834a327dfd4726')
 
 prepare() {
   git -C indi cherry-pick -n bf77bd1c26c268e5973cace1dc21807b42148539 # Fix build
