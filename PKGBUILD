@@ -7,14 +7,13 @@
 
 pkgbase=nvidia-580xx-utils
 pkgname=('nvidia-580xx-utils' 'opencl-nvidia-580xx' 'nvidia-580xx-dkms')
-pkgver=580.196.07
+pkgver=580.196.11
 pkgrel=1
 arch=('x86_64')
 url="http://www.nvidia.com/"
 license=('custom')
 options=('!strip')
 _pkg="NVIDIA-Linux-x86_64-${pkgver}"
-_pkg_open="NVIDIA-kernel-module-source-${pkgver}"
 source=('nvidia-drm-outputclass.conf'
         'nvidia-utils.sysusers'
         'nvidia.rules'
@@ -23,6 +22,7 @@ source=('nvidia-drm-outputclass.conf'
         "https://download.nvidia.com/XFree86/Linux-x86_64/${pkgver}/${_pkg}.run"
         '0001-Enable-atomic-kernel-modesetting-by-default.patch'
         '0002-Fix-hardware-cursor-crash.patch'
+        '0005-uvm-Guard-bottom-half-queue-flush-on-suspend.patch'
         'limit-vram-usage'
         'nvidia-sleep.patch')
 
@@ -31,9 +31,10 @@ sha256sums=('be99ff3def641bb900c2486cce96530394c5dc60548fc4642f19d3a4c784134d'
             '0e54249a7754b668b436f0f7aa7e95fff68edbb12a93dbee4660e09a8c695f84'
             'ca8a5fdb8ea9ad868d3313fa00b1d4eec5272c4369f84f7e711e1e70a5358f9e'
             'd9e4e7750b2c42a16a3669c3f1e68b97e4f50105b8e1e5b65b8e5f3bbbc903aa'
-            '0aab0518db53cf73c412dc7f32bbc850ca95e839d8923d0de4bff42c1c9169ce'
+            'ffc99e852d31cc0d01d246a35374c8ff18035b4adb328ead4cd06ef878dac57e'
             '163c57160cc1033020680f638b44ebd94b496152dcd8951e87d5077d4d5c2009'
             'c1a1cf05dd12efd67858180461ad97a6ebe206b55b56df207854b322ce734613'
+            'e5ed3b47e03065115b1dcb82f45b7f4f64fa7739570e563ceaf1338f5835c564'
             'b14f7a65359c05c373ddfc750cd4cf086a48e815489d93ad5cbe1dbf84bf8f5a'
             'd728f5c200d7efbe12f5b4d2d2854da763c73b90d4a1d0ca86ee28d0561522e2')
 
@@ -65,6 +66,12 @@ prepare() {
 
     # Fix system sleep
     patch -Np1 -i "${srcdir}/nvidia-sleep.patch" -d "${srcdir}/${_pkg}/systemd/system-sleep"
+
+    # Fix nvidia_uvm NULL pointer dereference on suspend on GPUs without
+    # replayable fault support (Maxwell)
+    # https://github.com/NVIDIA/open-gpu-kernel-modules/pull/1340
+    # https://github.com/CachyOS/CachyOS-PKGBUILDS/issues/1764
+    patch -Np1 -i "${srcdir}/0005-uvm-Guard-bottom-half-queue-flush-on-suspend.patch" -d "${srcdir}/${_pkg}/kernel"
 
     shopt -s globstar
     for conf in "${srcdir}"/**/dkms.conf; do

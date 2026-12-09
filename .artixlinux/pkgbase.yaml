@@ -1,12 +1,12 @@
 ---
 team: galaxy
 actions:
-  addRepo: galaxy
-  removeRepo: world
-  triggersBuild: false
+  addRepo: galaxy-gremlins
+  removeRepo: null
+  triggersBuild: true
   triggersRebuild: false
   triggersRepoAdd: true
-  triggersRepoRemove: true
+  triggersRepoRemove: false
   triggersNoCheck: false
 repos:
   system-goblins:
@@ -50,8 +50,11 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
-    version: null
-    packages: []
+    version: 580.196.11-1
+    packages:
+      - nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst
+      - opencl-nvidia-580xx-580.196.11-1-x86_64.pkg.tar.zst
+      - nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst
     debug: []
   galaxy:
     version: 580.196.07-1
