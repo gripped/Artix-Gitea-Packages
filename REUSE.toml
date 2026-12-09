@@ -24,6 +24,7 @@ SPDX-License-Identifier = "0BSD"
 [[annotations]]
 path = [
     "*.patch",
+    "*.diff",
 ]
 SPDX-FileCopyrightText = "gssproxy contributors"
 SPDX-License-Identifier = "MIT"

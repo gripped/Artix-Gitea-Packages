@@ -3,7 +3,7 @@
 
 pkgname=gssproxy
 pkgver=0.9.3
-pkgrel=1
+pkgrel=2
 pkgdesc="GSSAPI Proxy"
 arch=(x86_64)
 url="https://github.com/gssapi/gssproxy"
@@ -14,12 +14,15 @@ makedepends=('libxslt' 'docbook-xsl' 'doxygen'  'po4a')
 options=('emptydirs' 'makeflags')
 backup=(etc/gssproxy/{gssproxy,24-nfs-server,80-httpd,99-network-fs-clients}.conf
         etc/gss/mech.d/proxymech.conf)
-source=(https://github.com/gssapi/gssproxy/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz)
+source=(https://github.com/gssapi/gssproxy/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz
+        git_fixes.patch)
 # https://github.com/gssapi/gssproxy/releases/download/v0.9.3/gssproxy-0.9.3.tar.gz.sha512sum.txt
-sha512sums=('c5947eb7af4944d766cf9cff196d05ffc567e5162ffde36a5adaa7d147097709071e003748d4bb6396282ff8c7436863b8fb7863aad973ac7a9cd86856f2c0e6')
+sha512sums=('c5947eb7af4944d766cf9cff196d05ffc567e5162ffde36a5adaa7d147097709071e003748d4bb6396282ff8c7436863b8fb7863aad973ac7a9cd86856f2c0e6'
+            '51d9e92756e4d4247234ee6dfb5d781900ca62a1f8ed7173d51ec3070cd4a600408452589ca45a91daaa3f98dcf1ad76f3afacec17f301b958271fc4ddd34421')
 
 prepare() {
   cd "$srcdir/gssproxy-$pkgver"
+  patch -Np1 -i ../git_fixes.patch
   autoreconf -vfi
 }
 
