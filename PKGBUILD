@@ -8,7 +8,7 @@ pkgbase=cuda
 # nvidia-utils as otherwise we'll get stuff such as #7.
 # See the release notes for requirements:
 # https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html#cuda-driver
-pkgver=13.5.0
+pkgver=13.5.1
 pkgrel=1
 pkgdesc="NVIDIA's GPU programming toolkit"
 arch=(x86_64 aarch64)
@@ -85,8 +85,8 @@ sha512sums=('93a52c9d1272aafc04ba07a74a41c1c3b3722107048cc1b40409406b4c9ba76cda8
             '5df94583c7d082045fffb5c055b163b5242e7975d4de19e334c2d4b2e0e8caf8a930a5ff82b800f54d45ac53d9be0044afd893fb649b461594981693a5256836'
             '200b23fa74c486a3b1d003d3326163a7d2318dd3a02a0fe488fef3c4ae713cd0dac251b751edc723696fb3d04d4e5f2c11d3b68a0b5f4621388ca28a387ba421'
             '0a49ce7972ac24ac1f1bd229a4fad3a37747d3e8123c4c1c4521c19fbc308b85f3ee6bf8fbee420aac2335c57aa6b524c20277c59abd7202590144f7ed79c24a')
-sha512sums_x86_64=('cb055f6df85d34c85c3f752a3be96e496398d42f88f93ad8c3f83dacf75b14719853acb3aedc64233bf002f39eb3699d77e3d017dcba16ccb483851ae184e272')
-sha512sums_aarch64=('a8166b6440e8770bc8d7deb097a2be5aeb28654f345066c774bcf63e983cbd11f2edcd264cc393cf98b45b4eab5dee290336cd70bc069f9185f7f1f22c07f67c')
+sha512sums_x86_64=('8065e1affc1c0dc74e18a4e9990dda92585944791e02a9e62083dcd85f7d8677905b11bebc9bff691912746c33cec5aec48a41fc8f27c1c342856a4945429697')
+sha512sums_aarch64=('27b1b84df4d978f32feff055a925c03c94154b3c2104012b30e3802a275fb54b6dec27c09a90b57ac822b60ed6cb284257d1e247d5419a3a5c30a2ebe4bbc3ae')
 
 prepare() {
   sh cuda_${pkgver}_linux*.run --target "${srcdir}" --noexec
