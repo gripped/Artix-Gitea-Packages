@@ -1,7 +1,7 @@
 # Maintainer: Jakub Klinkovský <lahwaacz at archlinux dot org>
 
 pkgname=nsight-compute
-pkgver=2026.4.0.10
+pkgver=2026.4.1.3
 pkgrel=1
 pkgdesc="Interactive profiler for NVIDIA CUDA and OptiX"
 arch=(x86_64 aarch64)
@@ -49,8 +49,8 @@ source_x86_64=(https://developer.download.nvidia.com/compute/cuda/redist/${pkgna
 source_aarch64=(https://developer.download.nvidia.com/compute/cuda/redist/${pkgname/-/_}/linux-sbsa/${pkgname/-/_}-linux-sbsa-$pkgver-archive.tar.xz)
 source=(nsight-compute.desktop)
 b2sums=('9d31d1e3a8fed40b90cdf5871bd78231e92fae0b13ef66f420677efe7a9b1a6b94b9b83cc9ad1eed29f7eb4db88f3c03383a28da7cc6f811984efa7123ef412b')
-b2sums_x86_64=('d631e2d572ecf631fdfed65ec365a4b4b9adbb18ac4aa7535d53530dd3b905dfa4377a1080e0d4246ef35d8ec36a2bb0a898839ee4ca749c3e15b1f37d8d282f')
-b2sums_aarch64=('291cfdcec0eea1908c4317316a926ffb53f1231802bb166e199a671efef5597f1a7558787f8ec4d0cfe300c815ebaef8d0b392ae55236e771b84e492d5e343eb')
+b2sums_x86_64=('8b3147688b11fcb21e092e3616e7897817be0e5bf01eab85a6b56100bd4152905c1bb056cffbd9c8220938c008e2f44d765c4e0a395bcdcecc63e7318f7f845f')
+b2sums_aarch64=('2222d5898ad891e745a6972364a8c04c19469ef69de83d24608b09ec08256c3acb4a31b315bd3c6ab5f7d4591aba5b4b8db82484c236d7c89622d40b9d2d13db')
 
 prepare()
 {
