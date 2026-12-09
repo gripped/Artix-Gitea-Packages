@@ -1,10 +1,10 @@
 ---
-version: 1.70-2
+version: 1.71-1
 pkgbase:
   name: perl-scalar-list-utils
   pkgdesc: A selection of general-utility list subroutines
-  pkgver: 1.70
-  pkgrel: 2
+  pkgver: 1.71
+  pkgrel: 1
   url: https://metacpan.org/release/Scalar-List-Utils
   arch:
     - x86_64
@@ -16,9 +16,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - https://search.cpan.org/CPAN/authors/id/P/PE/PEVANS/Scalar-List-Utils-1.70.tar.gz
+    - https://search.cpan.org/CPAN/authors/id/P/PE/PEVANS/Scalar-List-Utils-1.71.tar.gz
   sha256sums:
-    - e0cc03f9fe3565cdf4d6102654f87bba3bca2d8ff989da38307e857d0ae3c886
+    - 62e4fb2e1d9d34de013a024804273c22a0dcc95bb47f8e0a7109a4027ea6eda6
 pkgname:
   - name: perl-scalar-list-utils
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
