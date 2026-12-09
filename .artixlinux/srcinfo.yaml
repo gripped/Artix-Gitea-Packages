@@ -1,9 +1,9 @@
 ---
-version: 3.8.0-1
+version: 3.8.1-1
 pkgbase:
   name: frei0r-plugins
   pkgdesc: Collection of video effect plugins
-  pkgver: 3.8.0
+  pkgver: 3.8.1
   pkgrel: 1
   url: https://frei0r.dyne.org/
   arch:
@@ -22,11 +22,11 @@ pkgbase:
     - libstdc++
     - opencv
   source:
-    - git+https://github.com/dyne/frei0r#tag=v3.8.0
+    - git+https://github.com/dyne/frei0r#tag=v3.8.1
   validpgpkeys:
     - 6113D89CA825C5CEDD02C87273B35DA54ACB7D10
   sha256sums:
-    - 7ce04623e41d6aa16395f5fd917e6b2f8e1eadda54f8ae77f8a55916c9eb24d6
+    - e22ca1bf7bb052bd3732a1036ef966d3d2fc5956ba12583ad39055072bd14616
 pkgname:
   - name: frei0r-plugins
 # generated with artixpkg 0.40.1-1-any
