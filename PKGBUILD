@@ -6,7 +6,7 @@
 # Contributor: Kaos < gianlucaatlas dot gmail dot com >
 
 pkgname=('lib32-sqlite')
-pkgver=3.54.0
+pkgver=3.55.0
 _srcver=$(echo "$pkgver" | awk -F. '{ printf "%d%02d%02d00", $1, $2, $3 }')
 pkgrel=1
 pkgdesc="A C library that implements an SQL database engine (32-bit)"
@@ -18,7 +18,7 @@ options=('!emptydirs')
 source=(https://www.sqlite.org/2026/sqlite-src-${_srcver}.zip
         license.txt)
 # upstream now switched to sha3sums - currently not supported by makepkg
-sha256sums=('8847659821e0c5116bd14a94644c82ba932b2d9a05ac81af2e34af814aad7c58'
+sha256sums=('253298b330bb5c78035db3334610b7aad3f03f92f6079a667ab22d58e3c91a8f'
             '4e57d9ac979f1c9872e69799c2597eeef4c6ce7224f3ede0bf9dc8d217b1e65d')
 
 prepare() {
