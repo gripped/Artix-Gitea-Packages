@@ -5,7 +5,7 @@
 # Contributor: Florian Hahn <flo@fhahn.com>
 
 pkgname=neovim
-pkgver=0.12.7
+pkgver=0.13.0
 pkgrel=1
 pkgdesc='Fork of Vim aiming to improve user experience, plugins, and GUIs'
 arch=(x86_64)
@@ -56,7 +56,7 @@ source=(
   "git+https://github.com/neovim/neovim.git#tag=v$pkgver"
   nvimdoc{,.hook}
 )
-sha512sums=('350ecd59a6a0c9368bb4560812c6b5691bc29a3c42e9e7c3c1f9fce36f3f8b62e8e42cb133791a5d1225175c8286b41d657ed60ce368296abc4aafe86ca5ca18'
+sha512sums=('72edd9d24bfa31c49daf704289600a034a92973b8ccf777c76d30dd0d5a36efcc954846d713843c423442c05311b62fa8ddb07d2b583c27937fe09a726dfff6c'
             '22662462c823de243599cdd3483e46ade4ab59b219e907468d34c18e584fe7477548e357ee2ce56bb098cf54b770b108a3511703dd486f0774a65c84af78f6aa'
             '3c6ee1e4646d09c164a2212f9e4d2f53158ff32911b0972e060a395a8d4685334574a7ede995a81680dcc0750cd3327a78beb7904a4bb326b2399d79a8b12d5e')
 
@@ -90,8 +90,8 @@ package() {
   DESTDIR="${pkgdir}" cmake --install build
 
   install -Dm644 LICENSE.txt -t "${pkgdir}"/usr/share/licenses/${pkgname}/
-  install -Dm644 runtime/nvim.desktop -t "${pkgdir}"/usr/share/applications/
-  install -Dm644 runtime/nvim.appdata.xml -t "${pkgdir}"/usr/share/metainfo/
+  install -Dm644 runtime/org.neovim.nvim.desktop -t "${pkgdir}"/usr/share/applications/
+  install -Dm644 runtime/org.neovim.nvim.appdata.xml -t "${pkgdir}"/usr/share/metainfo/
   install -Dm644 runtime/nvim.png -t "${pkgdir}"/usr/share/pixmaps/
 
   # Tree-sitter grammars are packaged separately and installed into
