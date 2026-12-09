@@ -7,7 +7,7 @@ pkgname=librewolf
 # The pkgver should always ends with a trailing ".0" for "round" release, so "155.0_1" should instead be "155.0.0_1" for instance
 # Otherwise, we will face version comparison issues: "warning: librewolf: local (154.0_2-1) is newer than extra-testing (154.0.1_2-1)"
 # We therefore "re-compute" the pkgver to match the actual upstream version scheme in the custom _pkgver variable, see README.md for more details
-pkgver=161.0.1_1
+pkgver=162.0.0_1
 # Extract the first part of the pkgver, this represents the Firefox release this LibreWolf release is based on
 _firefoxver="${pkgver%_*}"
 # Remove any trailing ".0" to match the real Firefox version, as "round" Firefox releases actually doesn't contain it,
@@ -99,7 +99,7 @@ source=(
   $pkgname.desktop
 )
 
-sha256sums=('2100e25450eac88c9bd80ac5ef70fd565ecca2f7b43bd8daea81c89cf5bbeb27'
+sha256sums=('a19a267b051e6f249454f95ef4d674e2a37d63656fe31a34f1cad66de8aa9834'
             'SKIP'
             '3d6ac59ae9d5ba4c9fe15f95c1338fa68214dec6119f8432336403e3be50f8ae')
 
