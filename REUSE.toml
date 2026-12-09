@@ -37,7 +37,7 @@ SPDX-License-Identifier = "0BSD"
 
 [[annotations]]
 path = [
-    "percona-server-9.7.2-openssl-4.patch",
+    "percona-server-9.7.4-openssl-4.patch",
 ]
 SPDX-FileCopyrightText = "Oracle and/or its affiliates"
 SPDX-License-Identifier = "GPL-2.0-only"

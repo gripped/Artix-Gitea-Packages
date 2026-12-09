@@ -1,9 +1,9 @@
 ---
-version: 9.7.2_3-2
+version: 9.7.4_4-1
 pkgbase:
   name: percona-server
-  pkgver: 9.7.2_3
-  pkgrel: 2
+  pkgver: 9.7.4_4
+  pkgrel: 1
   url: https://www.percona.com/software/mysql-database/percona-server
   arch:
     - x86_64
@@ -27,19 +27,19 @@ pkgbase:
     - protobuf
     - editline
   source:
-    - https://www.percona.com/downloads/Percona-Server-9.7/Percona-Server-9.7.2-3/source/tarball/percona-server-9.7.2-3.tar.gz
+    - https://www.percona.com/downloads/Percona-Server-9.7/Percona-Server-9.7.4-4/source/tarball/percona-server-9.7.4-4.tar.gz
     - gcc-14.patch
     - my.cnf
     - mysql-user.conf
     - mysqlrouter-user.conf
-    - percona-server-9.7.2-openssl-4.patch
+    - percona-server-9.7.4-openssl-4.patch
   sha256sums:
-    - df8dee9cdcfbb57c65aae864e6878aec43bf841c28b5c1fba60a12237351a053
+    - ff701158fdc707697f5af43865bcbfb9679dd5e5802c84d086e9adf0f2d13741
     - eeb9c6c8f70dd5eb05f735df0cdfc294365b393e5819f26029320e38714069a6
     - b467b04d6d06152b2abc33f2a6de63fef0fc922dd5119d2ee1d07d3c1a489731
     - b4e357a0e2e3a7dc01f9459efcbed77ce3229f8d94273e3ff464bcd67c9413fc
     - 4c8bdd0bc71b4ab9d69485b7e51937bf45f1c87323e380290db357483c154505
-    - 6b0ec123bb2dbe8b18c930b1b58571f239a8d5ca1f281a8ce3a5eb8108b3e7e1
+    - 3eea908d110a785f7fca15ed4502ed2a608f286a6c3e6164e20258156c847737
 pkgname:
   - name: percona-server-clients
     pkgdesc: Percona Server client tools
@@ -57,8 +57,8 @@ pkgname:
       - 'libsasl: authentication_ldap_sasl_client plugin'
       - 'krb5: authentication_kerberos_client plugin'
     provides:
-      - mysql-clients=9.7.2_3
-      - mariadb-clients=9.7.2_3
+      - mysql-clients=9.7.4_4
+      - mariadb-clients=9.7.4_4
     conflicts:
       - mysql-clients
       - libperconaserverclient
@@ -87,8 +87,8 @@ pkgname:
     optdepends:
       - perl-dbd-mysql
     provides:
-      - mysql=9.7.2_3
-      - mariadb=9.7.2_3
+      - mysql=9.7.4_4
+      - mariadb=9.7.4_4
     conflicts:
       - mysql
     options:
