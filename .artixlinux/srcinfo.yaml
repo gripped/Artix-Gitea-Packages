@@ -1,9 +1,9 @@
 ---
-version: 2:10.2-1
+version: 2:10.2-2
 pkgbase:
   name: rocm-llvm
   pkgver: 10.2
-  pkgrel: 1
+  pkgrel: 2
   epoch: 2
   url: https://rocm.docs.amd.com/en/latest/reference/rocmcc.html
   arch:
@@ -89,7 +89,7 @@ pkgname:
     license:
       - Apache-2.0 WITH LLVM-exception
     depends:
-      - rocm-llvm=2:10.2-1
+      - rocm-llvm=2:10.2-2
       - rocm-llvm-libs
       - rocm-mlir-libs
   - name: rocm-llvm-headers
@@ -97,14 +97,14 @@ pkgname:
     license:
       - Apache-2.0 WITH LLVM-exception
     depends:
-      - rocm-llvm=2:10.2-1
+      - rocm-llvm=2:10.2-2
   - name: rocm-llvm-static
     pkgdesc: Radeon Open Compute - LLVM static libraries and CMake configuration
     license:
       - Apache-2.0 WITH LLVM-exception
     depends:
-      - rocm-llvm-headers=2:10.2-1
-      - rocm-llvm-tools=2:10.2-1
+      - rocm-llvm-headers=2:10.2-2
+      - rocm-llvm-tools=2:10.2-2
     optdepends:
       - 'rocm-flang: find_package(Flang)'
       - 'python-numpy: MLIR Python bindings'
@@ -113,12 +113,12 @@ pkgname:
     license:
       - Apache-2.0 WITH LLVM-exception
     depends:
-      - rocm-llvm=2:10.2-1
+      - rocm-llvm=2:10.2-2
       - rocm-llvm-libs
       - rocm-mlir-libs
-      - gcc-libs
       - glibc
       - libgcc
+      - libquadmath
       - libstdc++
     optdepends:
       - 'rocm-openmp: OpenMP GPU offloading from Fortran'
@@ -142,4 +142,4 @@ pkgname:
       - rocm-core
       - rocm-llvm-libs
       - rocm-device-libs
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -7,7 +7,7 @@ pkgname=(rocm-llvm rocm-llvm-libs rocm-mlir-libs rocm-llvm-tools rocm-llvm-heade
          rocm-llvm-static rocm-flang rocm-device-libs comgr)
 epoch=2
 pkgver=10.2
-pkgrel=1
+pkgrel=2
 arch=('x86_64')
 url='https://rocm.docs.amd.com/en/latest/reference/rocmcc.html'
 makedepends=('git' 'cmake' 'python' 'ninja' 'clang' 'rocm-core' 'rocm-cmake' 'perl'
@@ -358,10 +358,9 @@ package_rocm-llvm-static() {
 package_rocm-flang() {
     pkgdesc='Radeon Open Compute - Fortran compiler'
     license=('Apache-2.0 WITH LLVM-exception')
-    # flang links libMLIR.so, hence rocm-mlir-libs. gcc-libs provides
-    # libquadmath, which flang needs for REAL(16).
+    # flang links libMLIR.so, hence rocm-mlir-libs, and libquadmath for REAL(16).
     depends=("rocm-llvm=$epoch:$pkgver-$pkgrel" 'rocm-llvm-libs' 'rocm-mlir-libs'
-             'gcc-libs' 'glibc' 'libgcc' 'libstdc++')
+             'glibc' 'libgcc' 'libquadmath' 'libstdc++')
     optdepends=('rocm-openmp: OpenMP GPU offloading from Fortran')
 
     install -d "$pkgdir/opt/rocm/lib/llvm/include"
