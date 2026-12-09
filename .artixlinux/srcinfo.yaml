@@ -1,9 +1,9 @@
 ---
-version: 2.0.0-1
+version: 2.0.1-1
 pkgbase:
   name: minisign
   pkgdesc: A dead-simple tool to sign files and verify digital signatures
-  pkgver: 2.0.0
+  pkgver: 2.0.1
   pkgrel: 1
   url: https://github.com/jedisct1/minisign
   arch:
@@ -16,11 +16,11 @@ pkgbase:
   depends:
     - glibc
   source:
-    - git+https://github.com/jedisct1/minisign.git?signed#tag=2.0.0
+    - git+https://github.com/jedisct1/minisign.git?signed#tag=2.0.1
   validpgpkeys:
     - 54A2B8892CC3D6A597B92B6C210627AABA709FE1
   sha512sums:
-    - af0270e69b8a77a7c43e716158142f819336b916aff26db668b3fab90f41d2c5b3ed023a0d82ccdcc3c8e1b800f4777747f5a257981206b5c12c3f6d783934ee
+    - c7d6e969f9ab38a263c04c49e44a009fdb08adbb59af8c3a0fa5f9fefc4bb04a7727baa58b53201dbcc76967571e1619c0ba0ce44f53aff004b1840b64ea79cb
 pkgname:
   - name: minisign
 # generated with artixpkg 0.40.1-1-any

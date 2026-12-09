@@ -3,7 +3,7 @@
 # Contributor: T.J. Townsend <blakkheim@archlinux.org>
 
 pkgname=minisign
-pkgver=2.0.0
+pkgver=2.0.1
 pkgrel=1
 pkgdesc="A dead-simple tool to sign files and verify digital signatures"
 arch=('x86_64')
@@ -17,7 +17,7 @@ makedepends=(
   'zig'
 )
 source=("git+https://github.com/jedisct1/minisign.git?signed#tag=$pkgver")
-sha512sums=('af0270e69b8a77a7c43e716158142f819336b916aff26db668b3fab90f41d2c5b3ed023a0d82ccdcc3c8e1b800f4777747f5a257981206b5c12c3f6d783934ee')
+sha512sums=('c7d6e969f9ab38a263c04c49e44a009fdb08adbb59af8c3a0fa5f9fefc4bb04a7727baa58b53201dbcc76967571e1619c0ba0ce44f53aff004b1840b64ea79cb')
 validpgpkeys=(54A2B8892CC3D6A597B92B6C210627AABA709FE1) # Frank Denis
 
 build() {
