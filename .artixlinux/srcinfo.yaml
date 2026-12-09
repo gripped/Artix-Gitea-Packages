@@ -1,10 +1,10 @@
 ---
-version: 0.9.7-5
+version: 0.9.8-1
 pkgbase:
   name: hyprlock
   pkgdesc: hyprland’s GPU-accelerated screen locking utility
-  pkgver: 0.9.7
-  pkgrel: 5
+  pkgver: 0.9.8
+  pkgrel: 1
   url: https://github.com/hyprwm/hyprlock
   arch:
     - x86_64
@@ -35,11 +35,9 @@ pkgbase:
   backup:
     - etc/pam.d/hyprlock
   source:
-    - https://github.com/hyprwm/hyprlock/archive/v0.9.7/hyprlock-0.9.7.tar.gz
-    - https://github.com/hyprwm/hyprlock/commit/1c8367b0.patch
+    - https://github.com/hyprwm/hyprlock/archive/v0.9.8/hyprlock-0.9.8.tar.gz
   sha256sums:
-    - 01145790570ffabd31e9b528c517bdccae76f36e72d733f00c2696d9c3bf2c88
-    - b022346a92833e914991fed659651ba8b4314bbbad0440de3ea27caa7a3fbefd
+    - 5b6be889bf4ee1ef4f2fd61d798ae3f40c01a220a92e3abbef8fa4f520ecfc23
 pkgname:
   - name: hyprlock
     depends:
