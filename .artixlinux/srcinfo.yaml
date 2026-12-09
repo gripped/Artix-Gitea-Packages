@@ -1,10 +1,10 @@
 ---
-version: 2:2025.11.05-6
+version: 2:2026.12.08-1
 pkgbase:
   name: re2
   pkgdesc: Fast, safe, thread-friendly regular expression engine
-  pkgver: 2025.11.05
-  pkgrel: 6
+  pkgver: 2026.12.08
+  pkgrel: 1
   epoch: 2
   url: https://github.com/google/re2
   arch:
@@ -24,9 +24,9 @@ pkgbase:
   provides:
     - libre2.so
   source:
-    - re2::git+https://github.com/google/re2.git#tag=2025-11-05
+    - re2::git+https://github.com/google/re2.git#tag=2026-12-08
   sha256sums:
-    - 13cb4ba61567d496fc8ed0bc31369e81bbe9ef34ce8c7dffe5219093a576e385
+    - b3770e210f7fa887e7d5c997990dab0ea27243ddea99aaf908ea8659dbf9114e
 pkgname:
   - name: re2
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any

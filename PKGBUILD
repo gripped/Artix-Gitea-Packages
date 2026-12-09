@@ -1,14 +1,13 @@
-# Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: Christian Heusel <gromit@archlinux.org>
+# Maintainer: Christian Heusel <gromit@archlinux.org>
 # Contributor: Evangelos Foutras <foutrelis@archlinux.org>
 # Contributor: Anatol Pomozov <anatol.pomozov@gmail.com>
 # Contributor: Gustavo Alvarez <sl1pkn07@gmail.com>
 # Contributor: Alexandre Bique <bique.alexandre@gmail.com>
 
 pkgname=re2
-pkgrel=6
+pkgrel=1
 epoch=2
-pkgver=2025.11.05
+pkgver=2026.12.08
 pkgdesc="Fast, safe, thread-friendly regular expression engine"
 arch=('x86_64')
 url="https://github.com/google/re2"
@@ -22,7 +21,7 @@ checkdepends=('gtest' 'benchmark')
 makedepends=('git' 'cmake')
 provides=('libre2.so')
 source=("$pkgname::git+https://github.com/google/re2.git#tag=${pkgver//./-}")
-sha256sums=('13cb4ba61567d496fc8ed0bc31369e81bbe9ef34ce8c7dffe5219093a576e385')
+sha256sums=('b3770e210f7fa887e7d5c997990dab0ea27243ddea99aaf908ea8659dbf9114e')
 
 build() {
   local cmake_options=(
