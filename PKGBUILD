@@ -2,7 +2,7 @@
 # Contributor: Jan de Groot <jgc@archlinux.org>
 
 pkgname=gnome-mahjongg
-pkgver=51.1
+pkgver=51.2
 pkgrel=1
 pkgdesc="Disassemble a pile of tiles by removing matching pairs"
 url="https://apps.gnome.org/Mahjongg/"
@@ -29,7 +29,7 @@ makedepends=(
 )
 groups=(gnome-circle)
 source=("git+https://gitlab.gnome.org/GNOME/gnome-mahjongg.git?signed#tag=${pkgver/[a-z]/.&}")
-b2sums=('6f7c1a9bc312049b742725720ba43486dc2df5921e17d74cc602dfb345d0afd99b381bc46419796b6bcb4ca16478a3f3dd1aedd1ebadb0b4334b9dfbf8573619')
+b2sums=('1ddac2e6030782fd43f1b3fe9336e6eb8e54da5522e79e2c51a51d2fbda4af361d63f09bc6b58148f985e8d9b1ac81fbeb4993cd299d48051efc0ffc7255a5e3')
 validpgpkeys=(
   FAE80BEA85C476AF1BACC2A77B274B850A9296D4 # Mat <mail@mathias.is>
 )
