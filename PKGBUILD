@@ -3,7 +3,7 @@
 
 pkgname=adwaita-icon-theme-legacy
 pkgver=46.2
-pkgrel=3
+pkgrel=4
 pkgdesc="GNOME fallback icons for legacy apps"
 url="https://gitlab.gnome.org/GNOME/adwaita-icon-theme-legacy"
 arch=(any)
@@ -14,21 +14,23 @@ makedepends=(
   gtk-update-icon-cache
   meson
 )
-source=("git+https://gitlab.gnome.org/GNOME/adwaita-icon-theme-legacy.git#tag=${pkgver/[a-z]/.&}"
-        adwaita-icon-theme-legacy-unique-license-directory.patch)
+source=(
+  "git+https://gitlab.gnome.org/GNOME/adwaita-icon-theme-legacy.git#tag=${pkgver/[a-z]/.&}"
+  0001-Use-a-unique-licenses-directory.patch
+)
 b2sums=('0b36191ec591db2cd6d2d1943a0139cc95e7ac7ba2ad1828a8d104544d264d58eaac9acf8c1c6c6cc4a648bd302711d8aba7ea33b3eee9bf3e3d5a0751782b25'
-        'da4a2fe70e29be583f2d8c23772059c94f90ad71509f459b1c8b37ec69d870cfd2e4cfb792dc3302506a496d8a140f61f073a09ed3200702200d51241fd7d65d')
+        '43603ceb99667a67466e4489ff29b67b4d7b07481cc037f920cfd809d5bfd7d9551d427e60348afc9eb69b89be5c2ab5254b56215ec7ff7fe7e2297609eb25eb')
 
 prepare() {
   cd $pkgname
 
   # Add missing icons needed by GNOME Flashback
   # https://gitlab.gnome.org/GNOME/adwaita-icon-theme-legacy/-/merge_requests/2
-  git cherry-pick -n 2b2eb1bbf215e73f3e6f1be79ee679b17dc43eb3
+  git cherry-pick -n b0c68b0147a918a0bc206fabe4e0f23bd97e9b94
 
   # Use a unique licenses directory
   # https://gitlab.gnome.org/GNOME/adwaita-icon-theme-legacy/-/merge_requests/1
-  git apply -3 ../adwaita-icon-theme-legacy-unique-license-directory.patch
+  git apply -3 ../0001-Use-a-unique-licenses-directory.patch
 }
 
 build() {
