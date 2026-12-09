@@ -5,7 +5,7 @@ pkgbase=lib32-dbus
 pkgname=(
   lib32-dbus
 )
-pkgver=1.16.4
+pkgver=1.16.6
 pkgrel=1
 pkgdesc="Freedesktop.org message bus system - 32-bit"
 url="https://www.freedesktop.org/wiki/Software/dbus/"
@@ -27,15 +27,16 @@ source=(
   "git+https://gitlab.freedesktop.org/dbus/dbus.git?signed#tag=dbus-$pkgver"
   0001-Arch-Linux-tweaks-lib32.patch
 )
-b2sums=('16ede293841e85770e8aaca54ac0066b25d0e3bcd18652b302ac3cf13cb7038efca0543ab4021f11c4e2501c0d9a913563eefdb7cbb49b6289fc3c4c56ad25cd'
-        '12f90a951a1f6b23c7bd4b257d3b848c6be9f812344be02fd7113ee977b2eded1434fad920f8f05fe4f9e277e4dd58f38b5ff61dfc36a629d556534a437b6859')
+b2sums=('9d8cad65a88053eb55a25ab5fafd9614e95b565e57168219a3fb6d6f39c525f72b276f25fe73532be53574e693bd52d68ffd9f046c1b79673d71b87c8318c0d1'
+        '0beb35be7a5e9f54c4cb19063dd3794ab1e002075bb0001f0cc4fb7533d8387a0cd90c2a222a38364720598741e18a9e330d16d251bd5c52720bf2f5015b8fec')
 validpgpkeys=(
   DA98F25C0871C49A59EAFF2C4DE8FF2A63C7CC90  # Simon McVittie <simon.mcvittie@collabora.co.uk>
 )
 
 prepare() {
   cd dbus
-  patch -Np1 -i ../0001-Arch-Linux-tweaks-lib32.patch
+
+  git apply -3 ../0001-Arch-Linux-tweaks-lib32.patch
 }
 
 build() {
