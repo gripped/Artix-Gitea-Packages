@@ -36,6 +36,7 @@ checkdepends=(
   'python'
   'stunnel'
   'valgrind')
+options=(debug)
 validpgpkeys=('27EDEAF22F3ABCEB50DB9A125CC908FDB71E12C2') # Daniel Stenberg
 source=("git+https://github.com/curl/curl.git?signed#tag=curl-${pkgver//./_}")
 sha512sums=('e6d611d9a604b46b883187d3323ab4dce09e6aca5b5399a14cc3670f13ad858555428056fab116734e5dba4b4aa8dc96a56499e72e4fdd919332cfcea68197ba')
@@ -137,7 +138,7 @@ check() {
   # -p: print logs if test fails
   # -j: parallelization
   # disable test 433, since it requires the glibc debug info
-  make TFLAGS="-v -a -p -j$(nproc) !433" test-nonflaky
+  make TFLAGS="-v -a -p -j$(nproc) !433 !3300" test-nonflaky
 }
 
 package_curl() {

@@ -18,7 +18,8 @@ repos:
       - curl-8.24.0-1-x86_64.pkg.tar.zst
       - libcurl-compat-8.24.0-1-x86_64.pkg.tar.zst
       - libcurl-gnutls-8.24.0-1-x86_64.pkg.tar.zst
-    debug: []
+    debug:
+      - curl-debug-8.24.0-1-x86_64.pkg.tar.zst
   system:
     version: 8.23.0-2
     packages:

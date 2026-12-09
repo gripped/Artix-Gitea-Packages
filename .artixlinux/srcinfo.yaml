@@ -32,6 +32,8 @@ pkgbase:
     - nettle
     - zlib
     - zstd
+  options:
+    - debug
   source:
     - git+https://github.com/curl/curl.git?signed#tag=curl-8_24_0
   validpgpkeys:
