@@ -1,7 +1,7 @@
 # Maintainer: Jakub Klinkovský <lahwaacz at archlinux dot org>
 
 pkgname=nsight-systems
-pkgver=2026.5.2.323
+pkgver=2026.5.2.448
 pkgrel=1
 pkgdesc="System-wide statistical sampling profiler with tracing features"
 arch=(x86_64 aarch64)
@@ -39,8 +39,8 @@ source_aarch64=(https://developer.download.nvidia.com/compute/cuda/redist/${pkgn
 source=(nsight-systems.desktop)
 
 b2sums=('3f4fdc522ede1f4efa3ba91d369bbd1d576b0541f711558c309a697d33a1c9125c1ce3d430acc4e4ba060fa112ccb89c0d7e6284473b566502ca838202b790cc')
-b2sums_x86_64=('7044b5da6805fb313d7c766fe4d05bb6038f8035f546da90eeb48d9a27ddb21475722e07f203085357f7dd1b65f5c6b10942511a9fbe06d2a8fe8826bb72ccfd')
-b2sums_aarch64=('a6e15952e80139970970e60868ae7098e3c132770544d3c2d01820447e458db33ade71f7745b466dbffd8acc9b93f8d919fd6f5f632873d830d5013325a7388a')
+b2sums_x86_64=('3ca32809397417e38d3d48da6ef2b2788c740122d41d68a02815512834d4b03058d998bc6a054f63946904198a9d44773922231f0cdb94e5550fe0f2c3214b97')
+b2sums_aarch64=('7e28bca1403b810ff630c532f743c16950eea97ce894a29d2ca06b5c9bead2a1707daae7953440599ca1829e7bfee386b8b6f120f06278b3b03101ef65abd9b3')
 
 package() {
   cd ${pkgname/-/_}-linux-*-${pkgver}-archive
