@@ -3,17 +3,17 @@
 # Generator  : CPANPLUS::Dist::Arch 1.15
 
 pkgname=perl-yaml-tiny
-pkgver=1.76
-pkgrel=3
+pkgver=1.77
+pkgrel=1
 pkgdesc="Read/Write YAML files with as little code as possible"
 arch=('any')
-license=('PerlArtistic' 'GPL')
+license=('Artistic-1.0-Perl' 'GPL-1.0-or-later')
 options=('!emptydirs')
 depends=('perl')
 checkdepends=('perl-pod-coverage')
 url='https://search.cpan.org/dist/YAML-Tiny'
 source=("https://search.cpan.org/CPAN/authors/id/E/ET/ETHER/YAML-Tiny-$pkgver.tar.gz")
-sha512sums=('dff7f494bd2640b1577f793e4d8a11de381e7b928db1f62a60ce2e19636b4355df7fffb5613a496dda7e98dc404d7106d1538a0610dec210a8e922d5ec5c06a1')
+sha512sums=('a3a1e270d3244fbf2e46eb53bd237a08a0a95cd1a56f021e7b65044404c1f3b97b6ded2d8793497c71e9b4a1369292d7aaea58e03c3752b329d9f86f228d1a65')
 
 build() {
   cd "${srcdir}/YAML-Tiny-${pkgver}"
@@ -29,7 +29,6 @@ check() {
 package() {
   cd "${srcdir}/YAML-Tiny-${pkgver}"
   make install DESTDIR="${pkgdir}"
-  find "$pkgdir" -name .packlist -o -name perllocal.pod -delete
 }
 
 # vim:set ts=2 sw=2 et:
