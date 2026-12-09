@@ -1,9 +1,9 @@
 ---
-version: 2:2.4.20-2
+version: 2:2.4.21-1
 pkgbase:
   name: cups
-  pkgver: 2.4.20
-  pkgrel: 2
+  pkgver: 2.4.21
+  pkgrel: 1
   epoch: 2
   url: https://openprinting.github.io/cups/
   arch:
@@ -20,19 +20,18 @@ pkgbase:
     - avahi
     - libpaper
   source:
-    - https://github.com/OpenPrinting/cups/releases/download/v2.4.20/cups-2.4.20-source.tar.gz
-    - https://github.com/OpenPrinting/cups/releases/download/v2.4.20/cups-2.4.20-source.tar.gz.sig
+    - https://github.com/OpenPrinting/cups/releases/download/v2.4.21/cups-2.4.21-source.tar.gz
+    - https://github.com/OpenPrinting/cups/releases/download/v2.4.21/cups-2.4.21-source.tar.gz.sig
     - cups.logrotate
     - cups.pam
     - cups.sysusers
     - cups-2.4.0-statedir.patch
     - cups-freebind.patch
     - guid.patch
-    - 0001-Fix-regression-with-temporary-queues-Issue-1751.patch
   validpgpkeys:
     - 7082A0A50A2E92640F3880E0E4522DCC9B246FF7
   sha256sums:
-    - ab4d9cd7f3e58060091d2b24972223d6401675f11c49b65abf4f6ef31dea22ff
+    - 7ec48cf2a818266a31f8c38cb4c986c689f7776605de83b352a55e7281bea70f
     - SKIP
     - d87fa0f0b5ec677aae34668f260333db17ce303aa1a752cba5f8e72623d9acf9
     - 57dfd072fd7ef0018c6b0a798367aac1abb5979060ff3f9df22d1048bb71c0d5
@@ -40,7 +39,6 @@ pkgbase:
     - f0b15192952c151b1843742c87850ff3a7d0f3ba5dd236ed16623ef908472ad7
     - 3385047b9ac8a7b13aeb8f0ca55d15f793ce7283516db0155fe28a67923c592d
     - 8becc2ad17787ef755fb77f83a87cf52f1a38154c5dde0f4a0051e06a0583fb9
-    - 590d933d9e5fe03016b91d6122432591ad91b35a343bb25a3cf13623cfe9e10c
 pkgname:
   - name: libcups
     pkgdesc: OpenPrinting CUPS - client libraries and headers
@@ -56,7 +54,7 @@ pkgname:
     depends:
       - acl
       - pam
-      - libcups>=2.4.20
+      - libcups>=2.4.21
       - cups-filters
       - dbus
       - libudev
@@ -83,4 +81,4 @@ pkgname:
       - etc/cups/subscriptions.conf
       - etc/logrotate.d/cups
       - etc/pam.d/cups
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
