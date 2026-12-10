@@ -1,9 +1,9 @@
 ---
-version: 10.08.0-1
+version: 10.08.1-1
 pkgbase:
   name: ghostscript
   pkgdesc: An interpreter for the PostScript language
-  pkgver: 10.08.0
+  pkgver: 10.08.1
   pkgrel: 1
   url: https://www.ghostscript.com/
   arch:
@@ -45,11 +45,11 @@ pkgbase:
     - ghostpcl
     - ghostxps
   source:
-    - https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.xz
+    - https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.xz
     - 2010_add_build_timestamp_setting.patch
   sha512sums:
-    - 8006e2a32d03759a905b9548bdd83d4563173041006750e17e428b9eea24ad519aa4452ceecd7c073d3c420a68bf1b07ccc9e0533b1a05935f6b39ea8d9ce875
+    - e299d97805904fbc89931ec267302022fb3369635898810965af0530d055d55137726665d57b6179216aa206618c50c2075dd2d3d64955baf3883e914a8c8afa
     - cd7794ee4f28b11177021b950196385200b610127ed6cb94a45e3202b690b721a0dfcc0276ff39448d4dab64c1b31a76e6c323696a8315aad9edc22077f18a3d
 pkgname:
   - name: ghostscript
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
