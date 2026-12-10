@@ -2,7 +2,7 @@
 
 _pyname=async-lru
 pkgname=python-$_pyname
-pkgver=2.4.0
+pkgver=2.5.0
 pkgrel=1
 pkgdesc='Simple LRU cache for asyncio'
 arch=(any)
@@ -18,7 +18,7 @@ checkdepends=(python-pytest-asyncio
               python-pytest-cov
               python-pytest-timeout)
 source=(git+https://github.com/aio-libs/async-lru#tag=v$pkgver)
-sha256sums=('4fe430e3aa26cd01690dc6c91518462b133d0d7541837cf04cb9b50e32182f66')
+sha256sums=('7fbca7477d38f6ed8dd892ba573ef385c1670e6a9b5e9172eb37a65c775a3d63')
 
 build() {
   cd $_pyname
