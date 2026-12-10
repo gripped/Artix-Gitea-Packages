@@ -4,7 +4,7 @@
 
 pkgname=node-gyp
 pkgver=13.2.0
-pkgrel=1
+pkgrel=1.1
 pkgdesc='Node.js native addon build tool'
 arch=('any')
 url='https://github.com/nodejs/node-gyp'
