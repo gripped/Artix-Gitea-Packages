@@ -1,10 +1,10 @@
 ---
-version: 580.196.07-2
+version: 580.196.11-1
 pkgbase:
   name: nvidia-580xx
   pkgdesc: NVIDIA kernel modules
-  pkgver: 580.196.07
-  pkgrel: 2
+  pkgver: 580.196.11
+  pkgrel: 1
   url: https://www.nvidia.com/
   arch:
     - x86_64
@@ -12,7 +12,7 @@ pkgbase:
     - LicenseRef-custom
   makedepends:
     - linux-headers
-    - nvidia-580xx-dkms=580.196.07
+    - nvidia-580xx-dkms=580.196.11
   provides:
     - NVIDIA-MODULE
     - nvidia
@@ -29,6 +29,6 @@ pkgname:
   - name: nvidia-580xx
     depends:
       - linux
-      - nvidia-utils=580.196.07
+      - nvidia-utils=580.196.11
       - libglvnd
 # generated with artixpkg 0.40.1-1-any
