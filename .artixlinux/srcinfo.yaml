@@ -1,9 +1,9 @@
 ---
-version: 1:0.8.7-1
+version: 1:0.8.8-1
 pkgbase:
   name: python-parso
   pkgdesc: Python parser that supports error recovery and round-trip parsing for different Python versions
-  pkgver: 0.8.7
+  pkgver: 0.8.8
   pkgrel: 1
   epoch: 1
   url: https://github.com/davidhalter/parso
@@ -23,9 +23,9 @@ pkgbase:
   depends:
     - python
   source:
-    - git+https://github.com/davidhalter/parso.git#tag=v0.8.7
+    - git+https://github.com/davidhalter/parso.git#tag=v0.8.8
   b2sums:
-    - bf51ea1e39c78904972c7df11e8bbd7378c6f58fb5ab1c8af481170690a565851de878c259621d93dbe404c80673716f0cf299427c66c0e84e9f826a0cdf8ffc
+    - 90ae6c4acbd6ab09b1b13b66069946fe8bf1e5084b263d25de6e0dd30b63220695073b9ea842c6c3ae78f31c238325c6ad40226cd1a6f123a766f6abfeda5a45
 pkgname:
   - name: python-parso
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any

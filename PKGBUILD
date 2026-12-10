@@ -5,7 +5,7 @@
 # Check compatibility with jedi on potential version bumps
 _pkgbase=parso
 pkgname=python-parso
-pkgver=0.8.7
+pkgver=0.8.8
 pkgrel=1
 epoch=1
 pkgdesc='Python parser that supports error recovery and round-trip parsing for different Python versions'
@@ -23,7 +23,7 @@ makedepends=(
 )
 checkdepends=(python-pytest)
 source=("git+$url.git#tag=v$pkgver")
-b2sums=('bf51ea1e39c78904972c7df11e8bbd7378c6f58fb5ab1c8af481170690a565851de878c259621d93dbe404c80673716f0cf299427c66c0e84e9f826a0cdf8ffc')
+b2sums=('90ae6c4acbd6ab09b1b13b66069946fe8bf1e5084b263d25de6e0dd30b63220695073b9ea842c6c3ae78f31c238325c6ad40226cd1a6f123a766f6abfeda5a45')
 
 build() {
   cd $_pkgbase
