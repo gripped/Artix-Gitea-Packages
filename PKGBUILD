@@ -5,11 +5,10 @@
 # Contributor: hexchain <i@hexchain.org>
 
 pkgname=telegram-desktop
-pkgver=7.5.1
+pkgver=7.5.2
 # Pinned commits can be found in snap/snapcraft.yaml:
 # https://github.com/telegramdesktop/tdesktop/blob/dev/snap/snapcraft.yaml
 _td_commit=d18edaa2992e9caf2968d44b5fb8bec52ebd1e66
-_patches_commit=cb0462cbe5e54f7db94d91a5986ecd32ce65943b
 _tlottie_commit=92df98dc209bc39b1e567ec74a8c86a0af5239de
 _wallet_engine_commit=e59e0d89d7ee90c388bf36e3334c5b276f396697
 _tinyasr_commit=e034289132667fa8e87dd8d474a4dc59d447b2dc
@@ -102,37 +101,35 @@ source=(
   # Upstream combines all Rust dependencies into a single static archive
   "git+https://github.com/dkaraush/tlottie.git#commit=${_tlottie_commit}"
   "git+https://github.com/i582/wallet-engine.git#commit=${_wallet_engine_commit}"
-  "wallet-engine-${_patches_commit}.patch::https://github.com/desktop-app/patches/raw/${_patches_commit}/wallet-engine.patch"
   "git+https://github.com/dkaraush/tinyasr.git#commit=${_tinyasr_commit}"
   "git+https://github.com/dkaraush/tinylid.git#commit=${_tinylid_commit}"
   "git+https://github.com/desktop-app/tmath.git#commit=${_tmath_commit}"
   "git+https://github.com/desktop-app/tmarkdown.git#commit=${_tmarkdown_commit}"
-  # Pre-generated from the tdesktop_rust part in snap/snapcraft.yaml;
-  # update these if upstream changes the crate setup
-  "tdesktop-rust.Cargo.toml"
+  # Crate entry point from the tdesktop_rust part in snap/snapcraft.yaml
   "tdesktop-rust.lib.rs"
 )
-sha512sums=('81e083cda58329c30d816c110fb4ea7cd3941c2daacc28dc84e06787f61f573e8af9b758af698f4cbaa7c8094d105172ae37b68a5a83b41fde381bb982ced5ba'
+sha512sums=('495569bb44931f69f6f84621dead3e5a3462b595b1e57b536a7ae7535d18af4b8251445ca5b5c7fbed7fd9b2627565d82466eb5a27510a96e9f919b9945eb01a'
             'b224a8488ce904af4c9aa03384878811af2fb779aee2bd7daa76acbd3adfd5e0688340e4eea619f069c324397dc0422002526b2f9445c9f3bc0344c767fbbd54'
             'a7314f2d08e5a18e83f2d152f7b16f2279e8f43e5825b70f789cd3212d9455067251503dd18c9ae95a6a5ef764467a02aa1b177d196229ed4c9122669c0f95e1'
             '65bcdd86fa48896d4640f813c6e363b96310396ccb14db80539b4eefabe554c732e8771dec25a11b08382a4cd974d04d57e940c887d8e6497c9354edfe2e2f41'
-            '02a56630652d9fbf80a78a4aba46d64a6a32cc9768dab8465a5ede75686895d10716b9ade03957eefdbec50abb4d93788352bf507f782a7e9b9f890ff2eca91d'
             '412b129e16e9c3eea91d542fc10f8b448a5a733df8fc82f17a9e502dfdd7bd95c0a12dfa6fb1447aec31ff4b440ff0757bf9f01f0351279b2aeeb5ddf9de2be7'
             'd1470cce77a8c4d3260e0800b256b9f10a2195fe3804fcc3403e11b3abb6303c5c659104d15cbeebc1f2d91d496732af776f5374ed73b779db06110673f8648e'
             '2517312b5a11bd147b3f17e115cbd28568aed1a1e3575f528f23077b143f94afbabd093828ef9e60c7ad0232ad5961d38eefc32ab62cb81c5980d217194e1b2c'
             '2572fc73e83e1eabc0fa96d3784173898f93ee69fcb0c236e9d154b36b9d76c89eb56e0579e937efac3f60bb162f3ab279eae4e07833b5207b62f8a88a7a8567'
-            '6c37ef4b0dea57565ab86bc39b223c4241862ed97548c5c81ccf4af6ca2dec465923f55e3b7c4b6bb042f77b5278005f13af906997e9c2c226d615c9d03918ad'
             'd495686b7993dbc3f92de5e0198d06d5248d987c4580f9814bb784a6593cd2ec1447e735472ed0ef80371a25f405ca4aa6fa8825721ffb89472fec704b1ad05b')
 
 prepare() {
-  patch -d wallet-engine -Np1 -i "$srcdir"/wallet-engine-${_patches_commit}.patch
+  local _patches="$srcdir/tdesktop-$pkgver-full/Telegram/ThirdParty/patches"
+
+  # Telegram's wallet bindings depend on the patched wallet-engine API.
+  patch -d wallet-engine -Np1 -i "$_patches/wallet-engine.patch"
   cargo fetch --locked --manifest-path wallet-engine/bindgen/cpp/bindgen/Cargo.toml --target host-tuple
 
-  install -Dm644 tdesktop-rust.Cargo.toml tdesktop_rust/Cargo.toml
-  install -Dm644 tdesktop-rust.lib.rs tdesktop_rust/lib.rs
+  install -Dm644 "$_patches"/tdesktop_rust/Cargo.{toml,lock} -t tdesktop_rust/
+  install -Dm644 tdesktop-rust.lib.rs tdesktop_rust/src/lib.rs
 
   cd tdesktop_rust
-  cargo fetch --target host-tuple
+  cargo fetch --locked --target host-tuple
 }
 
 build() {
@@ -141,7 +138,7 @@ build() {
   cd tdesktop_rust
   export CARGO_PROFILE_RELEASE_LTO=true
   export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=1
-  cargo build --frozen --release
+  cargo rustc --frozen --lib --release --crate-type staticlib,cdylib
   install -Dm644 target/release/libtdesktop_rust.a -t install/lib/
   install -Dm644 ../tlottie/include/tlottie.h -t install/include/tlottie/
   install -Dm644 ../tinyasr/include/tinyasr.h -t install/include/tinyasr/
