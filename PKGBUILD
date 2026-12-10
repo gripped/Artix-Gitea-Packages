@@ -6,44 +6,34 @@
 
 pkgbase=parallel
 pkgname=(parallel parallel-docs)
-pkgver=20260722
+pkgver=20261122
 pkgrel=1
 pkgdesc='A shell tool for executing jobs in parallel'
 arch=(any)
 url='https://www.gnu.org/software/parallel/'
-license=(GPL-3.0-or-later)
-makedepends=(
-  git
-  perl
-  libreoffice-fresh
-  graphviz
-  jdk-openjdk
-  perl-pod2pdf
-  perl-pod-pom-view-restructured
-  # pod2texi provided by texinfo in base-devel
-)
+license=(GPL-3.0-only)
 source=(
-  "$pkgname::git+https://git.savannah.gnu.org/git/parallel.git?signed#tag=${pkgver}"
+  "https://ftp.gnu.org/gnu/$pkgbase/$pkgbase-$pkgver.tar.bz2"{,.sig}
   0001-Remove-citation-things.patch
 )
-sha512sums=('334983cc53926ccd9b991ddd8e6b11528a4a2a4d24d285d4fb0421d479c7c3eaefe46d12202eb97dbc848caf5ef2781edb7a37b3b98c4fd841886c6e936ed8ed'
-            '9f36b9f518265eefeb8d701e5a548411c6daa449d0206f3214ed87cf6ec0f8cb6693e6682c8e57561d65bc9a94a24212040cee9bb7e384c043d3081118b0f248')
-b2sums=('cdbe7efe3445fb7ebc56ea3797b5b3ef7e20cca3e2b4f8c9ac1e1eaf3809bd656b354574b0af0ce65b1cbeb55086a0a710ed49116231c5f81aab716d218a856c'
-        '44e7f99af6a7d42fe69d1db6c43efb8273fda13ea014d39da05412ccad78e0e7fe220e0d6a94c90b141b245d5c3c2f2d6439b6208bfb89292e3d3edff2e47201')
+sha512sums=('08c81ee820afd071b0f21f3d54d6a70b82fec87c9dcff6b99d24557f6f27cdef96a3d585c109e2a77121521057959dd90697b633198ffb82499184b5cfbb49c9'
+            'SKIP'
+            'f397914e55d21f8cf78b74dbbc5257516969472fa0363b0f425269585abb9b20133143fbffab31bcc79e37b92ab3a0bd951099fff56cdfef45f82fc2d538658b')
+b2sums=('dcfb0541346d730e599745d0a2cc8bada948cee5062bd6d6e0cbda05f9e6ac405aaa0e0874955ab30d81c18ef5443009e934942308e1d50f7c886c1dce2c799a'
+        'SKIP'
+        '8781dbcaa4a21e88c7f1699a70d4643b3f4a28fc8efa6ee3b618b6ecbaecb379f795ca052a6d5139913477b8315bb71a5784c53e32de91a81af660f07fb015ad')
 validpgpkeys=('CDA01A4208C4F74506107E7BD1AB451688888888')
 
 prepare() {
-  cd "$pkgbase"
+  cd "$pkgbase-$pkgver"
 
   # remove citation warnings
   # https://en.opensuse.org/openSUSE:Packaging_guidelines#Donation_requests
   patch -p1 -i "$srcdir/0001-Remove-citation-things.patch"
-
-  autoreconf -fiv
 }
 
 build() {
-  cd "$pkgbase"
+  cd "$pkgbase-$pkgver"
 
   ./configure --prefix=/usr
 
@@ -51,10 +41,10 @@ build() {
 }
 
 package_parallel() {
-  depends=(perl procps)
+  depends=('perl' 'procps')
   optdepends=('parallel-docs: documentation')
 
-  cd "$pkgbase"
+  cd "$pkgbase-$pkgver"
 
   make DESTDIR="$pkgdir" install
 
@@ -65,9 +55,10 @@ package_parallel() {
 package_parallel-docs() {
   pkgdesc+=' (documentation)'
 
-  cd "$pkgbase"
+  cd "$pkgbase-$pkgver"
 
   install -vd "$pkgdir/usr/share/doc"
   mv -v docs/* "$pkgdir/usr/share/doc"
 }
+
 # vim:set ts=2 sw=2 et:
