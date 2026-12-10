@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 20261209104509-1
+    version: 20261209110047-1
     packages:
-      - v2ray-domain-list-community-20261209104509-1-any.pkg.tar.zst
+      - v2ray-domain-list-community-20261209110047-1-any.pkg.tar.zst
     debug: []
 team: galaxy
