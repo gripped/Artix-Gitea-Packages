@@ -1,6 +1,6 @@
 --- a/scripts/build.py
 +++ b/scripts/build.py
-@@ -1,273 +1,31 @@
+@@ -1,273 +1,32 @@
 -import json
 -import os
 -import platform
@@ -19,7 +19,7 @@
  from cffi import FFI
  
  # this is the upstream libcurl-impersonate version
--__version__ = "2.3.1"
+-__version__ = "2.4.2"
 -
 -
 -def is_android_env() -> bool:
@@ -100,9 +100,9 @@
 -        return "libcurl-impersonate.a"
 -    if arch["system"] == "Darwin":
 -        return "libcurl-impersonate.dylib"
--    if arch["system"] == "Linux":
--        return "libcurl-impersonate.so"
--    return "libcurl-impersonate.dll"
+-    if arch["system"] == "Windows":
+-        return "libcurl-impersonate.dll"
+-    return "libcurl-impersonate.so"
 -
 -
 -arch = detect_arch()
@@ -219,8 +219,8 @@
 -    # The exact archive is already force-loaded. Linking -lcurl-impersonate again
 -    # could select the shared library shipped alongside it.
 -    return [flag for flag in shlex.split(flags) if flag != "-lcurl-impersonate"]
--
-+__version__ = "@CURL_IMPERSONATE_VERSION"
++__version__ = "@CURL_IMPERSONATE_VERSION@"
+ 
  
  ffibuilder = FFI()
 -system = platform.system()
@@ -258,10 +258,9 @@
 -        [str(libdir)] if is_dynamic and arch["system"] != "Windows" else []
 -    ),
 -    libraries=get_curl_libraries(),
--    extra_objects=[],  # linked via extra_link_args
 +    library_dirs=["/usr/lib"],
 +    libraries=["curl-impersonate"],
-+    extra_objects=[],
+     extra_objects=[],  # linked via extra_link_args
      source_extension=".c",
      include_dirs=[
          str(root_dir / "include"),
