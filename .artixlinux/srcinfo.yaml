@@ -1,9 +1,9 @@
 ---
-version: 5.2.6-1
+version: 5.2.7-1
 pkgbase:
   name: python-moto
   pkgdesc: Moto is a library to mock out the boto library.
-  pkgver: 5.2.6
+  pkgver: 5.2.7
   pkgrel: 1
   url: https://github.com/spulec/moto
   arch:
@@ -69,9 +69,9 @@ pkgbase:
     - 'python-jsonpath-ng: for events, stepfunctions'
     - 'python-jsonschema: for quicksight'
   source:
-    - git+https://github.com/getmoto/moto#tag=5.2.6
+    - git+https://github.com/getmoto/moto#tag=5.2.7
   b2sums:
-    - 069a21ce8122a050e6eef89f9e2ea02ffe39f5ff528ca5ab29b77dc7a57ffa174964679359eb57be391805774b371e3bc30702ac12bc1e8c5ba8779dc677743f
+    - c60b84806c37bd27041752bc3cb99a4835b14a5a7df9f0f2b7a14a622960fe787efc0b27797e315c351bdb8f3da13995220586b33cc4c2525b2049fbb7b9ec94
 pkgname:
   - name: python-moto
 # generated with artixpkg 0.40.1-1-any
