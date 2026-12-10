@@ -2,7 +2,7 @@
 
 _name=altair
 pkgname=python-$_name
-pkgver=6.3.0
+pkgver=6.4.0
 pkgrel=1
 pkgdesc="Declarative statistical visualization library for Python"
 arch=(any)
@@ -43,7 +43,7 @@ optdepends=(
   'python-vl-convert: PNG and SVG export via Vega-Lite specifications'
 )
 source=($_name-$pkgver.tar.gz::https://github.com/vega/altair/archive/refs/tags/v$pkgver.tar.gz)
-b2sums=('3b7f52103ef0dc1e68e93e534675d412e2fe5a89192f1cc91b70c2e8e27267cd4a5bfbc8353f135cf93e5c755fcd0ca975cfcbee93667dc7d0aa12032dfb6d24')
+b2sums=('22e57ef5d899bd95767bf8e80764e897c1d94771728b13cf815e6637259b247a620f5fb91c4711ba43094ede88da9a8699e248d0cc92395e5eff2b432f6717be')
 
 build() {
   cd $_name-$pkgver
