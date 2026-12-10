@@ -1,9 +1,9 @@
 ---
-version: 1.1.0-1
+version: 1.1.1-1
 pkgbase:
   name: python-xmltodict
   pkgdesc: Python module that makes working with XML feel like you are working with JSON
-  pkgver: 1.1.0
+  pkgver: 1.1.1
   pkgrel: 1
   url: https://github.com/martinblech/xmltodict
   arch:
@@ -21,11 +21,11 @@ pkgbase:
   depends:
     - python
   source:
-    - python-xmltodict::git+https://github.com/martinblech/xmltodict#tag=v1.1.0
+    - python-xmltodict::git+https://github.com/martinblech/xmltodict#tag=v1.1.1
   sha512sums:
-    - af3b447f6d0d0b7839dd8a0d859dcaa94a2d846a34fffb6fe4c820a819a92d9a12cea44a95067314253981e5779f0d5a3edec9278f18b20dcc9306c551ddcdca
+    - 4bec0d13e9ace14d597ca10bf934b4e129cf2a6c3b8cc3d49155bfa1a336271110030d6791e91d84b295fc5c4fb3d9197aa4c9317df9a823e9acf76e819e3749
   b2sums:
-    - a5343dcd2571c7f55991ac251e0930b02960411ba73a9008fc6b4d0933a39e1d77d9d4852eb36a848425c654c043531be0ad624449d8dfa1f483d1b1be6307b2
+    - 3b29a56aa200b01a7058dc42b52d50a866bc81ad8844a915dd4a1f07437036d5233424d65ef7d009cb1796622360abe2b2e89af1ee7ff26ddd2cb91bb4c93eda
 pkgname:
   - name: python-xmltodict
 # generated with artixpkg 0.40.1-1-any
