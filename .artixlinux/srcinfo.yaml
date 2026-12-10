@@ -1,9 +1,9 @@
 ---
-version: 0.2.0-1
+version: 0.2.1-1
 pkgbase:
   name: python-pytest-remaster
   pkgdesc: plugin for golden master (characterization) testing with automatic expected file regeneration
-  pkgver: 0.2.0
+  pkgver: 0.2.1
   pkgrel: 1
   url: https://github.com/Pierre-Sassoulas/pytest-remaster
   arch:
@@ -21,9 +21,9 @@ pkgbase:
   depends:
     - python
   source:
-    - https://github.com/Pierre-Sassoulas/pytest-remaster/archive/v0.2.0/pytest-remaster-0.2.0.tar.gz
+    - https://github.com/Pierre-Sassoulas/pytest-remaster/archive/v0.2.1/pytest-remaster-0.2.1.tar.gz
   sha256sums:
-    - cefe3c8048c15a3b15cd12f99303f747d01412e65f53206a2993526ad90a6142
+    - 10b4c6e42f4f395ed3bd26960c13c244fbf8aee8d4c839fbd0a0765dbbd4eb16
 pkgname:
   - name: python-pytest-remaster
 # generated with artixpkg 0.40.1-1-any
