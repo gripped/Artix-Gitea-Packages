@@ -2,8 +2,8 @@
 pkgbase='python-kajiki'
 _pkgbase="${pkgbase#python-}"
 pkgname=("python-${_pkgbase}")
-pkgver=1.0.2
-pkgrel=2
+pkgver=1.0.3
+pkgrel=1
 pkgdesc='Python XML-based template engine with Genshi-like syntax and Jinja-style blocks'
 arch=('any')
 url='https://github.com/nandoflorestan/kajiki'
@@ -12,7 +12,7 @@ depends=('python' 'python-linetable')
 makedepends=('python-hatchling' 'python-build' 'python-installer' 'python-setuptools' 'python-sphinx' 'python-wheel')
 checkdepends=('python-babel' 'python-pytest')
 source=("${_pkgbase}-${pkgver}.tar.gz::https://github.com/nandoflorestan/kajiki/archive/v${pkgver}.tar.gz")
-sha512sums=('50e0b44e90bad601bea222e3a93bd86490a645f0d316effad3fb2ee4bfd129fd227170c73dac739d7ef6a95275fc396e3d63440bb1cc22425acde181bbd9b402')
+sha512sums=('af1771ea5bc9cf8213f3bde40f18e0002ba05075f1c8d9f75f14d3d237101e5a6cacdbd42c23588088125fba32df189ee634a037a43b8db1441d97c4ace3c6c6')
 
 build() {
   cd "${srcdir}/${_pkgbase}-${pkgver}"
