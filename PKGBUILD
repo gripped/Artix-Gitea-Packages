@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-cachebox
-pkgver=6.2.11
+pkgver=6.2.12
 pkgrel=1
 pkgdesc="The fastest memoizing and caching Python library written in Rust"
 arch=('x86_64')
@@ -12,7 +12,7 @@ makedepends=('git' 'python-build' 'python-installer' 'python-maturin' 'python-wh
 checkdepends=('python-hypothesis' 'python-pytest' 'python-pytest-asyncio')
 source=("git+https://github.com/awolverp/cachebox.git#tag=v$pkgver"
         "0001-tests-pause-gc-around-recursive-test.patch")
-sha512sums=('c42f5ab479d723a13baf1dd2a98fd1f5952b4f0bd52b33aa60c65fad5cf33f464909a54ee6a823f2316c64d2bb5b360d50efac42cf404f3566f84f90607972d9'
+sha512sums=('ea24e06a405a919a0e47df30e8fac74432d502915a35c48184767a299c046dc0eed95103e1f0a2c6e9376985053c69a3729436fe44a82e26554247877835f599'
             '5f4e775118d9ca8c3d0eb550e9b81adaa6d03f52460aa8e1b9467153eaf3dd3c52694bd775d38be590745263738935e6671116295d03fedc863010f1f773c96b')
 
 prepare() {
