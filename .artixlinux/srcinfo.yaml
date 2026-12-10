@@ -17,7 +17,7 @@ pkgbase:
   replaces:
     - ttf-ipaex
   source:
-    - https://moji.or.jp/ipafont/wp-content/ipafont/IPAexfont/IPAexfont00401.zip
+    - https://sources.archlinux.org/other/packages/otf-ipaexfont/IPAexfont00401.zip
   sha256sums:
     - bcf8374ab3f9672c421120430dd19a51c99f5265cf06fc340d9a661ddfd7974b
 pkgname:

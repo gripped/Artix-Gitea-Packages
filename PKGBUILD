@@ -12,8 +12,8 @@ license=('custom')
 conflicts=('ttf-ipaex')
 replaces=('ttf-ipaex')
 groups=('ipa-fonts')
-source=(${url}wp-content/ipafont/IPAexfont/IPAexfont${_pkgver}.zip)
-#source=(https://sources.archlinux.org/other/packages/${pkgname}/IPAexfont${_pkgver}.zip)
+#source=(${url}wp-content/ipafont/IPAexfont/IPAexfont${_pkgver}.zip)
+source=(https://sources.archlinux.org/other/packages/${pkgname}/IPAexfont${_pkgver}.zip)
 sha256sums=('bcf8374ab3f9672c421120430dd19a51c99f5265cf06fc340d9a661ddfd7974b')
 
 package() {
