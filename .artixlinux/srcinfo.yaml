@@ -1,9 +1,9 @@
 ---
-version: 4.11-1
+version: 4.12-1
 pkgbase:
   name: perl-json
   pkgdesc: JSON (JavaScript Object Notation) encoder/decoder
-  pkgver: 4.11
+  pkgver: 4.12
   pkgrel: 1
   url: https://search.cpan.org/dist/JSON
   arch:
@@ -16,9 +16,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - https://search.cpan.org/CPAN/authors/id/I/IS/ISHIGAKI/JSON-4.11.tar.gz
+    - https://search.cpan.org/CPAN/authors/id/I/IS/ISHIGAKI/JSON-4.12.tar.gz
   sha256sums:
-    - 713bdbe724dbb915ed50265ffe47e079a511980cb2427aa19076788bb64c3182
+    - 9a91c1ce0920c141c932bea0ed1dc7e9230e3a443b0da1c315b8086f1b3092cc
 pkgname:
   - name: perl-json
-# generated with artixpkg 0.38.4-1-any
+# generated with artixpkg 0.40.1-1-any
