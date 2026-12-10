@@ -1,0 +1,23 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: sid <sidtosh4@gmail.com>
+Date: Wed, 13 Sep 2023 00:31:17 +0000
+Subject: [PATCH] app-window: VM assistant needs the media URL in the new
+ design
+
+---
+ src/app-window.vala | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/app-window.vala b/src/app-window.vala
+index 66ffd9283b6b..2b18aaa62b6d 100644
+--- a/src/app-window.vala
++++ b/src/app-window.vala
+@@ -256,7 +256,7 @@ private void ui_state_changed () {
+             current_item.set_state (ui_state);
+     }
+ 
+-    public void show_vm_assistant (string? path = null) {
++    public void show_vm_assistant (string path) {
+         new Boxes.Assistant (this, path).present ();
+     }
+ 

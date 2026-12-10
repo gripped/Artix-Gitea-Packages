@@ -11,7 +11,7 @@ necessary to parse them manually.
  2 files changed, 27 insertions(+), 44 deletions(-)
 
 diff --git a/src/app.vala b/src/app.vala
-index 7688ce50..6dfa018f 100644
+index 7688ce507321..6dfa018f176a 100644
 --- a/src/app.vala
 +++ b/src/app.vala
 @@ -55,11 +55,29 @@ private class Boxes.App: Gtk.Application {
@@ -44,7 +44,7 @@ index 7688ce50..6dfa018f 100644
          app = this;
          async_launcher = AsyncLauncher.get_default ();
          windows = new List<Boxes.AppWindow> ();
-@@ -166,57 +184,21 @@ public override void activate () {
+@@ -166,69 +184,33 @@ public override void activate () {
          window.show_welcome_tutorial ();
      }
  
@@ -109,7 +109,11 @@ index 7688ce50..6dfa018f 100644
              return 1;
          }
  
-@@ -228,7 +210,7 @@ public override int command_line (GLib.ApplicationCommandLine cmdline) {
+         activate ();
+ 
+         var app = this;
+         if (opt_open_uuid != null) {
+             var uuid = opt_open_uuid;
              call_when_ready (() => {
                      app.open_uuid (uuid);
              });
@@ -119,7 +123,7 @@ index 7688ce50..6dfa018f 100644
  
              call_when_ready (() => {
 diff --git a/src/main.vala b/src/main.vala
-index 2c178890..d79a51de 100644
+index 2c17889057b8..d79a51de74b2 100644
 --- a/src/main.vala
 +++ b/src/main.vala
 @@ -66,6 +66,7 @@ private async void run_checks () {

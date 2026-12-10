@@ -13,10 +13,10 @@ on shutdown.
  1 file changed, 5 insertions(+), 2 deletions(-)
 
 diff --git a/src/app.vala b/src/app.vala
-index 7688ce50..4be12ee6 100644
+index 6dfa018f176a..1d262a177a30 100644
 --- a/src/app.vala
 +++ b/src/app.vala
-@@ -155,8 +155,10 @@ public void call_when_ready (owned CallReadyFunc func) {
+@@ -173,8 +173,10 @@ public void call_when_ready (owned CallReadyFunc func) {
      public override void activate () {
          base.activate ();
  
@@ -28,7 +28,7 @@ index 7688ce50..4be12ee6 100644
  
          var window = add_new_window ();
          window.set_state (UIState.COLLECTION);
-@@ -297,7 +299,8 @@ public override void shutdown () {
+@@ -279,7 +281,8 @@ public override void shutdown () {
              this.hold ();
          }
  

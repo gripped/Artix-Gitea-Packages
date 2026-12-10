@@ -10,7 +10,7 @@ the guest agent is connected, making the screen unreadable.
  1 file changed, 6 insertions(+)
 
 diff --git a/src/spice-display.vala b/src/spice-display.vala
-index 865666f3..ee739407 100644
+index 865666f3ddce..ee739407c14a 100644
 --- a/src/spice-display.vala
 +++ b/src/spice-display.vala
 @@ -168,6 +168,12 @@ public override Gtk.Widget get_display (int n) {
