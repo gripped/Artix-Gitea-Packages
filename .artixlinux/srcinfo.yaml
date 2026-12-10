@@ -1,9 +1,9 @@
 ---
-version: 1.19-1
+version: 1.20-1
 pkgbase:
   name: java-batik
   pkgdesc: SVG library for Java
-  pkgver: 1.19
+  pkgver: 1.20
   pkgrel: 1
   url: https://xmlgraphics.apache.org/batik/
   arch:
@@ -21,14 +21,14 @@ pkgbase:
     - java-commons-logging
     - java-xmlgraphics-commons
   source:
-    - https://www.apache.org/dist/xmlgraphics/batik/source/batik-src-1.19.tar.gz
-    - https://www.apache.org/dist/xmlgraphics/batik/source/batik-src-1.19.tar.gz.asc
+    - https://www.apache.org/dist/xmlgraphics/batik/source/batik-src-1.20.tar.gz
+    - https://www.apache.org/dist/xmlgraphics/batik/source/batik-src-1.20.tar.gz.asc
   validpgpkeys:
     - 9D5F9D9B3E21B585E8F4551082036989D56B5F17
     - 5C9A30FF22B2C02F30261C305B93F1DF7CDB6DEA
   sha512sums:
-    - 95be1a33cf3231cf216206ea451ed5e8f8c37f812b3a6aedc1badf4d47a8c7bf84b6f118f35b44a29400d42db65ec2e699342cb62df3678fd4a1825aa29bfad9
+    - b9387551551d2846a8b7039c80cacc4860487abd450218e300441a734bc836aab68abfb50b240f97d56d7317d1e98532e6bd60f6d95d77d790fb7e07eed01264
     - SKIP
 pkgname:
   - name: java-batik
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
