@@ -4,7 +4,7 @@
 
 pkgname=python-vobject
 _name=${pkgname#python-}
-pkgver=0.9.10
+pkgver=0.9.12
 pkgrel=1
 pkgdesc='Module for parsing and generating vCard and vCalendar files'
 arch=(any)
@@ -14,6 +14,7 @@ depends=(
   python
   python-dateutil
   python-pytz
+  python-tzdata
 )
 makedepends=(
   git
@@ -26,8 +27,8 @@ source=(
   "git+https://github.com/py-vobject/vobject.git#tag=v$pkgver"
   0001-remove-six.patch
 )
-b2sums=('0b44fad87e3aff6341ad34d78f5bc94ea38ccb44da74f8af36744e183e973a4529e937202b749b5695db70a323ffc2dbe7cc3e12d00a13c9a617bc722016c6e3'
-        '062db5637a7bd41a2a084695c04c304eddf16323a9d38e06431651c45765630da5dd72298911d849a4da131ad85ed9209439cff093d8f9b4113d73190138385d')
+b2sums=('10902ba53a6f9dc11c38e3432d03c021a5cd55f5c810470bb974f3eaa6bfd5eaf3197548cd6d7532d6117e0c59ddb240346ede7cba1336993390a5df78448300'
+        '9cef0f58132a790d103b141a5568d2161553c7f3a4523aec01524d2c941967f84c5c873f5defad09ff30e440a7aa0da917d4bb02ed50b5dbb2ef29703b56be82')
 
 prepare() {
   cd "$_name"

@@ -1,5 +1,5 @@
 diff --git a/setup.py b/setup.py
-index 2e3dea2..df89d04 100644
+index ea7a8c4..fc1fa4f 100644
 --- a/setup.py
 +++ b/setup.py
 @@ -11,7 +11,7 @@ or (experimentally) hCalendar unicode strings.
@@ -15,25 +15,24 @@ index 2e3dea2..df89d04 100644
        include_package_data = True,
        install_requires=["python-dateutil >= 2.5.0; python_version < '3.10'",
                          "python-dateutil >= 2.7.0; python_version >= '3.10'",
--                        "pytz", 'six'],
-+                        "pytz"],
+-                        "pytz", 'six',
++                        "pytz",
+                         "tzdata; python_version >= '3.9'"],
        platforms = ["any"],
        packages = find_packages(),
-       description = "A full-featured Python package for parsing and creating "
 diff --git a/tests.py b/tests.py
-index 810931c..59b7e1b 100644
+index 99262ce..9e11542 100644
 --- a/tests.py
 +++ b/tests.py
-@@ -6,7 +6,7 @@ import datetime
+@@ -10,7 +10,6 @@ import pickle
  
  import dateutil
  import re
 -import six
-+import io
  import sys
+ import time
  import unittest
- import json
-@@ -238,7 +238,7 @@ class TestCalendarSerializing(unittest.TestCase):
+@@ -245,7 +244,7 @@ class TestCalendarSerializing(unittest.TestCase):
              + "PROP3;QUOTED-PRINTABLE:embedded newline >=0C=0A<\r\n" \
              + "PROP4:plain text\r\n"
  
@@ -42,20 +41,84 @@ index 810931c..59b7e1b 100644
          lines = list(base.getLogicalLines(fp, allowQP=True))
          self.assertEqual(len(lines), 4)
          self.assertEqual(lines[0][0], "PROP1;PAR1;PAR2=PV:plain text")
+@@ -264,7 +263,7 @@ class TestCalendarSerializing(unittest.TestCase):
+         recognised, so the following soft line break is joined.
+         """
+         raw = u"PROP;ENCODING=QUOTED-PRIN\r\n TABLE:start =\r\nend\r\nPROP2:x\r\n"
+-        lines = list(base.getLogicalLines(six.StringIO(raw), allowQP=True))
++        lines = list(base.getLogicalLines(io.StringIO(raw), allowQP=True))
+         self.assertEqual([line for line, _ in lines], [u"PROP;ENCODING=QUOTED-PRINTABLE:start end", u"PROP2:x"])
+ 
+     def test_parsing_quopri_many_folded_lines_is_linear(self):
+@@ -275,7 +274,7 @@ class TestCalendarSerializing(unittest.TestCase):
+         count = 100000
+         raw = u"NOTE;ENCODING=QUOTED-PRINTABLE:a=\r\n" + u"b=\r\n" * count + u"c\r\n"
+         start = time.time()
+-        lines = list(base.getLogicalLines(six.StringIO(raw), allowQP=True))
++        lines = list(base.getLogicalLines(io.StringIO(raw), allowQP=True))
+         elapsed = time.time() - start
+         self.assertEqual(lines, [(u"NOTE;ENCODING=QUOTED-PRINTABLE:a" + u"b" * count + u"c", 1)])
+         self.assertTrue(elapsed < 2.0)
+@@ -285,7 +284,7 @@ class TestCalendarSerializing(unittest.TestCase):
+         Input whose first line is only whitespace yields no logical lines
+         instead of raising IndexError.
+         """
+-        self.assertFalse(list(base.getLogicalLines(six.StringIO(u" "), allowQP=True)))
++        self.assertFalse(list(base.getLogicalLines(io.StringIO(u" "), allowQP=True)))
+     def test_contentline_parameter_getattr(self):
+         cl = textLineToContentLine("NAME;P1=P1V1,P1V2;P2=P2V1;P3;P4:VALUE\r\n")
+         self.assertEqual(cl.p1_param, "P1V1")
+@@ -610,13 +609,12 @@ class TestVobject(unittest.TestCase):
+         for text in cards:
+             card = base.readOne(text)
+             expected = card.serialize()
+-            if six.PY3:
+-                buf = io.BytesIO()
+-                self.assertIs(card.serialize(buf=buf), buf)
+-                self.assertEqual(buf.getvalue(), expected.encode("utf-8"))
+-                textbuf = io.StringIO()
+-                card.serialize(buf=textbuf)
+-                self.assertEqual(textbuf.getvalue(), expected)
++            buf = io.BytesIO()
++            self.assertIs(card.serialize(buf=buf), buf)
++            self.assertEqual(buf.getvalue(), expected.encode("utf-8"))
++            textbuf = io.StringIO()
++            card.serialize(buf=textbuf)
++            self.assertEqual(textbuf.getvalue(), expected)
+ 
+     def test_malformed_parameters_fail_fast(self):
+         """
+@@ -718,7 +716,7 @@ class TestVobject(unittest.TestCase):
+         A line under 75 characters but over 75 octets must still be folded
+         """
+         line = u"SUMMARY:" + u"\xe9" * 40  # 48 characters, 88 octets
+-        buf = six.StringIO()
++        buf = io.StringIO()
+         base.foldOneLine(buf, line)
+         folded = buf.getvalue()
+         if isinstance(folded, bytes):
 diff --git a/vobject/base.py b/vobject/base.py
-index 008e1f4..c438244 100644
+index 3e0051d..62ec389 100644
 --- a/vobject/base.py
 +++ b/vobject/base.py
-@@ -6,7 +6,7 @@ import copy
- import codecs
+@@ -7,7 +7,6 @@ import codecs
+ import io
  import logging
  import re
 -import six
-+import io
  import sys
  
- 
-@@ -894,7 +894,7 @@ def getLogicalLines(fp, allowQP=True):
+ from .linebuffer import LogicalLineBuffer
+@@ -260,7 +259,7 @@ class VBase(object):
+         On Python 3, a binary buf (such as io.BytesIO, or a file opened with
+         "wb") gets the UTF-8 encoding of the text (#84).
+         """
+-        if six.PY3 and isinstance(buf, (io.RawIOBase, io.BufferedIOBase)):
++        if isinstance(buf, (io.RawIOBase, io.BufferedIOBase)):
+             text = self.serialize(None, lineLength, validate, behavior, *args, **kwargs)
+             buf.write(text.encode("utf-8"))
+             return buf
+@@ -917,7 +916,7 @@ def getLogicalLines(fp, allowQP=True):
      Quoted-printable data will be decoded in the Behavior decoding phase.
  
      # We're leaving this test in for awhile, because the unittest was ugly and dumb.
@@ -64,16 +127,7 @@ index 008e1f4..c438244 100644
      >>> f=StringIO(testLines)
      >>> for n, l in enumerate(getLogicalLines(f)):
      ...     print("Line %s: %s" % (n, l[0]))
-@@ -940,7 +940,7 @@ def getLogicalLines(fp, allowQP=True):
-         # EQUALS-SIGN should escape it (=3D).
- 
-         quotedPrintable = False
--        newbuffer = six.StringIO
-+        newbuffer = io.StringIO
-         logicalLine = newbuffer()
-         lineNumber = 0
-         lineStartNumber = 1
-@@ -1093,7 +1093,7 @@ def defaultSerialize(obj, buf, lineLength):
+@@ -1118,7 +1117,7 @@ def defaultSerialize(obj, buf, lineLength):
      """
      Encode and fold obj and its children, write to buf or return a string.
      """
@@ -82,7 +136,7 @@ index 008e1f4..c438244 100644
  
      if isinstance(obj, Component):
          if obj.group is None:
-@@ -1115,7 +1115,7 @@ def defaultSerialize(obj, buf, lineLength):
+@@ -1140,7 +1139,7 @@ def defaultSerialize(obj, buf, lineLength):
          if obj.behavior and not startedEncoded:
              obj.behavior.encode(obj)
  
@@ -91,7 +145,7 @@ index 008e1f4..c438244 100644
  
          if obj.group is not None:
              s.write(obj.group + '.')
-@@ -1185,7 +1185,7 @@ def readComponents(streamOrString, validate=False, transform=True,
+@@ -1210,7 +1209,7 @@ def readComponents(streamOrString, validate=False, transform=True,
      Generate one Component at a time from a stream.
      """
      if isinstance(streamOrString, basestring):
@@ -123,11 +177,11 @@ index 29c77f3..c9bec53 100644
          tabwidth = 3
  
 diff --git a/vobject/icalendar.py b/vobject/icalendar.py
-index 7f62fe5..061bf1c 100644
+index 644a2b7..ae84ded 100644
 --- a/vobject/icalendar.py
 +++ b/vobject/icalendar.py
-@@ -10,7 +10,7 @@ import string
- import base64
+@@ -27,7 +27,7 @@ except ImportError:
+         zoneinfo = None
  
  from dateutil import rrule, tz
 -import six
@@ -135,7 +189,7 @@ index 7f62fe5..061bf1c 100644
  
  try:
      import pytz
-@@ -55,7 +55,7 @@ def toUnicode(s):
+@@ -115,7 +115,7 @@ def toUnicode(s):
      """
      Take a string or unicode, turn it into unicode, decoding as utf-8
      """
@@ -144,7 +198,7 @@ index 7f62fe5..061bf1c 100644
          s = s.decode('utf-8')
      return s
  
-@@ -134,7 +134,7 @@ class TimezoneComponent(Component):
+@@ -232,7 +232,7 @@ class TimezoneComponent(Component):
          good_lines = ('rdate', 'rrule', 'dtstart', 'tzname', 'tzoffsetfrom',
                        'tzoffsetto', 'tzid')
          # serialize encodes as utf-8, cStringIO will leave utf-8 alone
@@ -153,7 +207,7 @@ index 7f62fe5..061bf1c 100644
          # allow empty VTIMEZONEs, and ones without any STANDARD or DAYLIGHT
          # observance: RFC 5545 requires one, but some clients write only a
          # TZID.  Properties using that TZID are then resolved by name.
-@@ -582,7 +582,7 @@ class RecurringComponent(Component):
+@@ -706,7 +706,7 @@ class RecurringComponent(Component):
                      self.add(name).value = setlist
              elif name in RULENAMES:
                  for rule in setlist:
@@ -162,7 +216,7 @@ index 7f62fe5..061bf1c 100644
                      buf.write('FREQ=')
                      buf.write(FREQUENCIES[rule._freq])
  
-@@ -1029,7 +1029,7 @@ class VCalendar2_0(VCalendarComponentBehavior):
+@@ -1208,7 +1208,7 @@ class VCalendar2_0(VCalendarComponentBehavior):
              transformed = obj
              undoTransform = False
          out = None
@@ -171,3 +225,23 @@ index 7f62fe5..061bf1c 100644
          if obj.group is None:
              groupString = ''
          else:
+diff --git a/requirements.txt b/requirements.txt
+index d5c2d3c..fb2f558 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -1,5 +1,4 @@
+ python-dateutil >= 2.5.0; python_version < '3.10'
+ python-dateutil >= 2.7.0; python_version >= '3.10'
+ pytz>=2019.1
+-six
+ tzdata; python_version >= '3.9'
+diff --git a/requirements-min.txt b/requirements-min.txt
+index 0c2458d..ccae1a8 100644
+--- a/requirements-min.txt
++++ b/requirements-min.txt
+@@ -1,5 +1,4 @@
+ python-dateutil==2.5.0; python_version < '3.10'
+ python-dateutil==2.7.0; python_version >= '3.10'
+ pytz==2019.1
+-six
+ tzdata; python_version >= '3.9'
