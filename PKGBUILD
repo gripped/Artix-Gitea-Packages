@@ -5,7 +5,7 @@
 
 pkgname=libfilezilla
 epoch=1
-pkgver=0.60.0
+pkgver=0.60.1
 pkgrel=1
 pkgdesc="Small and modern C++ library, offering some basic functionality to build high-performing, platform-independent programs"
 url="https://lib.filezilla-project.org/"
@@ -19,8 +19,8 @@ provides=('libfilezilla.so')
 # See https://trac.filezilla-project.org/ticket/13186
 #source=("https://download.filezilla-project.org/libfilezilla/libfilezilla-${pkgver}.tar.xz")
 source=("https://sources.archlinux.org/other/libfilezilla/${pkgname}-${pkgver}.tar.xz")
-sha512sums=('0f3baef9b610eaa6bf073b77ea370d22ce422ce14576fc5ceafbb9297da0e9561cb80de1c37c66f5de38231b0009f7daffe56b803b4dcd1b26e8302e6850fca5')
-b2sums=('fa87b06159f4e0f857c99aed2f764b7c782142ee3593f1cfbb77d7e6f481371000d2e74d7a85edec91f06472ed5807327b4766b0d9a437316ff24e3a899c0957')
+sha512sums=('d835431f0ff53a437a234e69fdd62c93309b250a924861b30f3c7b3cf0dab6d76f2acc96aea9c6b57c7454678e0f36354ac9091dedd61dad09cbb928a3722ad9')
+b2sums=('84d287d0c6616116cafb1332cf2a4ac5f43f1ed0749addeab4c932112a04eab4958073e5d5622ff73d7c7df0ffbdab9074fd5bd57cdcd2f9f6e9e8db816f4d4c')
 
 build() {
   cd "${pkgname}-${pkgver}"
