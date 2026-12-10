@@ -1,9 +1,9 @@
 ---
-version: 0.20.1-1
+version: 0.20.2-1
 pkgbase:
   name: python-jedi
   pkgdesc: Awesome autocompletion for python
-  pkgver: 0.20.1
+  pkgver: 0.20.2
   pkgrel: 1
   url: https://github.com/davidhalter/jedi
   arch:
@@ -24,13 +24,13 @@ pkgbase:
     - python
     - python-parso
   source:
-    - git+https://github.com/davidhalter/jedi.git#tag=v0.20.1
+    - git+https://github.com/davidhalter/jedi.git#tag=v0.20.2
     - git+https://github.com/davidhalter/typeshed.git
     - git+https://github.com/davidhalter/django-stubs.git
   sha256sums:
-    - d5ae8b9efb2cb4ea2ffec49adc3487e3b57b96030f53b9fba91e7d87396939cc
+    - bdf5c5b05d3729f1f2e93a2744a2808207e3ac2df1fe89cf5b4e68c7669ddd88
     - SKIP
     - SKIP
 pkgname:
   - name: python-jedi
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

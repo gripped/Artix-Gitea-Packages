@@ -6,7 +6,7 @@
 # Contributor: Jesus Alvarez
 
 pkgname=python-jedi
-pkgver=0.20.1
+pkgver=0.20.2
 pkgrel=1
 pkgdesc="Awesome autocompletion for python"
 arch=('any')
@@ -33,7 +33,7 @@ source=(
   git+https://github.com/davidhalter/typeshed.git
   git+https://github.com/davidhalter/django-stubs.git
 )
-sha256sums=('d5ae8b9efb2cb4ea2ffec49adc3487e3b57b96030f53b9fba91e7d87396939cc'
+sha256sums=('bdf5c5b05d3729f1f2e93a2744a2808207e3ac2df1fe89cf5b4e68c7669ddd88'
             'SKIP'
             'SKIP')
 
