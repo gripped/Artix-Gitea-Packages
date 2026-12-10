@@ -1,9 +1,9 @@
 ---
-version: 0.23.1-1
+version: 0.24.0-1
 pkgbase:
   name: python-baize
   pkgdesc: Powerful and exquisite WSGI/ASGI framework/toolkit
-  pkgver: 0.23.1
+  pkgver: 0.24.0
   pkgrel: 1
   url: https://github.com/abersheeran/baize
   arch:
@@ -24,9 +24,9 @@ pkgbase:
   depends:
     - python
   source:
-    - python-baize-0.23.1.tar.gz::https://github.com/abersheeran/baize/archive/refs/tags/v0.23.1.tar.gz
+    - python-baize-0.24.0.tar.gz::https://github.com/abersheeran/baize/archive/refs/tags/v0.24.0.tar.gz
   sha256sums:
-    - bb0c3ba87d3d9440a30abb61af9a2e576631b5ba268161f3490a847656222823
+    - 6f470f0b75b390644efa9440faaa659eadec6043f5befa41f5b9d0bd58cdc309
 pkgname:
   - name: python-baize
-# generated with artixpkg 0.37.6-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -2,7 +2,7 @@
 
 pkgname=python-baize
 _pkgname=${pkgname#python-}
-pkgver=0.23.1
+pkgver=0.24.0
 pkgrel=1
 pkgdesc="Powerful and exquisite WSGI/ASGI framework/toolkit"
 url="https://github.com/abersheeran/baize"
@@ -12,7 +12,7 @@ depends=('python')
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-pdm-backend' 'python-setuptools')
 checkdepends=('python-pytest' 'python-pytest-asyncio' 'python-httpx' 'python-starlette')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('bb0c3ba87d3d9440a30abb61af9a2e576631b5ba268161f3490a847656222823')
+sha256sums=('6f470f0b75b390644efa9440faaa659eadec6043f5befa41f5b9d0bd58cdc309')
 
 build() {
 	cd "${_pkgname}-${pkgver}"
