@@ -1,7 +1,7 @@
 # Maintainer: George Rawlinson <grawlinson@archlinux.org>
 
 pkgname=halloy
-pkgver=2026.10
+pkgver=2026.10.1
 pkgrel=1
 pkgdesc='An open-source IRC client'
 arch=(x86_64)
@@ -23,8 +23,8 @@ makedepends=(
 )
 options=(!lto)
 source=("$pkgname::git+https://github.com/squidowl/halloy#tag=$pkgver")
-sha512sums=('591eed6b422ee5bc6fcc80f1f85437d82cb074c1ffcd646279f02223855d503fe143e4f21a7af410c14e76fe2700737a5df6a67a93778cdb48698d9794542196')
-b2sums=('0da59bdb4ae21370eee96e6d1ca783c67c60dccaea2eb78bfc1c0888950272167a088cb48fbcbfadddcbe7cc62b762878611b3a5b339ba4e16afedf92ad058b3')
+sha512sums=('e9e2682f3607bf5eb155095e47956a0a549b17250af317e31cc7ec360fa14be8449cbab2a69d63b8e3551e8d8506a2279deef1f6bb98e79357bad0a7908742ec')
+b2sums=('e95f6cf6a1ac7961d4b8196ea380d8d736234dacd49ae3d081585c6cf9dc2f891ace023aee3c6a503b02ad8ebb8b48ef9767f7eab95e58faf1b58a00b6ef4d23')
 
 prepare() {
   cd "$pkgname"
