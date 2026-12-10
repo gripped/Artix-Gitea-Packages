@@ -1,0 +1,28 @@
+---
+version: 1.07-1
+pkgbase:
+  name: perl-font-ttf
+  pkgdesc: Font::TTF - Perl module for TrueType font hacking
+  pkgver: 1.07
+  pkgrel: 1
+  url: https://search.cpan.org/dist/Font-TTF
+  arch:
+    - any
+  license:
+    - Artistic-2.0
+  checkdepends:
+    - noto-fonts-cjk
+    - otf-ipaexfont
+  depends:
+    - perl-class-tiny
+    - perl-clone
+    - perl-io-string
+  options:
+    - '!emptydirs'
+  source:
+    - https://www.cpan.org/authors/id/B/BH/BHALLISSY/Font-TTF-1.07.tar.gz
+  sha256sums:
+    - 7556b1419cd9586cedb2e415e00efa7349a2f52b50d7a5905c869b12ed3d9d30
+pkgname:
+  - name: perl-font-ttf
+# generated with artixpkg 0.40.1-1-any
