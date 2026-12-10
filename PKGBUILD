@@ -1,7 +1,7 @@
 # Maintainer: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=jupyter-server
-pkgver=2.21.1
+pkgver=2.21.2
 pkgrel=1
 pkgdesc='Provides the backend for Jupyter web applications like Jupyter notebook, JupyterLab, and Voila'
 arch=(any)
@@ -39,7 +39,7 @@ checkdepends=(python-flaky
               python-terminado)
 optdepends=('python-jupyter-server-terminals: terminals support')
 source=(git+https://github.com/jupyter-server/jupyter_server#tag=v$pkgver)
-sha256sums=('c1416d5ccf14ce82501e67b14cf6ee5f0b241af2f3527dea52004936181230d8')
+sha256sums=('e3bcd148f5f64813036cc8fd5e4cb596bbd291c752d7cbaa14fb986f6152b362')
 
 prepare() {
   cd ${pkgname/-/_}
