@@ -3,50 +3,59 @@
 
 pkgname=jupyter-nbconvert
 _name=nbconvert
-pkgver=7.17.2
+pkgver=7.18.0
 pkgrel=1
 pkgdesc='Jupyter Notebook Conversion'
 arch=(any)
 url='https://pypi.python.org/pypi/nbconvert'
 license=(BSD-3-Clause)
-depends=(ipython
-         jupyter-nbclient
-         jupyter-nbformat
-         jupyterlab-pygments
-         python
-         python-beautifulsoup4
-         python-bleach
-         python-defusedxml
-         python-importlib-metadata
-         python-jinja
-         python-jupyter-client
-         python-jupyter-core
-         python-markupsafe
-         python-mistune
-         python-packaging
-         python-pandocfilters
-         python-pygments
-         python-tinycss2 # for bleach
-         python-tornado
-         python-traitlets)
-makedepends=(git
-             python-build
-             python-hatchling
-             python-installer)
-checkdepends=(inkscape
-              pandoc
-              python-flaky
-              python-ipywidgets
-              python-playwright
-              python-pytest
-              texlive-fontsrecommended
-              texlive-latexextra
-              texlive-plaingeneric
-              texlive-xetex)
-optdepends=('pandoc: non-html conversion output'
-            'python-playwright: for webPDF conversion support')
-source=(git+https://github.com/jupyter/nbconvert#tag=v$pkgver)
-sha256sums=('02ef0ae41e51c9f8f2a8f8fb2f7a0592376d7cf209cf274818f399beb4303c75')
+depends=(
+  ipython
+  jupyter-nbclient
+  jupyter-nbformat
+  jupyterlab-pygments
+  python
+  python-beautifulsoup4
+  python-defusedxml
+  python-jinja
+  python-jupyter-client
+  python-jupyter-core
+  python-markupsafe
+  python-mistune
+  python-packaging
+  python-pandocfilters
+  python-pygments
+  python-tornado
+  python-traitlets
+  python-turbohtml
+)
+makedepends=(
+  git
+  python-build
+  python-hatchling
+  python-installer
+)
+checkdepends=(
+  chromium
+  inkscape
+  pandoc
+  python-flaky
+  python-ipywidgets
+  python-playwright
+  python-pytest
+  texlive-fontsrecommended
+  texlive-latexextra
+  texlive-plaingeneric
+  texlive-xetex
+)
+optdepends=(
+  'pandoc: non-html conversion output'
+  'python-playwright: for webPDF conversion support'
+)
+source=(
+  git+https://github.com/jupyter/nbconvert#tag=v$pkgver
+)
+sha256sums=('a3adf6d09717861e0a61bcce2b4868f83bea9685a2f86c8fc4cb012da2c86f7b')
 
 build() {
   cd nbconvert

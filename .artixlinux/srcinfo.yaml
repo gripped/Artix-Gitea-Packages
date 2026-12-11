@@ -1,9 +1,9 @@
 ---
-version: 7.17.2-1
+version: 7.18.0-1
 pkgbase:
   name: jupyter-nbconvert
   pkgdesc: Jupyter Notebook Conversion
-  pkgver: 7.17.2
+  pkgver: 7.18.0
   pkgrel: 1
   url: https://pypi.python.org/pypi/nbconvert
   arch:
@@ -11,6 +11,7 @@ pkgbase:
   license:
     - BSD-3-Clause
   checkdepends:
+    - chromium
     - inkscape
     - pandoc
     - python-flaky
@@ -33,9 +34,7 @@ pkgbase:
     - jupyterlab-pygments
     - python
     - python-beautifulsoup4
-    - python-bleach
     - python-defusedxml
-    - python-importlib-metadata
     - python-jinja
     - python-jupyter-client
     - python-jupyter-core
@@ -44,16 +43,16 @@ pkgbase:
     - python-packaging
     - python-pandocfilters
     - python-pygments
-    - python-tinycss2
     - python-tornado
     - python-traitlets
+    - python-turbohtml
   optdepends:
     - 'pandoc: non-html conversion output'
     - 'python-playwright: for webPDF conversion support'
   source:
-    - git+https://github.com/jupyter/nbconvert#tag=v7.17.2
+    - git+https://github.com/jupyter/nbconvert#tag=v7.18.0
   sha256sums:
-    - 02ef0ae41e51c9f8f2a8f8fb2f7a0592376d7cf209cf274818f399beb4303c75
+    - a3adf6d09717861e0a61bcce2b4868f83bea9685a2f86c8fc4cb012da2c86f7b
 pkgname:
   - name: jupyter-nbconvert
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
