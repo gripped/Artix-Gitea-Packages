@@ -25,9 +25,9 @@ repos:
     packages: []
     debug: []
   world-gremlins:
-    version: 0.15.0-1
+    version: 0.15.1-1
     packages:
-      - python-pynitrokey-0.15.0-1-any.pkg.tar.zst
+      - python-pynitrokey-0.15.1-1-any.pkg.tar.zst
     debug: []
   world:
     version: 0.14.1-1

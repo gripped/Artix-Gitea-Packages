@@ -4,7 +4,7 @@
 
 _name=pynitrokey
 pkgname=python-pynitrokey
-pkgver=0.15.0
+pkgver=0.15.1
 pkgrel=1
 pkgdesc="A command line interface for the Nitrokey FIDO2, Nitrokey Start, Nitrokey 3 and NetHSM"
 arch=(any)
@@ -47,8 +47,8 @@ optdepends=(
 source=(
   "$_name::git+$url.git?signed#tag=v$pkgver"
 )
-sha512sums=('256e2f2c14ba848ca9b2b38e1281ff9efc018fc94a41d67c9b79e302286ab91fa8bac48c46f66e499128eec3dc71f6d8628f1fff056685823fe6c9ce767dee45')
-b2sums=('b8b12e226826b171f87c4e5995529322559122ba850609977405a7500dfb6654b2db81600d029e7f24c54ac9d2dbca9f919e010ef5fdf1aaa983dc88c7aa6a62')
+sha512sums=('a54e44fe95c27050ea42d87c18d4683f1d67a1506049ac219672e5a4e516f47ba6f7678796b580f532a4c5f3b5213390d1aaa9f08a6639bc3bf597272a6fc9b9')
+b2sums=('e6f84cdb2d9fb54cdbc07bcc2ec53f2f31ec466e46e9925b723f236f3dc5a2275aeaf5fe4afac18d09acf374ce5652975660d1bab72d3c9ae01b16b47b6d060f')
 validpgpkeys=(
   868184069239FF65DE0BCD7DD9BAE35991DE5B22  # Szczepan Zalega <szczepan@nitrokey.com> (@szszszsz)
   CC74B7120BFAA36FF42868724C1449F1C9804176  # Markus Meissner <meissner@nitrokey.com> (@daringer)
