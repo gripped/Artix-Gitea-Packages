@@ -1,0 +1,52 @@
+diff -uNr a/tests/json.py b/tests/json.py
+--- a/tests/json.py	2026-10-19 21:43:16.647149288 +0100
++++ b/tests/json.py	2026-10-19 21:43:16.648149303 +0100
+@@ -46,7 +46,6 @@
+     Union,
+ )
+ 
+-import six
+ 
+ from funcparserlib.lexer import TokenSpec, make_tokenizer, Token, LexerError
+ from funcparserlib.parser import (
+@@ -158,7 +157,7 @@
+             if m.group("standard") is not None:
+                 return std[m.group("standard")]
+             else:
+-                return six.unichr(int(m.group("unicode"), 16))
++                return chr(int(m.group("unicode"), 16))
+ 
+         return re_esc.sub(sub, s)
+ 
+diff -uNr a/tests/test_parsing.py b/tests/test_parsing.py
+--- a/tests/test_parsing.py	2026-10-19 21:43:16.647149288 +0100
++++ b/tests/test_parsing.py	2026-10-19 21:43:16.648149303 +0100
+@@ -6,7 +6,6 @@
+ import unittest
+ from typing import Text, Optional, Tuple
+ 
+-import six
+ 
+ from funcparserlib.lexer import TokenSpec, make_tokenizer, LexerError, Token
+ from funcparserlib.parser import (
+@@ -26,10 +25,7 @@
+ 
+ def errmsg(s):
+     # type: (Text) -> Text
+-    if six.PY2:
+-        return re.sub(r"'(.*?)'", r"u'\1'", s)
+-    else:
+-        return s
++    return s
+ 
+ 
+ class ParsingTest(unittest.TestCase):
+@@ -64,7 +60,7 @@
+         with self.assertRaises(LexerError) as ctx:
+             list(tokenize("f is ф"))
+         self.assertEqual(
+-            six.text_type(ctx.exception), 'cannot tokenize data: 1,6: "f is \u0444"'
++            str(ctx.exception), 'cannot tokenize data: 1,6: "f is \u0444"'
+         )
+ 
+         def make_equality(values):
