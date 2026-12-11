@@ -1,9 +1,9 @@
 ---
-version: 1.9.1-1
+version: 1.10.0-1
 pkgbase:
   name: python-scikit-learn
   pkgdesc: A set of python modules for machine learning and data mining
-  pkgver: 1.9.1
+  pkgver: 1.10.0
   pkgrel: 1
   url: https://scikit-learn.org
   arch:
@@ -28,9 +28,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - https://github.com/scikit-learn/scikit-learn/archive/1.9.1/scikit-learn-1.9.1.tar.gz
+    - https://github.com/scikit-learn/scikit-learn/archive/1.10.0/scikit-learn-1.10.0.tar.gz
   sha256sums:
-    - bee6fd6ceb15b61057e47154614232f5cac411f21d42305d7d7e395962905a67
+    - 96a191bd617d7e77a28b6ae211584f2c1192dc2baca32f5ac276a251a750f378
 pkgname:
   - name: python-scikit-learn
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any

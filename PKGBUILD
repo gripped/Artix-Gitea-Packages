@@ -3,7 +3,7 @@
 # Contributor: Andrzej Giniewicz <gginiu@gmail.com>
 
 pkgname=python-scikit-learn
-pkgver=1.9.1
+pkgver=1.10.0
 pkgrel=1
 pkgdesc='A set of python modules for machine learning and data mining'
 arch=(x86_64)
@@ -23,7 +23,7 @@ optdepends=('python-matplotlib: plotting capabilities')
 options=(!emptydirs)
 _archive="${pkgname#python-}-$pkgver"
 source=("$_url/archive/$pkgver/$_archive.tar.gz")
-sha256sums=('bee6fd6ceb15b61057e47154614232f5cac411f21d42305d7d7e395962905a67')
+sha256sums=('96a191bd617d7e77a28b6ae211584f2c1192dc2baca32f5ac276a251a750f378')
 
 prepare() {
 	cd $_archive
