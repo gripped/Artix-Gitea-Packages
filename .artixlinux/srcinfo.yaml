@@ -1,15 +1,17 @@
 ---
-version: 3.0.1-6
+version: 4.0.0-1
 pkgbase:
   name: python-railroad-diagrams
   pkgdesc: Generate SVG railroad syntax diagrams, like on JSON.org.
-  pkgver: 3.0.1
-  pkgrel: 6
+  pkgver: 4.0.0
+  pkgrel: 1
   url: https://github.com/tabatkins/railroad-diagrams
   arch:
     - any
   license:
     - MIT
+  checkdepends:
+    - python-pytest
   makedepends:
     - git
     - python-build
@@ -18,10 +20,11 @@ pkgbase:
     - python-setuptools
   depends:
     - python
+    - python-kdl-py
   source:
-    - git+https://github.com/tabatkins/railroad-diagrams.git#commit=c3a16b9dcb06f5d0ae2260f8414136917871d4c5
+    - git+https://github.com/tabatkins/railroad-diagrams.git#tag=v4.0.0
   sha512sums:
-    - 5e59a65e051450c303744ebb0d97b9520f4137d66feaa2f9c9cfdbd618881531102448dd38a0ca3b77413e132ac277d2b71d8ad66a2a203fbea7d285420f87fb
+    - d3a5410faf172aee10629918a904d83e6b4e9a633a4134e37baedd5851e90ca37891cb12e721e406d5d6551202c04d17d5a3876850fae56a88f740147c3bbdb8
 pkgname:
   - name: python-railroad-diagrams
-# generated with artixpkg 0.38.2-1-any
+# generated with artixpkg 0.40.1-1-any
