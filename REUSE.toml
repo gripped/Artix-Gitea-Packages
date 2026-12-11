@@ -23,10 +23,3 @@ path = [
 ]
 SPDX-FileCopyrightText = "Arch Linux contributors"
 SPDX-License-Identifier = "0BSD"
-
-[[annotations]]
-path = [
-    "ffmpeg-9.patch",
-]
-SPDX-FileCopyrightText = "mlt contributors"
-SPDX-License-Identifier = "LGPL-2.1-only"
