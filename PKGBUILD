@@ -2,7 +2,7 @@
 
 pkgname=python-django-guardian
 _name="${pkgname#python-}"
-pkgver=3.5.2
+pkgver=3.5.3
 pkgrel=1
 pkgdesc="Per object permissions for Django"
 arch=(any)
@@ -13,6 +13,7 @@ license=(
 )
 depends=(
   python
+  python-asgiref  # implicitly pulled in by python-django, but directly required
   python-django
   python-django-environ
 )
@@ -27,8 +28,8 @@ checkdepends=(
   python-pytest-django
 )
 source=($pkgname-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz)
-sha512sums=('09a802200e0cfd2298f175edefcd3223d6d218cb9ca43d73f569a65d74942fca8986015c0e156ae9df2ca150d887a35e3fd8ff4929bb3773a7c73a42e5f9dffc')
-b2sums=('25b58bcf9836c5c2f9153b30bf4e36938b7571b30ecfa48329ca9d976462087785db564fba7cbf6200d9a840a1b337bdd1a8378c49b59ae213e8efdf66915222')
+sha512sums=('030693af3522608981e6c799168ebecd96411d4493db7af4021b05d8d669be611da0f712a8e2e6638238abbc7eeeb99157c3b044c47750983be3a0eb12f4de68')
+b2sums=('410b409de79b9502079c74ac8e34814b1a5871002738046558d705e0f797c0c22d5253f163aafd1cabdb996824edc795aedf09cf126deff12222ab659197a72f')
 
 build() {
   cd $_name-$pkgver
