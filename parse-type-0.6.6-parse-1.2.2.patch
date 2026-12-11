@@ -1,0 +1,49 @@
+From b835363c2aa83301b306a5a0409f24637eea3e83 Mon Sep 17 00:00:00 2001
+From: Stanislav Levin <slev@altlinux.org>
+Date: Tue, 13 Oct 2026 12:15:04 +0200
+Subject: [PATCH] tests: fix test_numbered for parse >= 1.22.2
+
+parse 1.22.2 changed the regex for the "f" format type to also match
+"nan" and "inf" (r1chardj0n3s/parse#250), so the expected expression
+in test_numbered no longer matched.
+
+Pick the expected float pattern based on the installed parse version,
+so the test passes with both older and newer parse versions.
+
+See for details:
+https://github.com/r1chardj0n3s/parse/pull/250
+
+Fixes: https://github.com/jenisys/parse_type/issues/25
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Signed-off-by: Stanislav Levin <slev@altlinux.org>
+---
+ tests/parse_tests/test_pattern.py | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+diff --git a/tests/parse_tests/test_pattern.py b/tests/parse_tests/test_pattern.py
+index abc19d6..1eb4c4a 100644
+--- a/tests/parse_tests/test_pattern.py
++++ b/tests/parse_tests/test_pattern.py
+@@ -2,6 +2,13 @@
+ 
+ import parse
+ 
++# parse >= 1.22.2: Format type "f" also matches "nan" and "inf" values.
++PARSE_VERSION = tuple(int(x) for x in parse.__version__.split(".")[:3])
++if PARSE_VERSION >= (1, 22, 2):
++    FLOAT_PATTERN = r"([-+ ]?(?:\d*\.\d+|nan|NAN|inf|INF))"
++else:
++    FLOAT_PATTERN = r"([-+ ]?\d*\.\d+)"
++
+ 
+ def _test_expression(format, expression):
+     assert parse.Parser(format)._expression == expression
+@@ -33,7 +40,7 @@ def test_named_typed():
+ def test_numbered():
+     _test_expression("{0}", r"(.+?)")
+     _test_expression("{0} {1}", r"(.+?) (.+?)")
+-    _test_expression("{0:f} {1:f}", r"([-+ ]?\d*\.\d+) ([-+ ]?\d*\.\d+)")
++    _test_expression("{0:f} {1:f}", FLOAT_PATTERN + " " + FLOAT_PATTERN)
+ 
+ 
+ def test_bird():

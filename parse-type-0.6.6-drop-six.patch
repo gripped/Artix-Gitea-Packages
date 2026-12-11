@@ -1,0 +1,62 @@
+diff -uNr a/parse_type/cardinality_field.py b/parse_type/cardinality_field.py
+--- a/parse_type/cardinality_field.py	2026-10-19 21:43:19.453192733
++++ b/parse_type/cardinality_field.py	2026-10-19 21:43:19.455192763
+@@ -9,7 +9,6 @@
+ """
+ 
+ from __future__ import absolute_import
+-import six
+ from parse_type.cardinality import Cardinality, TypeBuilder
+ 
+ 
+@@ -115,7 +114,7 @@
+         :raises: ValueError, if type_name does not end with CardinalityField
+         :raises: MissingTypeError, if type_converter is missing in type_dict
+         """
+-        assert isinstance(type_name, six.string_types)
++        assert isinstance(type_name, str)
+         if not CardinalityField.matches_type(type_name):
+             message = "type_name='%s' has no CardinalityField" % type_name
+             raise ValueError(message)
+diff -uNr a/parse_type/parse_util.py b/parse_type/parse_util.py
+--- a/parse_type/parse_util.py	2026-10-19 21:43:19.453192733
++++ b/parse_type/parse_util.py	2026-10-19 21:43:19.455192763
+@@ -7,7 +7,6 @@
+ from __future__ import absolute_import
+ from collections import namedtuple
+ import parse
+-import six
+ 
+ 
+ # -- HELPER-CLASS: For format part in a Field.
+@@ -66,7 +65,7 @@
+             format1 = self.format or ""
+             format2 = other.format or ""
+             return (self.name == other.name) and (format1 == format2)
+-        elif isinstance(other, six.string_types):
++        elif isinstance(other, str):
+             return str(self) == other
+         else:
+             raise ValueError(other)
+diff -uNr a/pyproject.toml b/pyproject.toml
+--- a/pyproject.toml	2026-10-19 21:43:19.454192748
++++ b/pyproject.toml	2026-10-19 21:43:19.455192763
+@@ -52,7 +52,6 @@
+     "parse >= 1.18.0; python_version >= '3.0'",
+     "parse >= 1.13.1; python_version <= '2.7'",
+     "enum34; python_version < '3.4'",
+-    "six >= 1.15",
+ ]
+ 
+ 
+diff -uNr a/setup.py b/setup.py
+--- a/setup.py	2026-10-19 21:43:19.454192748
++++ b/setup.py	2026-10-19 21:43:19.455192763
+@@ -101,7 +101,6 @@
+         "parse >= 1.18.0; python_version >= '3.0'",
+         "parse >= 1.13.1; python_version <= '2.7'",
+         "enum34; python_version < '3.4'",
+-        "six >= 1.15",
+     ],
+     tests_require=[
+         "pytest <  5.0; python_version <  '3.0'", # >= 4.2
