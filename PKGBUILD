@@ -2,7 +2,7 @@
 
 pkgname=python-pbs-installer
 _name="${pkgname#python-}"
-pkgver=2026.12.01
+pkgver=2026.12.08
 pkgrel=1
 pkgdesc="Installer for Python Build Standalone"
 arch=(any)
@@ -21,8 +21,8 @@ optdepends=(
   'python-zstandard: for zstd installation support'
 )
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz)
-sha512sums=('c5fec679e5ac7ae6d3a9f05fed3ce97145acff98a9940599aa32dd4e35c141452210fa727625206572b9b86850539eb41e933eda1d98d23f1ef6f78eddacc89e')
-b2sums=('b48d03bd6f5469de39fd9ba5fca5b2fa0476d81f4b7687d883d1b692418eaa60fe04bae7d9c4dad9432cc8777cff1ea440bcaf735b5df34006a17da85acb0f53')
+sha512sums=('4a89880dc4f5895618db8baaeb6a6e5de2b0572fb92ce0ca655a9e9b00f3e853da5cc95e7cc4415db1bf201e05b588f6bed385a5df7470b0ea7ad809bed68c28')
+b2sums=('a709b1e238bf8af48fe9ae75bd4b64ef00e0d555a5cfeaf9eaa3962a778e356e38a1c47d4fb0546809751c2925f3f3971ef4631d5e238be0f311d9a403c9a18c')
 
 build() {
   cd $_name-$pkgver
