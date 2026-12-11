@@ -1,9 +1,9 @@
 ---
-version: 3.21-1
+version: 3.22-1
 pkgbase:
   name: python-idna
   pkgdesc: Internationalized Domain Names in Applications (IDNA)
-  pkgver: 3.21
+  pkgver: 3.22
   pkgrel: 1
   url: https://github.com/kjd/idna
   arch:
@@ -21,9 +21,9 @@ pkgbase:
   depends:
     - python
   source:
-    - git+https://github.com/kjd/idna.git#tag=v3.21
+    - git+https://github.com/kjd/idna.git#tag=v3.22
   sha512sums:
-    - e19afa06efced23eb1448925a1c4cafda2f229a8c37965b12c0a307225907054bb4f33240a3cb09b71e0ddc74f940c5665ef882f8b9340e4d66b4b2f8a8c1b1e
+    - 7c6528464300ea7451da87f96253872d1bc31f699b42632b1e667d5565048513d13c50cf46921ce754db9258f43c44a37cff654cba6d6450523db1af038e4b13
 pkgname:
   - name: python-idna
 # generated with artixpkg 0.40.1-1-any

@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-idna
-pkgver=3.21
+pkgver=3.22
 pkgrel=1
 pkgdesc="Internationalized Domain Names in Applications (IDNA)"
 arch=('any')
@@ -11,7 +11,7 @@ depends=('python')
 makedepends=('git' 'python-build' 'python-installer' 'python-flit-core')
 checkdepends=('python-pytest' 'python-hypothesis')
 source=("git+https://github.com/kjd/idna.git#tag=v$pkgver")
-sha512sums=('e19afa06efced23eb1448925a1c4cafda2f229a8c37965b12c0a307225907054bb4f33240a3cb09b71e0ddc74f940c5665ef882f8b9340e4d66b4b2f8a8c1b1e')
+sha512sums=('7c6528464300ea7451da87f96253872d1bc31f699b42632b1e667d5565048513d13c50cf46921ce754db9258f43c44a37cff654cba6d6450523db1af038e4b13')
 
 build() {
    cd idna
