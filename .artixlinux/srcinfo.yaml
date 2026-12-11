@@ -1,9 +1,9 @@
 ---
-version: 3.0.0-1
+version: 3.0.1-1
 pkgbase:
   name: ruby-faraday-http-cache
   pkgdesc: Middleware to handle HTTP caching
-  pkgver: 3.0.0
+  pkgver: 3.0.1
   pkgrel: 1
   url: https://github.com/sourcelevel/faraday-http-cache
   arch:
@@ -26,11 +26,11 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/sourcelevel/faraday-http-cache.git#tag=v3.0.0
+    - git+https://github.com/sourcelevel/faraday-http-cache.git#tag=v3.0.1
   sha512sums:
-    - 180ab83299b9172331b77e83eb8b17d69abec082ceb26ef1ccc586e57715564bd16c5322109b02d3dd4cc5c0388f59befa1bcfd54f40b1f086710604db2f13ca
+    - 9fdbf7ba4c77e67466b8de71ff96e30f14adbe0409fe4384028af539e2d99c0e2a89071058809d77f8269eeda6e4c03bb4f574945b35f1d890b8992f2fc5d14e
   b2sums:
-    - 5ae65967c14acfc3f9deb9374cfb2e6018f33d0bfe7df86036c3407f0619210da0843edab020ed5d01eb0383a3b4e676f54b1dd6dc2b7b89c3e5bf2f7a6cf7ff
+    - 35fdac95944b8ae37bb2adecdc35c5db6b7797f6aeae847a1d6f48d77d11cda3280c142d863a9f5acdab9e4882a63c53b554719427476a22e321282ff504bc0b
 pkgname:
   - name: ruby-faraday-http-cache
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
