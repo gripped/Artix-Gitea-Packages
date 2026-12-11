@@ -1,9 +1,9 @@
 ---
-version: 2026.12.8-1
+version: 2026.12.10-1
 pkgbase:
   name: python-regex
   pkgdesc: Alternative python regular expression module.
-  pkgver: 2026.12.8
+  pkgver: 2026.12.10
   pkgrel: 1
   url: https://github.com/mrabarnett/mrab-regex
   arch:
@@ -21,11 +21,11 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - https://files.pythonhosted.org/packages/source/r/regex/regex-2026.12.8.tar.gz
+    - https://files.pythonhosted.org/packages/source/r/regex/regex-2026.12.10.tar.gz
   sha256sums:
-    - 1fe00ea3db025f9e659ae54effd018fe88f24c4935794ed3a9444be7d7c45459
+    - 85c33bab61df950b78b0084d72bd1ef636da68aaab453bd7a9852d3cbdb98c0f
   b2sums:
-    - e36e83623c138240b1049ca130b75ebffcc04401f55950ab8bb1477984e8ddd57d0a74e6b744443f540d3b05cca9cf9a56d00338b371b207fa1ec21dab10bac5
+    - d8935224a0a12e96efb0eb9fa052a7ff2250726e00fb76f3a3653d25db00187068046618bc76796284c65d9ef1a1e44c044d0bb2733c507f63b1bb281d266383
 pkgname:
   - name: python-regex
 # generated with artixpkg 0.40.1-1-any
