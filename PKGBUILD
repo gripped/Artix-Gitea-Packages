@@ -4,7 +4,7 @@
 
 pkgname=pluma
 pkgver=1.28.1
-pkgrel=3
+pkgrel=4
 pkgdesc="A powerful text editor for MATE"
 arch=(x86_64)
 url='https://github.com/mate-desktop/pluma'
@@ -26,7 +26,7 @@ depends=(
   libxml2
   mate-desktop
   pango
-  zenity
+  xenity
 )
 makedepends=(
   git
@@ -57,6 +57,10 @@ prepare() {
   # Use standard icon names
   # https://github.com/mate-desktop/pluma/pull/745
   git cherry-pick -n bf73b8a83b34c308f854f996d3685d10ccf93157
+
+  # Use xenity instead of zenity
+  # https://github.com/mate-desktop/pluma/pull/751
+  sed -i 's/zenity/xenity/' plugins/externaltools/data/run-command.tool.in plugins/externaltools/data/search-recursive.tool.in
 
   autoreconf -fiv
 }
