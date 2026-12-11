@@ -7,7 +7,7 @@
 
 _pyname=pylint
 pkgname=python-$_pyname
-pkgver=4.2.0b1
+pkgver=4.2.0
 pkgrel=1
 pkgdesc='Analyzes Python code looking for bugs and signs of poor quality'
 arch=(any)
@@ -34,7 +34,7 @@ checkdepends=(mpdecimal
 optdepends=('graphviz: Enable output formats other than dot or vcg')
 _archive="$_pyname-$pkgver"
 source=("$_url/archive/v$pkgver/$_archive.tar.gz")
-sha256sums=('2d78ebecf2b754ddd6c13b1da8d66377e47fcc88dbb683c482f0b3c1f0ad589c')
+sha256sums=('210345daea2753f68f97100e2c119fb2af8696d2ebe6a54221e99420d15bf6af')
 
 prepare() {
 	cd "$_archive"
