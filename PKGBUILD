@@ -4,7 +4,7 @@
 
 _name=fastapi
 pkgname=python-$_name
-pkgver=0.166.0
+pkgver=0.167.0
 pkgrel=1
 pkgdesc='FastAPI framework, high performance, easy to learn, fast to code, ready for production'
 arch=(any)
@@ -85,8 +85,8 @@ optdepends=(
   'uvicorn: for Uvicorn as ASGI server'
 )
 source=($_name-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz)
-sha512sums=('b72c86a32111cc9e8e973147c72992d3bf8afe719a97a421faa3137dd0d7a342bbbd1bf870fcb1805c56ca1b685ec094542ed7f7ffe1c0ae94ba37e78b8a6d6f')
-b2sums=('c6287cbbe921a066f5641d5e88118cd86b894826e52fd04ca40ff6820fb7256f0b605d4d9ed95f66b4c5ed049eced953a6da64ebcdcde7c2b0976c486ae08a41')
+sha512sums=('f75196967663c8d1e9323ad6f26822524c4800880d4f6c0dc18298f3cf8e3e4f4d4179dcf8140b32865b9d6a8a3c6c5ab67b8cee6333ef04cd16e77c14bedd31')
+b2sums=('f832db262f0a2de53f5f522da06cbbbb2b9540572b2cabc9b3ef6ddf5f2927cb946e39e2da1e7a16439ca8f4964bddb5759fb93ea70db4e56fe94c3dbcddde4a')
 
 prepare() {
   cd $_name-$pkgver
