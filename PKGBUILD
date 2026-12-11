@@ -1,13 +1,13 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-pytest-xdist
-pkgver=3.8.0
-pkgrel=4
+pkgver=3.9.0
+pkgrel=1
 pkgdesc='py.test xdist plugin for distributed testing and loop-on-failing modes'
 arch=('any')
 license=('MIT')
 url='https://github.com/pytest-dev/pytest-xdist'
-depends=('python-execnet' 'python-pytest')
+depends=('python-execnet' 'python-pluggy' 'python-pytest')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools-scm' 'python-wheel')
 checkdepends=('python-filelock' 'python-psutil')
 optdepends=(
@@ -15,19 +15,7 @@ optdepends=(
   'python-setproctitle: to update the process title'
 )
 source=("git+https://github.com/pytest-dev/pytest-xdist.git#tag=v$pkgver")
-sha512sums=('e1b0041f0b45f75a9665f89f745a2f5947553e5e676ade61480b7ea5fa952e52945f825061665aa73713eca23a9ff720844c1f944b9517d4a0058334a513787e')
-
-prepare() {
-  cd pytest-xdist
-  # Restore test grouping with pytest 9.2: https://github.com/pytest-dev/pytest-xdist/pull/1388
-  git cherry-pick -n -m 1 4616feb8dac8f7bc1df7567ed75010928a140a2f
-  # Update the parser test for pytest 9: https://github.com/pytest-dev/pytest-xdist/pull/1272
-  git cherry-pick -n 44f4bea2652e06e7cd5d4a063aa2673b5ef701ee
-  # Accept pytest's expanded crash summary: https://github.com/pytest-dev/pytest-xdist/pull/1266
-  git cherry-pick -n 0c984478f39d7a01aa24c061f2581bdfd071cb6a
-  # Keep groups aligned after collection hooks: https://github.com/pytest-dev/pytest-xdist/pull/1402
-  git diff 9844b0e1c309780e23103424dc0b5635a3aa5259^ 9844b0e1c309780e23103424dc0b5635a3aa5259 | git apply -C1
-}
+sha512sums=('e42e23d81f5cc3e212d77b1dff0bd6409a6342bbc6767ee5754ffa4131c78ef29b0e584963a7339d08e52c32cc7a8e26c13078a7b83bac7388b1109e687695c3')
 
 build() {
   cd pytest-xdist
