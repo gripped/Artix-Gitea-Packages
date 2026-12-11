@@ -1,10 +1,10 @@
 ---
-version: 1.29.0-2
+version: 1.29.0-3
 pkgbase:
   name: marco
   pkgdesc: MATE default window manager
   pkgver: 1.29.0
-  pkgrel: 2
+  pkgrel: 3
   url: https://github.com/mate-desktop/marco
   arch:
     - x86_64
@@ -43,13 +43,11 @@ pkgbase:
     - mate-settings-daemon
     - pango
     - startup-notification
-    - zenity
+    - xenity
   source:
     - git+https://github.com/mate-desktop/marco.git#tag=v1.29.0
-    - marco-zenity-fix.patch
   b2sums:
     - a7c96ed0a679ba9d6ed178b6e452d24537a76f71e73d221b06a85e9f5328dc9c4b6f04cd1074c5637dfd9f82f2dd511a25e7f0b6d14a68ef5feef62a563d152e
-    - 850c0c63ca1a14e8a0c112d70bde9f7dd8905ffdecfd8a8c5b206d61515f540e5beecbc7a042080e33b7d7800175ec6a9966a6069abdbc083c4d839235eb1fbe
 pkgname:
   - name: marco
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
