@@ -1,11 +1,11 @@
 ---
 actions:
-  addRepo: galaxy
-  removeRepo: world
-  triggersBuild: false
+  addRepo: galaxy-goblins
+  removeRepo: null
+  triggersBuild: true
   triggersRebuild: false
   triggersRepoAdd: true
-  triggersRepoRemove: true
+  triggersRepoRemove: false
   triggersNoCheck: false
 repos:
   system-goblins:
@@ -45,8 +45,10 @@ repos:
     packages: []
     debug: []
   galaxy-goblins:
-    version: null
-    packages: []
+    version: 8.2.15-6
+    packages:
+      - boinc-8.2.15-6-x86_64.pkg.tar.zst
+      - boinc-nox-8.2.15-6-x86_64.pkg.tar.zst
     debug: []
   galaxy-gremlins:
     version: null

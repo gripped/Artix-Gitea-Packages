@@ -1,9 +1,9 @@
 ---
-version: 8.2.15-5
+version: 8.2.15-6
 pkgbase:
   name: boinc
   pkgver: 8.2.15
-  pkgrel: 5
+  pkgrel: 6
   url: https://boinc.berkeley.edu/
   install: boinc.install
   arch:
@@ -77,4 +77,4 @@ pkgname:
       - boinc
     conflicts:
       - boinc
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
