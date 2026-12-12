@@ -1,10 +1,10 @@
 ---
-version: 0.0.2-20
+version: 0.0.3-1
 pkgbase:
   name: libzmf
   pkgdesc: a library for import of Zoner drawing and bitmap files
-  pkgver: 0.0.2
-  pkgrel: 20
+  pkgver: 0.0.3
+  pkgrel: 1
   url: https://wiki.documentfoundation.org/DLP/Libraries/libzmf
   arch:
     - x86_64
@@ -23,11 +23,9 @@ pkgbase:
     - libstdc++
     - libgcc
   source:
-    - https://dev-www.libreoffice.org/src/libzmf/libzmf-0.0.2.tar.xz
-    - doxygen-1.14.patch
+    - https://dev-www.libreoffice.org/src/libzmf/libzmf-0.0.3.tar.xz
   sha256sums:
-    - 27051a30cb057fdb5d5de65a1f165c7153dc76e27fe62251cbb86639eb2caf22
-    - aa70e940c77124ac3bd9e5197b323b409551a95ae5098b3872d869025d0bccf9
+    - bc1c07fc8187676717e5921134e266c8871165f42b0bb2c6c6e9e605a2f56d09
 pkgname:
   - name: libzmf
-# generated with artixpkg 0.37.6-1-any
+# generated with artixpkg 0.40.1-1-any
