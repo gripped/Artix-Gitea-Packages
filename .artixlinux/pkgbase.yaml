@@ -1,11 +1,11 @@
 ---
 actions:
-  addRepo: galaxy-gremlins
-  removeRepo: null
-  triggersBuild: true
+  addRepo: galaxy
+  removeRepo: galaxy-gremlins
+  triggersBuild: false
   triggersRebuild: false
   triggersRepoAdd: true
-  triggersRepoRemove: false
+  triggersRepoRemove: true
   triggersNoCheck: false
 repos:
   system-goblins:
@@ -49,6 +49,10 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
+    version: null
+    packages: []
+    debug: []
+  galaxy:
     version: 162.0-1
     packages:
       - thunderbird-162.0-1-x86_64.pkg.tar.zst
@@ -115,73 +119,5 @@ repos:
       - thunderbird-i18n-vi-162.0-1-x86_64.pkg.tar.zst
       - thunderbird-i18n-zh-cn-162.0-1-x86_64.pkg.tar.zst
       - thunderbird-i18n-zh-tw-162.0-1-x86_64.pkg.tar.zst
-    debug: []
-  galaxy:
-    version: 161.0-1
-    packages:
-      - thunderbird-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-af-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ar-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ast-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-be-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-bg-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-br-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ca-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-cak-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-cs-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-cy-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-da-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-de-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-dsb-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-el-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-en-gb-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-en-us-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-es-ar-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-es-es-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-et-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-eu-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-fi-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-fr-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-fy-nl-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ga-ie-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-gd-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-gl-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-he-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-hr-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-hsb-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-hu-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-hy-am-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-id-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-is-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-it-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ja-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ka-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-kab-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-kk-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ko-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-lt-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ms-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-nb-no-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-nl-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-nn-no-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-pa-in-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-pl-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-pt-br-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-pt-pt-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-rm-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ro-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-ru-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-sk-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-sl-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-sq-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-sr-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-sv-se-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-th-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-tr-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-uk-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-uz-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-vi-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-zh-cn-161.0-1-x86_64.pkg.tar.zst
-      - thunderbird-i18n-zh-tw-161.0-1-x86_64.pkg.tar.zst
     debug: []
 team: galaxy
