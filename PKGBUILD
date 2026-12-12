@@ -3,7 +3,7 @@
 # Contributor: Lee.MaRS <leemars@gmail.com>
 
 pkgname=gsoap
-pkgver=2.8.147
+pkgver=2.8.148
 pkgrel=1
 pkgdesc="Offers an XML language binding to ease the development of SOAP/XML Web services in C and C/C++"
 url="https://sourceforge.net/projects/gsoap2/"
@@ -13,7 +13,7 @@ depends=('glibc' 'libgcc' 'libstdc++' 'openssl' 'zlib')
 makedepends=('autoconf' 'automake')
 options=('staticlibs')
 source=("https://prdownloads.sourceforge.net/gsoap2/${pkgname}_${pkgver}.zip")
-sha256sums=('112e92a40e734566f57f782b61e39b4ebbe9049f0f1cae49893272f59dd096e2')
+sha256sums=('c3e1ff43df91f2d3915706fa6d756013010d854a751dc80f7f91719ee1e47526')
 
 prepare() {
   cd "$srcdir"/gsoap-2.8
