@@ -6,7 +6,7 @@
 pkgbase=mediainfo
 pkgname=(mediainfo mediainfo-gui)
 pkgver=26.10
-pkgrel=1
+pkgrel=2
 pkgdesc='Supplies technical and tag information about media files'
 arch=(x86_64)
 url='https://mediaarea.net'

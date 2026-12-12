@@ -1,10 +1,10 @@
 ---
-version: 26.10-1
+version: 26.10-2
 pkgbase:
   name: mediainfo
   pkgdesc: Supplies technical and tag information about media files
   pkgver: 26.10
-  pkgrel: 1
+  pkgrel: 2
   url: https://mediaarea.net
   arch:
     - x86_64
@@ -38,4 +38,4 @@ pkgname:
       - wxwidgets-common
       - wxwidgets-gtk3
       - hicolor-icon-theme
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
