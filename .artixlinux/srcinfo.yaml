@@ -1,10 +1,10 @@
 ---
-version: 6.0.6-1
+version: 6.0.6-2
 pkgbase:
   name: gnuplot
   pkgdesc: Plotting package which outputs to X11, PostScript, PNG, GIF, and others
   pkgver: 6.0.6
-  pkgrel: 1
+  pkgrel: 2
   url: http://www.gnuplot.info
   arch:
     - x86_64
@@ -45,4 +45,4 @@ pkgname:
     pkgdesc: Demos for gnuplot
     depends:
       - gnuplot
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
