@@ -1,7 +1,7 @@
 ---
 team: galaxy
 actions:
-  addRepo: galaxy
+  addRepo: galaxy-gremlins
   removeRepo: null
   triggersBuild: true
   triggersRebuild: false
@@ -50,9 +50,9 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
-    version: 0.4.0.55-1
+    version: 0.5.0.56-1
     packages:
-      - sl-artixinstall-git-0.4.0.55-1-any.pkg.tar.zst
+      - sl-artixinstall-git-0.5.0.56-1-any.pkg.tar.zst
     debug: []
   galaxy:
     version: 0.5.0.56-1
