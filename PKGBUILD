@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=marked
-pkgver=18.0.8
+pkgver=18.2.1
 pkgrel=1
 pkgdesc="A markdown parser built for speed"
 arch=('any')
@@ -10,7 +10,7 @@ license=('MIT')
 depends=('nodejs')
 makedepends=('git' 'npm')
 source=("git+https://github.com/markedjs/marked.git#tag=v$pkgver")
-sha512sums=('13473b820190f7d1483db792c42d3a43370ccb9f3bce0f8776207a6f2f8bd2eba5998d857eced935ce99ce22a1a7e2916adf143f193e92bcb6500152b0eda42e')
+sha512sums=('4f9ab30f80ee9db0d7caafd59596e8bacb50926ebaaeeb3cebdb7895699bca8ad1d3e789f3396956fb17ff785eb910a7e27c9445033458a439c8ed06cac20d71')
 
 prepare() {
   cd marked
