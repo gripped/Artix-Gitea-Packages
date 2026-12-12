@@ -2,7 +2,7 @@
 # Maintainer: Jan Alexander Steffens (heftig) <heftig@archlinux.org>
 
 pkgname=egl-wayland2
-pkgver=1.0.2
+pkgver=1.0.3
 pkgrel=1
 pkgdesc="EGLStream-based Wayland external platform (2)"
 url="https://github.com/NVIDIA/egl-wayland2"
