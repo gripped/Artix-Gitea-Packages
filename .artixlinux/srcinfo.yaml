@@ -1,10 +1,10 @@
 ---
-version: 262.2-3
+version: 262.2-4
 pkgbase:
   name: esys-utils
   pkgdesc: System utils extracted from systemd
   pkgver: 262.2
-  pkgrel: 3
+  pkgrel: 4
   url: https://www.github.com/systemd/systemd
   arch:
     - x86_64
@@ -47,7 +47,7 @@ pkgbase:
     - b4d5c9847ce5f724b826ac4226f1f509e88e3f1a5862283177f46f20b00bc91e06681641245dd5b7d049417db93a84f3f16771b293665077da18ff88ec2316ae
     - e374ba9bb7c9d6427c88215686c44b3a01ffa46d09a87f9a6bda420af663768a237def856e5a771ead4b72a143bdcfe29cc67e8f687ef7c06d34e439dfcb8b79
     - ddb9401e47d0bf01874f255803a4b2167ec631484189d29d03694101fd9c77724e735f16d99c5f4ffd8061ae78839b2826ff0e0a925a6f0dbca25f2cfb271a82
-    - b7787a4f9dcc84cf88bd87f65e9daaf8788b643fcc597acbbe7234e8538f7b14b2e8af35d62c4097fc2c67e26ade5298bde56a8f550396903ec42f6363b18177
+    - df75ca4f3c59bce6c6920d2aa72bf016497e745f7863f7b8c8fa0d8d07aa7109e832e934c55c4cd47d8e8ee32803d5b941a6536a3af2154cee346a3cb989a690
     - 982341dc60bcd15c956eddd683e0b42b63c93d9521acc204bd1ad38a7d1183ae91e8e3074a53294b29e5058a17a8b6d257156dd0bfc21facdba1c035fa64f2c5
     - ff87b29ecb95d88c9048a74aadb84f8971fd1162e18097f74d7d2cfd40e8de0a42580f5a7fd9e393cfec402990b7390908ccaf24bba8bb8fb61653111a80ae58
     - a023a7e151f1fe497ff53811e52e41f25ade1dda6f01a3bae37773f87180132bb87ffd60939d24cac09e8de6b9a0d42399c0504f56871e62eb54aedc131e653b
@@ -82,4 +82,4 @@ pkgname:
       - 'sbsigntools: Sign the embedded kernel'
     provides:
       - ukify
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

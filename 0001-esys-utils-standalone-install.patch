@@ -1,4 +1,4 @@
-From ae45724827f07eea4dd22b6e3333dc6ca71d267f Mon Sep 17 00:00:00 2001
+From 080174ede3ae0ef20fed7cc1e71b51d50c266201 Mon Sep 17 00:00:00 2001
 From: artoo <artoo@artixlinux.org>
 Date: Wed, 28 Oct 2026 21:04:52 +0100
 Subject: [PATCH] esys-utils standalone install
@@ -12,8 +12,9 @@ Subject: [PATCH] esys-utils standalone install
  src/tmpfiles/meson.build      |  4 +++-
  sysusers.d/meson.build        |  4 ++--
  test/meson.build              | 12 ++++++------
+ tmpfiles.d/legacy.conf.in     |  3 ---
  tmpfiles.d/meson.build        | 10 +++-------
- 9 files changed, 37 insertions(+), 23 deletions(-)
+ 10 files changed, 37 insertions(+), 26 deletions(-)
 
 diff --git a/factory/templates/meson.build b/factory/templates/meson.build
 index 0f53217a48..071cfc9547 100644
@@ -213,6 +214,17 @@ index d58ff3a637..6614fe1981 100644
                  test('test-systemd-tmpfiles.standalone',
                       test_systemd_tmpfiles_py,
                       args : exe.full_path(),
+diff --git a/tmpfiles.d/legacy.conf.in b/tmpfiles.d/legacy.conf.in
+index 7036c12b7c..80120b04b4 100644
+--- a/tmpfiles.d/legacy.conf.in
++++ b/tmpfiles.d/legacy.conf.in
+@@ -13,6 +13,3 @@
+ 
+ d /run/lock 0755 root root -
+ L /var/lock - - - - ../run/lock
+-{% if CREATE_LOG_DIRS %}
+-L$ /var/log/README - - - - ../..{{DOC_DIR}}/README.logs
+-{% endif %}
 diff --git a/tmpfiles.d/meson.build b/tmpfiles.d/meson.build
 index 83839dd627..53a27d474a 100644
 --- a/tmpfiles.d/meson.build
@@ -273,5 +285,5 @@ index 83839dd627..53a27d474a 100644
  
  subdir('user')
 -- 
-2.56.0
+2.56.1
 
