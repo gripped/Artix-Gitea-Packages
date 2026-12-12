@@ -3,7 +3,7 @@
 pkgbase="foomatic-db"
 pkgname=('foomatic-db' 'foomatic-db-ppds' 'foomatic-db-nonfree' 'foomatic-db-nonfree-ppds')
 arch=('any')
-pkgver=20261208
+pkgver=20261211
 pkgrel=1
 epoch=3
 
@@ -14,7 +14,7 @@ options=('!emptydirs')
 # check https://github.com/OpenPrinting/foomatic-db
 # for latest commits and development, currently identical to foomatic-4.0 branch
 
-source=(foomatic-db::git+https://github.com/OpenPrinting/foomatic-db#commit=3029033f170819f788e06c4eb063fa67930f776b                    #2026-08-13
+source=(foomatic-db::git+https://github.com/OpenPrinting/foomatic-db#commit=a097433135d5b2dfc01d1bc0088b9ad108f7ba93                    #2026-12-11
         foomatic-db-nonfree::git+https://github.com/OpenPrinting/foomatic-db-nonfree#commit=6ddae02ac89240c019f8b5026cfe70e30fd2b3db    #2015-06-05
 )
 sha256sums=('SKIP'
