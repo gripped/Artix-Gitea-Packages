@@ -5,5 +5,5 @@ prefix = 'INKSCAPE_'
 from_pattern = '_'
 to_pattern = '.'
 include_regex = 'INKSCAPE_.*'
-exclude_regex = ".*(RC|BETA).*"
+exclude_regex = ".*(ALPHA|BETA|RC).*"
 sort_version_key = 'vercmp'
