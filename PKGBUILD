@@ -5,7 +5,7 @@
 
 pkgbase=llvm
 pkgname=('llvm' 'llvm-libs' 'llvm-lit' 'clang' 'clang-libs' 'compiler-rt' 'lld' 'lldb' 'polly' 'llvm-bolt' 'openmp' 'offload' 'libc++' 'libc++abi' 'libclc' 'wasi-compiler-rt' 'wasi-libc++' 'wasi-libc++abi')
-pkgver=23.1.5
+pkgver=23.1.7
 pkgrel=1
 arch=('x86_64')
 url="https://llvm.org/"
@@ -25,7 +25,7 @@ source=($_source_base/llvm-project-$pkgver.src.tar.xz{,.sig}
         enable-fstack-protector-strong-by-default.patch
         0001-libcxx-chrono-fix-years-months-period.patch
         0002-libcxx-wasi-has-no-definition-of-rune_table-for-loca.patch)
-sha256sums=('fb50b1eac93ddeb3aa8dab4cfe324dff74f4a9c2bdee6160c9e36188f8d06a6e'
+sha256sums=('dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c'
             'SKIP'
             '94baa1ca8b7f68c2c22b4d4c429d4560f81f882c00299f6b5398ffe6dc3a3913'
             '89e36fcc53383bbfa51da820c96d4ae136e060ac55ee53c914888a37e52be06c'
@@ -549,7 +549,7 @@ _compat_old_resource_dir_symlinks() {
   local resdir="$pkgdir/usr/lib/clang/${pkgver%%.*}/lib"
   local triple arch entry base stem ext
   install -d "$resdir/linux"
-  for triple in x86_64-pc-linux-gnu i386-pc-linux-gnu; do
+  for triple in "$CHOST" i386-pc-linux-gnu; do
     [ -d "$resdir/$triple" ] || continue
     arch=${triple%%-*}
     for entry in "$resdir/$triple"/*; do
@@ -662,7 +662,7 @@ package_compiler-rt() {
   while read -r syms; do
     triple=$(basename "$(dirname "$syms")")
     install -Dm644 "$syms" "$pkgdir/usr/lib/clang/${pkgver%%.*}/lib/$triple/$(basename "$syms")"
-  done < <(find build -path '*lib/*-pc-linux-gnu/*' \( -name '*.a.syms' -o -name '*.so.syms' \))
+  done < <(find build -path '*lib/*-linux-gnu/*' \( -name '*.a.syms' -o -name '*.so.syms' \))
 
   _compat_old_resource_dir_symlinks
 }
