@@ -1,9 +1,9 @@
 ---
-version: 40.63.0-1
+version: 40.64.0-1
 pkgbase:
   name: python-faker
   pkgdesc: Faker generates fake data for you.
-  pkgver: 40.63.0
+  pkgver: 40.64.0
   pkgrel: 1
   url: https://faker.readthedocs.io/en/master/
   arch:
@@ -30,9 +30,9 @@ pkgbase:
     - 'python-pillow: for image provider'
     - 'python-xmltodict: for xml provider'
   source:
-    - git+https://github.com/joke2k/faker.git#tag=v40.63.0
+    - git+https://github.com/joke2k/faker.git#tag=v40.64.0
   sha512sums:
-    - da4c5f482d8190eec15041f05c35859b843b9205b257265cdf37fa637bfa3ef46b16226cbfd66ec0ccebdca0c199e3a8e82a9cc43eb7e9a7e8960f073fd3bc1e
+    - a1eebbdde08db6a8bbe526c22e8acd32bbca9c21ff7942ad82ff313d7b4c2038ee1f49bc1fb4e608fd23388778a23385d03ba38868430270110ce565df80194a
 pkgname:
   - name: python-faker
 # generated with artixpkg 0.40.1-1-any
