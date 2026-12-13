@@ -7,7 +7,7 @@ pkgname=(
   wxwidgets-gtk3
 )
 pkgver=3.4.0
-pkgrel=1
+pkgrel=2
 arch=(x86_64)
 url='https://wxwidgets.org'
 license=(custom:wxWindows)
@@ -38,6 +38,9 @@ prepare() {
   git submodule set-url src/stc/scintilla "$srcdir"/scintilla
   git submodule set-url src/stc/lexilla "$srcdir"/lexilla
   git -c protocol.file.allow=always submodule update src/stc/scintilla src/stc/lexilla
+
+# Fix accessing elements of bool arrays
+  git show 764113bdd0d31613166f265e6826c31d631f27db -- include/wx/dynarray.h | git apply -
 }
 
 build() {
