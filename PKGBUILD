@@ -5,8 +5,8 @@
 # Contributor: erm67 <erm67@yahoo.it>
 
 pkgname=cairo-dock
-pkgver=3.6.2
-pkgrel=1.1
+pkgver=3.7.0
+pkgrel=1
 pkgdesc="Light eye-candy fully themable animated dock"
 arch=('x86_64')
 url="https://github.com/Cairo-Dock/${pkgname}-core"
@@ -18,8 +18,7 @@ depends=(
 	'cairo'
 	'pango'
 	'librsvg'
-	'dbus'
-	'dbus-glib'
+	'libarchive'
 	'libxml2'
 	'libxrender'
 	'glu'
@@ -29,14 +28,18 @@ depends=(
 	'libxcomposite'
 	'libxrandr'
 	'libxinerama'
+	'libsecret'
 	'wayland'
 	'json-c'
 	'gtk-layer-shell'
 )
 makedepends=('cmake' 'extra-cmake-modules' 'wayland-protocols')
-optdepends=('cairo-dock-plug-ins: Plugins for Cairo-Dock')
+optdepends=(
+	'cairo-dock-plug-ins: Plugins for Cairo-Dock'
+	'libevdev: Wayfire keyboard shortcut support'
+)
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/${pkgver}.tar.gz")
-sha256sums=('71e351d904d86f04d489e5b58c510fe2276ab129aee9ba98308508abf2dcfa87')
+sha256sums=('35c286a729dac4af35daf9b9b48630d0cf2b70e5c382f84aef413e6ba489fbf4')
 
 build() {
 	cmake -B build \
