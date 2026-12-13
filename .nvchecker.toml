@@ -1,7 +1,5 @@
 [linux-zen]
 source = "git"
-git = "https://github.com/zen-kernel/zen-kernel.git"
-include_regex = 'v\d+(\.\d+)*-zen\d+'
-from_pattern = '-([a-z])'
-to_pattern = '.\1'
+git = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+include_regex = 'v\d+(\.\d+)*'
 prefix = "v"
