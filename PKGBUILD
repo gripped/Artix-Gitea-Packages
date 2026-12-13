@@ -7,8 +7,8 @@
 # Contributor: snoopy33 <snoopy33@no-log.org>
 
 pkgname=cairo-dock-plug-ins
-pkgver=3.6.2
-pkgrel=4
+pkgver=3.7.0
+pkgrel=1
 pkgdesc="Plugins for Cairo-Dock"
 arch=('x86_64')
 url="https://github.com/Cairo-Dock/${pkgname}"
@@ -16,13 +16,11 @@ license=('GPL-3.0-or-later')
 depends=(
 	'cairo-dock'
 	'python'
-	'python-dbus'
 	'python-gobject'
 	'ruby'
 	'cairo'
 	'pango'
 	'librsvg'
-	'dbus-glib'
 	'libxml2'
 	'glib2'
 	'gtk3'
@@ -54,17 +52,7 @@ depends=(
 makedepends=('cmake' 'git' 'vala')
 replaces=('cairo-dock-plugins')
 source=("git+${url}.git#tag=${pkgver}")
-sha256sums=('c453c446293660aa0ffe19af679cca0c5eff31afb3247228605927e5be6a7a68')
-
-prepare() {
-	cd "${pkgname}/"
-
-	# Fix build with libical 4
-	git cherry-pick -n 077af5fd72b4aa42a77c750cef7e85a9ecf84b13
-
-	# Fix clock widget startup when building against libical 4
-	git cherry-pick -n 1ff4416a4b83b26b3beba3c1d4c11793f9b4440f
-}
+sha256sums=('35684794703579f2c668a96d5bb848ab28594005781c72b532418cea22b1e1fd')
 
 build() {
 	cmake -B build \
