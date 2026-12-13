@@ -2,7 +2,7 @@
 # Contributor: Pekka Ristola <pekkarr [at] protonmail [dot] com>
 
 pkgname=rapidfuzz-cpp
-pkgver=3.3.5
+pkgver=3.4.0
 pkgrel=1
 pkgdesc='Rapid fuzzy string matching in C++ using the Levenshtein Distance'
 arch=(any)
@@ -11,8 +11,8 @@ license=(MIT)
 depends=(cmake)
 makedepends=(git catch2 ninja)
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('53c1752b7f8aae9d59f9cae3f4444b84a1c115b54c684eadde30590c992dcf2e8ada664970e2ba856d947edd66a7cbc9ff693fd01c576d8802612998d9531d65')
-b2sums=('8a23a6a41bc6a08cdb3f03a01538076f0ec972b0f103ad3ee1b14bf90320153d6f4956359f56fb8387ce0485ba456742fa76ee87f2ebe0a8249cb1b6e4e39279')
+sha512sums=('a78ed7b2863838e3754ad8386368fe6493e9febbdf60d5acb78705c1fe74c955f88650485c3d3f7510a07a44b3dda5f8ee0bd9fab36f479b7a987e47ca760ca6')
+b2sums=('3aa88df76dff02833480af6d97185f762464096d3df3b7a90f2ae98748a6fc075bfbd83769fd225ae8ebb422d3e76854560a6cac30e79c6b9e164b8623b8e07c')
 
 build() {
   local cmake_options=(
