@@ -1,10 +1,10 @@
 ---
-version: 1.4.4-2.2
+version: 1.5.0-1
 pkgbase:
   name: xf86-input-elographics
   pkgdesc: X.org Elographics TouchScreen input driver
-  pkgver: 1.4.4
-  pkgrel: 2.2
+  pkgver: 1.5.0
+  pkgrel: 1
   url: https://gitlab.freedesktop.org/xorg/driver/xf86-input-elographics
   arch:
     - x86_64
@@ -23,13 +23,13 @@ pkgbase:
   replaces:
     - xlibre-input-elographics
   source:
-    - https://xorg.freedesktop.org/releases/individual/driver/xf86-input-elographics-1.4.4.tar.xz
-    - https://xorg.freedesktop.org/releases/individual/driver/xf86-input-elographics-1.4.4.tar.xz.sig
+    - https://xorg.freedesktop.org/releases/individual/driver/xf86-input-elographics-1.5.0.tar.xz
+    - https://xorg.freedesktop.org/releases/individual/driver/xf86-input-elographics-1.5.0.tar.xz.sig
   validpgpkeys:
-    - 4A193C06D35E7C670FA4EF0BA2FB9E081F2D130E
+    - 3AB285232C46AE43D8E192F4DAB0F78EA6E7E2D2
   sha512sums:
-    - 6e3d43d020a0805aca626b1f86027f5b76abf1c7aa8c062715e81dc35d3ac61a079c0f9d8c36a74babafdd64b81bebf453e1d11bfda07d436538b7664aa23ae6
+    - 6d0be1d18f40cd3cca5ec16051425cf51cc7026f31874e3ab03e1ac71a0c6ca38a832e9e36806539e3ccf728e61bd8c07343adf6bd09463eaec6c6d36f3a108c
     - SKIP
 pkgname:
   - name: xf86-input-elographics
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

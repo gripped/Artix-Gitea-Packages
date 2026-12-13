@@ -2,8 +2,8 @@
 # Contributor: Jan de Groot <jgc@archlinux.org>
 
 pkgname=xf86-input-elographics
-pkgver=1.4.4
-pkgrel=2.2
+pkgver=1.5.0
+pkgrel=1
 pkgdesc="X.org Elographics TouchScreen input driver"
 arch=(x86_64)
 license=('MIT')
@@ -13,10 +13,10 @@ makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=24.4' 'xorgproto')
 conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<24' 'X-ABI-XINPUT_VERSION>=25')
 replaces=(${pkgname//xf86/xlibre})
 source=(https://xorg.freedesktop.org/releases/individual/driver/${pkgname}-${pkgver}.tar.xz{,.sig})
-sha512sums=('6e3d43d020a0805aca626b1f86027f5b76abf1c7aa8c062715e81dc35d3ac61a079c0f9d8c36a74babafdd64b81bebf453e1d11bfda07d436538b7664aa23ae6'
+sha512sums=('6d0be1d18f40cd3cca5ec16051425cf51cc7026f31874e3ab03e1ac71a0c6ca38a832e9e36806539e3ccf728e61bd8c07343adf6bd09463eaec6c6d36f3a108c'
             'SKIP')
 #validpgpkeys=('3BB639E56F861FA2E86505690FDD682D974CA72A') # "Matt Turner <mattst88@gmail.com>" # key got revoked
-validpgpkeys=('4A193C06D35E7C670FA4EF0BA2FB9E081F2D130E') # "Alan Coopersmith <alan.coopersmith@oracle.com>"
+validpgpkeys=('3AB285232C46AE43D8E192F4DAB0F78EA6E7E2D2') # "Alan Coopersmith <alan.coopersmith@oracle.com>"
 
 build() {
   cd ${pkgname}-${pkgver}
