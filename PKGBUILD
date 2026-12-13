@@ -3,12 +3,12 @@
 
 pkgname=sysbench
 pkgver=1.0.20
-pkgrel=2
+pkgrel=3
 pkgdesc='Scriptable multi-threaded benchmark tool for databases and systems'
 url='https://github.com/akopytov/sysbench'
 arch=('x86_64')
-license=('GPL2')
-depends=('luajit' 'mariadb-libs' 'postgresql-libs')
+license=('GPL-2.0-or-later')
+depends=('glibc' 'libgcc' 'luajit' 'mariadb-libs' 'postgresql-libs')
 makedepends=('libxslt')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
 sha512sums=('510453f26c4304eee74cff82a99356b668478f97eaf942fa3654a27692743b52d39dda526fa8d136568b5ad136157c8658ae5eb2ae4e8593b161dcd49621f24f')
@@ -16,7 +16,7 @@ sha512sums=('510453f26c4304eee74cff82a99356b668478f97eaf942fa3654a27692743b52d39
 build() {
   cd $pkgname-$pkgver
 
-  autoreconf -vi
+  autoreconf -fiv
 
   ./configure \
   	--prefix=/usr \
