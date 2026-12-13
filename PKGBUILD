@@ -1,7 +1,7 @@
 # Maintainer: George Rawlinson <grawlinson@archlinux.org>
 
 pkgname=python-poetry-dynamic-versioning
-pkgver=1.10.1
+pkgver=1.10.2
 pkgrel=1
 pkgdesc='Plugin for Poetry to enable dynamic versioning based on VCS tags'
 arch=(any)
@@ -27,8 +27,8 @@ checkdepends=(
   python-pytest
 )
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('0d204403bae9e3fd1b23be05a68eae90cebde8fc448ffc41e862d5f62458f2f08666af7856e78fac8c7e18964a47e7c3e3aecac9ed40063a345c73fabda41c53')
-b2sums=('a187056ccbaf8ffed25bab9b391947993556a192c367485699f0cd2ea7c79e17481f3eed891f90c8a285a656b639746d7b33dec24e5b31b576b223c0e8a16892')
+sha512sums=('fb2b07885ea8b2f7d8462c7f45a11fb2aca8f7dd34622536b48d37c81f458aa5cb0ed8a1f21c666624318d5dabc134fd124983b98950d5c28badb17f782bb5a1')
+b2sums=('2c493963d92c6afb47379294f0f83d415382af206b028da356a1be9b58db3d6838fbde8b104b9434c77800657a9659e8db138127ab49eef7819adedaa0f2678e')
 
 build() {
   cd "$pkgname"
