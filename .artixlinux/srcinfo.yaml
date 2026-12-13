@@ -1,9 +1,9 @@
 ---
-version: 4.1.4-1
+version: 4.1.5-1
 pkgbase:
   name: python-soupsieve
   pkgdesc: A CSS4 selector implementation for Beautiful Soup
-  pkgver: 4.1.4
+  pkgver: 4.1.5
   pkgrel: 1
   url: https://github.com/facelessuser/soupsieve
   arch:
@@ -23,11 +23,11 @@ pkgbase:
     - python
     - python-beautifulsoup4
   source:
-    - python-soupsieve::git+https://github.com/facelessuser/soupsieve#tag=4.1.4
+    - python-soupsieve::git+https://github.com/facelessuser/soupsieve#tag=4.1.5
   sha512sums:
-    - f93b5cdc49de5ac9f3e6e4ace8972798e83d0f57da889d795771955d6e772555452b640f6d90f8987a0c46802615eabdb8ec9489122abeed68e20464cc87cc57
+    - 0425d67163e4cb19b398524685f76c737bb4fa6d0cab5739a9c7ca5be4da6b6ea5756b8bc1219cc4b8f7f66069ecce05acad6af75de89dcf6f00d6215f5fe7e8
   b2sums:
-    - 3db3b53b3812d105ed8c62560539dd4208388d5849b3b52cd854a7c3c6664e6d154f0e5fa402324d92ff7000874bc00974c8f1b5e2ddfcc2b55be28e6b835390
+    - 5519520e10a129ccb03e8aa837e47c7b290b1c98e6d36a680e9648277205557fa154d55d4dd9f37f96f22881680f8ccb60bdd9863229552e3974f00a186bd1ae
 pkgname:
   - name: python-soupsieve
 # generated with artixpkg 0.40.1-1-any
