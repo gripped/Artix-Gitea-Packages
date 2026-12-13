@@ -3,7 +3,7 @@
 # Contributor: Maikel Wever <maikelwever@gmail.com>
 
 pkgname=python-pipenv
-pkgver=2026.12.2
+pkgver=2026.12.6
 pkgrel=1
 pkgdesc="Sacred Marriage of Pipfile, Pip, & Virtualenv."
 url="https://pipenv.pypa.io"
@@ -31,7 +31,7 @@ checkdepends=('git'
               'python-requests'
               'python-semver')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/pypa/pipenv/archive/v${pkgver}.tar.gz")
-b2sums=('957eea21bb3ec2e9f9e171c9cf0bc0fb5b1031b32d24ecd127dcbd22e1472e543bb80bea307946d11f8c58457cc4907b93c4caffc26e900e40bdd0f6f66b4bbb')
+b2sums=('be22add923d1eb2df18c77d9db3c3a76b124b9f18be1ad626b1b137aff03ee2f811eec2199eb3f90e5bc387488ed52785a21ebcb21e57a97ae73be161f42e343')
 
 build() {
   cd "pipenv-${pkgver}"
