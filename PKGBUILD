@@ -2,7 +2,7 @@
 
 pkgname=python-narwhals
 _name=${pkgname#python-}
-pkgver=2.30.0
+pkgver=2.31.0
 pkgrel=1
 pkgdesc="Extremely lightweight and extensible compatibility layer between dataframe libraries"
 arch=('any')
@@ -22,7 +22,7 @@ checkdepends=(
 	python-polars
 )
 source=($pkgname-$pkgver.tar.gz::https://github.com/narwhals-dev/narwhals/archive/refs/tags/v$pkgver.tar.gz)
-sha256sums=('7ab851920e8d1c559235d85642b401db229551b31775e44f032f98149fd43b6f')
+sha256sums=('cc3e53bd9140f5575b00d725383d662ded346cab26bd25925a28086df8e013af')
 
 build() {
   cd "$_name-$pkgver"
