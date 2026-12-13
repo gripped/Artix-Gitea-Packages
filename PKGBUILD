@@ -2,7 +2,7 @@
 # Maintainer: Quentin Michaud <mh4ckt3mh4ckt1c4s@archlinux.org>
 
 pkgname=wit-bindgen
-pkgver=0.64.0
+pkgver=0.64.1
 pkgrel=1
 pkgdesc="A language binding generator for WebAssembly interface types "
 url="https://github.com/bytecodealliance/wit-bindgen"
@@ -18,8 +18,8 @@ makedepends=(
 )
 options=(!lto)
 source=("git+https://github.com/bytecodealliance/wit-bindgen.git#tag=v${pkgver}")
-sha256sums=('8d6dcadddfe16330d76d446f93e29d027a3ecc86eb3071c3bc7407b15fe84f48')
-b2sums=('6d97c31da79ec4d1240e291d5ea792ddf10acecc9090d9e3d78f6fb6250cfce85884f8d056db68d8cc5c497ed397478f20333824fdc233a21a35ad29410d39ae')
+sha256sums=('297375c08e2019c3b3523f1eb87908e1592bc5263c7f216e8671d1eb2c15beba')
+b2sums=('8c00387d0527e76c65033090bf86ba4703b58feb2aa7fe789b5a703a18f95b05d173496e9ffe14f8718afaae335756d287806bec63c1ea48e3cc90e063d71e8f')
 
 prepare() {
   cd ${pkgname}
