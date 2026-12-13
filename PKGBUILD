@@ -2,7 +2,7 @@
 # Contributor: Thomas Baechler <thomas.baechler@rwth-aachen.de>
 
 pkgname=cups-pdf
-pkgver=3.0.3
+pkgver=3.1.0
 pkgrel=1
 pkgdesc="PDF printer for cups"
 arch=(x86_64)
@@ -13,8 +13,8 @@ license=('GPL-2.0-or-later')
 source=(https://www.cups-pdf.de/src/cups-pdf_$pkgver.tar.gz)
 backup=(etc/cups/cups-pdf.conf)
 # http://www.cups-pdf.de/src/cups-pdf_3.0.3.tar.gz.md5 - no other checksums
-md5sums=('3a9fdedbf5805e6e49cc4bb0f14620bf')
-sha256sums=('4a66e16976b30f3c6df5ed113ed9d6e13f7f34617eab349f70b0382fce54e08b')
+md5sums=('a80f06827064e570201d62ddd389d155')
+sha256sums=('b56b8ec9ca5aa412ce1a79cbbb8a87532b3610451026396b733edb5e2acaa9ba')
 
 build() {
   cd "$pkgname-$pkgver"/src

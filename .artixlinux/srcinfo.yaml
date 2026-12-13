@@ -1,9 +1,9 @@
 ---
-version: 3.0.3-1
+version: 3.1.0-1
 pkgbase:
   name: cups-pdf
   pkgdesc: PDF printer for cups
-  pkgver: 3.0.3
+  pkgver: 3.1.0
   pkgrel: 1
   url: https://www.cups-pdf.de/welcome.shtml
   install: cups-pdf.install
@@ -19,11 +19,11 @@ pkgbase:
   backup:
     - etc/cups/cups-pdf.conf
   source:
-    - https://www.cups-pdf.de/src/cups-pdf_3.0.3.tar.gz
+    - https://www.cups-pdf.de/src/cups-pdf_3.1.0.tar.gz
   md5sums:
-    - 3a9fdedbf5805e6e49cc4bb0f14620bf
+    - a80f06827064e570201d62ddd389d155
   sha256sums:
-    - 4a66e16976b30f3c6df5ed113ed9d6e13f7f34617eab349f70b0382fce54e08b
+    - b56b8ec9ca5aa412ce1a79cbbb8a87532b3610451026396b733edb5e2acaa9ba
 pkgname:
   - name: cups-pdf
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
