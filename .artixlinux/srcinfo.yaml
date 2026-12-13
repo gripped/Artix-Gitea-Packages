@@ -1,9 +1,9 @@
 ---
-version: 1:2.9.1-1
+version: 1:2.9.2-1
 pkgbase:
   name: python-dnspython
   pkgdesc: A DNS toolkit for Python
-  pkgver: 2.9.1
+  pkgver: 2.9.2
   pkgrel: 1
   epoch: 1
   url: http://www.dnspython.org
@@ -32,9 +32,9 @@ pkgbase:
     - 'python-trio: async support'
     - 'python-sniffio: async support'
   source:
-    - https://github.com/rthalley/dnspython/archive/v2.9.1/dnspython-2.9.1.tar.gz
+    - https://github.com/rthalley/dnspython/archive/v2.9.2/dnspython-2.9.2.tar.gz
   sha256sums:
-    - 422bc311e25c0d99ebb976cbc3d52f34fc72a49b48d81d08f4b44c6af8e0bbad
+    - 6b187bdd3e4838ea0920a7c6580040f707004cdb94a500c76bfaa471bd91b78f
 pkgname:
   - name: python-dnspython
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
