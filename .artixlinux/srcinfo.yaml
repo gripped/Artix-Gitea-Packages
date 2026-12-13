@@ -1,9 +1,9 @@
 ---
-version: 1.3.1-1
+version: 1.4.0-1
 pkgbase:
   name: python-jupyter-builder
   pkgdesc: Build tools for JupyterLab
-  pkgver: 1.3.1
+  pkgver: 1.4.0
   pkgrel: 1
   url: https://jupyter.org/
   arch:
@@ -23,9 +23,9 @@ pkgbase:
     - python-jupyter-core
     - python-traitlets
   source:
-    - git+https://github.com/jupyterlab/jupyter-builder#tag=v1.3.1
+    - git+https://github.com/jupyterlab/jupyter-builder#tag=v1.4.0
   sha256sums:
-    - 1eacc64216576954c3f583b6a0b74d847dbb20d4d65313487484bf0ecbeb18ad
+    - f78964340e2c7a829faafcbd587ac4061c83050c1f4cbb9c90d3795dd4806b73
 pkgname:
   - name: python-jupyter-builder
 # generated with artixpkg 0.40.1-1-any

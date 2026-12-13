@@ -2,7 +2,7 @@
 
 _pyname=jupyter-builder
 pkgname=python-$_pyname
-pkgver=1.3.1
+pkgver=1.4.0
 pkgrel=1
 pkgdesc='Build tools for JupyterLab'
 arch=(any)
@@ -18,7 +18,7 @@ makedepends=(git
              python-installer)
 checkdepends=(python-pytest)
 source=(git+https://github.com/jupyterlab/jupyter-builder#tag=v$pkgver)
-sha256sums=('1eacc64216576954c3f583b6a0b74d847dbb20d4d65313487484bf0ecbeb18ad')
+sha256sums=('f78964340e2c7a829faafcbd587ac4061c83050c1f4cbb9c90d3795dd4806b73')
 
 build() {
   cd $_pyname
