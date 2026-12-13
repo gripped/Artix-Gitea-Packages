@@ -1,9 +1,9 @@
 ---
-version: 1.6.2-1
+version: 1.6.4-1
 pkgbase:
   name: freetds
   pkgdesc: Library for accessing Sybase and MS SQL Server databases
-  pkgver: 1.6.2
+  pkgver: 1.6.4
   pkgrel: 1
   url: https://www.freetds.org
   arch:
@@ -22,9 +22,9 @@ pkgbase:
     - etc/freetds/locales.conf
     - etc/freetds/pool.conf
   source:
-    - https://www.freetds.org/files/stable/freetds-1.6.2.tar.bz2
+    - https://www.freetds.org/files/stable/freetds-1.6.4.tar.bz2
   sha256sums:
-    - 976f3bd937efe6a2cf6f93dac97256361e65c7749da2592ee01d6d44f270928a
+    - 653b660f9412963413172a10bd2c4189f1917aa4cbeafae9d30cb23cc4fa8465
 pkgname:
   - name: freetds
 # generated with artixpkg 0.40.1-1-any

@@ -1,7 +1,7 @@
 # Maintainer:
 
 pkgname=freetds
-pkgver=1.6.2
+pkgver=1.6.4
 pkgrel=1
 pkgdesc='Library for accessing Sybase and MS SQL Server databases'
 url='https://www.freetds.org'
@@ -17,7 +17,7 @@ backup=(etc/freetds/freetds.conf
         etc/freetds/locales.conf
         etc/freetds/pool.conf)
 source=(https://www.freetds.org/files/stable/$pkgname-$pkgver.tar.bz2)
-sha256sums=('976f3bd937efe6a2cf6f93dac97256361e65c7749da2592ee01d6d44f270928a')
+sha256sums=('653b660f9412963413172a10bd2c4189f1917aa4cbeafae9d30cb23cc4fa8465')
 
 build() {
   cd $pkgname-$pkgver
