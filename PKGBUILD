@@ -4,10 +4,10 @@
 
 pkgname=python-wxpython
 _pkgname=wxPython
-pkgver=4.2.5
+pkgver=4.3.2
 _pkgver="${pkgver%.*}"
 _post="${pkgver##*.}"
-pkgrel=1
+pkgrel=2
 epoch=1
 pkgdesc='Cross-platform GUI toolkit'
 arch=('x86_64')
@@ -18,7 +18,7 @@ optdepends=('python-pypubsub: Alternative to the deprecated wx.lib.pubsub API')
 makedepends=('mesa' 'glu' 'webkit2gtk-4.1' 'python-requests' 'python-setuptools' 'python-attrdict' 'sip' 'doxygen' 'waf' 'cython')
 checkdepends=('xorg-server-xvfb' 'python-pytest-forked' 'python-numpy')
 source=("https://files.pythonhosted.org/packages/source/w/wxPython/wxpython-$pkgver.tar.gz")
-sha512sums=('a094faab4f901e46c6a771168160b0e3fec336e937507fedab97a0645df55671af046e673344a37d3d6997fadcb83c5490a673c2475c200841ef9eb12bc19763')
+sha512sums=('253abef3322a036cd2a20cc8e1d51ed870a0b596d0ea476d6a25306ebd11d8efc39cbb8a989201abe9fd38544da45b47d333931f123af80ae1949cb82e9293e1')
 
 build() {
   cd wxpython-$pkgver

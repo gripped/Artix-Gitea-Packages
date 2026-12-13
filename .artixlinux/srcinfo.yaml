@@ -1,10 +1,10 @@
 ---
-version: 1:4.2.5-1
+version: 1:4.3.2-2
 pkgbase:
   name: python-wxpython
   pkgdesc: Cross-platform GUI toolkit
-  pkgver: 4.2.5
-  pkgrel: 1
+  pkgver: 4.3.2
+  pkgrel: 2
   epoch: 1
   url: https://www.wxpython.org
   arch:
@@ -32,9 +32,9 @@ pkgbase:
   optdepends:
     - 'python-pypubsub: Alternative to the deprecated wx.lib.pubsub API'
   source:
-    - https://files.pythonhosted.org/packages/source/w/wxPython/wxpython-4.2.5.tar.gz
+    - https://files.pythonhosted.org/packages/source/w/wxPython/wxpython-4.3.2.tar.gz
   sha512sums:
-    - a094faab4f901e46c6a771168160b0e3fec336e937507fedab97a0645df55671af046e673344a37d3d6997fadcb83c5490a673c2475c200841ef9eb12bc19763
+    - 253abef3322a036cd2a20cc8e1d51ed870a0b596d0ea476d6a25306ebd11d8efc39cbb8a989201abe9fd38544da45b47d333931f123af80ae1949cb82e9293e1
 pkgname:
   - name: python-wxpython
-# generated with artixpkg 0.38.4-1-any
+# generated with artixpkg 0.40.1-1-any
