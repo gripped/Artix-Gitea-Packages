@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-timecop
-pkgver=0.9.11
+pkgver=0.9.12
 pkgrel=1
 pkgdesc='A gem providing "time travel" and "time freezing" capabilities, making it dead simple to test time-dependent code'
 arch=(any)
@@ -24,7 +24,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/travisjeffery/timecop.git#tag=v$pkgver)
-sha256sums=('7c4e96ba90143b6293326b6780bf65be8b3746e027ce3f710a7a24fecce66974')
+sha256sums=('2a5837c0e0faa7d98fea9082e62213215d332234a011f51214f7cc05615d95b0')
 
 prepare() {
   cd timecop
