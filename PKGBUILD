@@ -2,7 +2,7 @@
 # Contributor: SZanko, szanko at protonmail dot com
 
 pkgname=python-shtab
-pkgver=1.14.1
+pkgver=1.14.2
 pkgrel=1
 pkgdesc='Automagic shell tab completion for Python CLI applications'
 arch=(any)
@@ -22,8 +22,8 @@ checkdepends=(
   python-pytest-timeout
 )
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('d35e7ab42c02c1a3e7272a56600c989b290196fd8d053debf2fcebda3c5bc44c133f84204dfafbbafa928801e88752a7dd23e2c3627b760d6fb3ad691b347a55')
-b2sums=('07eff886e7b56de018e8f57bb492855742c7156fb42ed8dce06572de1601b9395baf81f052c2c6e05639fbd03964dbcf19bf30b7511b20011f1140275a91a7d5')
+sha512sums=('e8823c2bd8a618679b120a0f84a53855d42480c1c8651fdd67bd9a59630827686b5dc56ecc2671f69fbc20f589be8987a2e842d8c697e2c5bdf1aa76779caeba')
+b2sums=('928effc5599e93b5aa0fbd32a8643cb2b02b92a9455a6e2b78933ea3b69d7821625ad66f57298541cdd187888792810a5b1af96f8b859e0b27d25c7b33f40540')
 
 build() {
   cd "$pkgname"
