@@ -4,7 +4,7 @@
 # Contributor: Moritz Lipp <mlq@pwmt.org>
 
 pkgname=bear
-pkgver=4.3.0
+pkgver=4.3.1
 pkgrel=1
 pkgdesc='A tool to generate compilation database for clang tooling'
 arch=(x86_64)
@@ -23,8 +23,8 @@ options=(!lto)
 source=(
   "$pkgname::git+$url.git#tag=$pkgver"
 )
-sha512sums=('958c0bb5e20aa36b7f679d8f67e6c458a4e613a90c5019865afcfda9a3626b19e79d8b8d81c7f5d740691e0dd5162ac4323508c41822c4336d76a067e22fa4eb')
-b2sums=('176d669547ff0b771fa783c56560ca2292d8879fa80a3c62f1947a985bace50fed8cb4bdd12c27e17172d895dd8fed899874a588dbdbf9b90b3aff8cf8ec91f4')
+sha512sums=('7667438cb03b0cbc86e1420065e0f83976239d881d631ff8171667ca75e8d827ec0a036bb2409b78a9d300ea559e9a500a80bbdc48697f2e825215ea046c2a0c')
+b2sums=('824f48f02dc691752e74b2262159481153a0e156d88838299237429c08c108000edb8a700e9adf3054e4cc0b51a9e0c2181d9cf445604138cf9969f1666aa157')
 
 prepare() {
   cd "$pkgname"
