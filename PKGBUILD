@@ -11,8 +11,8 @@
 # Contributor: Dave Pretty <david dot pretty at gmail dot com>
 
 pkgname=anki
-pkgver=26.09.5
-pkgrel=1
+pkgver=26.11
+pkgrel=2
 pkgdesc="A smart spaced repetition flashcard program"
 arch=('x86_64')
 url="https://apps.ankiweb.net/"
@@ -28,7 +28,6 @@ depends=(
   'python-flask-cors'
   'python-jsonschema'
   'python-markdown'
-  'python-orjson'
   'python-protobuf'
   'python-pyqt6'
   'python-pyqt6-webengine'
@@ -56,7 +55,8 @@ optdepends=(
   'lame: record sound'
   'mpv: play sound. prefered over mplayer'
   'mplayer: play sound'
-  'texlive-most: render LaTex in cards'
+  'texlive-most: render LaTeX in cards'
+  'python-orjson: faster DB operations'
 )
 source=(
   "git+https://github.com/ankitects/anki.git#tag=$pkgver"
@@ -69,7 +69,7 @@ source=(
   "reproducible-sveltekit.patch"
   "fix-d3-transition.patch"
 )
-b2sums=('b5b6b458c6b26980c05c821ad2a33ead9a563dad8265a84f822af3565069f12a09ad830aa492243dde83c211ba44c743a4b90badaee4358f9cadcfa72d2df07e'
+b2sums=('b586bb5a3bd0d5d29d2f0f7d122a9413c081e6c2801edb586f856d74727c097e6452ba544462c6be790e5a2efd5bf54bc495d3214f3bdc1b483ba420cc031905'
         'SKIP'
         'SKIP'
         '0f3ce855e9eaea67ef461668c296ae08cad0d31a7a2bf9ea7006220b44c2cb2e132dfb656140828141fbf21dde2b686a4a3248b92bb3fa46217f1a987425ffa3'
