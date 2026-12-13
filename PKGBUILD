@@ -4,13 +4,13 @@
 
 pkgname=atomicparsley
 pkgver=20240608.083822.1ed9031
-pkgrel=1
+pkgrel=2
 pkgdesc='Command line program for reading, parsing and setting metadata in MPEG-4 files'
 arch=(x86_64)
 url=https://github.com/wez/atomicparsley
 license=(GPL-2.0-or-later)
 depends=(
-  gcc-libs
+  libstdc++
   zlib
 )
 makedepends=(
