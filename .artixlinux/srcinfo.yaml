@@ -1,9 +1,9 @@
 ---
-version: 29.1.3-1
+version: 29.2-1
 pkgbase:
   name: erlang
   pkgdesc: General-purpose concurrent functional programming language developed by Ericsson
-  pkgver: 29.1.3
+  pkgver: 29.2
   pkgrel: 1
   url: https://erlang.org/
   arch:
@@ -33,10 +33,10 @@ pkgbase:
   options:
     - staticlibs
   source:
-    - git+https://github.com/erlang/otp#tag=OTP-29.1.3
+    - git+https://github.com/erlang/otp#tag=OTP-29.2
     - epmd.conf
   b2sums:
-    - 9a4512a9f9b3fe64a225ba74efec919debd610be55be06f7f6bc2205157f11739ae3e4a1d491f83bb8332588f04c26f0198733ad92c8d5d9702a463c8c5fa439
+    - 249046aa2b7c66fc38fe504072d72fe702cbe5136528391f8534466e04f4773848a33ac30c5864961230cf64b55275e44383d99783d0de12832a5e5cfd29a73e
     - 1675ac9bf948ab19e8b63077d870ccf356fcdbce14de2777f00b3488aa1ce34a5e0a5cdc0428707f744dee5940b12653a44e0ded0554de95ebb31bce4676ff87
 pkgname:
   - name: erlang
