@@ -1,0 +1,71 @@
+--- a/purl/url.py
++++ b/purl/url.py
+@@ -7,7 +7,6 @@
+     from urlparse import parse_qs, urlparse
+ from collections import namedtuple
+ 
+-import six
+ 
+ 
+ # To minimise memory consumption, we use a namedtuple to store all instance
+@@ -23,12 +22,10 @@
+     """
+     Ensure a passed string is unicode
+     """
+-    if isinstance(string, six.binary_type):
++    if isinstance(string, bytes):
+         return string.decode('utf8')
+-    if isinstance(string, six.text_type):
++    if isinstance(string, str):
+         return string
+-    if six.PY2:
+-        return unicode(string)
+     return str(string)
+ 
+ 
+@@ -37,9 +34,9 @@
+     Encode a string as a UTF8 bytestring.  This function could be passed a
+     bytestring or unicode string so must distinguish between the two.
+     """
+-    if isinstance(string, six.text_type):
++    if isinstance(string, str):
+         return string.encode('utf8')
+-    if isinstance(string, six.binary_type):
++    if isinstance(string, bytes):
+         return string
+     return str(string)
+ 
+@@ -72,9 +69,7 @@
+ def unicode_unquote(string):
+     if string is None:
+         return None
+-    if six.PY3:
+-        return unquote(string)
+-    return to_unicode(unquote(to_utf8(string)))
++    return unquote(string)
+ 
+ 
+ def unicode_urlencode(query, doseq=True):
+@@ -485,12 +480,6 @@
+             return URL._mutate(self, query=unicode_urlencode(value, doseq=True))
+         query = '' if self._tuple.query is None else self._tuple.query
+ 
+-        # In Python 2.6, urlparse needs a bytestring so we encode and then
+-        # decode the result.
+-        if not six.PY3:
+-            result = parse_qs(to_utf8(query), True)
+-            return dict_to_unicode(result)
+-
+         return parse_qs(query, True)
+ 
+     def remove_query_param(self, key, value=None):
+--- a/setup.py
++++ b/setup.py
+@@ -12,7 +12,6 @@
+     author="David Winterbottom",
+     author_email="david.winterbottom@gmail.com",
+     packages=find_packages(exclude=['tests']),
+-    install_requires=['six'],
+     include_package_data=True,
+     classifiers=[
+         'Development Status :: 5 - Production/Stable',

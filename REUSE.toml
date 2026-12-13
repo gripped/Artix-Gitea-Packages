@@ -20,3 +20,10 @@ path = [
 ]
 SPDX-FileCopyrightText = "Arch Linux contributors"
 SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+    "python-purl-1.6-drop-six.patch",
+]
+SPDX-FileCopyrightText = "python-purl contributors"
+SPDX-License-Identifier = "MIT"
