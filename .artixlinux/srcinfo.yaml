@@ -1,10 +1,10 @@
 ---
-version: 3.2.1-1
+version: 3.2.1-2
 pkgbase:
   name: openbabel
   pkgdesc: A library designed to interconvert between many file formats used in molecular modeling and computational chemistry
   pkgver: 3.2.1
-  pkgrel: 1
+  pkgrel: 2
   url: https://openbabel.org/
   arch:
     - x86_64
@@ -28,8 +28,10 @@ pkgbase:
     - glibc
   source:
     - git+https://github.com/openbabel/openbabel#tag=openbabel-3-2-1
+    - wxwidgets-3.4.patch
   sha256sums:
     - ea037205e22522f87af2dd7f717d3af6511319b778223eb6e39f968309f983a2
+    - 637ae0313e76d7180b2b13130cc8dfa504ef79a9d7e3af84023effc43b5b0d64
 pkgname:
   - name: openbabel
     depends:
@@ -51,4 +53,4 @@ pkgname:
       - glibc
       - openbabel
       - python
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

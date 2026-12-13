@@ -6,10 +6,13 @@ path = [
     "README.md",
     "keys/**",
     ".SRCINFO",
+    ".gitignore",
     ".nvchecker.toml",
     "*.install",
     "*.sysusers",
+    "*sysusers.conf",
     "*.tmpfiles",
+    "*tmpfiles.conf",
     "*.logrotate",
     "*.pam",
     "*.service",
@@ -24,6 +27,7 @@ SPDX-License-Identifier = "0BSD"
 [[annotations]]
 path = [
     "eigen-5.patch",
+    "wxwidgets-3.4.patch",
 ]
 SPDX-FileCopyrightText = "openbabel contributors"
 SPDX-License-Identifier = "GPL-2.0-only"
