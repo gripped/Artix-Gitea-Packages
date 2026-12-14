@@ -6,7 +6,7 @@
 
 pkgname=ffmpeg4.4
 pkgver=4.4.8
-pkgrel=5
+pkgrel=6
 pkgdesc='Complete solution to record, convert and stream audio and video'
 arch=(x86_64)
 url=https://ffmpeg.org/
@@ -32,7 +32,6 @@ depends=(
   libdrm
   libfreetype.so
   libiec61883
-  libmfx
   libmodplug
   libpulse
   librav1e.so
@@ -70,6 +69,7 @@ depends=(
   xz
   zlib
 )
+depends_x86_64=(libmfx)
 makedepends=(
   amf-headers
   avisynthplus
@@ -137,7 +137,6 @@ build() {
     --enable-libgsm \
     --enable-libiec61883 \
     --enable-libjack \
-    --enable-libmfx \
     --enable-libmodplug \
     --enable-libmp3lame \
     --enable-libopencore_amrnb \
@@ -166,6 +165,7 @@ build() {
     --enable-libzimg \
     --enable-shared \
     --enable-version3 \
+    $([[ $CARCH == x86_64 ]] && echo --enable-libmfx) \
     --disable-decoder=magicyuv # pixelsmash
 
   make
