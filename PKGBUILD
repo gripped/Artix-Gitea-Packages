@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=dns-lexicon
-pkgver=3.26.0
+pkgver=3.28.0
 pkgrel=1
 pkgdesc="Manipulate DNS records on various DNS providers in a standardized/agnostic way"
 arch=(any)
@@ -44,8 +44,8 @@ conflicts=(
     python-lexicon
 )
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('311978d51db5ed4da63679c0a6692c958c25ce629a4ed89b38cf24da4522389fa8fa40e5a2be3c09cda2a71ff8d69d588373d78bbb42c12a399262726de0a846')
-b2sums=('f0a764c1d34d1d206430d3652acc6a5eefab085101d654894c2c87f1322eb60fded53708c95268c224460c1f406ec21e91241eacae7f71229cb4c0662358150c')
+sha512sums=('4c88311e7974fa12eae39192f16c77990153e07173e55b52102b5156261e9ce0410637b49d8590ac0c313be2c9bc40ba60c8c3513a77dfbb2101c6b26823ecc4')
+b2sums=('396adc15efea527ed97fdbf9d845892fb600a408a3e6d9dfff9dcf7faf80c6dda18e727be49d8a6881094188d1e409513fd7047c5e779cc1fc571b0c6b0b96d1')
 
 build() {
   cd "$pkgname"

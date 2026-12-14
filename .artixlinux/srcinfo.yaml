@@ -1,9 +1,9 @@
 ---
-version: 3.26.0-1
+version: 3.28.0-1
 pkgbase:
   name: dns-lexicon
   pkgdesc: Manipulate DNS records on various DNS providers in a standardized/agnostic way
-  pkgver: 3.26.0
+  pkgver: 3.28.0
   pkgrel: 1
   url: https://github.com/dns-lexicon/dns-lexicon
   arch:
@@ -40,11 +40,11 @@ pkgbase:
   conflicts:
     - python-lexicon
   source:
-    - dns-lexicon::git+https://github.com/dns-lexicon/dns-lexicon#tag=v3.26.0
+    - dns-lexicon::git+https://github.com/dns-lexicon/dns-lexicon#tag=v3.28.0
   sha512sums:
-    - 311978d51db5ed4da63679c0a6692c958c25ce629a4ed89b38cf24da4522389fa8fa40e5a2be3c09cda2a71ff8d69d588373d78bbb42c12a399262726de0a846
+    - 4c88311e7974fa12eae39192f16c77990153e07173e55b52102b5156261e9ce0410637b49d8590ac0c313be2c9bc40ba60c8c3513a77dfbb2101c6b26823ecc4
   b2sums:
-    - f0a764c1d34d1d206430d3652acc6a5eefab085101d654894c2c87f1322eb60fded53708c95268c224460c1f406ec21e91241eacae7f71229cb4c0662358150c
+    - 396adc15efea527ed97fdbf9d845892fb600a408a3e6d9dfff9dcf7faf80c6dda18e727be49d8a6881094188d1e409513fd7047c5e779cc1fc571b0c6b0b96d1
 pkgname:
   - name: dns-lexicon
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
