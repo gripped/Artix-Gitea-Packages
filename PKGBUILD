@@ -4,7 +4,7 @@
 # Contributor: Jan Alexander Steffens (heftig) <jan.steffens@gmail.com>
 
 pkgname=cinnamon-settings-daemon
-pkgver=6.8.2
+pkgver=6.8.3
 pkgrel=1
 pkgdesc='Settings daemon for Cinnamon'
 arch=(x86_64)
@@ -46,7 +46,7 @@ makedepends=(
   meson
 )
 source=("git+https://github.com/linuxmint/cinnamon-settings-daemon.git#tag=$pkgver")
-b2sums=(22a06512d089429222b62d7706fb30be9aa76c905f58c96798c0aae15177bcc2bba4673b9bdaf611d4b9de88193a57adfdb0f961a9eded1109625979c0547642)
+b2sums=('a64a0b602333129a0947b8ad1ab84ae471890d09b539f40becf04cddb3d4c0ff0ab35f89a9e3b3610b71c1913ac63b7537b0459216c2a6f7fa54ab8d0a2fa251')
 
 build() {
   artix-meson $pkgname build \
