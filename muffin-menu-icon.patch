@@ -1,4 +1,4 @@
-From 3e42dc89dd33800f73367faafb2019210d5f2029 Mon Sep 17 00:00:00 2001
+From 65cc8c07dca0c1f5cdaef857df67c14c40e3398c Mon Sep 17 00:00:00 2001
 From: =?UTF-8?q?Ball=C3=B3=20Gy=C3=B6rgy?= <ballogyor@gmail.com>
 Date: Mon, 29 Dec 2025 20:58:41 +0100
 Subject: [PATCH] theme.c: Use window icon for the menu button if available
@@ -6,11 +6,11 @@ Subject: [PATCH] theme.c: Use window icon for the menu button if available
 This makes it consistent with the client-side decoration of GTK.
 Also, fix scaling of the icon.
 ---
- src/ui/theme.c | 25 +++++++++++++++++++++++--
- 1 file changed, 23 insertions(+), 2 deletions(-)
+ src/ui/theme.c | 50 ++++++++++++++++++++++++++++++++++++++++----------
+ 1 file changed, 40 insertions(+), 10 deletions(-)
 
 diff --git a/src/ui/theme.c b/src/ui/theme.c
-index e77e1c1ec..3c53a3c72 100644
+index e77e1c1..07f3229 100644
 --- a/src/ui/theme.c
 +++ b/src/ui/theme.c
 @@ -21,6 +21,7 @@
@@ -33,32 +33,57 @@ index e77e1c1ec..3c53a3c72 100644
                 break;
              default:
                 icon_name = NULL;
-@@ -904,10 +908,27 @@ meta_frame_layout_draw_with_style (MetaFrameLayout         *layout,
-           if (surface)
-             {
-               double x, y;
-+              double width, height;
-+
-+              if (cairo_surface_get_type (surface) == CAIRO_SURFACE_TYPE_IMAGE)
-+                {
-+                  width = cairo_image_surface_get_width (surface) / (double) scale;
-+                  height = cairo_image_surface_get_height (surface) / (double) scale;
-+                }
-+              else
-+                {
-+                  width = cairo_xlib_surface_get_width (surface) / (double) scale;
-+                  height = cairo_xlib_surface_get_height (surface) / (double) scale;
-+                }
-+
-               x = button_rect.x + (button_rect.width - layout->icon_size) / 2.0;
-               y = button_rect.y + (button_rect.height - layout->icon_size) / 2.0;
- 
--              gtk_render_icon_surface (style, cr, surface, x, y);
-+              cairo_translate (cr, x, y);
-+              cairo_scale (cr, layout->icon_size / width,
-+                           layout->icon_size / height);
-+              cairo_set_source_surface (cr, surface, 0, 0);
-+              cairo_paint (cr);
-               cairo_surface_destroy (surface);
+@@ -901,15 +905,41 @@ meta_frame_layout_draw_with_style (MetaFrameLayout         *layout,
+                                                                 NULL);
              }
+ 
+-          if (surface)
+-            {
+-              double x, y;
+-              x = button_rect.x + (button_rect.width - layout->icon_size) / 2.0;
+-              y = button_rect.y + (button_rect.height - layout->icon_size) / 2.0;
+-
+-              gtk_render_icon_surface (style, cr, surface, x, y);
+-              cairo_surface_destroy (surface);
+-            }
++            if (surface)
++              {
++                double x, y;
++
++                x = button_rect.x + (button_rect.width - layout->icon_size) / 2.0;
++                y = button_rect.y + (button_rect.height - layout->icon_size) / 2.0;
++
++                if (button_type == META_BUTTON_TYPE_MENU && mini_icon)
++                  {
++                    double width, height;
++
++                    if (cairo_surface_get_type (surface) == CAIRO_SURFACE_TYPE_IMAGE)
++                      {
++                        width = cairo_image_surface_get_width (surface);
++                        height = cairo_image_surface_get_height (surface);
++                      }
++                    else
++                      {
++                        width = cairo_xlib_surface_get_width (surface);
++                        height = cairo_xlib_surface_get_height (surface);
++                      }
++
++                    cairo_translate (cr, x, y);
++                    cairo_scale (cr, layout->icon_size / width,
++                                 layout->icon_size / height);
++                    cairo_set_source_surface (cr, surface, 0, 0);
++                    cairo_paint (cr);
++                  }
++                else
++                  {
++                    gtk_render_icon_surface (style, cr, surface, x, y);
++                  }
++
++                cairo_surface_destroy (surface);
++              }
          }
+       cairo_restore (cr);
+       if (button_class)
+-- 
+2.56.1
+
