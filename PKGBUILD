@@ -5,7 +5,7 @@
 # Contributor: speps <speps dot aur dot archlinux dot org>
 
 pkgname=rssguard
-pkgver=5.3.0
+pkgver=5.3.1
 pkgrel=1
 pkgdesc='Simple (yet powerful) Qt feed reader'
 arch=(x86_64)
@@ -32,7 +32,7 @@ source=(git+https://github.com/martinrotter/rssguard#tag=$pkgver
         git+https://github.com/martinrotter/qtlinq
         git+https://codeberg.org/gumbo-parser/gumbo-parser
         git+https://github.com/martinrotter/qt-publicsuffix)
-sha256sums=('1a5f7501e45a291b04c2d73e0c01556e80d6e8c678fe96e58171b005774d61d1'
+sha256sums=('e7296b4e890509552d7ddad2700fdc95b1203024d5c4e6cf10e6c2f3d1517eff'
             'SKIP'
             'SKIP'
             'SKIP')
