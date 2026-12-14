@@ -3,7 +3,7 @@
 # Contributor: Kyle Laker <kyle@laker.email>
 
 pkgname=warpinator
-pkgver=2.0.8
+pkgver=2.0.9
 pkgrel=1
 pkgdesc='LAN file sender, send and receive files across the network'
 arch=(any)
@@ -38,7 +38,7 @@ makedepends=(
 )
 optdepends=('ufw: Open a firewall port for Warpinator')
 source=("git+https://github.com/linuxmint/warpinator.git#tag=$pkgver")
-b2sums=(13f3a5b302b090310be73a74b8076465d5cf3295386ddd086dd0baa05ae64b852512ce4fa48fbd58ffd2a3dceb15182ed1f00ff8b7220dc548762ff0a8ed4a35)
+b2sums=(fd1be25f3b64d0c8e37f55fd1d951876d5c2e672faf409580013344b6ee8411ca12e0527216907bfb55cbee1d98a2ec09d30d9cfdd5ba50d6999cb98c94ad5d6)
 
 prepare() {
   cd $pkgname
