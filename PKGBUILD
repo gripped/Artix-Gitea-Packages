@@ -4,7 +4,7 @@
 # Contributor: Ner0
 
 pkgname=nemo
-pkgver=6.8.5
+pkgver=6.8.6
 pkgrel=1
 pkgdesc='File manager for Cinnamon (Nautilus fork)'
 arch=(x86_64)
@@ -61,7 +61,7 @@ source=(
   "git+https://github.com/linuxmint/nemo.git#tag=$pkgver"
   nemo-fix-csd-position.patch
 )
-b2sums=('487b2c90c14716f9b20b9d4cda0e581c01f1916ab58ea10046143b40f382dd429e6d4e4edf991521a57aba4b2fa81facfb29a5e5b7710b55b74eeb880157c635'
+b2sums=('261db29c90eda1f1b66003179cda63c64b556a25501d127640116000143851e233a78cce1fdaa8f78e2db2f2057bd281a9a49e74cf91324b88532e643e141ed3'
         'dd2096c0da8fddd911d40dea99cf02462aa0480c9e524c0a5ef6415e8aeb1c273165d5247028f5234e357dd282dfd8ea6c8917fc81b91be7fed27c651c08b8f0')
 
 prepare() {
