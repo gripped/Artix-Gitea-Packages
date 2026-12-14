@@ -6,7 +6,7 @@
 
 pkgname=mitmproxy
 pkgver=12.3.1
-pkgrel=1
+pkgrel=3
 pkgdesc='SSL-capable man-in-the-middle HTTP proxy'
 arch=(any)
 url='https://mitmproxy.org'
@@ -70,6 +70,31 @@ b2sums=('17f9292c370161b011bf06786c3fb326ed264fb55f9444f12f8d795697ad1cc6cbd847c
 prepare() {
   cd "$pkgname"
 
+  # Allow asgiref 3.13.0 in the Python package metadata.
+  # https://github.com/mitmproxy/mitmproxy/pull/8554
+  git cherry-pick -n 2f682f3acf22f35907a7f8956adcda22aa8e8fb4
+
+  # Use the upstream TLS fixture with an isolated verification context.
+  # https://github.com/mitmproxy/mitmproxy/pull/8568
+  git cherry-pick -n 992052ee92d7ff4d240eafbe1afdf87c94b3f080
+
+  # Adapt QUIC and HTTP/3 to the aioquic 1.8 API.
+  # https://github.com/mitmproxy/mitmproxy/pull/8593
+  git diff 18fdbb1288e854d90bab4efc3fa7757fe3903aa9^ 18fdbb1288e854d90bab4efc3fa7757fe3903aa9 \
+    -- mitmproxy test | git apply
+
+  # Backport the QPACK error handling that the aioquic 1.9 update builds on.
+  # https://github.com/mitmproxy/mitmproxy/pull/8596
+  git diff d05d6645e42fcc7688f174c8e64687f8a8cce72c^ d05d6645e42fcc7688f174c8e64687f8a8cce72c \
+    -- mitmproxy test | git apply
+
+  # Adapt HTTP/3 to the aioquic 1.9 API.
+  # https://github.com/mitmproxy/mitmproxy/pull/8642
+  git diff 046618526875cad96d23043bef78b3ffd422b033^ 046618526875cad96d23043bef78b3ffd422b033 \
+    -- mitmproxy test | git apply
+  # Allow Arch's aioquic 1.9.2 in the Python package metadata.
+  sed -i 's/aioquic>=1\.2\.0,<=1\.2\.0/aioquic>=1.9.0,<=1.9.2/' pyproject.toml
+
   # ERROR: pyproject.toml: Cannot use both [tool.pytest] (native TOML types)
   # and [tool.pytest.ini_options] (string-based INI format) simultaneously.
   patch -p1 -i "$srcdir/fix-pytest-opts.patch"
@@ -77,9 +102,8 @@ prepare() {
   # Allow Tornado 6.6.0 in the Python package metadata.
   sed -i 's/tornado>=6\.5\.0,<=6\.5\.10/tornado>=6.5.0,<=6.6.0/' pyproject.toml
 
-  # Support aioquic 1.6's three-argument ClientHello callback.
-  sed -i 's/onertt_buf: QuicBuffer,/onertt_buf: Optional[QuicBuffer] = None,/' \
-    mitmproxy/proxy/layers/quic/_client_hello_parser.py
+  # Allow Arch's cryptography 51.0.0 in the Python package metadata.
+  sed -i 's/cryptography>=42\.0,<=50\.0\.2/cryptography>=42.0,<=51.0.1/' pyproject.toml
 }
 
 build() {
@@ -97,47 +121,12 @@ check() {
   export PATH="test_dir/usr/bin:$PATH"
   export PYTHONPATH="test_dir/$_site_packages:$PYTHONPATH"
 
-  # http3 related tests failing
-  local deselected_tests=(
-    --deselect 'test/mitmproxy/addons/test_proxyserver.py::test_reverse_http3_and_quic_stream[http3]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_ignore_push'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_fail_without_header'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_invalid_header'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_simple'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_response_trailers[stream]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_response_trailers[]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_request_trailers[stream]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_request_trailers[]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_upstream_error'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[RST-request-stream]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[RST-request-]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[RST-response-stream]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[RST-response-]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[disconnect-request-stream]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[disconnect-request-]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[disconnect-response-stream]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[disconnect-response-]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[RST+disconnect-request-stream]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[RST+disconnect-request-]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[RST+disconnect-response-stream]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_http3_client_aborts[RST+disconnect-response-]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_rst_then_close'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_cancel_then_server_disconnect'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_cancel_during_response_hook'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_stream_concurrency'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_stream_concurrent_get_connection'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_kill_stream'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_receive_stop_sending[RESET_STREAM]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_receive_stop_sending[STOP_SENDING]'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::TestClient::test_no_data_on_closed_stream'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::TestClient::test_ignore_wrong_order'
-    --deselect 'test/mitmproxy/proxy/layers/http/test_http3.py::test_early_server_data'
-    --deselect 'test/mitmproxy/addons/test_dns_resolver.py'
-    --deselect 'test/mitmproxy/proxy/test_mode_servers.py'
-
+  local pytest_opts=(
+      --iverride-ini="addopts="
+      --deselect test/mitmproxy/addons/test_dns_resolver.py
   )
-
-  pytest -vv "${deselected_tests[@]}"
+  
+  pytest -vv "${pyetst_opts[@]}"
 }
 
 package() {

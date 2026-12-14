@@ -1,10 +1,10 @@
 ---
-version: 12.3.1-1
+version: 12.3.1-3
 pkgbase:
   name: mitmproxy
   pkgdesc: SSL-capable man-in-the-middle HTTP proxy
   pkgver: 12.3.1
-  pkgrel: 1
+  pkgrel: 3
   url: https://mitmproxy.org
   arch:
     - any
@@ -68,4 +68,4 @@ pkgbase:
     - b225be51896f8b42ce88ee19e09bbe8cd56bd6455c1ecbb6c914f35ed8c47e5242bfe6af665e3ca783e5a6362be3610929a2baff7e6f0c0a3cf804adf0e50660
 pkgname:
   - name: mitmproxy
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
