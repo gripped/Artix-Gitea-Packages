@@ -7,7 +7,7 @@
 # Contributor: Robert Orzanna <orschiro at gmail dot com>
 
 pkgname=timeshift
-pkgver=26.11.2
+pkgver=26.11.3
 pkgrel=1
 pkgdesc="A system restore utility for Linux"
 url="https://github.com/linuxmint/timeshift"
@@ -19,7 +19,7 @@ optdepends=('btrfs-progs: For BTRFS support'
             'grub-btrfs: For BTRFS snapshots in GRUB')
 install="${pkgname}.install"
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('c8e6813709412a85748e5e95586eb3cb0da3b70fd1b3f22b821a708dee63c057')
+sha256sums=('dee88d53425845339e951cccf4c96110e09b537f67a751f207b42a6dbe9bb3bc')
 
 build() {
 	artix-meson "${pkgname}-${pkgver}" build

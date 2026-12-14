@@ -1,9 +1,9 @@
 ---
-version: 26.11.2-1
+version: 26.11.3-1
 pkgbase:
   name: timeshift
   pkgdesc: A system restore utility for Linux
-  pkgver: 26.11.2
+  pkgver: 26.11.3
   pkgrel: 1
   url: https://github.com/linuxmint/timeshift
   install: timeshift.install
@@ -27,9 +27,9 @@ pkgbase:
     - 'btrfs-progs: For BTRFS support'
     - 'grub-btrfs: For BTRFS snapshots in GRUB'
   source:
-    - timeshift-26.11.2.tar.gz::https://github.com/linuxmint/timeshift/archive/refs/tags/26.11.2.tar.gz
+    - timeshift-26.11.3.tar.gz::https://github.com/linuxmint/timeshift/archive/refs/tags/26.11.3.tar.gz
   sha256sums:
-    - c8e6813709412a85748e5e95586eb3cb0da3b70fd1b3f22b821a708dee63c057
+    - dee88d53425845339e951cccf4c96110e09b537f67a751f207b42a6dbe9bb3bc
 pkgname:
   - name: timeshift
 # generated with artixpkg 0.40.1-1-any
