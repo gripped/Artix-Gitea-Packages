@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=libkleo
-pkgver=26.08.3
+pkgver=26.11.80
 pkgrel=1
 pkgdesc='KDE PIM cryptographic library'
 arch=(x86_64)
@@ -12,7 +12,6 @@ depends=(glibc
          gpgmepp
          kcolorscheme
          kcodecs
-         kcompletion
          kconfig
          kcoreaddons
          ki18n
@@ -24,8 +23,8 @@ depends=(glibc
          qt6-base)
 makedepends=(boost
              extra-cmake-modules)
-source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('cd95679340af60bdbba0139c039dca4b5a334c03180dbaf7ba520e3d514cb7a7'
+source=(https://download.kde.org/unstable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
+sha256sums=('06b3b6c799bb611d37dbab7faaaa2d898196c1ac9683394b94648c9ff503b22d'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
