@@ -1,9 +1,9 @@
 ---
-version: 6.32.0-1
+version: 6.33.0-1
 pkgbase:
   name: kplotting
   pkgdesc: Lightweight plotting framework
-  pkgver: 6.32.0
+  pkgver: 6.33.0
   pkgrel: 1
   url: https://develop.kde.org/products/frameworks/
   arch:
@@ -22,13 +22,13 @@ pkgbase:
     - glibc
     - qt6-base
   source:
-    - https://download.kde.org/stable/frameworks/6.32/kplotting-6.32.0.tar.xz
-    - https://download.kde.org/stable/frameworks/6.32/kplotting-6.32.0.tar.xz.sig
+    - https://download.kde.org/stable/frameworks/6.33/kplotting-6.33.0.tar.xz
+    - https://download.kde.org/stable/frameworks/6.33/kplotting-6.33.0.tar.xz.sig
   validpgpkeys:
     - 53E6B47B45CEA3E0D5B7457758D0EE648A48B3BB
     - 90A968ACA84537CC27B99EAF2C8DF587A6D4AAC1
   sha256sums:
-    - cc4ef616f4ef7384f7652771998447644789c0f99c507bca81d318443b54c31c
+    - e8f030c0f56ba9884a3e99f6aec4572e5ee874e877ef04fb567eaa14ce03e9d0
     - SKIP
 pkgname:
   - name: kplotting
