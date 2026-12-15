@@ -6,7 +6,7 @@
 pkgbase=llvm
 pkgname=('llvm' 'llvm-libs' 'llvm-lit' 'clang' 'clang-libs' 'compiler-rt' 'lld' 'lldb' 'polly' 'llvm-bolt' 'openmp' 'offload' 'libc++' 'libc++abi' 'libclc' 'wasi-compiler-rt' 'wasi-libc++' 'wasi-libc++abi')
 pkgver=23.1.7
-pkgrel=1
+pkgrel=2
 arch=('x86_64')
 url="https://llvm.org/"
 license=('Apache-2.0 WITH LLVM-exception')
@@ -16,21 +16,26 @@ makedepends=('cmake' 'ninja' 'zlib' 'zstd' 'curl' 'libffi' 'libedit' 'libxml2' '
              'python-myst-parser' 'python-build' 'python-installer' 'python-wheel'
              'spirv-llvm-translator' 'wasi-libc' 'wasm-component-ld')
 # Build 32-bit compiler-rt libraries on x86_64 (FS#41911)
-makedepends_x86_64=('lib32-gcc-libs')
+# PGO profile, trained natively per architecture
+makedepends_x86_64=('lib32-gcc-libs'
+                    "llvm-pgo-data>=${pkgver%%.*}" "llvm-pgo-data<$((${pkgver%%.*} + 1))")
 checkdepends=('llvm-libs')
-options=('staticlibs' '!lto') # tools/llvm-shlib/typeids.test fails with LTO
+# GCC LTO breaks tools/llvm-shlib/typeids.test; ThinLTO is enabled via CMake instead
+options=('staticlibs' '!lto')
 _source_base=https://github.com/llvm/llvm-project/releases/download/llvmorg-$pkgver
 source=($_source_base/llvm-project-$pkgver.src.tar.xz{,.sig}
         0001-Revert-clang-driver-When-fveclib-ArmPL-flag-is-in-us.patch
         enable-fstack-protector-strong-by-default.patch
         0001-libcxx-chrono-fix-years-months-period.patch
-        0002-libcxx-wasi-has-no-definition-of-rune_table-for-loca.patch)
+        0002-libcxx-wasi-has-no-definition-of-rune_table-for-loca.patch
+        llvm-libstdcxx-export-compat.patch)
 sha256sums=('dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c'
             'SKIP'
             '94baa1ca8b7f68c2c22b4d4c429d4560f81f882c00299f6b5398ffe6dc3a3913'
             '89e36fcc53383bbfa51da820c96d4ae136e060ac55ee53c914888a37e52be06c'
             'e6b4c72058966ab2af0c255cad22172ff89c04a4433de5b22b16923a94936b2a'
-            '697fee689626d483b3eb4a7185620325ad92b287b398734b895ba05a5ba3da68')
+            '697fee689626d483b3eb4a7185620325ad92b287b398734b895ba05a5ba3da68'
+            '5b35d02ee654d7692c0645494d85599531aaf17cd9c70d56c65957db996fd36d')
 validpgpkeys=('474E22316ABF4785A88C6E8EA2C794A986419D8A'  # Tom Stellard <tstellar@redhat.com>
               'D574BD5D1D0E98895E3BF90044F2485E45D59042'  # Tobias Hieta <tobias@hieta.se>
               'FFB3368980F3E6BB5737145A316C56D064CACBA5'  # Douglas Yung <douglas.yung@sony.com>
@@ -221,6 +226,10 @@ prepare() {
   # https://github.com/llvm/llvm-project/issues/223223
   patch -Np1 -i "$srcdir"/0001-libcxx-chrono-fix-years-months-period.patch
 
+  # Keep libstdc++ string members exported from libLLVM, see
+  # https://github.com/CachyOS/CachyOS-PKGBUILDS/tree/master/llvm
+  patch -Np1 -i "$srcdir"/llvm-libstdcxx-export-compat.patch
+
   cd clang
   patch -Np2 -i "$srcdir/enable-fstack-protector-strong-by-default.patch"
   # Revert always linking against libamath when -fveclib=ArmPL
@@ -248,12 +257,37 @@ prepare() {
   echo 'set(WASI 1)' > cmake/Platform/WASI.cmake
 }
 
+# Stage 1: minimal GCC-built clang/lld that builds the final package with the profile
+_build_stage1() {
+  CFLAGS="-O2 -pipe" CXXFLAGS="-O2 -pipe" LDFLAGS="-Wl,-O1" \
+  cmake -S llvm -B build-stage1 -G Ninja \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DLLVM_ENABLE_PROJECTS='clang;lld' \
+    -DLLVM_TARGETS_TO_BUILD=Native \
+    -DLLVM_HOST_TRIPLE=$CHOST \
+    -DLLVM_INCLUDE_TESTS=OFF \
+    -DLLVM_INCLUDE_BENCHMARKS=OFF \
+    -DLLVM_INCLUDE_EXAMPLES=OFF \
+    -DLLVM_INCLUDE_DOCS=OFF \
+    -DLLVM_ENABLE_BINDINGS=OFF \
+    -DCLANG_DEFAULT_PIE_ON_LINUX=ON
+  ninja -C build-stage1 clang lld llvm-ar llvm-ranlib
+}
+
 build() {
   cd llvm-project-$pkgver.src
 
   # Build only minimal debug info to reduce size
   CFLAGS=${CFLAGS/-g /-g1 }
   CXXFLAGS=${CXXFLAGS/-g /-g1 }
+
+  _build_stage1
+  local _stage1=$PWD/build-stage1/bin _profdata
+  if [[ $CARCH == x86_64 ]]; then
+    _profdata=/usr/lib/pgo-data/llvm/llvm.profdata
+    # CMake silently skips PGO if the profile is missing
+    test -s "$_profdata"
+  fi
 
   local cmake_args=(
     -G Ninja
@@ -294,6 +328,16 @@ build() {
     -DLLD_BUILD_SHARED=ON
     -DENABLE_LINKER_BUILD_ID=ON
     -DCOMPILER_RT_INSTALL_PATH=/usr/lib/clang/${pkgver%%.*}
+    -DCMAKE_C_COMPILER="$_stage1/clang"
+    -DCMAKE_CXX_COMPILER="$_stage1/clang++"
+    -DCMAKE_AR="$_stage1/llvm-ar"
+    -DCMAKE_RANLIB="$_stage1/llvm-ranlib"
+    -DLLVM_USE_LINKER=lld
+    ${_profdata:+-DLLVM_PROFDATA_FILE="$_profdata"}
+    # Fat objects keep the static libs usable by GCC and non-LTO users
+    -DLLVM_ENABLE_LTO=Thin
+    -DLLVM_ENABLE_FATLTO=ON
+    -DLLVM_PARALLEL_LINK_JOBS=4
   )
 
   cmake -S llvm -B build "${cmake_args[@]}"
