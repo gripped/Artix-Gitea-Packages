@@ -20,7 +20,7 @@ pkgname=(
   rust-aarch64-musl
 )
 pkgver=1.100.1
-pkgrel=1
+pkgrel=2
 epoch=1
 pkgdesc="Systems programming language focused on safety, speed and concurrency"
 url=https://www.rust-lang.org/
@@ -48,7 +48,7 @@ depends=(
   sqlite
   zlib
 )
-_llvmver=23.1.5
+_llvmver=23.1.7
 makedepends=(
   "clang=$_llvmver"
   "llvm=$_llvmver"
@@ -61,6 +61,9 @@ makedepends=(
   rust
   wasi-libc
   wasm-component-ld
+)
+makedepends_aarch64=(
+  rust-pgo-data
 )
 makedepends_loong64=(
   aarch64-linux-gnu-gcc
@@ -80,10 +83,7 @@ makedepends_x86_64=(
   lib32-gcc-libs
   lib32-glibc
   musl-aarch64
-)
-checkdepends=(
-  gdb
-  procps-ng
+  rust-pgo-data
 )
 options=(
   !emptydirs
@@ -125,7 +125,7 @@ source_riscv64=(bootstrap.riscv64.toml)
 source_x86_64=(bootstrap.x86_64.toml)
 b2sums=('3e0e6e84d1f7b0ff36b505811c598e34c42d25029ed6b488a41060cb4eea0cceb29271cf1146753270d13e7f27fcff0bc66ffd9083cc9fb68df3e1541be21876'
         'SKIP'
-        '1e6000c921501053cd59171120c90ae39c901cdb3e667e6598f33a3f07569c811c5c73c9d772ce782a77663ef1cc1328086021bb487b45aac5ebd5d6409e752d'
+        'ff329786781e35a1aec4ecb25ad2a9b755280c39aa9677ece17bc85a36d25a8482a2e4e58597528b87eb0b50ce35792c4dbdad4a12c04e083879d636e9daf513'
         'f4fe82dd8cf52896b3a9c594c14286d23cb5a86c2a41196549671933ed54822ff4edcecf9937227d6856e4fa5d19986fbb9cf459632e7d5982c2ed9a12cb7789'
         'a5683252408e6063dee096af076aecd74d926245311bb0b5396631184c3dd8895d3ef4b1c2f06eaf0db3b40fcb18fa2fa1b4f0fbf35388abb6c6bc545e944c84'
         '3b7a1f621e231f1e4b378b783a515188da7b16d925584a5bc42cd9327394b72c8305cb1365fa37ef411384a2719f895ecfed71e0c01dc37a450a477ed01be0bd'
@@ -134,10 +134,10 @@ b2sums=('3e0e6e84d1f7b0ff36b505811c598e34c42d25029ed6b488a41060cb4eea0cceb29271c
         '859806770bed41dca2c48e7ac01f0fe31b9c4811e76eab173a9cac254a8cdfda0c85ae4a01dd7238fa0018d06721bf3bda5d74348e5c296a19ec534c1b8763c9'
         '9e51e3442da85211165afce6c6eef3a89e5ce8d2b026d373a19c533b3ad99efdb7cc60668580536c2e52e8dc58c1a96cd8d2733ffa6f1b438db5df8d495042b6'
         'd5fcda00c46e1e1ea9ed1d269d3ef549d4ad96148d7d0744acd673de802b3bf3747ceec1fa506d3e7c128cdff742410b1e69218d59ef20a5f246755c1bd02694')
-b2sums_aarch64=('e7a799ed47c2fd4e5fb8af8a12511ac720765cc56fffd43817b203f953d8d5e7bee89d87e995f4fab9fbaab426cb796497bdb049b1006abd6cb5ac5640a5ad9c')
+b2sums_aarch64=('d078ecf9e4b1babd60fcb225301f188ebf4ad27d41a255e85f27d3d1146c5546040b86fa6f2d76aac378854765c9ea74db4e9e86a5a7a200d09c84920bf041ac')
 b2sums_loong64=('836768f9f8139a2725746d282bdd66034ba42757f093e602485eeafd614d2ff5ecc5f8691c56ebc9ff6b9b2e125c6e351d56d59cb322e785214e2d0ae37ce584')
 b2sums_riscv64=('9680f59ebac22c2918d276b6eed6edace14699dcb1c0fc53149ae87653ffa9409b58c6dbb3713b9faf5ea8e2de1ead562446b955fac8a89b6b89706e30d49931')
-b2sums_x86_64=('77d719756f62ea48f56c9f3d26856ff4cc6d8e3f237d290816ee63ac9cd5d7f5d20ec93bf28711fbce276165f9d6d3fff6629f2fed2d35cf08f9120810eb2283')
+b2sums_x86_64=('4d2f777c0153efc9db9c19d7bbe565c413887d35f20d74578124001cd1b0664f7948727f76f42ac9442b1a9a5c128bddaffac4072acb738bb9604a07e21b7dda')
 validpgpkeys=(
   108F66205EAEB0AAA8DD5E1C85AB96E6FA1BE5FE  # Rust Language (Tag and Release Signing Key) <rust-key@rust-lang.org>
 )
@@ -187,60 +187,16 @@ build() {
   export RUST_BACKTRACE=1
   unset CFLAGS CXXFLAGS LDFLAGS
 
-  local xpy_options=(
-    -j "$(nproc)"
-  )
+  DESTDIR="$srcdir/dest-rust" python ./x.py install -j "$(nproc)"
 
-  local host_tuple do_pgo=0
+  cd ../dest-rust
+
+  local host_tuple
   case $CARCH in
-    aarch64|x86_64) host_tuple=$CARCH-unknown-linux-gnu; do_pgo=1 ;;
     loong64) host_tuple=loongarch64-unknown-linux-gnu ;;
     riscv64) host_tuple=riscv64gc-unknown-linux-gnu ;;
     *) host_tuple=$CARCH-unknown-linux-gnu ;;
   esac
-
-  if (( do_pgo )); then
-    local profraw="$PWD/build/profiles"
-    mkdir -p "$profraw"
-
-    cp bootstrap.toml bootstrap.toml.nopgo
-    cat >bootstrap.toml bootstrap.toml.nopgo - <<END
-[pgo]
-rustc.generate = "$profraw"
-END
-
-    echo "Building instrumented compiler..."
-    python ./x.py build sysroot "${xpy_options[@]}"
-
-    # Building cargo is our workload for profiling
-    echo "Profiling instrumented compiler..."
-    local stage2="$PWD/build/$host_tuple/stage2"
-    LLVM_PROFILE_FILE="$profraw/default_%m_%p.profraw" \
-      LD_LIBRARY_PATH="$stage2/lib" RUSTC="$stage2/bin/rustc" \
-      cargo build --manifest-path=src/tools/cargo/Cargo.toml
-
-    # Merge the profile data
-    local profdata="$PWD/build/rustc.profdata"
-    llvm-profdata merge -o "$profdata" "$profraw"
-
-    stat -c "Profile data found (%s bytes)" "$profdata"
-    test -s "$profdata"
-
-    # Clean up profraw and instrumented stage2 artifacts
-    echo "Removing instrumented compiler..."
-    rm -r "$profraw" "$stage2"*/
-
-    cat >bootstrap.toml bootstrap.toml.nopgo - <<END
-[pgo]
-rustc.use = "$profdata"
-END
-    rm bootstrap.toml.nopgo
-  fi
-
-  echo "Building optimized compiler..."
-  DESTDIR="$srcdir/dest-rust" python ./x.py install "${xpy_options[@]}"
-
-  cd ../dest-rust
 
   # delete unnecessary files, e.g. files only used for the uninstall script
   rm -v etc/target-spec-json-schema.json
@@ -248,7 +204,7 @@ END
   rm -v usr/lib/rustlib/manifest-*
 
   # licenses for main rust package
-  local ldir="usr/share/licenses/rust" f d
+  local ldir=usr/share/licenses/rust f d
   mkdir -p "$ldir"
   for f in usr/share/doc/*/{COPYRIGHT,LICENSE}*; do
     d="${f%/*}"
