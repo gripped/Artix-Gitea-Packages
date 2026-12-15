@@ -1,9 +1,9 @@
 ---
-version: 6.32.0-1
+version: 6.33.0-1
 pkgbase:
   name: kjobwidgets
   pkgdesc: Widgets for tracking KJob instances
-  pkgver: 6.32.0
+  pkgver: 6.33.0
   pkgrel: 1
   url: https://develop.kde.org/products/frameworks/
   arch:
@@ -31,13 +31,13 @@ pkgbase:
   optdepends:
     - 'pyside6: Python bindings'
   source:
-    - https://download.kde.org/stable/frameworks/6.32/kjobwidgets-6.32.0.tar.xz
-    - https://download.kde.org/stable/frameworks/6.32/kjobwidgets-6.32.0.tar.xz.sig
+    - https://download.kde.org/stable/frameworks/6.33/kjobwidgets-6.33.0.tar.xz
+    - https://download.kde.org/stable/frameworks/6.33/kjobwidgets-6.33.0.tar.xz.sig
   validpgpkeys:
     - 53E6B47B45CEA3E0D5B7457758D0EE648A48B3BB
     - 90A968ACA84537CC27B99EAF2C8DF587A6D4AAC1
   sha256sums:
-    - 98eaee2846181b82b357067db00ac65e3bcf02c11322bb636aa6021a6eb65dd2
+    - b53d1b10e6731f7f590442c12247cffea001d1f1b6941ca54d076b184e7eb49c
     - SKIP
 pkgname:
   - name: kjobwidgets
