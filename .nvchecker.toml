@@ -1,5 +1,6 @@
 [radicle-desktop]
 source = "git"
-git = "https://seed.radicle.dev/z4D5UCArafTzTQpDZNQRuqswh3ury.git"
-prefix = "releases/"
+git = "https://seed.radicle.dev/z4V1sjrXqjvFdnCUbxPFqd5p4DtH5.git"
+include_regex = "releases/desktop.*"
+prefix = "releases/desktop/"
 exclude_regex = ".*rc.*"
