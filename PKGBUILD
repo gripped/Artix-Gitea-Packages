@@ -5,7 +5,7 @@
 
 pkgname=lrzip
 epoch=1
-pkgver=0.7.3
+pkgver=0.7.4
 pkgrel=1
 pkgdesc='Multi-threaded compression with rzip/lzma, lzo, and zpaq'
 url='https://github.com/ckolivas/lrzip'
@@ -22,7 +22,7 @@ depends=(
 makedepends=('git')
 install=lrzip.install
 source=("git+https://github.com/ckolivas/lrzip#tag=v${pkgver}")
-sha256sums=('c03b81cf3794209edba67ede1f665f62684d268141e078936848fe059d1e4585')
+sha256sums=('5886a62ff10b520a833f88679d98b54f171bcc3fbf66ed69c49a0feec801a058')
 
 prepare() {
   cd "${pkgname}"
