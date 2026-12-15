@@ -4,7 +4,7 @@
 # Contributor: Adrián Chaves Fernández (Gallaecio) <adriyetichaves@gmail.com>
 pkgname=0ad
 pkgver=0.28.0
-pkgrel=3
+pkgrel=5
 pkgdesc="Cross-platform, 3D and historically-based real-time strategy game"
 arch=('x86_64')
 url="http://play0ad.com/"
@@ -15,9 +15,17 @@ depends=("0ad-data=$pkgver" 'binutils' 'boost-libs' 'curl' 'enet' 'libogg' 'libp
 makedepends=('boost' 'cmake' 'mesa' 'zip' 'libsm' 'rust' 'git' 'python' 'llvm' 'cbindgen'
              'premake')
 options=('!lto') # breaks spidermonkey linking (https://bugs.gentoo.org/746947)
-source=("https://releases.wildfiregames.com/$pkgname-$pkgver-unix-build.tar.xz")
+source=("https://releases.wildfiregames.com/$pkgname-$pkgver-unix-build.tar.xz"
+        "0ad-rust-target-detection.patch::https://gitea.wildfiregames.com/0ad/0ad/commit/46a55702819585ebe217974f0dd86aca2ffb5146.patch")
 validpgpkeys=('A035C8C19219BA821ECEA86B64E628F8D684696D')  # Pablo Galindo Salgado <pablogsal@gmail.com>
-sha512sums=('6b5d7893d27d5fa71ce4cad1b424a7d4b36e8bc438c590cbd86d9872148d5051cd3215f8f8f4b817e48d4fe386d8902ecc0dcd612ca779306ef35dfa2898a878')
+sha512sums=('6b5d7893d27d5fa71ce4cad1b424a7d4b36e8bc438c590cbd86d9872148d5051cd3215f8f8f4b817e48d4fe386d8902ecc0dcd612ca779306ef35dfa2898a878'
+            '457b9870690910eb07ad8ddd44ba509a651240abaee1649c1825f64dff91fd1b96f2266c144f786b855e2dfcb69f8dfb0dbfb624a5a176b538a6c4a25c3c7859')
+
+prepare() {
+  # Fix spidermonkey build
+  cd "$pkgname-$pkgver"
+  git apply "${srcdir}/0ad-rust-target-detection.patch"
+}
 
 build() {
   cd "$pkgname-$pkgver"
@@ -25,6 +33,9 @@ build() {
   # When buidling the included spidermonkey, we need to
   # a compile error: https://gitea.wildfiregames.com/0ad/0ad/issues/8571
   export CXXFLAGS="${CXXFLAGS/-fexceptions/}"
+
+  # We can probably remove this in the next version of 0ad
+  unset RUSTFLAGS
 
   cd libraries
   ./build-source-libs.sh \

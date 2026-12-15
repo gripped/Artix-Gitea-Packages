@@ -1,10 +1,10 @@
 ---
-version: 0.28.0-3
+version: 0.28.0-5
 pkgbase:
   name: 0ad
   pkgdesc: Cross-platform, 3D and historically-based real-time strategy game
   pkgver: 0.28.0
-  pkgrel: 3
+  pkgrel: 5
   url: http://play0ad.com/
   arch:
     - x86_64
@@ -50,10 +50,12 @@ pkgbase:
     - '!lto'
   source:
     - https://releases.wildfiregames.com/0ad-0.28.0-unix-build.tar.xz
+    - 0ad-rust-target-detection.patch::https://gitea.wildfiregames.com/0ad/0ad/commit/46a55702819585ebe217974f0dd86aca2ffb5146.patch
   validpgpkeys:
     - A035C8C19219BA821ECEA86B64E628F8D684696D
   sha512sums:
     - 6b5d7893d27d5fa71ce4cad1b424a7d4b36e8bc438c590cbd86d9872148d5051cd3215f8f8f4b817e48d4fe386d8902ecc0dcd612ca779306ef35dfa2898a878
+    - 457b9870690910eb07ad8ddd44ba509a651240abaee1649c1825f64dff91fd1b96f2266c144f786b855e2dfcb69f8dfb0dbfb624a5a176b538a6c4a25c3c7859
 pkgname:
   - name: 0ad
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
