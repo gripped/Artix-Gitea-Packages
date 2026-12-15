@@ -1,9 +1,9 @@
 ---
-version: 6.8.3-1
+version: 6.8.4-1
 pkgbase:
   name: plasma-keyboard
   pkgdesc: Virtual Keyboard for Qt based desktops
-  pkgver: 6.8.3
+  pkgver: 6.8.4
   pkgrel: 1
   url: https://kde.org/plasma-desktop/
   arch:
@@ -34,15 +34,15 @@ pkgbase:
     - qt6-virtualkeyboard
     - wayland
   source:
-    - https://download.kde.org/stable/plasma/6.8.3/plasma-keyboard-6.8.3.tar.xz
-    - https://download.kde.org/stable/plasma/6.8.3/plasma-keyboard-6.8.3.tar.xz.sig
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-keyboard-6.8.4.tar.xz
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-keyboard-6.8.4.tar.xz.sig
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
     - D07BD8662C56CB291B316EB2F5675605C74E02CF
     - 1FA881591C26B276D7A5518EEAAF29B42A678C20
   sha256sums:
-    - ec54e6b2d163daf5288cab20ccc7043823dc0e2a3fa431eb2499d7945fa820bb
+    - 8f18f37ea125fc27e0bf5db7f7c8cc05f936a50de184b5297eabbe52a5bd966e
     - SKIP
 pkgname:
   - name: plasma-keyboard
