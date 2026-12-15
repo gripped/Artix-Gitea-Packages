@@ -1,9 +1,9 @@
 ---
-version: 13.65-1
+version: 13.68-1
 pkgbase:
   name: perl-image-exiftool
   pkgdesc: Read and write EXIF information
-  pkgver: 13.65
+  pkgver: 13.68
   pkgrel: 1
   url: https://exiftool.org/
   arch:
@@ -19,15 +19,15 @@ pkgbase:
     - 'perl-io-compress-brotli: Support for brotli-compressed metadata'
   provides:
     - exiftool
-    - perl-exiftool=13.65
+    - perl-exiftool=13.68
   replaces:
     - perl-exiftool
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/exiftool/exiftool.git#tag=13.65
+    - git+https://github.com/exiftool/exiftool.git#tag=13.68
   sha256sums:
-    - 1c091fb7fa3c00fd1a724811b5ad498e67f36ed0c311515be3df504a76111525
+    - a381735955979305a864eaa1c0296ac908fbea8bb9b0d685cd4d2d7879ba2d59
 pkgname:
   - name: perl-image-exiftool
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
