@@ -1,9 +1,9 @@
 ---
-version: 6.8.3-1
+version: 6.8.4-1
 pkgbase:
   name: plasma-disks
   pkgdesc: Monitors S.M.A.R.T. capable devices for imminent failure
-  pkgver: 6.8.3
+  pkgver: 6.8.4
   pkgrel: 1
   url: https://kde.org/plasma-desktop/
   arch:
@@ -34,15 +34,15 @@ pkgbase:
     - smartmontools
     - solid
   source:
-    - https://download.kde.org/stable/plasma/6.8.3/plasma-disks-6.8.3.tar.xz
-    - https://download.kde.org/stable/plasma/6.8.3/plasma-disks-6.8.3.tar.xz.sig
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-disks-6.8.4.tar.xz
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-disks-6.8.4.tar.xz.sig
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
     - D07BD8662C56CB291B316EB2F5675605C74E02CF
     - 1FA881591C26B276D7A5518EEAAF29B42A678C20
   sha256sums:
-    - 56b112d35776a76fb42ab6fd7ad54328eacf5ed396e7342f2bc08744144b6d90
+    - 634b8ab72798f95b0bf406cdf00e069dcfb18d6ae7bd0b6a01468ca54eecdd8d
     - SKIP
 pkgname:
   - name: plasma-disks
