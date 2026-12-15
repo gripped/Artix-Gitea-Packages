@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kmime
-pkgver=6.32.0
+pkgver=6.33.0
 pkgrel=1
 epoch=1
 pkgdesc='Library for handling mail messages and newsgroup articles'
@@ -18,7 +18,7 @@ makedepends=(extra-cmake-modules
              qt6-tools)
 groups=(kf6)
 source=(https://download.kde.org/stable/frameworks/${pkgver%.*}/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('390870842f4b6afeab01a0f76b63e22f0b97f788f8815d847a43d7a4f23e7941'
+sha256sums=('27096e269fcc61bef4140ff214c94d737b3ebab858aae6aabd6b37b8f7436de1'
             'SKIP')
 validpgpkeys=(53E6B47B45CEA3E0D5B7457758D0EE648A48B3BB  # David Faure <faure@kde.org>
               90A968ACA84537CC27B99EAF2C8DF587A6D4AAC1) # Nicolas Fella <nicolas.fella@kde.org>
