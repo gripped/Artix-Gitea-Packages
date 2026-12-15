@@ -1,9 +1,9 @@
 ---
-version: 6.32.0-1
+version: 6.33.0-1
 pkgbase:
   name: modemmanager-qt
   pkgdesc: Qt wrapper for ModemManager DBus API
-  pkgver: 6.32.0
+  pkgver: 6.33.0
   pkgrel: 1
   url: https://develop.kde.org/products/frameworks/
   arch:
@@ -23,13 +23,13 @@ pkgbase:
     - modemmanager
     - qt6-base
   source:
-    - https://download.kde.org/stable/frameworks/6.32/modemmanager-qt-6.32.0.tar.xz
-    - https://download.kde.org/stable/frameworks/6.32/modemmanager-qt-6.32.0.tar.xz.sig
+    - https://download.kde.org/stable/frameworks/6.33/modemmanager-qt-6.33.0.tar.xz
+    - https://download.kde.org/stable/frameworks/6.33/modemmanager-qt-6.33.0.tar.xz.sig
   validpgpkeys:
     - 53E6B47B45CEA3E0D5B7457758D0EE648A48B3BB
     - 90A968ACA84537CC27B99EAF2C8DF587A6D4AAC1
   sha256sums:
-    - b2be9d84fb6035d79c642c1f6b8196d3f04e673ea61e11deea8bf04213b0fe87
+    - 0e4bb8b89f44f224c7c7795254cf9bfaf5eb54a973014a8564bab624ceb9b2aa
     - SKIP
 pkgname:
   - name: modemmanager-qt
