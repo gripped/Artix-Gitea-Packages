@@ -7,7 +7,7 @@
 
 pkgname=spice-gtk
 pkgver=0.43
-pkgrel=2
+pkgrel=3
 pkgdesc="GTK+ client library for SPICE"
 arch=('x86_64')
 url="https://www.spice-space.org/"
@@ -46,7 +46,6 @@ makedepends=(
     'gobject-introspection'
     'glib2-devel'
     'meson'
-    'python-six'
     'python-pyparsing'
     'usbutils'
     'vala'
