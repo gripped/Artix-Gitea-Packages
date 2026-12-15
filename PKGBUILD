@@ -3,7 +3,7 @@
 # Contributor: Manolis Tzanidakis
 
 pkgname=perl-timedate
-pkgver=2.36
+pkgver=2.38
 pkgrel=1
 pkgdesc="Date formating subroutines"
 arch=('any')
@@ -14,7 +14,7 @@ replaces=('timedate')
 provides=('timedate')
 options=('!emptydirs')
 source=("https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/TimeDate-$pkgver.tar.gz")
-sha512sums=('083d616ee3cd45e6276f81076361817f23c4b4b9e6839010d01674adc9c018d18851044c8953258d9e713201fc58a833f96146b0dd5006d8c8fe1932e0ad71e0')
+sha512sums=('b7eddf2fbefa4817e2b33be29b91529e2191cee413f0649a65afac10cd5d1cbdc9e04095c95eb9906903feb8d2185ec09a36155a41731f9b6c1cf37e9f8a729a')
 
 build() {
   cd TimeDate-$pkgver
