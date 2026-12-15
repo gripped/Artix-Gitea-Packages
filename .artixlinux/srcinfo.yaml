@@ -1,9 +1,9 @@
 ---
-version: 1.22.3-1
+version: 1.22.4-1
 pkgbase:
   name: krb5
   pkgdesc: The Kerberos network authentication system
-  pkgver: 1.22.3
+  pkgver: 1.22.4
   pkgrel: 1
   url: https://web.mit.edu/kerberos/
   arch:
@@ -42,14 +42,14 @@ pkgbase:
     - etc/krb5.conf
     - var/lib/krb5kdc/kdc.conf
   source:
-    - https://web.mit.edu/kerberos/dist/krb5/1.22/krb5-1.22.3.tar.gz
-    - https://web.mit.edu/kerberos/dist/krb5/1.22/krb5-1.22.3.tar.gz.asc
+    - https://web.mit.edu/kerberos/dist/krb5/1.22/krb5-1.22.4.tar.gz
+    - https://web.mit.edu/kerberos/dist/krb5/1.22/krb5-1.22.4.tar.gz.asc
   validpgpkeys:
     - 2C732B1C0DBEF678AB3AF606A32F17FD0055C305
     - C4493CB739F4A89F9852CBC20CBA08575F8372DF
   sha512sums:
-    - 0276d83dee90e76d50a506d22901e658212094c1191fc09b8510273b4bfc56195ab1dd1c80b5fd8288b4aa9323c62f0b60ab3f6227ea113b4712bc54cb144abb
+    - 969021454c4bf0c0498dfe39741df95162df00245bffb60e48686f3ff49df63456639071b61e87fa8880aff706d63f21826cd71e51070b885152e985afce00e5
     - SKIP
 pkgname:
   - name: krb5
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
