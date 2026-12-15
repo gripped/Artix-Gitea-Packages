@@ -1,9 +1,9 @@
 ---
-version: 6.8.3-1
+version: 6.8.4-1
 pkgbase:
   name: plasma-nano
   pkgdesc: A minimal Plasma shell package intended for embedded devices
-  pkgver: 6.8.3
+  pkgver: 6.8.4
   pkgrel: 1
   url: https://invent.kde.org/plasma/plasma-nano
   arch:
@@ -30,15 +30,15 @@ pkgbase:
     - qt6-base
     - qt6-declarative
   source:
-    - https://download.kde.org/stable/plasma/6.8.3/plasma-nano-6.8.3.tar.xz
-    - https://download.kde.org/stable/plasma/6.8.3/plasma-nano-6.8.3.tar.xz.sig
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-nano-6.8.4.tar.xz
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-nano-6.8.4.tar.xz.sig
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
     - D07BD8662C56CB291B316EB2F5675605C74E02CF
     - 1FA881591C26B276D7A5518EEAAF29B42A678C20
   sha256sums:
-    - 26f152fc174505de8ad02dfb7e5e4775b0bd817ff8cd87a2ae265ec8526434a9
+    - b815bdc3bed09fda8fa46076e6b23f2ec8a9b02af483204940e70c78fddc48bb
     - SKIP
 pkgname:
   - name: plasma-nano
