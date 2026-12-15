@@ -7,7 +7,7 @@ pkgname=(
   evince
   evince-lib-docs
 )
-pkgver=48.5
+pkgver=48.6
 pkgrel=1
 epoch=1
 pkgdesc="Document viewer (PDF, PostScript, XPS, djvu, dvi, tiff, cbr, cbz, cb7, cbt)"
@@ -57,7 +57,7 @@ makedepends=(
 source=(
   "git+https://gitlab.gnome.org/GNOME/evince.git?signed#tag=${pkgver/[a-z]/.&}"
 )
-b2sums=('c968b1c0c3a1f541d3914953063005f49beb689a53b57a302d0662a88c714ce7d7119c615706abd6e1f8d98abaa591253f5fed4987489686290b02211695216d')
+b2sums=('e747f64300dd6527c1fd89724a98802d218450ce3b8ee355ab549c138af0bf4bdeb654066776ec7e9ebcf00a3f477a15ac1033809ba6cb73217453771182a129')
 validpgpkeys=(
   3289FDCF12AC2321BB41E9EF342B349ED9FE78F0 # Germán Poo-Caamaño <gpoo@gnome.org>
 )
