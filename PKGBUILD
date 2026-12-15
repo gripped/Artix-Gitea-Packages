@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=libmpdclient
-pkgver=2.27
+pkgver=2.28
 pkgrel=1
 pkgdesc="C library to implement a MPD client"
 arch=(x86_64)
@@ -14,8 +14,8 @@ depends=(glibc)
 makedepends=(git meson)
 provides=(libmpdclient.so)
 source=(git+https://github.com/MusicPlayerDaemon/libmpdclient.git?signed#tag=v${pkgver})
-sha512sums=('a02d61a8d8d64b631d8faeabe1e4769e59b5cf1aca09a445fecb0e5197ce1fff8332521d06296ffdd9cf3078961773022783d765286d41281696d205bf263e7c')
-b2sums=('aa27e4357b1a2b097dbe0498edb9bc949c2ba7491876df75aac4b780b9e2af683e5d574e35602015f32e6c7b4bcf51d5ceb428fee80d5bf1e219e6d49d82f2b0')
+sha512sums=('dbe25fdc82101f6b87a86f600f828aff2ad565d9f082d4603c7d06785673a38b38100f708e703be6d67c2f13563667145a4a57ae709e4eb21d7dc59a8f4a31b5')
+b2sums=('5ebeed461a291b7050677b5192141afc8b1ec8f75a49a730eb056f2a7e6f6aecf238d0e9e972bc4631aaef3a52dd0dc7906c15f41fd25c5064474383adb0cd38')
 validpgpkeys=('0392335A78083894A4301C43236E8A58C6DB4512') # Max Kellermann <max@blarg.de>
 
 build() {
