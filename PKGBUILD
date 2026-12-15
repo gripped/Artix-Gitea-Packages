@@ -1,7 +1,7 @@
 # Maintainer: Peter Jung <ptr1337@archlinux.org>
 
 pkgname=egl-x11
-pkgver=1.0.6
+pkgver=1.0.7
 pkgrel=1
 pkgdesc="NVIDIA XLib and XCB EGL Platform Library"
 arch=('x86_64')
@@ -20,7 +20,7 @@ makedepends=(
   git
 )
 source=("git+https://github.com/NVIDIA/egl-x11#tag=v$pkgver")
-sha256sums=('087e9d1daca1a467305af8cde8fde8f7b2310cbae6be0a89d770d0eea2eee1fa')
+sha256sums=('cba5a1500cc97ff6c648c2c0d6c60b8d8de9f0b24aafc50f44098983bca3076a')
 
 build() {
   artix-meson "$pkgname" build
