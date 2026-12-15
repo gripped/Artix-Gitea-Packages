@@ -1,0 +1,30 @@
+---
+version: 0.4.3-1
+pkgbase:
+  name: librice
+  pkgdesc: Sans-IO implementation of ICE (RFC8445) in Rust
+  pkgver: 0.4.3
+  pkgrel: 1
+  url: https://github.com/ystreet/librice
+  arch:
+    - x86_64
+  license:
+    - Apache-2.0 OR MIT
+  makedepends:
+    - cargo-c
+    - git
+    - rust
+    - rust-bindgen
+  depends:
+    - glibc
+    - libgcc
+    - openssl
+  options:
+    - '!lto'
+  source:
+    - git+https://github.com/ystreet/librice#tag=v0.4.3
+  b2sums:
+    - 606e5f409bb4e186f2170d80c33f894f12aed954c581a295ddef1388fad411bb69ca2a2b7eb4b7fa1ea7f415354f64fd379b91feb5111788a539608c719814e8
+pkgname:
+  - name: librice
+# generated with artixpkg 0.40.1-1-any

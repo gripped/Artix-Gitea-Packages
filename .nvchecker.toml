@@ -1,0 +1,4 @@
+[librice]
+source = "git"
+git = "https://github.com/ystreet/librice.git"
+prefix = "v"
