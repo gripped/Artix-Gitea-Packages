@@ -22,11 +22,11 @@ pkgbase:
   backup:
     - usr/share/java/maven/conf/settings.xml
   source:
-    - https://downloads.apache.org/maven/maven-3/3.10.2/source/apache-maven-3.10.2-src.tar.gz
-    - https://downloads.apache.org/maven/maven-3/3.10.2/source/apache-maven-3.10.2-src.tar.gz.asc
-    - https://downloads.apache.org/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz
-    - https://downloads.apache.org/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.asc
-    - https://downloads.apache.org/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512
+    - https://archive.apache.org/dist/maven/maven-3/3.10.2/source/apache-maven-3.10.2-src.tar.gz
+    - https://archive.apache.org/dist/maven/maven-3/3.10.2/source/apache-maven-3.10.2-src.tar.gz.asc
+    - https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz
+    - https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.asc
+    - https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512
     - maven.sh
   validpgpkeys:
     - 042B29E928995B9DB963C636C7CA19B7B620D787
