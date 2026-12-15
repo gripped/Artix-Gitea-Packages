@@ -7,8 +7,8 @@ pkgname=libgit2
 # NOTE: add the following packages to rebuild TODOs on soname change (although they do not link against libgit2.so):
 # julia
 epoch=1
-pkgver=1.9.7
-pkgrel=2
+pkgver=1.9.8
+pkgrel=1
 pkgdesc="A linkable library for Git"
 arch=(x86_64)
 url="https://github.com/libgit2/libgit2"
@@ -28,8 +28,8 @@ makedepends=(
 )
 provides=(libgit2.so)
 source=($url/archive/v$pkgver/$pkgname-v$pkgver.tar.gz)
-sha512sums=('96924a4fd87669ad91d40669946cd249b646f3ce85380fc12b553b6c20338ff3c1df5faa6f168b2ca12ed20c8309116a05021f9710ee7ff61e5b8a249172b0ba')
-b2sums=('37b8a9ee8da6cb54df2d8b7209d813572cb5afaa6796cee80424f0fbe30c10bae0a4400c18bdda37aae109b473c2541e0be66899b58fbbc4674d275f23f6af68')
+sha512sums=('126f117ba5d360654cb8128e8c56ef3c2157b1731d7ca5f5ff077dbb0543446741fb8879c8c3c65a71f6669d6ea8b845de3c9d8c446681d0adf054bf3502b9a6')
+b2sums=('831b2b3bda69031251d0e0e53550ef50c5b902810591f225ec8d575762a73260fa142ba720dcb6137e666c8f7dee2de543afee79b4552cf46c5ff6d5feb0923c')
 
 build() {
   local cmake_options=(
