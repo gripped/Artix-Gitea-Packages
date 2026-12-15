@@ -4,7 +4,7 @@
 
 _name=liquid
 pkgname=ruby-$_name
-pkgver=5.14.0
+pkgver=5.14.1
 pkgrel=1
 pkgdesc='Liquid markup language. Safe, customer facing template language for flexible web apps'
 url='https://shopify.github.io/liquid/'
@@ -28,7 +28,7 @@ depends=(
 )
 options=('!emptydirs')
 source=(${pkgname}-${pkgver}.tar.gz::https://github.com/Shopify/${_name}/archive/v${pkgver}.tar.gz)
-sha512sums=('e2be88a98e3c08ac2201c294dfacf3a1167ec9ab5f8412769c356b83e8a43ae008136e3957b32be848c16931fc0feb3bdfb0a0f042814757ae35e750ba22451a')
+sha512sums=('b984aaf87cbbe3edab39feeec3fd6a2c67ab274f13ca3cb868eaa7768f9aa8fb5f2df962d27af54c45ca6e42ba59de72b3ca4f3f9c0cbe44a76008cb14a9a74d')
 
 prepare() {
   cd "${_name}-${pkgver}"
