@@ -2,7 +2,7 @@
 # Contributor: Jan de Groot <jgc@archlinux.org>
 
 pkgname=upower
-pkgver=1.91.5
+pkgver=1.91.6
 pkgrel=1
 pkgdesc="Abstraction for enumerating power devices, listening to device events and querying history and statistics"
 url="https://upower.freedesktop.org"
@@ -38,7 +38,7 @@ checkdepends=(
 )
 backup=(etc/UPower/UPower.conf)
 source=("git+https://gitlab.freedesktop.org/upower/upower.git#tag=v$pkgver")
-b2sums=('db7dc8e9e42f6806a905eb271a4c3cff59e73d24617ca7012b10a71a3b047052d518dc4dae91438058ad5f688323e2e264aa97f2cb88246c113fa79e59f234df')
+b2sums=('242e9544dd0c813777a75b7b9ee047d06bd72b963bb933fc3bef81b6ebe4b6897fbbe91d6c96e3fdfd6a2299794f4c6a17795b153afe2f1c6916b2c280273fd7')
 
 prepare() {
   cd upower
