@@ -3,7 +3,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=plasma-desktop
-pkgver=6.8.3
+pkgver=6.8.4
 _dirver=$(echo $pkgver | cut -d. -f1-3)
 pkgrel=1
 pkgdesc='KDE Plasma Desktop'
@@ -78,7 +78,6 @@ optdepends=('bluedevil: Bluetooth applet'
             'kaccounts-integration: OpenDesktop integration plugin'
             'kscreen: screen management'
             'libaccounts-qt: OpenDesktop integration plugin'
-            'packagekit-qt6: to install new krunner plugins'
             'plasma-nm: Network manager applet'
             'plasma-pa: Audio volume applet'
             'scim: kimpanel SCIM support')
@@ -87,12 +86,11 @@ makedepends=(extra-cmake-modules
              kaccounts-integration
              kdoctools
              libibus
-             packagekit-qt6
              scim
              wayland-protocols)
 groups=(plasma)
 source=(https://download.kde.org/stable/plasma/$_dirver/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('aa050cfb1005d6f806dc347bb11bc583d5360dd11d51b4501f6328aa7b26d370'
+sha256sums=('b97fd9e0d7dc188b3f1f52bc09ac2896d07c0f69dfe445789fae29ffce83b910'
             'SKIP')
 validpgpkeys=('E0A3EB202F8E57528E13E72FD7574483BB57B18D'  # Jonathan Esk-Riddell <jr@jriddell.org>
               '58743C0A93487794BC44ECE873C3D7758E7A544A'  # Bhushan Shah <bshah@kde.org>
