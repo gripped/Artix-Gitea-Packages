@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ndctl
-pkgver=85
+pkgver=86
 pkgrel=1
 pkgdesc='Utility library for managing the libnvdimm (non-volatile memory device) sub-system in the Linux kernel'
 arch=('x86_64')
@@ -11,7 +11,7 @@ depends=('iniparser' 'json-c' 'keyutils' 'kmod' 'libtraceevent' 'libtracefs' 'li
          'util-linux-libs')
 makedepends=('git' 'asciidoctor' 'bash-completion' 'cmake' 'meson' 'udev' 'xmlto')
 source=("git+https://github.com/pmem/ndctl.git#tag=v$pkgver")
-sha512sums=('1ccc9ce6b440cc54e9da20c293134fcbeee02cbd23e223417c24ecd13577382efa382602419c69b2a4541a1a28244f62c85f67d09b72127c71c9777d41b5e1f0')
+sha512sums=('6c8015786d10de788b0ff32353c666d46d87760d14f8b1ce057eff592d2c90c9b8391bb7cfc37201d5980064341ca5969749c3b9951b2eb6cb805ee5e18cc934')
 
 prepare() {
   cd ndctl

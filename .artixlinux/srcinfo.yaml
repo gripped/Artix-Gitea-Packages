@@ -1,9 +1,9 @@
 ---
-version: 85-1
+version: 86-1
 pkgbase:
   name: ndctl
   pkgdesc: Utility library for managing the libnvdimm (non-volatile memory device) sub-system in the Linux kernel
-  pkgver: 85
+  pkgver: 86
   pkgrel: 1
   url: https://github.com/pmem/ndctl
   arch:
@@ -31,9 +31,9 @@ pkgbase:
     - libudev
     - util-linux-libs
   source:
-    - git+https://github.com/pmem/ndctl.git#tag=v85
+    - git+https://github.com/pmem/ndctl.git#tag=v86
   sha512sums:
-    - 1ccc9ce6b440cc54e9da20c293134fcbeee02cbd23e223417c24ecd13577382efa382602419c69b2a4541a1a28244f62c85f67d09b72127c71c9777d41b5e1f0
+    - 6c8015786d10de788b0ff32353c666d46d87760d14f8b1ce057eff592d2c90c9b8391bb7cfc37201d5980064341ca5969749c3b9951b2eb6cb805ee5e18cc934
 pkgname:
   - name: ndctl
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
