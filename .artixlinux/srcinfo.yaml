@@ -1,9 +1,9 @@
 ---
-version: 6.32.0-1
+version: 6.33.0-1
 pkgbase:
   name: kconfigwidgets
   pkgdesc: Widgets for KConfig
-  pkgver: 6.32.0
+  pkgver: 6.33.0
   pkgrel: 1
   url: https://develop.kde.org/products/frameworks/
   arch:
@@ -28,13 +28,13 @@ pkgbase:
     - kwidgetsaddons
     - qt6-base
   source:
-    - https://download.kde.org/stable/frameworks/6.32/kconfigwidgets-6.32.0.tar.xz
-    - https://download.kde.org/stable/frameworks/6.32/kconfigwidgets-6.32.0.tar.xz.sig
+    - https://download.kde.org/stable/frameworks/6.33/kconfigwidgets-6.33.0.tar.xz
+    - https://download.kde.org/stable/frameworks/6.33/kconfigwidgets-6.33.0.tar.xz.sig
   validpgpkeys:
     - 53E6B47B45CEA3E0D5B7457758D0EE648A48B3BB
     - 90A968ACA84537CC27B99EAF2C8DF587A6D4AAC1
   sha256sums:
-    - 9d7f60aec2c8153e944d0916852942abb7a28459146b1383f3c540e49dd3da8d
+    - d246dcbace007223a10714db6f21a41c08ea6c5cb1254cc4b434c20495893bea
     - SKIP
 pkgname:
   - name: kconfigwidgets
