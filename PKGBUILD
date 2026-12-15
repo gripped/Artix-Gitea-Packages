@@ -1,9 +1,9 @@
 # Maintainer: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=aurorae
-pkgver=6.8.3
+pkgver=6.8.4
 _dirver=$(echo $pkgver | cut -d. -f1-3)
-pkgrel=1.1
+pkgrel=1
 pkgdesc='A themeable window decoration for KWin'
 arch=(x86_64)
 url='https://kde.org/plasma-desktop/'
@@ -27,7 +27,7 @@ depends=(glibc
 makedepends=(extra-cmake-modules)
 groups=(plasma)
 source=(https://download.kde.org/stable/plasma/$_dirver/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('cb9f38c36f32587a2821ec539974243d85f9c82909b8e4618b8fffd33761d299'
+sha256sums=('6d91de8d57fdbbc52848aeda4338a5f7b1cd08b674e586dd42b28cf4952fd526'
             'SKIP')
 validpgpkeys=('E0A3EB202F8E57528E13E72FD7574483BB57B18D'  # Jonathan Esk-Riddell <jr@jriddell.org>
               '58743C0A93487794BC44ECE873C3D7758E7A544A'  # Bhushan Shah <bshah@kde.org>
