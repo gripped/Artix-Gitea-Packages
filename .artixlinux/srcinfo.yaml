@@ -1,9 +1,9 @@
 ---
-version: 6.32.0-1
+version: 6.33.0-1
 pkgbase:
   name: kparts
   pkgdesc: Document centric plugin system
-  pkgver: 6.32.0
+  pkgver: 6.33.0
   pkgrel: 1
   url: https://develop.kde.org/products/frameworks/
   arch:
@@ -28,13 +28,13 @@ pkgbase:
     - kxmlgui
     - qt6-base
   source:
-    - https://download.kde.org/stable/frameworks/6.32/kparts-6.32.0.tar.xz
-    - https://download.kde.org/stable/frameworks/6.32/kparts-6.32.0.tar.xz.sig
+    - https://download.kde.org/stable/frameworks/6.33/kparts-6.33.0.tar.xz
+    - https://download.kde.org/stable/frameworks/6.33/kparts-6.33.0.tar.xz.sig
   validpgpkeys:
     - 53E6B47B45CEA3E0D5B7457758D0EE648A48B3BB
     - 90A968ACA84537CC27B99EAF2C8DF587A6D4AAC1
   sha256sums:
-    - f2e437b038a0b0b3c40f0dfc81eb5689542c2d4e1f6025436a29e17f11caa79d
+    - f274113cda71d16c598b53e8d0a0ab5cb0d88c6497719bb32b4182c4ceca9864
     - SKIP
 pkgname:
   - name: kparts
