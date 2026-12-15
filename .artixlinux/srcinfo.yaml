@@ -1,0 +1,79 @@
+---
+version: 1:1.100.1-2
+pkgbase:
+  name: rust-pgo-data
+  pkgdesc: PGO profile used to build Rust
+  pkgver: 1.100.1
+  pkgrel: 2
+  epoch: 1
+  url: https://www.rust-lang.org/
+  arch:
+    - aarch64
+    - x86_64
+  license:
+    - Apache-2.0 OR MIT
+  makedepends:
+    - clang=23.1.7
+    - llvm=23.1.7
+    - cmake
+    - compiler-rt
+    - curl
+    - libffi
+    - libgit2
+    - libssh2
+    - lld
+    - musl
+    - ninja
+    - openssl
+    - perl
+    - python
+    - rust
+    - sqlite
+    - wasi-libc
+    - wasm-component-ld
+    - zlib
+  options:
+    - '!lto'
+  source:
+    - https://static.rust-lang.org/dist/rustc-1.100.1-src.tar.xz
+    - https://static.rust-lang.org/dist/rustc-1.100.1-src.tar.xz.asc
+    - https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz
+    - 0001-bootstrap-Change-libexec-dir.patch
+    - 0002-bootstrap-Change-bash-completion-dir.patch
+    - 0003-bootstrap-Workaround-for-system-stage0.patch
+    - 0004-compiler-Change-LLVM-targets.patch
+    - 0005-compiler-Use-ld.lld-by-default.patch
+    - 0006-compiler-Use-target-specific-GCC-linkers.patch
+    - 0007-compiler-Link-riscv64-musl-statically.patch
+    - 0008-compiler-Swap-primary-and-secondary-lib-dirs.patch
+  validpgpkeys:
+    - 108F66205EAEB0AAA8DD5E1C85AB96E6FA1BE5FE
+  b2sums:
+    - 3e0e6e84d1f7b0ff36b505811c598e34c42d25029ed6b488a41060cb4eea0cceb29271cf1146753270d13e7f27fcff0bc66ffd9083cc9fb68df3e1541be21876
+    - SKIP
+    - ff329786781e35a1aec4ecb25ad2a9b755280c39aa9677ece17bc85a36d25a8482a2e4e58597528b87eb0b50ce35792c4dbdad4a12c04e083879d636e9daf513
+    - f4fe82dd8cf52896b3a9c594c14286d23cb5a86c2a41196549671933ed54822ff4edcecf9937227d6856e4fa5d19986fbb9cf459632e7d5982c2ed9a12cb7789
+    - a5683252408e6063dee096af076aecd74d926245311bb0b5396631184c3dd8895d3ef4b1c2f06eaf0db3b40fcb18fa2fa1b4f0fbf35388abb6c6bc545e944c84
+    - 3b7a1f621e231f1e4b378b783a515188da7b16d925584a5bc42cd9327394b72c8305cb1365fa37ef411384a2719f895ecfed71e0c01dc37a450a477ed01be0bd
+    - b5a7180c7d4a380e2aaa056951f0d800bbf8b97748ed963bbbf234bdd82b2cae0f80a3f03476f8c23dddce4179c7f0804762746075a8bac95f6ab7b726a0c98f
+    - 5c92e308451a30f0d5e46a742766f5893b8d4e95fdcf72ef1bd71fa98bab1866e72a76943e8d9a570c225388dda61bd9aad6ad5f69a470289f8861ed0d3f5bc4
+    - 859806770bed41dca2c48e7ac01f0fe31b9c4811e76eab173a9cac254a8cdfda0c85ae4a01dd7238fa0018d06721bf3bda5d74348e5c296a19ec534c1b8763c9
+    - 9e51e3442da85211165afce6c6eef3a89e5ce8d2b026d373a19c533b3ad99efdb7cc60668580536c2e52e8dc58c1a96cd8d2733ffa6f1b438db5df8d495042b6
+    - d5fcda00c46e1e1ea9ed1d269d3ef549d4ad96148d7d0744acd673de802b3bf3747ceec1fa506d3e7c128cdff742410b1e69218d59ef20a5f246755c1bd02694
+  source_aarch64:
+    - bootstrap.aarch64.toml
+  b2sums_aarch64:
+    - 1fca6ea3e82f520bdbdcea338ad140b8d3a897775ecb28ad59f6a2db8bff3b00950617a7c12c5f930a3b613ecaa0bfd3e8b84c5455b125c23986a9ed161f4eef
+  source_x86_64:
+    - bootstrap.x86_64.toml
+  makedepends_x86_64:
+    - aarch64-linux-gnu-gcc
+    - aarch64-linux-gnu-glibc
+    - lib32-gcc-libs
+    - lib32-glibc
+    - musl-aarch64
+  b2sums_x86_64:
+    - dbd7b47fb51b75db109f6816a53e9016bfd0a24dcf2d3f30ea5cd4ebfa2c30134d133a3fd70bd8eae4864dc54d02c9c1fcdbaa76ce2fa34b92eaa94e3ef1e55f
+pkgname:
+  - name: rust-pgo-data
+# generated with artixpkg 0.40.1-1-any
