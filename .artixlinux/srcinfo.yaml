@@ -1,9 +1,9 @@
 ---
-version: 6.8.3-1
+version: 6.8.4-1
 pkgbase:
   name: discover
   pkgdesc: KDE and Plasma resources management GUI
-  pkgver: 6.8.3
+  pkgver: 6.8.4
   pkgrel: 1
   url: https://apps.kde.org/discover/
   arch:
@@ -55,15 +55,15 @@ pkgbase:
     - 'fwupd: firmware update support'
     - 'packagekit-qt6: to manage packages from Arch Linux repositories (not recommended, use at your own risk)'
   source:
-    - https://download.kde.org/stable/plasma/6.8.3/discover-6.8.3.tar.xz
-    - https://download.kde.org/stable/plasma/6.8.3/discover-6.8.3.tar.xz.sig
+    - https://download.kde.org/stable/plasma/6.8.4/discover-6.8.4.tar.xz
+    - https://download.kde.org/stable/plasma/6.8.4/discover-6.8.4.tar.xz.sig
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
     - D07BD8662C56CB291B316EB2F5675605C74E02CF
     - 1FA881591C26B276D7A5518EEAAF29B42A678C20
   sha256sums:
-    - cfb851d648d634622ed7df686110678ecd915bc893f0dda5a59a4f94c4258807
+    - b6be40330dcdc09e84ff2597c443801a90f80c2a6ace0d23f7e1b6a7bc16c106
     - SKIP
 pkgname:
   - name: discover
