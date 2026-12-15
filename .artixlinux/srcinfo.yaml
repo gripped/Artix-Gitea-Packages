@@ -1,9 +1,9 @@
 ---
-version: 6.32.0-1
+version: 6.33.0-1
 pkgbase:
   name: ktexttemplate
   pkgdesc: Library to allow application developers to separate the structure of documents from the data they contain
-  pkgver: 6.32.0
+  pkgver: 6.33.0
   pkgrel: 1
   url: https://develop.kde.org/products/frameworks/
   arch:
@@ -23,13 +23,13 @@ pkgbase:
     - qt6-base
     - qt6-declarative
   source:
-    - https://download.kde.org/stable/frameworks/6.32/ktexttemplate-6.32.0.tar.xz
-    - https://download.kde.org/stable/frameworks/6.32/ktexttemplate-6.32.0.tar.xz.sig
+    - https://download.kde.org/stable/frameworks/6.33/ktexttemplate-6.33.0.tar.xz
+    - https://download.kde.org/stable/frameworks/6.33/ktexttemplate-6.33.0.tar.xz.sig
   validpgpkeys:
     - 53E6B47B45CEA3E0D5B7457758D0EE648A48B3BB
     - 90A968ACA84537CC27B99EAF2C8DF587A6D4AAC1
   sha256sums:
-    - 074a1616a41600b358e20c40cab16113906c2394600a4fdc62a22696cc3d4156
+    - 8611cd8c63fa9ed3654f8d86c3c9952f28137eb6eca072011b2636a94cc1cada
     - SKIP
 pkgname:
   - name: ktexttemplate
