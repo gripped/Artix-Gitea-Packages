@@ -1,9 +1,9 @@
 ---
-version: 2.0.1-1
+version: 2.0.3-1
 pkgbase:
   name: gpu-screen-recorder-ui
   pkgdesc: A fullscreen overlay UI for GPU Screen Recorder in the style of ShadowPlay
-  pkgver: 2.0.1
+  pkgver: 2.0.3
   pkgrel: 1
   url: https://git.dec05eba.com/gpu-screen-recorder-ui
   install: gpu-screen-recorder-ui.install
@@ -44,9 +44,9 @@ pkgbase:
     - ffmpeg
     - libva
   source:
-    - git+https://repo.dec05eba.com/gpu-screen-recorder-ui#tag=2.0.1
+    - git+https://repo.dec05eba.com/gpu-screen-recorder-ui#tag=2.0.3
   sha512sums:
-    - b7d62fc5b8bf639188a41fe02b8373e705f0f033496b610a157fb2d54c9e84ac3e29045071adebb69683d4b561ae9df60efa77941907ac2e62f10badc731750e
+    - f6077dab6ffd4f50cfe55c3befb0051a7962daa59fc39ed42081e018c8aea0c665def3291fb4a40c182e5ccdd4dea7516369a8e990cf484ed579c6d3695d9996
 pkgname:
   - name: gpu-screen-recorder-ui
 # generated with artixpkg 0.40.1-1-any

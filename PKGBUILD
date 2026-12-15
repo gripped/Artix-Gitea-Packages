@@ -2,7 +2,7 @@
 # Contributor: dec05eba <dec05eba@protonmail.com>
 
 pkgname=gpu-screen-recorder-ui
-pkgver=2.0.1
+pkgver=2.0.3
 pkgrel=1
 pkgdesc='A fullscreen overlay UI for GPU Screen Recorder in the style of ShadowPlay'
 arch=('x86_64')
@@ -44,7 +44,7 @@ depends=(
 )
 
 source=(git+https://repo.dec05eba.com/gpu-screen-recorder-ui#tag=${pkgver})
-sha512sums=('b7d62fc5b8bf639188a41fe02b8373e705f0f033496b610a157fb2d54c9e84ac3e29045071adebb69683d4b561ae9df60efa77941907ac2e62f10badc731750e')
+sha512sums=('f6077dab6ffd4f50cfe55c3befb0051a7962daa59fc39ed42081e018c8aea0c665def3291fb4a40c182e5ccdd4dea7516369a8e990cf484ed579c6d3695d9996')
 install="${pkgname}.install"
 
 build() {
