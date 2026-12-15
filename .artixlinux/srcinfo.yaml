@@ -1,9 +1,9 @@
 ---
-version: 6.8.3-1
+version: 6.8.4-1
 pkgbase:
   name: plymouth-kcm
   pkgdesc: KCM to manage the Plymouth (Boot) theme
-  pkgver: 6.8.3
+  pkgver: 6.8.4
   pkgrel: 1
   url: https://kde.org/plasma-desktop/
   arch:
@@ -30,15 +30,15 @@ pkgbase:
     - qt6-base
     - qt6-declarative
   source:
-    - https://download.kde.org/stable/plasma/6.8.3/plymouth-kcm-6.8.3.tar.xz
-    - https://download.kde.org/stable/plasma/6.8.3/plymouth-kcm-6.8.3.tar.xz.sig
+    - https://download.kde.org/stable/plasma/6.8.4/plymouth-kcm-6.8.4.tar.xz
+    - https://download.kde.org/stable/plasma/6.8.4/plymouth-kcm-6.8.4.tar.xz.sig
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
     - D07BD8662C56CB291B316EB2F5675605C74E02CF
     - 1FA881591C26B276D7A5518EEAAF29B42A678C20
   sha256sums:
-    - 0ff965e833e3ca33940e0c666a3516345a3ff3dfd71014cbf5b51982c292ae91
+    - 9add8e5befb2759c4b16862a1ddbf77c937e3bbb4d8e9074677cdfea2dc347e2
     - SKIP
 pkgname:
   - name: plymouth-kcm
