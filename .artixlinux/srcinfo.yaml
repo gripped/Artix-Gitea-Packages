@@ -1,9 +1,9 @@
 ---
-version: 6.32.0-1
+version: 6.33.0-1
 pkgbase:
   name: krunner
   pkgdesc: Framework for providing different actions given a string query
-  pkgver: 6.32.0
+  pkgver: 6.33.0
   pkgrel: 1
   url: https://develop.kde.org/products/frameworks/
   arch:
@@ -28,13 +28,13 @@ pkgbase:
     - kwindowsystem
     - qt6-base
   source:
-    - https://download.kde.org/stable/frameworks/6.32/krunner-6.32.0.tar.xz
-    - https://download.kde.org/stable/frameworks/6.32/krunner-6.32.0.tar.xz.sig
+    - https://download.kde.org/stable/frameworks/6.33/krunner-6.33.0.tar.xz
+    - https://download.kde.org/stable/frameworks/6.33/krunner-6.33.0.tar.xz.sig
   validpgpkeys:
     - 53E6B47B45CEA3E0D5B7457758D0EE648A48B3BB
     - 90A968ACA84537CC27B99EAF2C8DF587A6D4AAC1
   sha256sums:
-    - 5f9729b5f160fdf17c676b8dd1c5edad861576d4793c1a20cd0cb23ff9d2052b
+    - 341d42de71ca271a626e4556b591266cbb86cd273e8bdd010fec7e2a032a5d8c
     - SKIP
 pkgname:
   - name: krunner
