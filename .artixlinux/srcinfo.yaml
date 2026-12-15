@@ -1,9 +1,9 @@
 ---
-version: 6.8.3-1
+version: 6.8.4-1
 pkgbase:
   name: oxygen
   pkgdesc: KDE Oxygen style
-  pkgver: 6.8.3
+  pkgver: 6.8.4
   pkgrel: 1
   url: https://kde.org/plasma-desktop/
   arch:
@@ -43,15 +43,15 @@ pkgbase:
   optdepends:
     - 'oxygen5: Oxygen widget style for Qt5 applications'
   source:
-    - https://download.kde.org/stable/plasma/6.8.3/oxygen-6.8.3.tar.xz
-    - https://download.kde.org/stable/plasma/6.8.3/oxygen-6.8.3.tar.xz.sig
+    - https://download.kde.org/stable/plasma/6.8.4/oxygen-6.8.4.tar.xz
+    - https://download.kde.org/stable/plasma/6.8.4/oxygen-6.8.4.tar.xz.sig
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
     - D07BD8662C56CB291B316EB2F5675605C74E02CF
     - 1FA881591C26B276D7A5518EEAAF29B42A678C20
   sha256sums:
-    - 9356a9718daec6deb552c5b0629f670c7817ba08a83848ad0689d2c321c01b89
+    - 8648f1770dba40b48e03a3a5c6a3b18c14a981a62b67fd848bce5ea7342b463d
     - SKIP
 pkgname:
   - name: oxygen
