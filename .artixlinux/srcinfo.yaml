@@ -1,9 +1,9 @@
 ---
-version: 6.8.3-1
+version: 6.8.4-1
 pkgbase:
   name: plasma-nm
   pkgdesc: Plasma applet written in QML for managing network connections
-  pkgver: 6.8.3
+  pkgver: 6.8.4
   pkgrel: 1
   url: https://kde.org/plasma-desktop/
   arch:
@@ -54,15 +54,15 @@ pkgbase:
     - 'qrca: QR code scanner'
     - 'qt6-webengine: Cisco AnyConnect VPN plugin'
   source:
-    - https://download.kde.org/stable/plasma/6.8.3/plasma-nm-6.8.3.tar.xz
-    - https://download.kde.org/stable/plasma/6.8.3/plasma-nm-6.8.3.tar.xz.sig
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-nm-6.8.4.tar.xz
+    - https://download.kde.org/stable/plasma/6.8.4/plasma-nm-6.8.4.tar.xz.sig
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
     - D07BD8662C56CB291B316EB2F5675605C74E02CF
     - 1FA881591C26B276D7A5518EEAAF29B42A678C20
   sha256sums:
-    - dd5e6e01efde63220110401f713165c77433ad7fb78664e3c94dc36bb4011554
+    - 74111ea898fa1fc5f72c895f22a261d1c8c2a4990ba6b4991be7458258570ced
     - SKIP
 pkgname:
   - name: plasma-nm
