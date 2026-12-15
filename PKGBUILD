@@ -2,7 +2,7 @@
 
 pkgname=lib32-pcre2
 _name="${pkgname#lib32-}"
-pkgver=10.49
+pkgver=10.50
 pkgrel=1
 pkgdesc='A library that implements Perl 5-style regular expressions. 2nd version (32-bit)'
 arch=(x86_64)
@@ -26,9 +26,9 @@ source=(
   $_name::git+$url?signed#tag=$_name-$pkgver
   sljit::git+https://github.com/zherczeg/sljit.git
 )
-sha512sums=('3112ecb32bcbb8840c70e263915d0a690ae2cbc6b5160ff05d96419353290d5e2740a9dd4f7d59fff697bab58695751fedd3b665a7649e2b7c3af417d7f74698'
+sha512sums=('0691356653e171f907ed9922bb91abc4d4c69868567d99352a7f3e92e6d24f2a1a160a081e6b91079eb8ccfba94d810a4ce86c919b18bee81cc98ba5e1f563a5'
             'SKIP')
-b2sums=('120754ca82467149bfb02c6b3f778a25c7a65b968ac358e01b1cdbb9114805a1e75585e049c8a25e0f6723a314798e39f6caa97a55aef3ce9d84e60566859592'
+b2sums=('667011cc80f050e351b82b49e8479cbb3512401b5a75cd2e8eb89f997e8f036c1790be7613128f787ef5fcdfc7a71ddbbc22413269564cf6517cddd6d49107b0'
         'SKIP')
 validpgpkeys=(
   45F68D54BBE23FB3039B46E59766E084FB0F43D8  # Philip Hazel <ph10@hermes.cam.ac.uk>
