@@ -9,9 +9,9 @@ pkgname=('virtualbox'
          'virtualbox-guest-utils-nox'
          'virtualbox-host-dkms'
          'virtualbox-sdk')
-pkgver=7.2.22
+pkgver=7.2.24
 _tarver=${pkgver}
-pkgrel=2
+pkgrel=1
 arch=('x86_64')
 url='https://virtualbox.org/'
 license=('GPL-3.0-only AND (GPL-3.0-only OR CDDL-1.0)')
@@ -68,7 +68,7 @@ source=("https://download.virtualbox.org/virtualbox/${pkgver}/VirtualBox-${_tarv
         '0013-support-building-from-dkms.patch'
         '0018-upate-xclient-script.patch'
         '0020-python-3-12.patch')
-sha256sums=('440a2b3eeb46e7e992961b70ef24f43e95b3c99fa2ab30aac20b963ef9e91ad7'
+sha256sums=('5edaf2571f419052470d2884ec38896867300b6314b2acf752591854c07c82d8'
             'f753501352054576c510aa81e83f4935079ea620e601057784b02b4d4d1eeb04'
             '2101ebb58233bbfadf3aa74381f22f7e7e508559d2b46387114bc2d8e308554c'
             'da4c49f6ca94e047e196cdbcba2c321199f4760056ea66e0fbc659353e128c9e'

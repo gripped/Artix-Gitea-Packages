@@ -36,6 +36,7 @@ path = [
     "0013-support-building-from-dkms.patch",
     "0018-upate-xclient-script.patch",
     "0020-python-3-12.patch",
+    "virtualbox-7.2.22-qt6-6.12-support.patch",
 ]
 SPDX-FileCopyrightText = "virtualbox contributors"
 SPDX-License-Identifier = "GPL-3.0-only"
