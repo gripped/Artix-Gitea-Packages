@@ -5,7 +5,7 @@
 pkgbase=unrar
 pkgname=(libunrar
          unrar)
-pkgver=7.3.2
+pkgver=7.3.3
 pkgrel=1
 epoch=1
 arch=(x86_64)
@@ -15,7 +15,7 @@ depends=(glibc
          libstdc++)
 license=(LicenseRef-UnRAR)
 source=(https://www.rarlab.com/rar/unrarsrc-$pkgver.tar.gz)
-sha256sums=('f61a1160d6e2ebbda2ad353c8e82f62ab4312f97fde23c6c2c982d25e0014f99')
+sha256sums=('d4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970')
 
 prepare() {
   sed -e '/CXXFLAGS=/d' -e '/LDFLAGS=/d' -i unrar/makefile # Use system build flags
