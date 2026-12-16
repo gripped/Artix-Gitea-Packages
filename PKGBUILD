@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kdominate
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A tactical game for one or two players, where players place and convert tiles with the goal of controlling the majority of the board'
 url='https://apps.kde.org/kdominate/'
@@ -27,7 +27,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-games)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('248b6bb64b51bccd834624503da11633db69753b55c722f5557392127f55d509'
+sha256sums=('aad7e8559a15aa484e3119163c595a160bfac7c3fe4bbca01f2faf0dcf2a6923'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
