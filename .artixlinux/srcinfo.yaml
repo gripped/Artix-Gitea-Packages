@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: juk
   pkgdesc: A jukebox, tagger and music collection manager
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/juk/
   arch:
@@ -43,15 +43,15 @@ pkgbase:
     - qt6-svg
     - taglib
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/juk-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/juk-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/juk-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/juk-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - bcbd3ad5dd961f6df9db1699905a85b667e7f8156835fe9611b31043d94f39d8
+    - 122a0d7ba69c46137a7a7c854075452223103af2a938206f975917ad0f20ab3b
     - SKIP
 pkgname:
   - name: juk
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
