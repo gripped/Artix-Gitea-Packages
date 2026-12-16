@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=mailimporter
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Mail importer library'
 arch=(x86_64)
@@ -22,7 +22,7 @@ depends=(akonadi
          qt6-base)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('fd9dfee4e15a922f284575a68bdfb2e45613f207bdaeda07907d7562936d7f32'
+sha256sums=('b295504fd8d499ee1117531c6fd9289f7df1c908174245fe082f3dcdfd31bf6d'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
