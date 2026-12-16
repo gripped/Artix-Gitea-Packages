@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=ksirk
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A computerized version of a well known strategy game'
 url='https://apps.kde.org/ksirk/'
@@ -33,7 +33,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-games)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('20b9076dd7123400d4b196ab54e858b5deae1430a0c0281b5402f6555fe5a9e5'
+sha256sums=('01d29a596d7bedbfc4df58d8793b95b60df74f4c3c6dae4026274b16412804e4'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
