@@ -4,45 +4,51 @@
 # Contributor: Emanuele Rampichini <emanuele.rampichini@gmail.com>
 
 pkgname=smb4k
-pkgver=4.0.8
+pkgver=4.0.9
 pkgrel=1
 pkgdesc='A KDE program that browses samba shares'
 arch=(x86_64)
 url='https://smb4k.sourceforge.net/'
 license=(GPL-2.0-or-later)
-depends=(glibc
-         kauth
-         kcompletion
-         kconfig
-         kconfigwidgets
-         kcoreaddons
-         kcrash
-         kdbusaddons
-         kdnssd
-         kdsoap
-         kdsoap-ws-discovery-client
-         ki18n
-         kiconthemes
-         kio
-         kjobwidgets
-         knotifications
-         kstatusnotifieritem
-         kwallet
-         kwidgetsaddons
-         kwindowsystem
-         kxmlgui
-         libstdc++
-         qt6-base
-         qt6-declarative
-         qtkeychain-qt6
-         smbclient
-         solid)
-makedepends=(extra-cmake-modules
-             kdoctools
-             kirigami
-             libplasma)
-source=(https://downloads.sourceforge.net/project/$pkgname/$pkgver/$pkgname-$pkgver.tar.xz)
-sha256sums=('14d96cc86597a110edc9c694a6240120829415f086457e01d88f054d54ca49e1')
+depends=(
+  glibc
+  kauth
+  kcompletion
+  kconfig
+  kconfigwidgets
+  kcoreaddons
+  kcrash
+  kdbusaddons
+  kdnssd
+  kdsoap
+  kdsoap-ws-discovery-client
+  ki18n
+  kiconthemes
+  kio
+  kjobwidgets
+  knotifications
+  kstatusnotifieritem
+  kwallet
+  kwidgetsaddons
+  kwindowsystem
+  kxmlgui
+  libstdc++
+  qt6-base
+  qt6-declarative
+  qtkeychain-qt6
+  smbclient
+  solid
+)
+makedepends=(
+  extra-cmake-modules
+  kdoctools
+  kirigami
+  libplasma
+)
+source=(
+  https://downloads.sourceforge.net/project/$pkgname/$pkgver/$pkgname-$pkgver.tar.xz
+)
+sha256sums=('2eb9112e40eb6603c18e7b251c71f4f18371ad491aceeb6599209bba0ab9b766')
 
 build() {
   cmake -B build -S $pkgname-$pkgver \
