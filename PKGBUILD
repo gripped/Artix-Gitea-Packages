@@ -7,7 +7,7 @@ pkgname=(
   libwireplumber
   wireplumber-docs
 )
-pkgver=0.5.19
+pkgver=0.5.21
 pkgrel=1
 pkgdesc="Session / policy manager implementation for PipeWire"
 url="https://pipewire.pages.freedesktop.org/wireplumber/"
@@ -37,7 +37,7 @@ source=(
   meson_build-systemd.patch
   wpctl-inits.patch
 )
-b2sums=('3cfd6d99d563c08c13948e1c7d48bf25a7255f85ddba576fd3e15acb7d76da20bdaaf4b68dfca88b2a5d6c67d190df377ed358ac236db1168ffd61afaaa4302c'
+b2sums=('523c4a6d11b8bb2566adfd36f19d39c265966de03a113a18b5f32de40a95de06731d7b53e4c6729aa4fc045fedddd1266a56aeb72c3c0dddedf046fa5efa6eab'
         '035a6887388d7ee41ffd07444e2667dfd3e0fa5edbfd67a7054ef6e74ef046bea21e763bf6ee724c48a2a13d59c32676647b323d1f1a00d9b6688bd39cf778cb'
         '753838e8f50c8ba82f4da3bd267c4e3046e15475badcc5a87e752fde106bd7ebd64f9eff344ba9466b37ceb472da1364ccd6390457c7600a0cc6bf93a4716e41')
 
