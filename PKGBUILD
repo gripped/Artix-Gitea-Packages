@@ -6,7 +6,7 @@
 
 pkgname=digikam
 pkgver=9.2.0
-pkgrel=1
+pkgrel=3
 pkgdesc='An advanced digital photo management application'
 arch=(x86_64)
 license=(GPL-2.0-or-later)
@@ -52,6 +52,7 @@ depends=(
   libx11
   libxml2
   libxslt
+  llama-cpp
   opencv
   perl
   perl-image-exiftool
@@ -103,7 +104,7 @@ build() {
     -DENABLE_KFILEMETADATASUPPORT=ON \
     -DENABLE_MEDIAPLAYER=ON \
     -DENABLE_AKONADICONTACTSUPPORT=ON \
-    -DENABLE_MYSQLSUPPORT=ON \
+    -DENABLE_NLSEARCH_LLAMACPP=ON \
     -DENABLE_APPSTYLES=ON
   cmake --build build
 }
