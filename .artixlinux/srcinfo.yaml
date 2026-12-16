@@ -1,0 +1,37 @@
+---
+version: 0.90.1-1
+pkgbase:
+  name: dragon-media-backend
+  pkgdesc: Qt C++ library intended for desktop music players
+  pkgver: 0.90.1
+  pkgrel: 1
+  url: https://invent.kde.org/libraries/dragon-media-backend
+  arch:
+    - x86_64
+  license:
+    - LGPL-2.1-only
+    - LGPL-3.0-only
+  makedepends:
+    - extra-cmake-modules
+    - git
+    - kissfft
+    - qcoro
+  depends:
+    - ffmpeg
+    - glibc
+    - kcoreaddons
+    - ki18n
+    - kio
+    - libgcc
+    - libpulse
+    - libstdc++
+    - qt6-base
+    - qt6-declarative
+    - sdl3
+  source:
+    - git+https://invent.kde.org/libraries/dragon-media-backend#tag=v0.90.1
+  sha256sums:
+    - 3d9c48150879d7b8be986783066998c57914df5d999fadb48494a770fc632aa9
+pkgname:
+  - name: dragon-media-backend
+# generated with artixpkg 0.40.1-1-any
