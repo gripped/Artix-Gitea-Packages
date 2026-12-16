@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kmbox
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Library for accessing mail storages in MBox format'
 arch=(x86_64)
@@ -14,7 +14,7 @@ depends=(glibc
          qt6-base)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('b897e2c360b2b2e0d34ab196cef4c9e840920e6001df73538fa05407c4270bad'
+sha256sums=('662d03e2b2cd4bd4a429adacc9991d36c3b29c7480c6b8fcb82001fec00f7d0e'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>

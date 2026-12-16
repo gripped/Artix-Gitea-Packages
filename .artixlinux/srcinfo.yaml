@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kmbox
   pkgdesc: Library for accessing mail storages in MBox format
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://kontact.kde.org
   arch:
@@ -18,15 +18,15 @@ pkgbase:
     - libstdc++
     - qt6-base
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kmbox-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kmbox-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kmbox-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kmbox-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - b897e2c360b2b2e0d34ab196cef4c9e840920e6001df73538fa05407c4270bad
+    - 662d03e2b2cd4bd4a429adacc9991d36c3b29c7480c6b8fcb82001fec00f7d0e
     - SKIP
 pkgname:
   - name: kmbox
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
