@@ -3,7 +3,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=pim-data-exporter
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Import and export KDE PIM settings'
 arch=(x86_64)
@@ -42,7 +42,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-pim)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('be99b901df35031d0ff6b078aa681cbb475eab1df482a5744b27ba71a18485ba'
+sha256sums=('b15a03c14cce3ea766004ed13da1b1c515f59cc1b36230af9cfa105057c164c9'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
