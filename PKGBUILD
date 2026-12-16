@@ -5,7 +5,7 @@
 # Contributor: Pierre Schmitz <pierre@archlinux.de>
 
 pkgname=kdepim-runtime
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Extends the functionality of kdepim'
 arch=(x86_64)
@@ -54,7 +54,7 @@ makedepends=(extra-cmake-modules
              libetebase)
 optdepends=('libetebase: EteSync resource')
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('ccd23d657e2c6a4b09f48eb2d6d838592b0ba6dbd2e65f99c35dfa788b2f2c40'
+sha256sums=('2354a16864a8110d25aa77a430ced3759040837bb5f0d3309849565774f7b40a'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
