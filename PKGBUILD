@@ -4,13 +4,14 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kturtle
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Educational Programming Environment'
 url='https://apps.kde.org/kturtle/'
 arch=(x86_64)
 license=(GPL-2.0-or-later LGPL-2.0-or-later)
 depends=(glibc
+         kcolorscheme
          kconfig
          kconfigwidgets
          kcoreaddons
@@ -29,7 +30,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-education)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('be6d4b8b032a751bf468a8d5c436f51c2137067f25fb2f3d2ecfe8d415db3abc'
+sha256sums=('4cc3cac867ecdadfa65170fcfe0fa4df81a535e267babee89dc609821543320d'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
