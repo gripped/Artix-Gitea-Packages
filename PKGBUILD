@@ -4,7 +4,7 @@
 
 pkgbase=vulkan-docs
 pkgname=(vulkan-html-docs)
-pkgver=1.4.363
+pkgver=1.4.370
 pkgrel=1
 epoch=1
 pkgdesc="Vulkan and Vulkan SC API Documentation"
@@ -33,7 +33,7 @@ makedepends=(
 )
 groups=(vulkan-devel)
 source=("git+https://github.com/KhronosGroup/Vulkan-Docs#tag=v$pkgver")
-b2sums=('f8a6fe49e73339f88923826554bfd7fb6b67c9fb5f0531817a47657bbc61488f734edf6a26016cfe3f259614f506f90fcd80792137a6935b9e585600e8bc85d7')
+b2sums=('ec3b5acaf9c30743a21ac10625c161127f85175eafcecda2e8a6ab4391c24c2362c360b4084597411ec9343d92a3d5ea5fda1d567c0e7172b144690cda90c795')
 
 prepare() {
   local gems=(
