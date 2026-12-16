@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kasts
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Kirigami-based podcast player'
 url='https://apps.kde.org/kasts/'
@@ -13,10 +13,8 @@ depends=(breeze-icons
          kcolorscheme
          kconfig
          kcoreaddons
-         kcrash
          kdbusaddons
          ki18n
-         kiconthemes
          kirigami
          kirigami-addons
          kwindowsystem
@@ -37,7 +35,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-multimedia)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('b0ccdadaa78f5a250b3ca8c257986e618b123a8b6a489ec2526dca7dc88457fb'
+sha256sums=('728561b06a5f1126bdd71aae78e6e3cf09392a30a426dfaf68822ccafb343c2c'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>

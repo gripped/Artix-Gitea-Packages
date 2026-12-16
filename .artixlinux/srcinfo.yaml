@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kasts
   pkgdesc: Kirigami-based podcast player
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/kasts/
   arch:
@@ -23,10 +23,8 @@ pkgbase:
     - kcolorscheme
     - kconfig
     - kcoreaddons
-    - kcrash
     - kdbusaddons
     - ki18n
-    - kiconthemes
     - kirigami
     - kirigami-addons
     - kwindowsystem
@@ -43,15 +41,15 @@ pkgbase:
     - threadweaver
     - vlc-plugins-base
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kasts-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kasts-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kasts-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kasts-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - b0ccdadaa78f5a250b3ca8c257986e618b123a8b6a489ec2526dca7dc88457fb
+    - 728561b06a5f1126bdd71aae78e6e3cf09392a30a426dfaf68822ccafb343c2c
     - SKIP
 pkgname:
   - name: kasts
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
