@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kshisen
   pkgdesc: A solitaire-like game played using the standard set of Mahjong tiles
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/kshisen/
   arch:
@@ -33,15 +33,15 @@ pkgbase:
     - libstdc++
     - qt6-base
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kshisen-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kshisen-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kshisen-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kshisen-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - ec15a5465addfd1b855756b90bd526a35e5dcdd612f83781860d73fc8ca1a666
+    - 7fdc56c296391bfce7fe5b2af8399fa01e2bac061a0fac12385d36fb86cd13a2
     - SKIP
 pkgname:
   - name: kshisen
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
