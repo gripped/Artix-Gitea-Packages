@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=konquest
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='The KDE version of Gnu-Lactic'
 url='https://apps.kde.org/konquest/'
@@ -30,7 +30,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-games)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('d136593d3142de223ffad83dbc20edc7097bbeea411219d0ffac8b4e4f9e4fbf'
+sha256sums=('59aa23a27da13ca29ddc884c90cda35240139958237b78563215817a1c438fcb'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
