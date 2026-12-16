@@ -2,8 +2,8 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kunifiedpush
-pkgver=26.08.3
-pkgrel=2
+pkgver=26.12.0
+pkgrel=1
 pkgdesc='UnifiedPush client components'
 arch=(x86_64)
 url='https://www.kde.org'
@@ -22,7 +22,7 @@ depends=(glibc
          solid)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('01508999563915689401c2fe4dd608a61bb1f7a37dd095a91befcdb79823e6d1'
+sha256sums=('d882e16ee5cf6dadacb089cb503a517c6c3b2975a95c5141bb3a03ba6bdf94e1'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>

@@ -1,10 +1,10 @@
 ---
-version: 26.08.3-2
+version: 26.12.0-1
 pkgbase:
   name: kunifiedpush
   pkgdesc: UnifiedPush client components
-  pkgver: 26.08.3
-  pkgrel: 2
+  pkgver: 26.12.0
+  pkgrel: 1
   url: https://www.kde.org
   arch:
     - x86_64
@@ -26,15 +26,15 @@ pkgbase:
     - qt6-websockets
     - solid
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kunifiedpush-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kunifiedpush-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kunifiedpush-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kunifiedpush-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 01508999563915689401c2fe4dd608a61bb1f7a37dd095a91befcdb79823e6d1
+    - d882e16ee5cf6dadacb089cb503a517c6c3b2975a95c5141bb3a03ba6bdf94e1
     - SKIP
 pkgname:
   - name: kunifiedpush
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
