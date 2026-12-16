@@ -11,8 +11,8 @@ pkgname=(marble
          marble-common
          marble-maps
          marble-qt)
-pkgver=26.08.3
-pkgrel=3
+pkgver=26.12.0
+pkgrel=2
 pkgdesc='Desktop Globe'
 arch=(x86_64)
 url='https://apps.kde.org/marble/'
@@ -32,7 +32,7 @@ makedepends=(extra-cmake-modules
              qt6-webengine
              shapelib)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgbase-$pkgver.tar.xz{,.sig})
-sha256sums=('b7a1b52c5f1e429aa07230d547c863e150d4c48672cf5a92f9b7eeaac57182ca'
+sha256sums=('0bf1b6289442e083b44b6b1bf425641d0891653153f658249ee651f4940bb466'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
