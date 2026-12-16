@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kmousetool
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 arch=(x86_64)
 pkgdesc='Clicks the mouse for you, reducing the effects of RSI'
@@ -29,7 +29,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-accessibility)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('131b64a9fdf046e045a38b22e833c82984d3c425620de444fe2ca29b8f18aefc'
+sha256sums=('486587340927d5f51bbf3a5033af2809eb7a306152ab63931111328da435a3eb'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
