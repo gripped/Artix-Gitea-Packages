@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: libksane
   pkgdesc: An image scanning library
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://www.kde.org/
   arch:
@@ -23,15 +23,15 @@ pkgbase:
     - libstdc++
     - qt6-base
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/libksane-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/libksane-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/libksane-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/libksane-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 13c53abde69919006d7ab73ce5b3316a1c815031a1a008e76aac01cdea626472
+    - f90afdee5ea165c73814e8d93c6255c9282eee553f40b7febc423d3decc79fe6
     - SKIP
 pkgname:
   - name: libksane
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
