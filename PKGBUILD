@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kpkpass
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Apple Wallet Pass reader'
 arch=(x86_64)
@@ -16,7 +16,7 @@ makedepends=(extra-cmake-modules
              qt6-declarative)
 optdepends=('qt6-declarative: QML bindings')
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('8dc57d083b02d5f1777547ffee25b55c46b866969e5c11eddb2e82b1e0f151dc'
+sha256sums=('247785d7bb76b9155c926ed09c250d9e5fc2633e9508a5219384c719d481d1e8'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
