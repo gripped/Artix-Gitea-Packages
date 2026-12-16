@@ -5,8 +5,8 @@
 # Contributor: Pierre Schmitz <pierre@archlinux.de>
 
 pkgname=akonadi
-pkgver=26.08.3
-pkgrel=1
+pkgver=26.12.0
+pkgrel=2
 pkgdesc='PIM layer, which provides an asynchronous API to access all kind of PIM data'
 arch=(x86_64)
 url='https://kontact.kde.org'
@@ -43,7 +43,7 @@ conflicts=(libakonadi)
 provides=(libakonadi)
 replaces=(libakonadi)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('04e9f73f10ee2fdc4f74a91292ad389f483bd7c4bc7e5f257b75df3a8abb02a3'
+sha256sums=('d7b6ad5aa055c73ed97e7932b17b81db9d4aabb95ed735303f3c37948e1812d5'
             'SKIP')
 install=$pkgname.install
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
