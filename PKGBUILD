@@ -2,13 +2,15 @@
 # Contributor: Sergey A. <murlakatamenka@disroot.org>
 
 pkgname=rmpc
-pkgver=0.11.0
-pkgrel=2
+pkgver=0.12.0
+pkgrel=1
 pkgdesc='A beautiful and configurable TUI client for MPD'
 url='https://mierak.github.io/rmpc/'
 arch=('x86_64')
 license=('BSD-3-Clause')
-depends=('gcc-libs')
+depends=(
+  'libgcc'
+)
 optdepends=(
   'yt-dlp: for youtube playback'
   'ffmpeg: for youtube playback'
@@ -17,7 +19,7 @@ optdepends=(
   'cava: for visualizer')
 makedepends=('cargo' 'desktop-file-utils')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/mierak/rmpc/archive/v$pkgver.tar.gz")
-sha256sums=('930019066228d18e9530a8c0d77f10e231ab5efbbbca73b331efcd6fbb47557d')
+sha256sums=('6e77b98b3e0f95b88d4eb51b3e952cd5f4497bf2dbdd4ea4c615aca7d3fc969c')
 
 prepare() {
   cd "$pkgname-$pkgver"
