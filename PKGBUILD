@@ -5,7 +5,7 @@
 # Contributor: Pierre Schmitz <pierre@archlinux.de>
 
 pkgname=kimagemapeditor
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 arch=(x86_64)
 pkgdesc='HTML Image Map Editor'
@@ -29,7 +29,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-graphics)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('bbfd9ccfc8745925cb431427f8f9244a049280ee44ff38eb1d71513ebc235a2f'
+sha256sums=('3836f9e483b4b5a2c833a93799ee6f1c630a47911025ddb8c6e62b12f6a23acc'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
