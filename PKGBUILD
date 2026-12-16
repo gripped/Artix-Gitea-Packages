@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=ksystemlog
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='System log viewer tool'
 url='https://apps.kde.org/ksystemlog/'
@@ -33,7 +33,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-system)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('bcae616d7a69a8cc1e090aef1af062d3531d770bc603395f5fbbfbaeae295eda'
+sha256sums=('450d369af3522101df6c6197a3b5f562ec6b765c87a34180e9f1db9f0d5bcd2a'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
