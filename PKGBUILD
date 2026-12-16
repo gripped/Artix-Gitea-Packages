@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=okular
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Document Viewer'
 arch=(x86_64)
@@ -35,11 +35,11 @@ depends=(discount
          libspectre
          libstdc++
          libtiff
-         phonon-qt6
          poppler-qt6
          purpose
          qt6-base
          qt6-declarative
+         qt6-multimedia
          qt6-speech
          qt6-svg
          threadweaver
@@ -55,7 +55,7 @@ optdepends=('ebook-tools: mobi and epub support'
 groups=(kde-applications
         kde-graphics)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('8db527297b4e6aa17b3063739f8e1a4fe206691428ffc4ff544053e111187412'
+sha256sums=('f082e32237f241631ff57e0bda49892450dea4d12f0ab305f5bee19f58243e0c'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
