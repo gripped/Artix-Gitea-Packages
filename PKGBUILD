@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=knavalbattle
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A ship sinking game'
 url='https://apps.kde.org/knavalbattle/'
@@ -29,7 +29,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-games)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('e8f73902eca3b38aeca15ba8b68f0df0975327608a46d916da6f00aaa4ce9fee'
+sha256sums=('658fbcee1ff4102c0cef5452787d8542cc1a45f427f657cdecf63a284f2d75f2'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
