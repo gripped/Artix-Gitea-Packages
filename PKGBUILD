@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kirigami-gallery
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Gallery application built using Kirigami'
 url='https://apps.kde.org/kirigami2.gallery/'
@@ -10,6 +10,8 @@ arch=(x86_64)
 license=(GPL-2.0-or-later
          LGPL-2.0-or-later)
 depends=(glibc
+         kcoreaddons
+         ki18n
          kirigami
          kitemmodels # QML
          libstdc++
@@ -23,7 +25,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-sdk)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('8c4a72101703baaaae31ae44a2bbc41d1c59caa8d5727db6174fe218c70744e2'
+sha256sums=('8f8af269f1b1c55baf84e30e1cc0c48eeaa3b0a8dd092be4a4974bfe5df7d086'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
