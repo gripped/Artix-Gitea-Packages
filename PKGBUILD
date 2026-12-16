@@ -3,7 +3,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=korganizer
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Calendar and scheduling Program'
 arch=(x86_64)
@@ -17,7 +17,6 @@ depends=(akonadi
          glibc
          incidenceeditor
          kcalendarcore
-         kcalutils
          kcmutils
          kcolorscheme
          kcompletion
@@ -55,7 +54,7 @@ optdepends=('kdepim-addons: additional plugins')
 groups=(kde-applications
         kde-pim)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('8876d26d6a5528b32ca7aaddfd87a96928fc7b94cf33f1e07accf5f6c72acaa4'
+sha256sums=('ccaa3e4f85e5f0722521577d29c0522f933ea8d72c26001ef579a6bacbb3e1a2'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
