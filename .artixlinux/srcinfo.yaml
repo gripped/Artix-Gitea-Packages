@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: klickety
   pkgdesc: An adaptation of the Clickomania game
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/klickety/
   arch:
@@ -34,15 +34,15 @@ pkgbase:
     - perl
     - qt6-base
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/klickety-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/klickety-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/klickety-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/klickety-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 534750f2fa4112378362d2a359baeeccb6e0ee0206cd966d30b961588e2e8fa3
+    - a6621b34695408bd697da588ece5373b25bec63ef977fd8f16678aeb34b377a7
     - SKIP
 pkgname:
   - name: klickety
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
