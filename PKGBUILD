@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org> 
 
 pkgname=qrca
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='QR code scanner'
 arch=(x86_64)
@@ -24,6 +24,7 @@ depends=(glibc
          libstdc++
          networkmanager-qt
          prison
+         purpose
          qt6-base
          qt6-declarative
          qt6-multimedia
@@ -32,7 +33,7 @@ makedepends=(extra-cmake-modules)
 groups=(kde-applications
         kde-utilities)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('a68586780d3ca405855ab9fe9147882c1ebf9e44d6e2a9d1450072265cd70fa0'
+sha256sums=('e8be08e953d762f21886521e940c03f37782660baca4f4fd8075ea3c1cd5f6a3'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
