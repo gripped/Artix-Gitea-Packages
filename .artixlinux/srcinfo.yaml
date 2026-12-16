@@ -1,9 +1,9 @@
 ---
-version: 26.11.90-1
+version: 26.12.0-1
 pkgbase:
   name: grantleetheme
   pkgdesc: Library for Grantlee theming support
-  pkgver: 26.11.90
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://kontact.kde.org
   arch:
@@ -28,14 +28,14 @@ pkgbase:
     - libstdc++
     - qt6-base
   source:
-    - https://download.kde.org/unstable/release-service/26.11.90/src/grantleetheme-26.11.90.tar.xz
-    - https://download.kde.org/unstable/release-service/26.11.90/src/grantleetheme-26.11.90.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/grantleetheme-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/grantleetheme-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 2fb107730611a1d8e11430a8cb8bc99ea5955c8eb69a19dd9ff3f8588a26b1c7
+    - 0a704244a8b859cb06f21ac73467d839f3a2cfc8dafc61a849c63bf3101673f7
     - SKIP
 pkgname:
   - name: grantleetheme
