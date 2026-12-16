@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kio-gdrive
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 arch=(x86_64)
 pkgdesc='KIO Slave to access Google Drive'
@@ -31,7 +31,7 @@ optdepends=('purpose: to use the share plugin')
 groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('c8558cbbacc73d182833efe85d3b909607b6de2df43dd0cbaaac2de81fdaad42'
+sha256sums=('4a673217eaf845c055fb00fd689d698e092af7632acda9f5067a6466f4724290'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
