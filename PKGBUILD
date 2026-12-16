@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kldap
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='LDAP access API for KDE'
 arch=(x86_64)
@@ -22,7 +22,7 @@ depends=(glibc
 makedepends=(extra-cmake-modules
              kdoctools)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('a3460ece61ab2bb48f6eef24375317c22e897336912bc95ba9fecfb0d21597c2'
+sha256sums=('c85e280c436a1c7b2369ae3c7e55a668c06635acb301c193a7ca4c9046400aec'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
