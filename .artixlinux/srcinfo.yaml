@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: libkomparediff2
   pkgdesc: Library to compare files and strings
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://www.kde.org/
   arch:
@@ -24,15 +24,15 @@ pkgbase:
     - libstdc++
     - qt6-base
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/libkomparediff2-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/libkomparediff2-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/libkomparediff2-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/libkomparediff2-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 87c9e6b5dcf64463442f3748e4b7b79a85748def48c4d649152627e0b1836d4f
+    - 35d9c7df317f1452949429fd343acad6022f44377cd20b7971c72bff7f5ca714
     - SKIP
 pkgname:
   - name: libkomparediff2
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
