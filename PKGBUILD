@@ -2,7 +2,7 @@
 
 pkgname=js140
 pkgver=140.17.0
-pkgrel=2
+pkgrel=3
 pkgdesc="JavaScript interpreter and libraries - Version 140"
 url="https://spidermonkey.dev/"
 arch=(x86_64)
@@ -69,8 +69,11 @@ b2sums=('b317814f3baa1b188fce53d657530fbed9543f248817f7ce342f79b3a9294b6dab10f84
 COMPRESSZST+=(--long)
 
 prepare() {
+  # Keep source paths stable for PGO
+  mv firefox-$pkgver firefox
+
   mkdir mozbuild
-  cd firefox-$pkgver
+  cd firefox
 
   local src
   for src in "${source[@]}"; do
@@ -115,7 +118,7 @@ END
 }
 
 build() {
-  cd firefox-$pkgver
+  cd firefox
 
   export MACH_BUILD_PYTHON_NATIVE_PACKAGE_SOURCE=pip
   export MOZBUILD_STATE_PATH="$srcdir/mozbuild"
@@ -130,13 +133,13 @@ build() {
 }
 
 check() {
-  cd firefox-$pkgver
+  cd firefox
   ./mach jstests -- -j$(nproc) --timeout 300 --exclude-random --wpt=disabled
   ./mach jit-test -- -j$(nproc) --timeout 300 basic
 }
 
 package() {
-  cd firefox-$pkgver/obj
+  cd firefox/obj
   make DESTDIR="$pkgdir" install
   rm "$pkgdir"/usr/lib/*.ajs
   find "$pkgdir"/usr/{lib/pkgconfig,include} -type f -exec chmod -c a-x {} +
