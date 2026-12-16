@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kio-extras
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Additional components to increase the functionality of KIO'
 arch=(x86_64)
@@ -36,6 +36,7 @@ depends=(glibc
          libxcursor
          plasma-activities
          qt6-base
+         qt6-declarative
          qt6-svg
          ripgrep-all
          sh
@@ -60,7 +61,7 @@ optdepends=('kimageformats: thumbnails for additional image formats'
 groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('5ff1e1091b162cd02c226880a6af93e6908ab32993b420fbe8fc10718e168780'
+sha256sums=('03aaf123292172b189d22f2591fa6aded3cd97be0647998d7290aabed53f2883'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
