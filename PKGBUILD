@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=koko
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Image gallery application'
 url='https://apps.kde.org/koko/'
@@ -10,12 +10,14 @@ arch=(x86_64)
 license=(GPL-2.0-or-later LGPL-2.0-or-later)
 depends=(exiv2
          glibc
+         kcolorscheme
          kconfig
          kcoreaddons
          kcrash
          kdbusaddons
          kdeclarative
          kfilemetadata
+         kguiaddons
          ki18n
          kio
          kirigami
@@ -38,7 +40,7 @@ makedepends=(extra-cmake-modules)
 groups=(kde-applications
         kde-graphics)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('51a91aae40c7c606235c218eee32f59048a528394ba68994a7ce34d26bcf3e5e'
+sha256sums=('cab622162aed24a776e51ad4f7dee1e7a3a7b4044ac5ff704c1f35eed77c98b0'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
