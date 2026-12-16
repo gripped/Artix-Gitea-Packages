@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kblackbox
   pkgdesc: A game of hide and seek played on a grid of boxes
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/kblackbox/
   arch:
@@ -35,15 +35,15 @@ pkgbase:
     - qt6-base
     - qt6-svg
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kblackbox-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kblackbox-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kblackbox-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kblackbox-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 1aa05fe86c5e00668fd43931e34048679f51daee273a88e4cec14dda9b455213
+    - 2de674092ea1e2010a4496632f9dd0a3bca558cab5a9f52a80dc3db36b717907
     - SKIP
 pkgname:
   - name: kblackbox
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
