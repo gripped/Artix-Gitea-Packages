@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kclock
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Clock app for Plasma Mobile'
 url='https://apps.kde.org/kclock/'
@@ -39,7 +39,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-utilities)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('c3d16e7b105bc25f8d277c686dbff272c756b363a8da50d555e895f80d182c2b'
+sha256sums=('b46fc77a9dda69aa41086ecd79d3a7f25daba110a20d73f124384a66c2084c78'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>

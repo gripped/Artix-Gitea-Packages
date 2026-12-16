@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kclock
   pkgdesc: Clock app for Plasma Mobile
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/kclock/
   arch:
@@ -44,15 +44,15 @@ pkgbase:
     - qt6-svg
     - wayland
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kclock-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kclock-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kclock-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kclock-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - c3d16e7b105bc25f8d277c686dbff272c756b363a8da50d555e895f80d182c2b
+    - b46fc77a9dda69aa41086ecd79d3a7f25daba110a20d73f124384a66c2084c78
     - SKIP
 pkgname:
   - name: kclock
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
