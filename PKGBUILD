@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kapptemplate
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='KDE Template Generator'
 url='https://apps.kde.org/kapptemplate/'
@@ -19,6 +19,7 @@ depends=(glibc
          kiconthemes
          kirigami
          kirigami-addons
+         kitemmodels
          libstdc++
          qqc2-desktop-style
          qt6-base
@@ -28,7 +29,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-sdk)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('2cb29b13f5b8716b35590548d15a6578ce6fb5ac3dcbc3d861ede1cc33a3f205'
+sha256sums=('b819f6d6bdc97babfd167133c266735cdf9e207669c0360ddc44940e66f91ee9'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>

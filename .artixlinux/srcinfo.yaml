@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kapptemplate
   pkgdesc: KDE Template Generator
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/kapptemplate/
   arch:
@@ -27,20 +27,21 @@ pkgbase:
     - kiconthemes
     - kirigami
     - kirigami-addons
+    - kitemmodels
     - libstdc++
     - qqc2-desktop-style
     - qt6-base
     - qt6-declarative
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kapptemplate-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kapptemplate-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kapptemplate-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kapptemplate-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 2cb29b13f5b8716b35590548d15a6578ce6fb5ac3dcbc3d861ede1cc33a3f205
+    - b819f6d6bdc97babfd167133c266735cdf9e207669c0360ddc44940e66f91ee9
     - SKIP
 pkgname:
   - name: kapptemplate
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
