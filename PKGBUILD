@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=telly-skout
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Convergent TV guide based on Kirigami'
 url='https://apps.kde.org/telly-skout/'
@@ -23,7 +23,7 @@ makedepends=(extra-cmake-modules)
 groups=(kde-applications
         kde-utilities)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('ad3f8f61fee270e9ed7b9361af3bbdb36259c68d88e8d518d670e5ba7c0ffe08'
+sha256sums=('5375bf8b0cc63119342fe563205e3a89e77498e70ea80db4545545dbfec565fc'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
