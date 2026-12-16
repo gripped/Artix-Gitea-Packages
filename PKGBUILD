@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=artikulate
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Improve your pronunciation by listening to native speakers'
 url='https://apps.kde.org/artikulate/'
@@ -31,7 +31,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-education)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('011830ff09e671e615c3577fedbf427554985cdc526e00b6c92de04757d0aa82'
+sha256sums=('493bc52906a6cde0b2ee0cfed2bf797a6bd0c68c37afb039c25bf8dcb1ced1d3'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
