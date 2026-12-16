@@ -1,10 +1,10 @@
 ---
-version: 140.17.0-1
+version: 140.17.0-2
 pkgbase:
   name: js140
   pkgdesc: JavaScript interpreter and libraries - Version 140
   pkgver: 140.17.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://spidermonkey.dev/
   arch:
     - x86_64
@@ -16,6 +16,7 @@ pkgbase:
   makedepends:
     - cbindgen
     - clang
+    - js140-pgo-data
     - lld
     - llvm
     - python
@@ -58,4 +59,4 @@ pkgbase:
     - 3d51383d407f7d9c5da8df55899e2ff6a0fdbbf07583af0e06c8bcefda73b1fcecd89ffea52f822ae605a14d498f11b0e492b686ad711d0e3dc97a2c601fdaa0
 pkgname:
   - name: js140
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
