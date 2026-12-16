@@ -4,14 +4,14 @@
 
 pkgname=openvswitch
 pkgver=4.0.1
-pkgrel=1.1
+pkgrel=1.2
 pkgdesc="Production Quality, Multilayer Open Virtual Switch"
 url="http://openvswitch.org"
 license=('Apache-2.0')
 arch=(x86_64)
 source=("http://openvswitch.org/releases/openvswitch-$pkgver.tar.gz"
-  openvswitch.tmpfiles
-  openvswitch-create-conf-db.hook)
+        openvswitch.tmpfiles
+        openvswitch-create-conf-db.hook)
 depends=(
   bash
   bpftrace
