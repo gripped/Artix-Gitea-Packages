@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kapman
   pkgdesc: A clone of the well known game Pac-Man
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/kapman/
   arch:
@@ -33,15 +33,15 @@ pkgbase:
     - qt6-base
     - qt6-svg
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kapman-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kapman-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kapman-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kapman-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - dd7a45cf90779b05f226481b5c492dc325de3186fb7db8a4c04d7d2d509f58f5
+    - 3ada2df2bf5ae8a40bcb85ec51e949a9fdff0d841e49e9cba68ce547dbf76fa2
     - SKIP
 pkgname:
   - name: kapman
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
