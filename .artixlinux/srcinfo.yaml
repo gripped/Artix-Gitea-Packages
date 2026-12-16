@@ -1,9 +1,9 @@
 ---
-version: 20261215004532-1
+version: 20261216034132-1
 pkgbase:
   name: v2ray-domain-list-community
   pkgdesc: A list of domains to be used as geosites for routing purpose in Project V
-  pkgver: 20261215004532
+  pkgver: 20261216034132
   pkgrel: 1
   url: https://github.com/v2fly/domain-list-community
   arch:
@@ -14,9 +14,9 @@ pkgbase:
     - go
     - git
   source:
-    - git+https://github.com/v2fly/domain-list-community.git#tag=20261215004532
+    - git+https://github.com/v2fly/domain-list-community.git#tag=20261216034132
   sha512sums:
-    - 584445cf968946286cd2ae1ffdf07151cc2a657a4e6e15da86ed10f21671643b6725e4a10d837c3b2c88a5f1572ae8b9709671bfc44a1615859d4121974dabbc
+    - a415c1385e568cdf905ad4a416301cbf92c44ec9e65f88c6e725c6cf239c4e8d6178eb848f29aee178f01ebb62c6959353044a64ed349b764e138b9e1126d1d4
 pkgname:
   - name: v2ray-domain-list-community
 # generated with artixpkg 0.40.1-1-any
