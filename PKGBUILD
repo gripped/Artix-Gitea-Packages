@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kwordquiz
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Flash Card Trainer'
 url='https://apps.kde.org/kwordquiz/'
@@ -13,7 +13,6 @@ license=(GPL-2.0-or-later LGPL-2.0-or-later)
 depends=(glibc
          kconfig
          kcoreaddons
-         kcrash
          kdbusaddons
          ki18n
          kirigami
@@ -30,7 +29,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-education)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('67b1641b3e1a1261dfa0554044b8e14feed9b463efc587a01bcf970436c0a72d'
+sha256sums=('f373b970864eab7677e85a83ee6f915de7fb5a19592394fcdbe1a7cb8b226c01'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
