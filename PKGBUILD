@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=skladnik
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='An implementation of the Japanese warehouse keeper game Sokoban'
 url='https://apps.kde.org/skladnik/'
@@ -28,7 +28,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-games)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('8f9c12a2325b1655582ee3927ca38966553d627cd284610ffeab5ae02060907e'
+sha256sums=('a007489e15cc1a146191400c81ea567f273190b14d2a196d1f01c5b4f9c1612d'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
