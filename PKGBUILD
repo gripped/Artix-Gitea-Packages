@@ -2,7 +2,7 @@
 # Maintainer: Eli schwartz <eschwartz@archlinux.org>
 
 pkgname=firefox-noscript
-pkgver=13.6.39
+pkgver=13.6.40
 pkgrel=1
 pkgdesc="Extension for firefox which disables javascript"
 arch=('any')
@@ -21,7 +21,7 @@ b2sums=('b13101753376955012855bd8fa63becb0ab9cab06023c75902e6db4ed81b42e55bdbb60
 prepare() {
   cd noscript
   git -c protocol.file.allow=always submodule update --init --recursive
-  sed -i "s|13.6.29.901|$pkgver|" src/manifest.json
+  sed -i "s|13.6.39|$pkgver|" src/manifest.json
 }
 
 build() {

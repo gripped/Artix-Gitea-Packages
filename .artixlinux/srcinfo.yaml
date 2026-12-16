@@ -1,9 +1,9 @@
 ---
-version: 13.6.39-1
+version: 13.6.40-1
 pkgbase:
   name: firefox-noscript
   pkgdesc: Extension for firefox which disables javascript
-  pkgver: 13.6.39
+  pkgver: 13.6.40
   pkgrel: 1
   url: https://noscript.net/
   arch:
@@ -19,7 +19,7 @@ pkgbase:
     - git
     - npm
   source:
-    - git+https://github.com/hackademix/noscript.git#tag=13.6.39
+    - git+https://github.com/hackademix/noscript.git#tag=13.6.40
     - nscl.git::git+https://github.com/hackademix/nscl.git
   sha256sums:
     - c261db2efa3ec1416a92ca4893aa79726bf68f23ed7b2966238e6d8034340a5d
