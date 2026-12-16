@@ -3,7 +3,7 @@
 # Contributor: Gustavo Alvarez <sl1pkn07@gmail.com>
 
 pkgname=akonadi-search
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Libraries and daemons to implement searching in Akonadi'
 url='https://kontact.kde.org'
@@ -30,7 +30,7 @@ depends=(akonadi
 makedepends=(corrosion
              extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('18313bdae58e9a39b65da88809ba78260072faf118ce1e3c673966acdbf74101'
+sha256sums=('7c25601f0240c5b59af4023f7692fb6e4e3931781af63b59610a062d78ab2b35'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
