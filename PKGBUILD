@@ -4,57 +4,66 @@
 # Contributor: Georg Grabler <ggrabler@gmail.com>
 
 pkgname=ktorrent
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A powerful BitTorrent client for KDE'
 arch=(x86_64)
 url='https://apps.kde.org/ktorrent/'
 license=(GPL-2.0-or-later)
-depends=(glibc
-         karchive
-         kcmutils
-         kcompletion
-         kconfig
-         kconfigwidgets
-         kcoreaddons
-         kcrash
-         kdbusaddons
-         kglobalaccel
-         kguiaddons
-         ki18n
-         kiconthemes
-         kio
-         knotifications
-         knotifyconfig
-         kparts
-         kstatusnotifieritem
-         ktextwidgets
-         kwidgetsaddons
-         kwindowsystem
-         kxmlgui
-         libgcc
-         libmaxminddb
-         libktorrent
-         libstdc++
-         qt6-5compat
-         qt6-base
-         qt6-multimedia
-         qt6-webengine)
-makedepends=(boost
-             extra-cmake-modules
-             kdnssd
-             kdoctools
-             kplotting
-             syndication
-             taglib)
-optdepends=('kdnssd: zeroconf plugin'
-            'kplotting: statistics plugin'
-            'syndication: syndication plugin'
-            'taglib: mediaplayer plugin')
-groups=(kde-applications
-        kde-network)
-source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('39f4c73037fed5dd9364256b6ad7e4ff05b300a048d88a89f13d9334d5a1e20c'
+depends=(
+  glibc
+  karchive
+  kcmutils
+  kcompletion
+  kconfig
+  kconfigwidgets
+  kcoreaddons
+  kcrash
+  kdbusaddons
+  kglobalaccel
+  kguiaddons
+  ki18n
+  kiconthemes
+  kio
+  knotifications
+  knotifyconfig
+  kparts
+  kstatusnotifieritem
+  kwidgetsaddons
+  kwindowsystem
+  kxmlgui
+  libgcc
+  libmaxminddb
+  libktorrent
+  libstdc++
+  qt6-5compat
+  qt6-base
+  qt6-multimedia
+  qt6-webengine
+)
+makedepends=(
+  boost
+  extra-cmake-modules
+  kdnssd
+  kdoctools
+  kplotting
+  syndication
+  taglib
+)
+optdepends=(
+  'kdnssd: zeroconf plugin'
+  'kplotting: statistics plugin'
+  'syndication: syndication plugin'
+  'taglib: mediaplayer plugin'
+)
+groups=(
+  kde-applications
+  kde-network
+)
+source=(
+  https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig}
+)
+sha256sums=('cf46b06d43f99a815d3a4463cd4f72251a1aadecc491c0db29a3bbd976c06590'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
