@@ -6,7 +6,7 @@
 # Contributor: moostik <mooostik_at_gmail.com>
 
 pkgname=audex
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Tool for ripping compact discs'
 arch=(x86_64)
@@ -26,7 +26,6 @@ depends=(glibc
          ktextwidgets
          kwidgetsaddons
          kxmlgui
-         libcdio
          libcdio-paranoia
          libkcddb
          libstdc++
@@ -40,7 +39,7 @@ optdepends=('faac: MP4/M4A/AAC encoder'
 groups=(kde-applications
         kde-multimedia)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('5badcb62621b2609b5b5786edc7db08731ce342b4feaa9fcfcb4244cb9b34cf3'
+sha256sums=('832088d7cc2ff1366bce1e92eff3a8fed12926bd8f9716cfe913a79d6ccaf4bc'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
