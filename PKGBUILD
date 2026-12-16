@@ -2,41 +2,45 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=elisa
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A simple music player aiming to provide a nice experience for its users'
 url='https://apps.kde.org/elisa/'
 arch=(x86_64)
 license=(LGPL-2.0-or-later)
-depends=(glibc
-         kcodecs
-         kcolorscheme
-         kconfig
-         kcoreaddons
-         kcrash
-         kdbusaddons
-         kfilemetadata
-         ki18n
-         kiconthemes
-         kio
-         kirigami
-         kirigami-addons
-         kitemviews
-         kxmlgui
-         libstdc++
-         libvlc
-         qqc2-desktop-style
-         qt6-base
-         qt6-declarative
-         qt6-multimedia
-         vlc-plugins-base
-         vlc-plugin-ffmpeg)
-makedepends=(extra-cmake-modules
-             kdoctools)
-groups=(kde-applications
-        kde-multimedia)
-source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('1f1ad0cffcf3a11643b9f07d6ec4f1faa0067045252a75a544116b74eb8d5804'
+depends=(
+  dragon-media-backend
+  glibc
+  kcodecs
+  kcolorscheme
+  kconfig
+  kcoreaddons
+  kdbusaddons
+  kfilemetadata
+  ki18n
+  kiconthemes
+  kio
+  kirigami
+  kirigami-addons
+  kitemviews
+  kxmlgui
+  libstdc++
+  qt6-base
+  qt6-declarative
+  qt6-multimedia
+)
+makedepends=(
+  extra-cmake-modules
+  kdoctools
+)
+groups=(
+  kde-applications
+  kde-multimedia
+)
+source=(
+  https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig}
+)
+sha256sums=('f10752d40158034b548bf774b38f168fb3c7919153c2062470e3fd4201490167'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
