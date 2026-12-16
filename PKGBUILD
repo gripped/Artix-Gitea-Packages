@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kqtquickcharts
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A QtQuick plugin to render beautiful and interactive charts'
 url='https://www.kde.org/'
@@ -17,7 +17,7 @@ depends=(glibc
          qt6-declarative)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('a42acf10ca0c3254ca32b148f8f66bfb3c8d3a8c67288a49a7cb5b9c00e29bed'
+sha256sums=('9144bb49e08ce699bfb468b7c2db9c26f913657a326ee54a2ffb2635f1fc77b7'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
