@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=lokalize
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Computer-Aided Translation System'
 url='https://apps.kde.org/lokalize/'
@@ -38,7 +38,7 @@ optdepends=('languagetool: spell and grammar checking'
 groups=(kde-applications
         kde-sdk)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('1fdcf516ce4b664faa29d1b676bdbee8b7fd45df156a733d40c1071c10228a2b'
+sha256sums=('f2a0ea009c2f13209e2cb9186e8aae2c98f56e9b860b040b103101372b1db89d'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
