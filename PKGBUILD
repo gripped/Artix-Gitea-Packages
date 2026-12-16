@@ -4,8 +4,8 @@
 # Contributor: Kuba Serafinowski <zizzfizzix(at)gmail(dot)com>
 
 pkgname=kdeconnect
-pkgver=26.08.3
-pkgrel=2
+pkgver=26.12.0
+pkgrel=1
 pkgdesc='Adds communication between KDE and your smartphone'
 url='https://kdeconnect.kde.org/'
 arch=(x86_64)
@@ -58,7 +58,7 @@ groups=(kde-applications
 source=(
   https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-kde-$pkgver.tar.xz{,.sig}
 )
-sha256sums=('f554a190cc15039f12af14b1f4ccdb3754a308327623a750bc3f4f59b59239fd'
+sha256sums=('8f0ee42ffd11885735bc0bb58efab56d82f0aa6a466fdc6fd60fed24cd30d245'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
