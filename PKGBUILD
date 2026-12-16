@@ -9,7 +9,7 @@
 # Contributor: jebaum <jebaum at ucla dot edu>
 
 pkgname=fzf
-pkgver=0.75.0
+pkgver=0.76.0
 pkgrel=1
 pkgdesc='Command-line fuzzy finder'
 arch=('x86_64')
@@ -29,7 +29,7 @@ source=("git+https://github.com/junegunn/fzf.git#tag=v${pkgver}?signed")
 validpgpkeys=(
 	'B5FB4AB5F32EC1A0C9DE9637254BC280FEF9C627'
 	'23F9CCD32FBC4A8D4E822AB8D9770615D226D94C') # Junegunn Choi <junegunn.c@gmail.com>
-sha512sums=('27974bafc9152ee82d5dc0e08cb427ae66c4be681bad9e8f4f5e4056e087a78950e42890e6b93edd5a37f0199529d9688265e0498ac68eeaa8c995c87a302466')
+sha512sums=('993598fd720a71995a8ef7de23ba112470f4a9f502275629ceb08d7a00bfefc1d4f618bba0995f6ae9234632b9383c80d46d110a2817568c478d3694350c036e')
 
 prepare() {
 	cd "${pkgname}"

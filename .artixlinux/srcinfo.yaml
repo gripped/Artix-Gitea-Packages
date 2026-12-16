@@ -1,9 +1,9 @@
 ---
-version: 0.75.0-1
+version: 0.76.0-1
 pkgbase:
   name: fzf
   pkgdesc: Command-line fuzzy finder
-  pkgver: 0.75.0
+  pkgver: 0.76.0
   pkgrel: 1
   url: https://github.com/junegunn/fzf
   arch:
@@ -24,12 +24,12 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - git+https://github.com/junegunn/fzf.git#tag=v0.75.0?signed
+    - git+https://github.com/junegunn/fzf.git#tag=v0.76.0?signed
   validpgpkeys:
     - B5FB4AB5F32EC1A0C9DE9637254BC280FEF9C627
     - 23F9CCD32FBC4A8D4E822AB8D9770615D226D94C
   sha512sums:
-    - 27974bafc9152ee82d5dc0e08cb427ae66c4be681bad9e8f4f5e4056e087a78950e42890e6b93edd5a37f0199529d9688265e0498ac68eeaa8c995c87a302466
+    - 993598fd720a71995a8ef7de23ba112470f4a9f502275629ceb08d7a00bfefc1d4f618bba0995f6ae9234632b9383c80d46d110a2817568c478d3694350c036e
 pkgname:
   - name: fzf
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
