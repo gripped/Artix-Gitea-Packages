@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=akonadi-contacts
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Libraries and daemons to implement Contact Management in Akonadi'
 arch=(x86_64)
@@ -33,7 +33,7 @@ depends=(akonadi
          qt6-base)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('debe3b4a2d8df00a42f3406d965e2edec8df3451981034984f223725fd0b9963'
+sha256sums=('89cc8d0a2bcf847f7c066ea9c5492fe4ed2c5f77d1e5c387a6e3b69c19454af1'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
