@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kimap
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Job-based API for interacting with IMAP servers'
 arch=(x86_64)
@@ -19,7 +19,7 @@ depends=(glibc
          qt6-base)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('b3c74e3652f0b2ced6bb10c356472ddca48b17728d23c12598d1a0f7bc2f976a'
+sha256sums=('c6f40a0aaf10782e80c724068fca42a7199d265af1c730e5a3d6dc0f47808d15'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
