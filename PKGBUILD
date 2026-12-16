@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kget
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Download Manager'
 url='https://apps.kde.org/kget/'
@@ -46,7 +46,7 @@ groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
 
-sha256sums=('63803251d8915de653c73eb177c66b786369cf7bbc8cfe80f4f96bcc21f941a3'
+sha256sums=('c0de25ca301194812854270a35afe70321d68c4c8790583fa54c094870beae7e'
             'SKIP')
 
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
