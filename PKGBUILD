@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kmag
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 arch=(x86_64)
 pkgdesc='Screen Magnifier'
@@ -27,7 +27,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-accessibility)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('cfd5b94d572e8f98385f5c0a9cf3ce639ce720ca27089ad12a0699d947d24a08'
+sha256sums=('27e2150b44a27595fff359d389816fede9a6186c8c7f8e136d6caf610ce69f23'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
