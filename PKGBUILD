@@ -2,8 +2,8 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=messagelib
-pkgver=26.08.3
-pkgrel=2
+pkgver=26.12.0
+pkgrel=1
 pkgdesc='KDE PIM messaging library'
 arch=(x86_64)
 url='https://kontact.kde.org'
@@ -56,7 +56,7 @@ depends=(akonadi
          syntax-highlighting)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('9a9c64ccd5c722cb5b6e605d4804ea2be50f0687377737cba82553bbe7856cf2'
+sha256sums=('447169c860762ae96a411fd63b5dae3caad3348aa88e1b778265582cc8d902a1'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
