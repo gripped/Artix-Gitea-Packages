@@ -3,7 +3,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=klettres
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Learn The Alphabet'
 url='https://apps.kde.org/klettres/'
@@ -27,7 +27,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-education)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('c62ad17896e8c6c1b4980dbd39a87537b43bdff261c54fb287ce1d0c74f6f0e8'
+sha256sums=('d89e368dfd02bcfcd12a7e11c782708641168ca347d51b344ab51b94155d6164'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
