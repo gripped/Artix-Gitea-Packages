@@ -1,10 +1,10 @@
 ---
-version: 4.0.0-2
+version: 4.0.1-1
 pkgbase:
   name: openvswitch
   pkgdesc: Production Quality, Multilayer Open Virtual Switch
-  pkgver: 4.0.0
-  pkgrel: 2
+  pkgver: 4.0.1
+  pkgrel: 1
   url: http://openvswitch.org
   install: openvswitch.install
   arch:
@@ -18,11 +18,11 @@ pkgbase:
     - libcap-ng
     - dpdk
   source:
-    - http://openvswitch.org/releases/openvswitch-4.0.0.tar.gz
+    - http://openvswitch.org/releases/openvswitch-4.0.1.tar.gz
     - openvswitch.tmpfiles
   sha256sums:
-    - 6c94e1e019a7f36ef40a9ae34fb21ab2534dbb78e5bea83338452e07a11becf2
+    - dac1012765ae17e46df3630077bf4a8b589c3db9b4721b0bf83ea787a5ad2a06
     - e8dc21e50fc886bfd6aa55991bdb3cb66907e11b071045452bb12de01a3ecbd9
 pkgname:
   - name: openvswitch
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -3,8 +3,8 @@
 # Contributor: Matt Monaco <net 0x01b dgbaley27>
 
 pkgname=openvswitch
-pkgver=4.0.0
-pkgrel=2
+pkgver=4.0.1
+pkgrel=1
 pkgdesc="Production Quality, Multilayer Open Virtual Switch"
 url="http://openvswitch.org"
 license=('Apache-2.0')
@@ -14,8 +14,8 @@ source=("http://openvswitch.org/releases/openvswitch-$pkgver.tar.gz"
 	openvswitch.tmpfiles)
 depends=('openssl' 'libcap-ng' 'dpdk')
 makedepends=('python')
-sha256sums=('6c94e1e019a7f36ef40a9ae34fb21ab2534dbb78e5bea83338452e07a11becf2'
-	    'e8dc21e50fc886bfd6aa55991bdb3cb66907e11b071045452bb12de01a3ecbd9')
+sha256sums=('dac1012765ae17e46df3630077bf4a8b589c3db9b4721b0bf83ea787a5ad2a06'
+            'e8dc21e50fc886bfd6aa55991bdb3cb66907e11b071045452bb12de01a3ecbd9')
 
 prepare() {
   cd "$pkgname-$pkgver"
