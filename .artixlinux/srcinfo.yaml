@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: krdc
   pkgdesc: Remote Desktop Client
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/krdc/
   arch:
@@ -18,7 +18,9 @@ pkgbase:
     - extra-cmake-modules
     - freerdp
     - kdoctools
+    - libkscreen
     - libvncserver
+    - spice-gtk
   depends:
     - glibc
     - kbookmarks
@@ -31,7 +33,6 @@ pkgbase:
     - kdnssd
     - kguiaddons
     - ki18n
-    - kio
     - knotifyconfig
     - kstatusnotifieritem
     - kwidgetsaddons
@@ -42,19 +43,21 @@ pkgbase:
     - qtkeychain-qt6
     - wayland
   optdepends:
-    - 'libvncserver: VNC support'
     - 'freerdp: RDP support'
     - 'keditbookmarks: to edit bookmarks'
+    - 'libkscreen: RDP support'
+    - 'libvncserver: VNC support'
+    - 'spice-gtk: SPICE support'
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/krdc-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/krdc-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/krdc-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/krdc-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 9700a20bc4b45abeaae0731e47aaf75321089ac8f4011e66e52d7e5afcd08e4c
+    - 08c58b5fb8772ac53d0c726726bd00939ff1af13b8819eb9f4c6e7e6175e6a51
     - SKIP
 pkgname:
   - name: krdc
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -4,45 +4,56 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=krdc
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Remote Desktop Client'
 url='https://apps.kde.org/krdc/'
 arch=(x86_64)
 license=(GPL-2.0-or-later
          LGPL-2.0-or-later)
-depends=(glibc
-         kbookmarks
-         kcmutils
-         kcompletion
-         kconfig
-         kconfigwidgets
-         kcoreaddons
-         kcrash
-         kdnssd
-         kguiaddons
-         ki18n
-         kio
-         knotifyconfig
-         kstatusnotifieritem
-         kwidgetsaddons
-         kxmlgui
-         libssh
-         libstdc++
-         qt6-base
-         qtkeychain-qt6
-         wayland)
-makedepends=(extra-cmake-modules
-             freerdp
-             kdoctools
-             libvncserver)
-optdepends=('libvncserver: VNC support'
-            'freerdp: RDP support'
-            'keditbookmarks: to edit bookmarks')
-groups=(kde-applications
-        kde-network)
+depends=(
+  glibc
+  kbookmarks
+  kcmutils
+  kcompletion
+  kconfig
+  kconfigwidgets
+  kcoreaddons
+  kcrash
+  kdnssd
+  kguiaddons
+  ki18n
+  knotifyconfig
+  kstatusnotifieritem
+  kwidgetsaddons
+  kxmlgui
+  libssh
+  libstdc++
+  qt6-base
+  qtkeychain-qt6
+  wayland
+)
+makedepends=(
+  extra-cmake-modules
+  freerdp
+  kdoctools
+  libkscreen
+  libvncserver
+  spice-gtk
+)
+optdepends=(
+  'freerdp: RDP support'
+  'keditbookmarks: to edit bookmarks'
+  'libkscreen: RDP support'
+  'libvncserver: VNC support'
+  'spice-gtk: SPICE support'
+)
+groups=(
+  kde-applications
+  kde-network
+)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('9700a20bc4b45abeaae0731e47aaf75321089ac8f4011e66e52d7e5afcd08e4c'
+sha256sums=('08c58b5fb8772ac53d0c726726bd00939ff1af13b8819eb9f4c6e7e6175e6a51'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
