@@ -3,7 +3,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=konqueror
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='KDE File Manager & Web Browser'
 arch=(x86_64)
@@ -48,7 +48,7 @@ optdepends=('kdesu: shell command plugin')
 groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('de83371791cf582c19ce51cda1089a21c6a45c34a564b73cf1df9c12fa47ac95'
+sha256sums=('03739817ea2dd23e795baab9e783f9205cd0368667b75674dcd6bb7be196f3e9'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
