@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=angelfish
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Web browser for Plasma Mobile'
 url='https://apps.kde.org/angelfish/'
@@ -12,7 +12,6 @@ depends=(futuresql
          glibc
          kconfig
          kcoreaddons
-         kcrash
          kdbusaddons
          ki18n
          kirigami
@@ -33,7 +32,7 @@ makedepends=(corrosion
 groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('97a937d8710a2a15e63bbd7f5332fc2a3682f631c35917b4af9fed3d6919e7f4'
+sha256sums=('721046c01ede7683ac07227e6782321de762202c69eeb91b483e65b0b3a1607d'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
