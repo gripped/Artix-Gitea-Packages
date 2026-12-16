@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-2
+version: 26.12.0-2
 pkgbase:
   name: falkon
   pkgdesc: Cross-platform QtWebEngine browser
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 2
   url: https://www.falkon.org/
   arch:
@@ -40,15 +40,15 @@ pkgbase:
     - 'purpose: KDE integration'
     - 'pyside6: Python plugins'
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/falkon-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/falkon-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/falkon-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/falkon-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - ab2deb9c7dcbfde2769ab67565378a260ffa081df5fbd5e5f7d39d500c251c11
+    - 151782eb7b7a926eb5031b716325b44bf2f5777a25afca3a86ea65786e0b8288
     - SKIP
 pkgname:
   - name: falkon
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

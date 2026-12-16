@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=falkon
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=2
 pkgdesc='Cross-platform QtWebEngine browser'
 arch=(x86_64)
@@ -34,7 +34,7 @@ optdepends=('kcoreaddons: KDE integration'
 groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('ab2deb9c7dcbfde2769ab67565378a260ffa081df5fbd5e5f7d39d500c251c11'
+sha256sums=('151782eb7b7a926eb5031b716325b44bf2f5777a25afca3a86ea65786e0b8288'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
