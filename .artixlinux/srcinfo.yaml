@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kmail-account-wizard
   pkgdesc: KMail account wizard
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://kontact.kde.org
   arch:
@@ -19,6 +19,7 @@ pkgbase:
   depends:
     - akonadi
     - glibc
+    - kcodecs
     - kconfig
     - kconfigwidgets
     - kcoreaddons
@@ -36,15 +37,15 @@ pkgbase:
     - qt6-base
     - qt6-declarative
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kmail-account-wizard-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kmail-account-wizard-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kmail-account-wizard-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kmail-account-wizard-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - dd4427f5ae2a113dac138bcd2ff06a1d73e70ca57ea0f2e723de50e55641d05d
+    - 92cbe6fc233d672ff2b12873f0f9c3bdb5b022dd254a30c7570cf5e42206bc9e
     - SKIP
 pkgname:
   - name: kmail-account-wizard
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
