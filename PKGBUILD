@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=grantleetheme
-pkgver=26.11.80
+pkgver=26.11.90
 pkgrel=1
 pkgdesc='Library for Grantlee theming support'
 arch=(x86_64)
@@ -24,7 +24,7 @@ depends=(glibc
          qt6-base)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/unstable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('0c85d0713a7f214c697ec5fbb2c05b59e07ed29857fba6998ab2ff0d5d004f97'
+sha256sums=('2fb107730611a1d8e11430a8cb8bc99ea5955c8eb69a19dd9ff3f8588a26b1c7'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
