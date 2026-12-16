@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kig
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Interactive Geometry'
 url='https://apps.kde.org/kig/'
@@ -36,7 +36,7 @@ makedepends=(boost
 groups=(kde-applications
         kde-education)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('139cba0462bd66c7bfe63ed0e204deba371316f4740352e7a051906e5784a6f7'
+sha256sums=('213c18061094d876f3ca9d6ca5c3d7eaf8fb7ed32e68b570980606d57499f279'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
