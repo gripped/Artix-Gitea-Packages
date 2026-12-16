@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=palapeli
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A single-player jigsaw puzzle game'
 url='https://apps.kde.org/palapeli/'
@@ -35,7 +35,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-games)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('71d84b1faa2f5f91e7ce20c5c7a125af1839f075709b5dd634ab8815490e9cd4'
+sha256sums=('44e5b999d88417191fa57b82d28de8d890a7f8ae0ae1f0476d31ef285d14549f'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
