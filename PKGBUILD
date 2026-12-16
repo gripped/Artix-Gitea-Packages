@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=ktuberling
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A simple constructor game suitable for children and adults alike'
 url='https://apps.kde.org/ktuberling/'
@@ -31,7 +31,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-games)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('d00cbbe1d50f9729640652b757fd7cab7f5d1e12be42953d3af395c37a2c3318'
+sha256sums=('84d16ad33805b4d0ef035ddbfdd6452f68d15decfef1ea62d319534e5ce07372'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
