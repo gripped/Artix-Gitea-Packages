@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=poxml
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Translates DocBook XML files using gettext po files'
 url='https://www.kde.org/'
@@ -20,7 +20,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-sdk)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('f044b7e6e6f07a212a1f0f531ceb3cd6632fa2a84a6cb52b9ca781f67a9ad355'
+sha256sums=('841f8d34cfead8429a83b8830dd8e092b6529a3493c6537550e39a063ca37bdb'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
