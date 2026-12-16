@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=mimetreeparser
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Parser for MIME trees'
 arch=(x86_64)
@@ -12,6 +12,7 @@ depends=(glibc
          gpgmepp
          kcalendarcore
          kcolorscheme
+         kcoreaddons
          ki18n
          kio
          kirigami
@@ -28,7 +29,7 @@ depends=(glibc
 makedepends=(extra-cmake-modules)
 optdepends=('kirigami-addons: Itinerary integration')
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('dc98b618ee66ba38a519be421793a752bae1252acfce9e0389e7d0668a9fa13d'
+sha256sums=('7b56c1fd94d6261ada7af3911ebe0b82ef416f0ee6376d78441c4315ed500c54'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
