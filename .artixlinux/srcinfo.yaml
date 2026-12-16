@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kanagram
   pkgdesc: Letter Order Game
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/kanagram/
   arch:
@@ -35,15 +35,15 @@ pkgbase:
     - qt6-speech
     - sonnet
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kanagram-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kanagram-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kanagram-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kanagram-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 5665a858eb517f0bcd2976e51e9100552c5d507bbbbcc4d0f630e21801133b20
+    - 1af2fbdf1569dc03ddd4ecea73c12bb2351f3dfe9ece601be811b3cce4085a08
     - SKIP
 pkgname:
   - name: kanagram
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

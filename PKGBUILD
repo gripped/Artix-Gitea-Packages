@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kanagram
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Letter Order Game'
 url='https://apps.kde.org/kanagram/'
@@ -31,7 +31,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-education)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('5665a858eb517f0bcd2976e51e9100552c5d507bbbbcc4d0f630e21801133b20'
+sha256sums=('1af2fbdf1569dc03ddd4ecea73c12bb2351f3dfe9ece601be811b3cce4085a08'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
