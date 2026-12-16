@@ -4,8 +4,8 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=libktorrent
-pkgver=26.08.3
-pkgrel=2
+pkgver=26.12.0
+pkgrel=1
 pkgdesc='A BitTorrent protocol implementation'
 arch=(x86_64)
 url='https://apps.kde.org/ktorrent/'
@@ -24,7 +24,7 @@ depends=(glibc
 makedepends=(boost
              extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('cc9a3f42dedaa686cf0167305c28f009a5896e520207305a5d1957d5ce1dea2b'
+sha256sums=('a8a8a82d59098ccd3af6fd8a3c414e499dbd98ffbf813c8412b7aab1fb74f988'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
