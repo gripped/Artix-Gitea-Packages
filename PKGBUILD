@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=umbrello
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='UML modeller'
 arch=(x86_64)
@@ -33,7 +33,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-sdk)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('6395fee2110eb4de73c84aad1128a7c58e4898064bc03d48f38812a0f90bd38a'
+sha256sums=('6f3a44b3231d1a7ff6f4b4a40fbf65c1d1daf8364536c60e4b083fc6345611ae'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
