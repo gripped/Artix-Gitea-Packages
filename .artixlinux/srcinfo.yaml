@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: dolphin
   pkgdesc: KDE File Manager
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/dolphin/
   arch:
@@ -63,15 +63,15 @@ pkgbase:
     - 'konsole: terminal panel'
     - 'purpose: share context menu'
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/dolphin-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/dolphin-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/dolphin-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/dolphin-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 8d73851ba561f81b9aa27bba53157a59d9eeaa548fd82f0c9c2167b5a7c4a65d
+    - 9183717f72c2a937fead2a5819b5d6f400c38b1345e73fa389a456d20d586a16
     - SKIP
 pkgname:
   - name: dolphin
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
