@@ -3,7 +3,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=kmail
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='KDE mail client'
 arch=(x86_64)
@@ -18,7 +18,6 @@ depends=(akonadi
          gpgmepp
          kbookmarks
          kcalendarcore
-         kcalutils
          kcmutils
          kcodecs
          kcolorscheme
@@ -80,7 +79,7 @@ optdepends=('kdepim-addons: additional plugins'
 groups=(kde-applications
         kde-pim)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('b67d3d47ab772a28916a1633302e0901ced65d36638a5806cf0c7134b6570436'
+sha256sums=('7e69ccdafa386724de90a6e2162dea247989f6bbbb3462869ce16a42a86a6a76'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
