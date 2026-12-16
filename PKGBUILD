@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=libkdegames
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Common code and data for many KDE games'
 url='https://www.kde.org/'
@@ -32,7 +32,7 @@ depends=(glibc
 makedepends=(extra-cmake-modules
              svgcleaner)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('a543fe657621366b4cd9da7cba56a1844f66f8c9cc9fb616f08f0c5513f33d1a'
+sha256sums=('2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
