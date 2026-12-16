@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kreversi
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A simple one player strategy game played against the computer'
 url='https://apps.kde.org/kreversi/'
@@ -32,7 +32,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-games)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('c8be16b49c5fc701f8977fc180ce50c81f51bc7c5cc26815dcc215eaf1b2c532'
+sha256sums=('cd9d7b4ea446eb92f3d848649dae2b1311fa417bb011855aeaca846666038e92'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
