@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kongress
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Companion application for conferences'
 url='https://apps.kde.org/kongress/'
@@ -31,7 +31,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-utilities)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('a09ea88fb3451c1853ba78e814410f5c113183b328cf51de5401c71fd78adcdc'
+sha256sums=('f36c9a7a477e92ef6fb9ced493cb8bf73117a0b8a80a2bb9711831b775c09853'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
