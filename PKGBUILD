@@ -3,7 +3,7 @@
 # Contributor: Sam Burgos <santiago.burgos1089@gmail.com>
 
 pkgname=lightdm-slick-greeter
-pkgver=2.2.12
+pkgver=2.2.14
 pkgrel=1
 pkgdesc='A slick-looking LightDM greeter'
 arch=('x86_64')
@@ -14,8 +14,8 @@ depends=('cairo' 'freetype2' 'gtk3' 'libcanberra' 'libxext' 'lightdm' 'pixman'
 optdepends=('numlockx: enable numerical keypad on supported keyboard')
 makedepends=('vala' 'meson')
 source=("${pkgname}-${pkgver}.tar.gz::$url/archive/${pkgver}.tar.gz")
-sha512sums=('29e9bea0b661ea22d93f1a055f6ca7e3ae264a6b7c5c948a53ba74e881161d2454d0a9f21e0b8e20edd40527938b49b645969741aa86c5d3e8282e32f7c1fde4')
-b2sums=('55bc6029f91527c5280581b21267eb86db91000e6eaf40f9c387a9aaefe4cb350e1ddcd774c84527d7baa5982109250184f2c0af88a59a2bee41773a29382da9')
+sha512sums=('4b700e01c798f5c80788d4759ea3400edbf8a0f3b8a538e0acd841987d828459effbfbd18b705c051261745950b1922e614b72760aab8f0c9240781cd806ccca')
+b2sums=('cb62488f0da4dc695e88f7d55869e5f0c0eb7e18bd0dd80d7b1e94b830add6d5f464312498fb5e4ff6eb2f1f54e49c84fd5e8de9668beef449ff281daead405b')
 
 build() {
 	cd slick-greeter-${pkgver}
