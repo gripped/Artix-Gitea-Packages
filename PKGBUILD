@@ -1,6 +1,6 @@
 # Maintainer: Cory Sanin <corysanin@artixlinux.org>
 # Contributor: Ronald van Haren <ronald@archlinux.org>
-# Contributor: Antonio Rojas <arojas@archlinux.org>
+# Contributor: Antonio Rojas <arojas@archlinux.org
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 # Contributor: Tobias Powalowski <tpowa@archlinux.org>
 
@@ -52,7 +52,6 @@ depends=(
   libx11
   libxml2
   libxslt
-  llama-cpp
   opencv
   perl
   perl-image-exiftool
@@ -104,7 +103,6 @@ build() {
     -DENABLE_KFILEMETADATASUPPORT=ON \
     -DENABLE_MEDIAPLAYER=ON \
     -DENABLE_AKONADICONTACTSUPPORT=ON \
-    -DENABLE_NLSEARCH_LLAMACPP=ON \
     -DENABLE_APPSTYLES=ON
   cmake --build build
 }
