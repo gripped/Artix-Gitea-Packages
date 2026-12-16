@@ -1,0 +1,24 @@
+---
+version: 1.3.2-2
+pkgbase:
+  name: cereal
+  pkgdesc: C++11 library for serialization
+  pkgver: 1.3.2
+  pkgrel: 2
+  url: https://github.com/USCiLab/cereal
+  arch:
+    - any
+  license:
+    - BSD
+  makedepends:
+    - boost
+    - cmake
+    - git
+    - ninja
+  source:
+    - git+https://github.com/USCiLab/cereal.git#tag=ebef1e929807629befafbb2918ea1a08c7194554
+  sha256sums:
+    - SKIP
+pkgname:
+  - name: cereal
+# generated with artixpkg 0.40.1-1-any
