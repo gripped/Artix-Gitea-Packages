@@ -3,8 +3,8 @@
 # Contributor: Gordian Edenhofer <gordian.edenhofer[at]yahoo[dot]de>
 
 pkgname=certbot
-pkgver=5.11.0
-pkgrel=2
+pkgver=5.12.0
+pkgrel=1
 pkgdesc='An ACME client'
 arch=(any)
 license=(Apache-2.0)
@@ -51,9 +51,9 @@ source=(
   "$_repo::git+https://github.com/certbot/certbot#tag=v$pkgver"
   tmpfiles.conf
 )
-sha512sums=('5e43543691741ce83c563c0bdabcc08c1565762104882e66bc9f9852ec7bd306d404e5dbe549c8c7b33b7f70b551cb0269386bbd6bad395d6337cc0332c9921e'
+sha512sums=('dd08196d8fb1bde2897964bbc79b700b8a451665dbca285757c280c884edc1d346f1172a8d944ecbc5a0b2f4ba0a3a300579fb3444c33cec708ea683f31c1f6e'
             'fbb7bb4591876aeb2e118c3f3fc8ff507b6a3127de0f921c689e1d74c70320b4f2b8bf05b488ec4f714259701f1ac54e64a9f6181475da6bd6d1e3da3a602217')
-b2sums=('07100ada0c7e55a881d85fcf15cd7aec2daaea6d72c756a7787f1b23e14b832cd763e38d569562da1b64f461fffca3220a88f3d3f5c8a46e578846d0b9341300'
+b2sums=('111f7d9f44c4af1940bc09671628d39c38a2729f1a6aacdfe15d83ec560c086277c8b00b01392191d832e68f7597a6a9132e6d827a0bdbf74ff4d5380aa7976c'
         '7d2c26a9953d3b5a899053bdd7bd77051c67abe6480af2bfaaee06f20a399b0b4ccccc0af35cfe9e6d2b1fc833dbff928ba46771a9127720073dda29aef9a2e0')
 
 build() {
