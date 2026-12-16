@@ -4,7 +4,7 @@
 # Contributor: Gustavo alvarez <sl1pkn07@gmail.com>
 
 pkgname=kwave
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A sound editor'
 arch=(x86_64)
@@ -15,7 +15,6 @@ depends=(alsa-lib
          flac
          fftw
          glibc
-         id3lib
          karchive
          kcompletion
          kconfig
@@ -37,17 +36,17 @@ depends=(alsa-lib
          libstdc++
          libvorbis
          qt6-base
-         qt6-multimedia)
+         qt6-multimedia
+         taglib)
 makedepends=(doxygen
              extra-cmake-modules
              kdoctools
-             librsvg
              opus)
 optdepends=('opus: OGG plugin')
 groups=(kde-applications
         kde-multimedia)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('8eca30668b13c8331721d4e9cf619b3bb1def5caf461944244abf8c25eb5fd6a'
+sha256sums=('44d4f366af005f87f92e5c848457a3484a075cc103b41b7b7c2517885369afc6'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
