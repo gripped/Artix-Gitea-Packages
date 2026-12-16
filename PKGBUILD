@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kgeography
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Geography Trainer'
 url='https://apps.kde.org/kgeography/'
@@ -27,7 +27,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-education)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('5faa0579ef7cb908c202fc732ff66250f111abe8439dea5390639385f8ce85f0'
+sha256sums=('27b0c06d1c935566a4026a81f3765efc0fdec0ba13a1e8da6279d002c8c57d27'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
