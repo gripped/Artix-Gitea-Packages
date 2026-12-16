@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kdenetwork-filesharing
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Properties dialog plugin to share a directory with the local network'
 url='https://apps.kde.org/kdenetwork_filesharing/'
@@ -26,7 +26,7 @@ makedepends=(extra-cmake-modules)
 groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('bb89e807c41fd6dc869f18a2e8f96cd6d39e800eb754e8ee51234e0705928e1d'
+sha256sums=('a25500787d74b28b8503d048413660b1fd0b7a246bd6cbaf21aa773e007ba6e6'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
