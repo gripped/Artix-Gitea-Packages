@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: kblocks
   pkgdesc: The classic falling blocks game
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/kblocks/
   arch:
@@ -33,15 +33,15 @@ pkgbase:
     - qt6-base
     - qt6-svg
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/kblocks-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/kblocks-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/kblocks-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/kblocks-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - ca023188e82ed81370b9bfc2f64e9440ab7fafd93dc0b8c64d744ab68d8ced3b
+    - 37f4b22451777e4983f698b5c2dc0c0b81b536632e9874894dfd6ecd8d6b347e
     - SKIP
 pkgname:
   - name: kblocks
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
