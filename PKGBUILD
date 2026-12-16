@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=francis
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Track your time'
 url='https://apps.kde.org/francis/'
@@ -24,7 +24,7 @@ makedepends=(extra-cmake-modules)
 groups=(kde-applications
         kde-utilities)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('8335b771df6d0e4e54f5bf6d0a53ecffe8acadd1d2539280956e1db102a5fa75'
+sha256sums=('ea48f039a5ffa1f809b6b0625af9470ddf66507dfae38cb5931ef35b62780fcb'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
