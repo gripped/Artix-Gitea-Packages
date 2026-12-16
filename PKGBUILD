@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=pimcommon
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Common libraries for KDE PIM'
 arch=(x86_64)
@@ -37,7 +37,7 @@ depends=(akonadi
 makedepends=(extra-cmake-modules
              qt6-tools)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('76c76b6781779d9740eb39c283e71797a8bbf1e1c314e07d50019fcfa106d2ec'
+sha256sums=('6dd750e8d0241a1b8469bb56b7c19be33d744cb746320acaf7a23a8d1b54bf51'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
