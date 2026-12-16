@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: alligator
   pkgdesc: Kirigami-based RSS reader
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/alligator/
   arch:
@@ -19,10 +19,8 @@ pkgbase:
     - python
   depends:
     - glibc
-    - kcolorscheme
     - kconfig
     - kcoreaddons
-    - kcrash
     - ki18n
     - kirigami
     - kirigami-addons
@@ -33,15 +31,15 @@ pkgbase:
     - qt6-declarative
     - syndication
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/alligator-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/alligator-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/alligator-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/alligator-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - a8bdd269ad9620f3107c0db2ba8046fcb0d7bf0f52501a6583f4e60f58b8e95a
+    - 627bff2abcd31c36ae90cdf65f45ebcf0bac648d37d878025a2c1a086446dbc0
     - SKIP
 pkgname:
   - name: alligator
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
