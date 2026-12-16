@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=merkuro
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Application suite designed to handle emails, calendars, contacts and tasks'
 arch=(x86_64)
@@ -21,13 +21,11 @@ depends=(akonadi
          kconfigwidgets
          kcontacts
          kcoreaddons
-         kcrash
          kdbusaddons
          kdeclarative
          kdepim-runtime
          kholidays
          ki18n
-         kiconthemes
          kidentitymanagement
          kio
          kirigami
@@ -50,6 +48,7 @@ depends=(akonadi
          mimetreeparser
          pimcommon
          prison
+         purpose
          qqc2-desktop-style 
          qt6-5compat
          qt6-base
@@ -62,7 +61,7 @@ replaces=(kalendar)
 groups=(kde-applications
         kde-pim)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('a32e7fff37d16e200ab05146a6256e5ac0bfef9a1dce4b9b40f377c7c30b73a0'
+sha256sums=('f970ecd3221b70de7bfa56cbefcfb21b4987110f0a457de532263310d629d116'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
