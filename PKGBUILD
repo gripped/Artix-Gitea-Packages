@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kalm
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Kalm can teach you different breathing techniques'
 url='https://apps.kde.org/kalm/'
@@ -24,7 +24,7 @@ makedepends=(extra-cmake-modules)
 groups=(kde-applications
         kde-utilities)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('0ce0d27288157e6e1aa36c9ae2b05e427111a7230cc5a64726d5d1f8ad59beb0'
+sha256sums=('87bd68ab1fd7d81a493aff58bf99d0c4ccc2567408f734af9a9d19e975a63f79'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
