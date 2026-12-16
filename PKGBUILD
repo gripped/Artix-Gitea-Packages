@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=calendarsupport
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Calendar support library'
 arch=(x86_64)
@@ -11,25 +11,27 @@ license=(LGPL-2.0-or-later)
 depends=(akonadi
          akonadi-calendar
          glibc
+         grantleetheme
          kcalendarcore
-         kcalutils
          kcodecs
          kconfig
          kcoreaddons
          kguiaddons
          kholidays
          ki18n
+         kiconthemes
          kidentitymanagement
          kio
          kmime
          kservice
+         ktexttemplate
          kwidgetsaddons
          libgcc
          libstdc++
          qt6-base)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('a7d811f14c84a1a736cdfe7dbd9c18a14cd4a44c4a8cfcf72ff84dfbb476706f'
+sha256sums=('be7b54353f7df5e96da344d88b50f1889c8a75a7fbbeddf9c46ec6a49e5d8dab'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>

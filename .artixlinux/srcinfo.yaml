@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: calendarsupport
   pkgdesc: Calendar support library
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://kontact.kde.org
   arch:
@@ -16,32 +16,34 @@ pkgbase:
     - akonadi
     - akonadi-calendar
     - glibc
+    - grantleetheme
     - kcalendarcore
-    - kcalutils
     - kcodecs
     - kconfig
     - kcoreaddons
     - kguiaddons
     - kholidays
     - ki18n
+    - kiconthemes
     - kidentitymanagement
     - kio
     - kmime
     - kservice
+    - ktexttemplate
     - kwidgetsaddons
     - libgcc
     - libstdc++
     - qt6-base
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/calendarsupport-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/calendarsupport-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/calendarsupport-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/calendarsupport-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - a7d811f14c84a1a736cdfe7dbd9c18a14cd4a44c4a8cfcf72ff84dfbb476706f
+    - be7b54353f7df5e96da344d88b50f1889c8a75a7fbbeddf9c46ec6a49e5d8dab
     - SKIP
 pkgname:
   - name: calendarsupport
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
