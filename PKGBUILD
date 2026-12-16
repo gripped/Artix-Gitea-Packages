@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=kate
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 arch=(x86_64)
 license=(GPL-2.0-or-later LGPL-2.0-or-later)
@@ -59,6 +59,7 @@ optdepends=('bash-language-server: Bash LSP support'
             'shellcheck: Bash linting'
             'texlab: LaTeX LSP support'
             'tinymist: Typst LSP support'
+            'ty: Python LSP support'
             'typescript-language-server: JavaScript LSP support'
             'vscode-css-languageserver: CSS LSP support'
             'vscode-html-languageserver: HTML LSP support'
@@ -73,7 +74,7 @@ conflicts=(kwrite)
 provides=(kwrite)
 replaces=(kwrite)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('e929ad9dd8aeebb9c6269dbde523b80a7aeedb853855eb326e28fc3f9e6d71c2'
+sha256sums=('960f769992343107917b85f73513ac3e1701928014532faa50b6085436ec5e0b'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
