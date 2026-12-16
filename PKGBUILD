@@ -5,7 +5,7 @@
 # Contributor: Panagiotis Papadopoulos <pano_90 AT gmx DOT net>
 
 pkgname=kamoso
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A webcam recorder from KDE community'
 url='https://apps.kde.org/kamoso/'
@@ -38,7 +38,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-multimedia)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('624187492dd4ca1fae17d5e48681b3b3ad3bab1be92a010cd2cf74b386f8e5e9'
+sha256sums=('d18c7bf67016a8dbeb399d6819d995283e6114b7ea0c2fb5b3c2d30ddc3a442f'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
