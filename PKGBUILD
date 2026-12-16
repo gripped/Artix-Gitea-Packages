@@ -3,7 +3,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=krfb
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Desktop Sharing'
 url='https://apps.kde.org/krfb/'
@@ -41,7 +41,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('33d557b274684c3af8193a7ccd9a2096f5853ceef899f5ee2620b2030f32807b'
+sha256sums=('a3ed6b386ee164aaa76924c04498ec1527e28bc4c3492b0bde56192cc36f7d55'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
