@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: knights
   pkgdesc: Chess board by KDE with XBoard protocol support
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/knights/
   arch:
@@ -39,15 +39,15 @@ pkgbase:
   optdepends:
     - 'gnuchess: for playing against the computer'
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/knights-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/knights-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/knights-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/knights-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - ee5f47c349b3418379ef702947dcb4a24ceb74047819b038b45eb87cb572cb1f
+    - a9f76a81b26f3427d8e2c6883c96b18e2ae975fee7b1eb56f2f7bdcd1734e76e
     - SKIP
 pkgname:
   - name: knights
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
