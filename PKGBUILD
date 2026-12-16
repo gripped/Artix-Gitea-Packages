@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=eventviews
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Library for creating events'
 arch=(x86_64)
@@ -13,7 +13,6 @@ depends=(akonadi
          calendarsupport
          glibc
          kcalendarcore
-         kcalutils
          kcodecs
          kcolorscheme
          kcompletion
@@ -34,7 +33,7 @@ depends=(akonadi
          qt6-base)
 makedepends=(extra-cmake-modules)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('b318ad59e4f784f62f89a4b0acd29f9bbe0c4ee00afb43b2a5a0d0c070970fa7'
+sha256sums=('e5241f6421a0b88b97ebd1dc77c0a0d96e2f452f38bc1ca26a2ac2691c38878e'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
