@@ -1,9 +1,9 @@
 ---
-version: 1.4.363.0-1
+version: 1.4.370.0-1
 pkgbase:
   name: volk
   pkgdesc: Meta loader for Vulkan API
-  pkgver: 1.4.363.0
+  pkgver: 1.4.370.0
   pkgrel: 1
   url: https://github.com/zeux/volk
   arch:
@@ -20,9 +20,9 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - git+https://github.com/zeux/volk#tag=vulkan-sdk-1.4.363.0
+    - git+https://github.com/zeux/volk#tag=vulkan-sdk-1.4.370.0
   b2sums:
-    - 27bfc731de561dc4e8eeb683a175d581fa017789dc19e9a8b69063fbb2c428b88ad661616ea6214d2d8a2cb91db2aec4a2e43e44813f037e9f859eb009a43d69
+    - 9c9d452a63b388e2b82a6bfe76eac03983f8f4cec365b6132f1e2c0725f8b8d9ae3df30c3f986e9b39529ca9788ba6049f7c908d025fa7d33498831ea59b706e
 pkgname:
   - name: volk
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

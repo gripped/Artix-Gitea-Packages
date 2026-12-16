@@ -3,7 +3,7 @@
 # Maintainer: Robin Candau <antiz@archlinux.org>
 
 pkgname=volk
-pkgver=1.4.363.0
+pkgver=1.4.370.0
 pkgrel=1
 pkgdesc="Meta loader for Vulkan API"
 url="https://github.com/zeux/volk"
@@ -21,7 +21,7 @@ options=(
   !lto
 )
 source=("git+$url#tag=vulkan-sdk-$pkgver")
-b2sums=('27bfc731de561dc4e8eeb683a175d581fa017789dc19e9a8b69063fbb2c428b88ad661616ea6214d2d8a2cb91db2aec4a2e43e44813f037e9f859eb009a43d69')
+b2sums=('9c9d452a63b388e2b82a6bfe76eac03983f8f4cec365b6132f1e2c0725f8b8d9ae3df30c3f986e9b39529ca9788ba6049f7c908d025fa7d33498831ea59b706e')
 
 build() {
   local cmake_options=(
