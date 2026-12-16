@@ -9,7 +9,7 @@
 
 pkgbase=cloud-init
 pkgname=(cloud-init cloud-init-openrc)
-pkgver=26.2
+pkgver=26.2.1
 pkgrel=1
 pkgdesc="Cloud instance initialization"
 arch=(any)
@@ -63,9 +63,9 @@ source=(
   "$pkgbase-$pkgver.tar.gz::$_url/archive/refs/tags/$pkgver.tar.gz"
   "$pkgbase-25.3-skip_openrc_check.patch"
 )
-sha512sums=('8826c2fba9ef4125121792390314a1b151ea9e004ad2db11a030881b99754884eb14c158eb497cf4c311e3b8cb5161ea5d9906838719666216f4a6430c9e18f4'
+sha512sums=('8524f416d1a5fe7316c5928d8e13847e3b8784bb2dec34a0a1548df01490d678a5d5c83f6c0367383a1686ed1952ed4b4301d2c11cba9eb7c83032c8b59e392e'
             '64a49d8359fe7d51a5cf8449abab792b00d1bc910ab7928201af6f2fec87486a3658ee6d06e13c789b40618428bf209be56cd5c79dbdf3736f99ef85db08783c')
-b2sums=('4efb181700014b906b12e39b47a9d64efea7871ad5fc6176cb3709b6c6523c1175fdaea36f6e91fc03abe405dce6fb27e9151e6d5520da5cba7bcbb1914c2cc6'
+b2sums=('01bc1236c51376e6d423dcf9a1380f700adcac1d70ad1c52785235a3058e27d7bf3732d5f5a5130beb081f9dd2bf1f7d33213a5513fc274c99c8df5d9bfe939d'
         'b4805b7842bae79105d8963776f635067d4b0c9aab5a5c9ac311f6d754082923f2ab1faa9a867e4bcbc91923d0512d38f21527712a5b25b3ad431a189ca60c07')
 
 _pick() {
