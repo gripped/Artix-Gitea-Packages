@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=neochat
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='A client for matrix, the decentralized communication protocol'
 url='https://apps.kde.org/neochat/'
@@ -21,6 +21,7 @@ depends=(cmark
          kio
          kirigami
          kirigami-addons
+         kirigami-app-components
          kitemmodels
          knotifications
          kquickcharts
@@ -50,7 +51,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-network)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('0858891f64116ec25883158b94233eb0fa3c7449640340868ecfbf4205555c81'
+sha256sums=('61fc4dbcb9334dc34629b2cc4b2b17cbef6d321f694d069c6e6d858a505afbe0'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
