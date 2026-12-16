@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kosmindoormap
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=2
 pkgdesc='OSM multi-floor indoor map renderer'
 arch=(x86_64)
@@ -27,7 +27,7 @@ makedepends=(extra-cmake-modules
 optdepends=('kcontacts: QML bindings'
             'qt6-declarative: QML bindings')
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('70f8453cee761778c2cd70a1de1899e797fe9947a616a3c66a2806d2a4e10711'
+sha256sums=('24fd619a242e1461cfabe55732a28ce74e4baa2efe5ed85ce0273459719ab1a8'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
