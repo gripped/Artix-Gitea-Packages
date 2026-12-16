@@ -3,7 +3,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=pim-sieve-editor
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Mail sieve editor'
 arch=(x86_64)
@@ -35,7 +35,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-pim)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('aa2c7b84da770799804e2dc80863af2017d92ff243cbccc0704c66bacd5810d8'
+sha256sums=('d41562977e1786b16b74aa5820ad5a46376e0b09d4bb574c347704a2ea14f721'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
