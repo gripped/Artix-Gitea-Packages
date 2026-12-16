@@ -1,10 +1,10 @@
 ---
-version: 0.9.0-1
+version: 0.9.0-2
 pkgbase:
   name: refine
   pkgdesc: Tweak various aspects of GNOME
   pkgver: 0.9.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://tesk.page/refine/
   arch:
     - any
@@ -33,4 +33,4 @@ pkgbase:
     - 1b80ba15f015c6f02376448475ab072d143a424f3e77a00731530f287aa942f58217b43fc6dfbb1f6beacf71ea4aba46f38f102afe707faf34ac96258ef85f43
 pkgname:
   - name: refine
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
