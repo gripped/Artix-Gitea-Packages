@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=kleopatra
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc='Certificate Manager and Unified Crypto GUI'
 arch=(x86_64)
@@ -41,7 +41,7 @@ makedepends=(extra-cmake-modules
 groups=(kde-applications
         kde-pim)
 source=(https://download.kde.org/stable/release-service/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('6900d058f29fb395ea6e637f8d60557036bdad7e3dc387b39a80bfeab9ac38b4'
+sha256sums=('cbfed0c4b9bdbb3751a5449f61ef16c72f69a2718f6a427e3d4fa62de87ac405'
             'SKIP')
 validpgpkeys=(CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7  # Albert Astals Cid <aacid@kde.org>
               F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87  # Christoph Feck <cfeck@kde.org>
