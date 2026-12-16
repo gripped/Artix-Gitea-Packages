@@ -6,10 +6,13 @@ path = [
     "README.md",
     "keys/**",
     ".SRCINFO",
+    ".gitignore",
     ".nvchecker.toml",
     "*.install",
     "*.sysusers",
+    "*sysusers.conf",
     "*.tmpfiles",
+    "*tmpfiles.conf",
     "*.logrotate",
     "*.pam",
     "*.service",
@@ -24,6 +27,7 @@ SPDX-License-Identifier = "0BSD"
 [[annotations]]
 path = [
     "0001-virtinst-cloudinit-include-empty-meta-data-file.patch",
+    "virt-manager-fix-hidpi-scale.patch",
 ]
 SPDX-FileCopyrightText = "virt-manager contributors"
 SPDX-License-Identifier = "GPL-2.0-only"
