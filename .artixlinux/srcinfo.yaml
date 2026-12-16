@@ -1,9 +1,9 @@
 ---
-version: 26.08.3-1
+version: 26.12.0-1
 pkgbase:
   name: yakuake
   pkgdesc: A drop-down terminal emulator based on KDE konsole technology
-  pkgver: 26.08.3
+  pkgver: 26.12.0
   pkgrel: 1
   url: https://apps.kde.org/yakuake/
   arch:
@@ -45,15 +45,15 @@ pkgbase:
     - qt6-base
     - wayland
   source:
-    - https://download.kde.org/stable/release-service/26.08.3/src/yakuake-26.08.3.tar.xz
-    - https://download.kde.org/stable/release-service/26.08.3/src/yakuake-26.08.3.tar.xz.sig
+    - https://download.kde.org/stable/release-service/26.12.0/src/yakuake-26.12.0.tar.xz
+    - https://download.kde.org/stable/release-service/26.12.0/src/yakuake-26.12.0.tar.xz.sig
   validpgpkeys:
     - CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7
     - F23275E4BF10AFC1DF6914A6DBD2CE893E2D1C87
     - D81C0CB38EB725EF6691C385BB463350D6EF31EF
   sha256sums:
-    - 16e0ef03e8484b2841b6162509b3a0002c9bd2cdb86b9c4973e46b11c1aec44d
+    - e55fc56248e1c0cc86d66a4bc19028bb3561294aca0f4bcbb0dc61924688e157
     - SKIP
 pkgname:
   - name: yakuake
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
