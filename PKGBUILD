@@ -3,7 +3,7 @@
 
 _name=google-auth-oauthlib
 pkgname=python-"${_name}"
-pkgver=1.5.0
+pkgver=1.6.0
 pkgrel=1
 pkgdesc="oauthlib integration for Google auth."
 url="http://google-auth-oauthlib.readthedocs.io/en/latest/"
@@ -14,7 +14,7 @@ optdepends=('python-click')
 license=('Apache-2.0')
 arch=('any')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/googleapis/google-cloud-python/archive/refs/tags/${_name}-v${pkgver}.tar.gz")
-sha256sums=('be7ef79df515911101feb5dd0b4f5f6926a9de7eba3c165b075cc4b781ab9939')
+sha256sums=('667d663c05b8309949a1f330ec356a37db69a32371a700a843060976fc86b32b')
 
 build() {
     cd "google-cloud-python-${_name}-v${pkgver}/packages/${_name}"
