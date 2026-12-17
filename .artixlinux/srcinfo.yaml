@@ -1,0 +1,33 @@
+---
+version: 5.18.0-1
+pkgbase:
+  name: libcrypto-awslc
+  pkgdesc: General-purpose cryptographic library maintained by the AWS Cryptography team
+  pkgver: 5.18.0
+  pkgrel: 1
+  url: https://github.com/aws/aws-lc
+  arch:
+    - x86_64
+  license:
+    - Apache-2.0 OR ISC
+  makedepends:
+    - cmake
+    - go
+    - libunwind
+    - ninja
+    - perl
+    - rust-bindgen
+  depends:
+    - glibc
+  provides:
+    - aws-lc
+    - libcrypto-awslc.so
+  source:
+    - aws-lc-5.18.0.tar.gz::https://github.com/aws/aws-lc/archive/refs/tags/v5.18.0.tar.gz
+  sha256sums:
+    - f42816a0882ad20bf6d510d5fbafc5976840aa1e6127736d2907ee41b0d06f13
+  b2sums:
+    - 1410c42fa8ded1f0972ab7bbe32819ec8536e559cdbfda22f85b5f78e1c7023fef13b51e28b6f5287b0e9d1c8b553bc277b01b715015b8b9b4ee0003956f2015
+pkgname:
+  - name: libcrypto-awslc
+# generated with artixpkg 0.40.1-1-any
