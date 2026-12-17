@@ -2,7 +2,7 @@
 # Contributor: Eli Schwartz <eschwartz@archlinux.org>
 
 pkgname=python-pam
-pkgver=2.1.1
+pkgver=2.1.2
 pkgrel=1
 pkgdesc='Pure Python interface to the Pluggable Authentication Modules system'
 arch=(any)
@@ -17,8 +17,8 @@ makedepends=(
 )
 checkdepends=(python-pytest)
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('39a32fbf04b373c0d62af20a80e277ba076aee9b8d80c85ea9a90a8cdc4d03049aa08e79b760fe9c752b4284354595cbf493c590b20e232b19806d5b40ad01bf')
-b2sums=('e5b834c6e2d24ec1b60a75c6a0ca43acea81f5e56cdb3cd9503230772f1c7365541736a7e5a81c77bdff077064f89ef89d5bc94521d1b4f29448242edcb1f0dc')
+sha512sums=('fa20d6f9942180355be032623d8ecaf6ec12ada389537eadb9ea755e3f829c0ad19c9117e9a1fb52c4ab7cbd9c541cec605bfac02d21ec6c2e9c7f90ff9777e4')
+b2sums=('77bc2cb74690b972bd1ab0770735dbc8102d6bd400475a993c4fcf8efd2f4599952062fa94a956ecaaa56d612d36b5e4fa6dfd5f5fac4c9619f958e1b88e3f5e')
 
 build() {
   cd "$pkgname"
