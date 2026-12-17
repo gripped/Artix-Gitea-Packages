@@ -2,8 +2,8 @@
 # Maintainer: Mantas M. <grawity@gmail.com>
 
 pkgname=sssd
-pkgver=2.13.1
-pkgrel=2
+pkgver=2.13.2
+pkgrel=1
 pkgdesc="System Security Services Daemon"
 arch=('x86_64')
 url="https://github.com/SSSD/sssd"
@@ -48,7 +48,7 @@ install=sssd.install
 backup=('etc/logrotate.d/sssd')
 source=("https://github.com/SSSD/$pkgname/releases/download/$pkgver/$pkgname-$pkgver.tar.gz"{,.asc}
         "sssd-perms.tmpfile")
-sha512sums=('c1c00ada7e95bee7dceb55210643cc50c60ad6a930ef1662bf27cb641df0bace8e9f99d2ea9d2cae1681e3221d3bb1ad1635850593e0a87d8b2eb9826b67d574'
+sha512sums=('9fb2a1baa158993345929664bbda7bb67c0f17831e8848ed7b145e4dc7c7b5c5eb786de11cbb97d34494a5195c11ee5a952fdb6fdaa3b5f9a8cc74e66ed57eca'
             'SKIP'
             '21646ea5900340c1b0a69c79fc72b0d3e360d56e04dc0daf7947024a420d214a931365e684e8f7cfd37c959327e6909ad4c0d6c3a8186153bca870f508dad486')
 validpgpkeys=('C13CD07FFB2DB1408E457A3CD3D21B2910CF6759')
@@ -104,7 +104,7 @@ build() {
 
 check() {
   cd "$srcdir/$pkgname-$pkgver"
-  make check || :
+  make check
 }
 
 package() {
