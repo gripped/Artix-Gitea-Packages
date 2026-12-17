@@ -1,25 +1,23 @@
 ---
-version: 8.2-2
+version: 8.3.1-1
 pkgbase:
   name: python-qrcode
   pkgdesc: Python library to generate QR codes
-  pkgver: 8.2
-  pkgrel: 2
+  pkgver: 8.3.1
+  pkgrel: 1
   url: https://github.com/lincolnloop/python-qrcode
   arch:
     - any
   license:
     - BSD-3-Clause
   checkdepends:
-    - python-importlib-metadata
     - python-pillow
     - python-pypng
     - python-pytest
-    - python-pytest-mock
   makedepends:
+    - git
     - python-build
     - python-installer
-    - python-wheel
     - python-poetry-core
   depends:
     - python
@@ -27,9 +25,9 @@ pkgbase:
     - 'python-pillow: faster but not python native backend'
     - 'python-pypng: png support'
   source:
-    - https://files.pythonhosted.org/packages/source/q/qrcode/qrcode-8.2.tar.gz
+    - git+https://github.com/lincolnloop/python-qrcode.git#tag=v8.3.1
   sha512sums:
-    - 79a783d49872c13fb4ca71cfb9d4892f9d9c1c04035f2afe312ad1bf7c94d00994457749ed1924eb0ca67e3060e89404ffd908563f464137e5e0c78164d8af72
+    - 9c46ec4bf8f9125952a822debf9858db2f94d5aa386d660acfa3933cf76439c10c4828fc941ebde4429f3451424d5070910d51159077e3df5151689c1e145f52
 pkgname:
   - name: python-qrcode
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any

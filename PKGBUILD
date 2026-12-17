@@ -5,9 +5,8 @@
 # Contributor: Francois Boulogne <fboulogne at april dot org>
 
 pkgname=python-qrcode
-_pkgname=${pkgname#python-}
-pkgver=8.2
-pkgrel=2
+pkgver=8.3.1
+pkgrel=1
 pkgdesc='Python library to generate QR codes'
 arch=(any)
 url="https://github.com/lincolnloop/$pkgname"
@@ -15,34 +14,28 @@ license=(BSD-3-Clause)
 depends=(python)
 optdepends=('python-pillow: faster but not python native backend'
             'python-pypng: png support')
-makedepends=(python-{build,installer,wheel}
+makedepends=(git python-{build,installer}
              python-poetry-core)
-checkdepends=(python-importlib-metadata
-              python-pillow
+checkdepends=(python-pillow
               python-pypng
-              python-pytest
-              python-pytest-mock)
-_archive="$_pkgname-$pkgver"
-source=("https://files.pythonhosted.org/packages/source/${_pkgname::1}/$_pkgname/$_archive.tar.gz")
-sha512sums=('79a783d49872c13fb4ca71cfb9d4892f9d9c1c04035f2afe312ad1bf7c94d00994457749ed1924eb0ca67e3060e89404ffd908563f464137e5e0c78164d8af72')
+              python-pytest)
+source=("git+$url.git#tag=v$pkgver")
+sha512sums=('9c46ec4bf8f9125952a822debf9858db2f94d5aa386d660acfa3933cf76439c10c4828fc941ebde4429f3451424d5070910d51159077e3df5151689c1e145f52')
 
 build() {
-	cd "$_archive"
+	cd "$pkgname"
 	python -m build -wn
 }
 
 check() {
-	cd "$_archive"
-	export PYTHONPATH="$PWD"
-	local deselected=(
-		# assumes access to dev tooling
-		qrcode/tests/test_script.py
-	)
-	pytest ${deselected[@]/#/--deselect }
+	cd "$pkgname"
+	python -m venv --system-site-packages --without-pip "$srcdir/test-env"
+	"$srcdir/test-env/bin/python" -m installer dist/*.whl
+	"$srcdir/test-env/bin/python" -m pytest
 }
 
 package() {
-	cd "$_archive"
+	cd "$pkgname"
 	python -m installer -d "$pkgdir" dist/*.whl
 	install -Dm0644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE
 }
