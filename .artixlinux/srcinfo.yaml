@@ -1,10 +1,10 @@
 ---
-version: 18.1-2
+version: 18.1-3
 pkgbase:
   name: gdb
   pkgdesc: The GNU Debugger
   pkgver: 18.1
-  pkgrel: 2
+  pkgrel: 3
   url: https://www.gnu.org/software/gdb/
   arch:
     - x86_64
@@ -17,7 +17,6 @@ pkgbase:
     - expat
     - glibc
     - gmp
-    - guile
     - libgcc
     - mpfr
     - ncurses
@@ -53,7 +52,6 @@ pkgname:
       - gdb-common=18.1
       - glibc
       - gmp
-      - guile
       - libelf
       - liblzma.so
       - libmpfr.so
@@ -74,5 +72,4 @@ pkgname:
   - name: gdb-common
     depends:
       - python
-      - guile
-# generated with artixpkg 0.40.1-2-any
+# generated with artixpkg 0.40.1-1-any

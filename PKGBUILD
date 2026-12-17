@@ -9,7 +9,7 @@ pkgbase=gdb
 # of gdb (for arm/avr/...)
 pkgname=(gdb gdb-common)
 pkgver=18.1
-pkgrel=2
+pkgrel=3
 pkgdesc='The GNU Debugger'
 arch=(x86_64)
 url='https://www.gnu.org/software/gdb/'
@@ -20,7 +20,6 @@ makedepends=(
   expat
   glibc
   gmp
-  guile
   libgcc
   mpfr
   ncurses
@@ -61,6 +60,7 @@ build() {
     --enable-languages=all \
     --enable-multilib \
     --enable-interwork \
+    --without-guile \
     --with-system-readline \
     --with-python=/usr/bin/python \
     --with-system-gdbinit=/etc/gdb/gdbinit
@@ -68,7 +68,7 @@ build() {
 }
 
 package_gdb-common() {
-  depends=(python guile)
+  depends=(python)
 
   cd gdb-$pkgver/build
   make -C gdb/data-directory DESTDIR="$pkgdir" install
@@ -84,7 +84,6 @@ package_gdb() {
     gdb-common=$pkgver
     glibc
     gmp
-    guile
     libelf
     liblzma.so
     libmpfr.so
