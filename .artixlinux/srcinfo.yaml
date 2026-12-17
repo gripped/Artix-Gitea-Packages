@@ -36,4 +36,4 @@ pkgbase:
     - SKIP
 pkgname:
   - name: ffmpegthumbs
-# generated with artixpkg 0.40.1-1-any
+# generated with artixpkg 0.38.5-1-any
