@@ -14,7 +14,7 @@ pkgname=(
   'python-opentelemetry-exporter-otlp-proto-grpc'
   'python-opentelemetry-exporter-otlp-proto-http'
 )
-pkgver=1.46.1
+pkgver=1.46.2
 pkgrel=1
 pkgdesc="OpenTelemetry Python API, SDK and exporters"
 arch=('any')
@@ -43,7 +43,7 @@ checkdepends=(
   'python-urllib3'
 )
 source=("git+https://github.com/open-telemetry/opentelemetry-python.git#tag=v$pkgver")
-sha256sums=('5c21704964989142e3f639251a1963609a3be9281c95fd8d1037d2874ccd942e')
+sha256sums=('bf9c32f5f7a59f4fb50b8c423e8c51e75508e75eaacc0ef55b8a96f64367993a')
 
 _components=(
   opentelemetry-api
@@ -58,6 +58,14 @@ _components=(
   exporter/opentelemetry-exporter-otlp-proto-grpc
   exporter/opentelemetry-exporter-otlp-proto-http
 )
+
+prepare() {
+  cd opentelemetry-python
+
+  # Let the gRPC test server use a free port when 4317 is already in use.
+  # https://github.com/open-telemetry/opentelemetry-python/pull/6052
+  git cherry-pick -n 89b5ad72f7547ce8b8f8137d7490052a1e4852c5
+}
 
 build() {
   local component
