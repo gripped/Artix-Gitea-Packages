@@ -9,7 +9,7 @@
 # Contributor: TIanyi Cui <tianyicui@gmail.com>
 
 pkgname=nodejs
-pkgver=26.15.0
+pkgver=26.15.1
 pkgrel=1
 pkgdesc='Evented I/O for V8 javascript ("Current" release)'
 arch=('x86_64')
@@ -44,7 +44,7 @@ makedepends=(
 optdepends=('npm: nodejs package manager')
 source=("git+https://github.com/nodejs/node.git#tag=v$pkgver?signed")
 
-sha512sums=('a4022f3d8a502b0231fd6b9ba4e2460222fb9ee11dd0f677284c966b3c3a7f9dbdebeb9cf08ac8178bc15e6a7ad1648d99fe8d1ccdba4e7007ab06a791bf227d')
+sha512sums=('55767cb4f0f9e0bb4ea4fb801ae331a3cb7c826a93db4901267287f36b510fdc1cf1a4b6f0571e644b63c761bd6c00d7f1619a4e1e3fa0c6f5f680233f7e6d5b')
 validpgpkeys=(
   '8FCCA13FEF1D0C2E91008E09770F7A9A5AE15600' # Michaël Zasso (Targos) <targos@protonmail.com>
   '890C08DB8579162FEE0DF9DB8BEAB4DFCF555EF4' # RafaelGSS <rafael.nunu@hotmail.com>
@@ -53,16 +53,6 @@ validpgpkeys=(
   '5BE8A3F6C8A5C01D106C0AD820B1A390B168D356' # Antoine du Hamel <antoine.duhamel@rosa.be>
   '108F52B48DB57BB0CC439B2997B01419BD92F80A' # Ruy Adorno <ruyadorno@hotmail.com>
 )
-
-prepare() {
-  cd node
-  # Restore child-process inheritance after process.env is reassigned.
-  # https://github.com/nodejs/node/pull/66883
-  git cherry-pick -n 5a89d815457403c0f707f87af4f9cb47507a1cc4
-
-  # Adjust test expectations for OpenSSL 4.x.
-  git cherry-pick -n c61ba86ed02dc0c80c51b9333d3fe9e3e4e2f887
-}
 
 _set_flags() {
   # /usr/lib/libnode.so uses malloc_usable_size, which is incompatible with fortification level 3
@@ -101,29 +91,29 @@ build() {
   make
 }
 
-# check() {
-#   _set_flags
-#   cd node
-#   rm test/parallel/test-http-outgoing-end-cork.js
-#   rm test/parallel/test-http2-client-set-priority.js
-#   rm test/parallel/test-http2-client-unescaped-path.js
-#   rm test/parallel/test-http2-max-invalid-frames.js
-#   rm test/parallel/test-http2-misbehaving-flow-control.js
-#   rm test/parallel/test-http2-misbehaving-flow-control-paused.js
-#   rm test/parallel/test-http2-multi-content-length.js
-#   rm test/parallel/test-http2-priority-event.js
-#   rm test/parallel/test-http2-reset-flood.js
-#   rm test/parallel/test-tls-ocsp-callback.js
-#
-#   # Fails on assert.strictEqual(blockList.check(`${mixed}%${'z'.repeat(200)}`, 'ipv6'), false);
-#   rm test/parallel/test-blocklist.js
-#
-#   # https://github.com/nodejs/node/issues/63914
-#   rm test/parallel/test-snapshot-reproducible.js
-#
-#   # Several REPL tests assume a non-dumb terminal (TERM=dumb makes readline skip line splitting)
-#   env -u TERM make test-only
-# }
+check() {
+  _set_flags
+  cd node
+  rm test/parallel/test-http-outgoing-end-cork.js
+  rm test/parallel/test-http2-client-set-priority.js
+  rm test/parallel/test-http2-client-unescaped-path.js
+  rm test/parallel/test-http2-max-invalid-frames.js
+  rm test/parallel/test-http2-misbehaving-flow-control.js
+  rm test/parallel/test-http2-misbehaving-flow-control-paused.js
+  rm test/parallel/test-http2-multi-content-length.js
+  rm test/parallel/test-http2-priority-event.js
+  rm test/parallel/test-http2-reset-flood.js
+  rm test/parallel/test-tls-ocsp-callback.js
+
+  # Fails on assert.strictEqual(blockList.check(`${mixed}%${'z'.repeat(200)}`, 'ipv6'), false);
+  rm test/parallel/test-blocklist.js
+
+  # https://github.com/nodejs/node/issues/63914
+  rm test/parallel/test-snapshot-reproducible.js
+
+  # Several REPL tests assume a non-dumb terminal (TERM=dumb makes readline skip line splitting)
+  env -u TERM make test-only
+}
 
 package() {
   _set_flags
