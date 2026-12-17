@@ -1,10 +1,10 @@
 ---
-version: 0.6.0-2
+version: 0.6.0-3
 pkgbase:
   name: wf-recorder
   pkgdesc: Screen recorder for wlroots-based compositors such as sway
   pkgver: 0.6.0
-  pkgrel: 2
+  pkgrel: 3
   url: https://github.com/ammen99/wf-recorder
   arch:
     - x86_64
@@ -19,6 +19,7 @@ pkgbase:
     - libavfilter.so
     - libavformat.so
     - libavutil.so
+    - libpipewire-0.3.so
     - libpulse.so
     - libpulse-simple.so
     - libswresample.so
@@ -33,4 +34,4 @@ pkgbase:
     - d151f6163ee2839df0edf5bcafd82f41b88832cae66ddb6673ce54d7b8f680c6
 pkgname:
   - name: wf-recorder
-# generated with artixpkg 0.39-1-any
+# generated with artixpkg 0.40.1-1-any

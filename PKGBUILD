@@ -3,7 +3,7 @@
 
 pkgname=wf-recorder
 pkgver=0.6.0
-pkgrel=2
+pkgrel=3
 pkgdesc="Screen recorder for wlroots-based compositors such as sway"
 arch=("x86_64")
 url="https://github.com/ammen99/wf-recorder"
@@ -14,6 +14,7 @@ depends=(
 	'libavfilter.so'
 	'libavformat.so'
 	'libavutil.so'
+	'libpipewire-0.3.so'
 	'libpulse.so'
 	'libpulse-simple.so'
 	'libswresample.so'
@@ -40,6 +41,7 @@ prepare() {
 build() {
 	meson "$pkgname-$pkgver" build \
 		-Dpulse=enabled \
+		-Dpipewire=enabled \
 		--prefix=/usr \
 		--buildtype=plain
 	ninja -C build
