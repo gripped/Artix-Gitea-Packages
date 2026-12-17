@@ -3,7 +3,7 @@
 # Contributor: Tobias Roettger <toroettg@gmail.com>
 
 pkgname=python-platformdirs
-pkgver=4.14.10
+pkgver=4.15.1
 pkgrel=1
 pkgdesc='A library to determine platform-specific system directories'
 arch=(any)
@@ -18,6 +18,7 @@ makedepends=(
   python-hatch-vcs
   python-hatch-fancy-pypi-readme
   python-python-sbom
+  python-python-sbom-backend
 )
 checkdepends=(
   python-pytest
@@ -26,8 +27,8 @@ checkdepends=(
   python-coverage
 )
 source=("$pkgname::git+$url#tag=$pkgver")
-sha512sums=('65fe37467840c47a7d71f67bbc40abb49b4a074adc55ebb04d79ab754788581953b6282f34736291bffdd97f59e82aa3789358a5c6c4c3fc551ddd03ce6460a4')
-b2sums=('c26872b18f6206571a525395325466eea0b2c961e04c2bc848fcea42205a5eb63c15d31e89e88f0115f0d0bb1f66a363b614cd011e05bb493a995a4e15f2e083')
+sha512sums=('3feaffaf1c16b945e69bbac685b544a3496846610637528a497c23725766da17ca4119e3424872bf510f5ed14e4e02aa9d2fc036845e2d721fb6bc8627b63c9c')
+b2sums=('8442eb96157a6c2c55970953f7bb63ec30f7a17d3aa99ec5309eee51bb8ece94d663330610266076870a881b66133eb746693367903b1b301a305aa12064b358')
 
 build() {
   cd "$pkgname"
