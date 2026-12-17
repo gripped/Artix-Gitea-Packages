@@ -1,10 +1,10 @@
 ---
-version: 3.106-2
+version: 3.107-1
 pkgbase:
   name: perl-template-toolkit
   pkgdesc: Perl template processing system
-  pkgver: 3.106
-  pkgrel: 2
+  pkgver: 3.107
+  pkgrel: 1
   url: https://metacpan.org/release/Template-Toolkit
   arch:
     - x86_64
@@ -13,16 +13,19 @@ pkgbase:
     - GPL-1.0-or-later
   checkdepends:
     - perl-image-info
+    - perl-pod-pom
     - perl-test-leaktrace
+  makedepends:
+    - git
   depends:
     - perl-appconfig
     - perl
   options:
     - '!emptydirs'
   source:
-    - https://cpan.metacpan.org/authors/id/T/TO/TODDR/Template-Toolkit-3.106.tar.gz
+    - git+https://github.com/cpan-authors/Template2.git#tag=v3.107
   sha512sums:
-    - a94bd16aa20050096d3828779dbe9329e5949f516c90cb486ad96024d0b9bc35b97e7fb9206e19ad64a4ccb71485607308fede3fb5e1da2180a55d66cdbc7ca8
+    - bf5139d3861935c71cce21699a3e6075e92916b5912490802c0cb5d8f30da0cbedffb911654be53851e4056791cb8fe94e8c519e566bf6b704701d96d31d4f7d
 pkgname:
   - name: perl-template-toolkit
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
