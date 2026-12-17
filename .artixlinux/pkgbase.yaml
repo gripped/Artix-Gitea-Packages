@@ -1,11 +1,11 @@
 ---
 actions:
-  addRepo: world-goblins
-  removeRepo: null
-  triggersBuild: true
+  addRepo: null
+  removeRepo: world-gremlins
+  triggersBuild: false
   triggersRebuild: false
-  triggersRepoAdd: true
-  triggersRepoRemove: false
+  triggersRepoAdd: false
+  triggersRepoRemove: true
   triggersNoCheck: false
 repos:
   system-goblins:
@@ -30,13 +30,8 @@ repos:
       - marble-qt-26.12.0-2-x86_64.pkg.tar.zst
     debug: []
   world-gremlins:
-    version: 26.12.0-2
-    packages:
-      - marble-26.12.0-2-x86_64.pkg.tar.zst
-      - marble-behaim-26.12.0-2-x86_64.pkg.tar.zst
-      - marble-common-26.12.0-2-x86_64.pkg.tar.zst
-      - marble-maps-26.12.0-2-x86_64.pkg.tar.zst
-      - marble-qt-26.12.0-2-x86_64.pkg.tar.zst
+    version: null
+    packages: []
     debug: []
   world:
     version: 26.08.3-3
