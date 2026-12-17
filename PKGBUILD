@@ -2,7 +2,7 @@
 # Contributor: Jason Hall <cakersq@gmail.com>
 
 pkgname=thin-provisioning-tools
-pkgver=1.3.4
+pkgver=1.3.5
 pkgrel=1
 pkgdesc='Suite of tools for manipulating the metadata of the dm-thin device-mapper target'
 arch=('x86_64')
@@ -13,7 +13,7 @@ depends=('glibc'
          'libudev.so')
 makedepends=('git' 'cargo' 'clang' 'device-mapper')
 source=("git+https://github.com/jthornber/thin-provisioning-tools#tag=v${pkgver}")
-sha256sums=('e5614cfe9065509afb7eb614ccdc5ef3f6a4c0571e3228cffb3d0f1cc664f7d0')
+sha256sums=('a1e2fc86122f5310e544a61320508e2285241d1d9ffff41d3a16c335ae82a7b7')
 
 prepare() {
   cd "${srcdir}/${pkgname}"
