@@ -1,0 +1,32 @@
+---
+version: 1.17.3-1
+pkgbase:
+  name: python-turbohtml
+  pkgdesc: A fast, fully typed HTML toolkit for Python
+  pkgver: 1.17.3
+  pkgrel: 1
+  url: https://turbohtml.readthedocs.io/
+  arch:
+    - x86_64
+  license:
+    - MIT
+  checkdepends:
+    - python-pytest
+    - python-pytest-codspeed
+  makedepends:
+    - git
+    - meson-python
+    - python-build
+    - python-installer
+    - python-python-sbom
+    - python-python-sbom-backend
+  depends:
+    - glibc
+    - python
+  source:
+    - git+https://github.com/tox-dev/turbohtml#tag=1.17.3
+  sha256sums:
+    - 7bcaff04b92a7e01993da4832df85a6abcf04d1795a0b02a614e32dcf059fb13
+pkgname:
+  - name: python-turbohtml
+# generated with artixpkg 0.40.1-1-any

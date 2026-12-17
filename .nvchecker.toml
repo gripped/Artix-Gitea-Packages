@@ -1,0 +1,3 @@
+[python-turbohtml]
+source = "git"
+git = "https://github.com/tox-dev/turbohtml.git"
