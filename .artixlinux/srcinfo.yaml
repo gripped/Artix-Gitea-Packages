@@ -1,9 +1,9 @@
 ---
-version: 2.3.1-1
+version: 2.4.2-1
 pkgbase:
   name: ffmpegthumbnailer
   pkgdesc: Lightweight video thumbnailer that can be used by file managers
-  pkgver: 2.3.1
+  pkgver: 2.4.2
   pkgrel: 1
   url: https://github.com/dirkvdb/ffmpegthumbnailer
   arch:
@@ -18,10 +18,12 @@ pkgbase:
     - libpng
   optdepends:
     - 'gvfs: support for gio uris'
+  provides:
+    - libffmpegthumbnailer.so
   source:
-    - ffmpegthumbnailer-2.3.1.tar.gz::https://github.com/dirkvdb/ffmpegthumbnailer/archive/v2.3.1.tar.gz
+    - ffmpegthumbnailer-2.4.2.tar.gz::https://github.com/dirkvdb/ffmpegthumbnailer/archive/v2.4.2.tar.gz
   sha256sums:
-    - 0691647dc054179c358794c643a0968f796d23c015d02283e6ce2cf4173d2e0a
+    - 56816a9e3f9fc2a86d37cbc970933f826937ddc4e48733748085ca72ffa776d6
 pkgname:
   - name: ffmpegthumbnailer
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.38.5-1-any

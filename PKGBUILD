@@ -1,10 +1,9 @@
-# Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: George Hu <integral@archlinux.org>
+# Maintainer: George Hu <integral@archlinux.org>
 # Contributor: Ronald van Haren <ronald.archlinux.org>
 # Contributor: boromil@gmail.com
 
 pkgname=ffmpegthumbnailer
-pkgver=2.3.1
+pkgver=2.4.2
 pkgrel=1
 pkgdesc="Lightweight video thumbnailer that can be used by file managers"
 url="https://github.com/dirkvdb/ffmpegthumbnailer"
@@ -13,8 +12,9 @@ arch=('x86_64')
 depends=('ffmpeg' 'libjpeg-turbo' 'libpng')
 makedepends=('cmake')
 optdepends=('gvfs: support for gio uris')
+provides=("lib${pkgname}.so")
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/v${pkgver}.tar.gz")
-sha256sums=('0691647dc054179c358794c643a0968f796d23c015d02283e6ce2cf4173d2e0a')
+sha256sums=('56816a9e3f9fc2a86d37cbc970933f826937ddc4e48733748085ca72ffa776d6')
 
 build() {
 	cmake -B build \
