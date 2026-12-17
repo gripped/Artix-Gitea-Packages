@@ -5,7 +5,7 @@
 # Contributor: Pierre Gueth <pierre.gueth@gmail.com>
 
 pkgname=python-redis
-pkgver=8.2.0
+pkgver=8.2.1
 pkgrel=1
 pkgdesc='The Python interface to the Redis key-value store'
 arch=(any)
@@ -39,8 +39,8 @@ optdepends=(
   'python-requests: OCSP certificate validation'
 )
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('88b3bc0dbd4d3f67d9086ca668e1830e485912af1679c6f1dd63c4c5459a87b4ee5ededd72d3598145128da6c5799c52c767faf8b6f62b9b8c319c8f862ffaa4')
-b2sums=('89548020dccb42f3f9c3b085b2cbd1bb6c2bc48a9503021f952e876b110429c248c13f65c5d3f5f221a31a7304d1a66befebe245c45d721fb0e3e3850cebe8b7')
+sha512sums=('88ba3f3a6145b4e2973d07f14b2aa61a586a99612c9b9d8661c8ecdf2fb486beef93b82f49e6350488da6aae2392c0adc89bf7514a0b5e49b5be4940f07c77e2')
+b2sums=('64bd5f56977e122a44b7b29a0e781cc1a75d0f50bd36526765f7dabfa84b7d08a47ffd21a082deb60550d91de2e47521edf7fbe20bf004fea8590ad7731a34a9')
 
 prepare() {
   cd "$pkgname"
