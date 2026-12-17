@@ -3,7 +3,7 @@
 
 _pkgname=MyST-Parser
 pkgname=python-myst-parser
-pkgver=5.1.0
+pkgver=5.2.1
 pkgrel=1
 pkgdesc='An extended commonmark compliant parser, with bridges to docutils/sphinx'
 arch=('any')
@@ -14,7 +14,7 @@ optdepends=('python-linkify-it-py: linkify support')
 makedepends=('python-build' 'python-installer' 'python-flit-core' 'python-wheel')
 checkdepends=('python-beautifulsoup4' 'python-linkify-it-py' 'python-pytest' 'python-pytest-param-files' 'python-pytest-regressions' 'python-sphinx-pytest')
 source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
-sha512sums=('db3c9b2173f0e3ca1c53053c4b5150291436dc50203e6c93660d0b9aafb2e0b27f06765dfb18b1147ec5629ca11a5fcb8b83862783c58099ee214c4d4b9a60a0')
+sha512sums=('71e53a3648f3a93e0ac1fd0096fa3326c8ddd6ce103293d397b7b7cf8770063deb999e2445218868821b24bb9e268af20f37276c6aea26df7ec49982817be34c')
 
 prepare() {
   cd $_pkgname-$pkgver
