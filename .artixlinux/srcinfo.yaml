@@ -1,9 +1,9 @@
 ---
-version: 2.5.10-1
+version: 2.5.11-1
 pkgbase:
   name: php-mongodb
   pkgdesc: MongoDB driver for PHP
-  pkgver: 2.5.10
+  pkgver: 2.5.11
   pkgrel: 1
   url: https://pecl.php.net/package/mongodb
   arch:
@@ -11,14 +11,19 @@ pkgbase:
   license:
     - Apache-2.0
   makedepends:
+    - git
     - php-legacy
     - php
     - re2c
   source:
-    - https://pecl.php.net/get/mongodb-2.5.10.tgz
+    - git+https://github.com/mongodb/mongo-php-driver.git#tag=2.5.11
+    - git+https://github.com/mongodb/mongo-c-driver.git#tag=2.5.10
+    - git+https://github.com/mongodb/libmongocrypt.git#tag=1.21.3
     - mongodb.ini
   sha512sums:
-    - 9fa75cc0b4e358873e5eb86ca793900574014385e5f333dec61efa26b407c58d0465609c5d44f31ae6609ef1f007c08d5fc3b08dffe25dd8898c80617711ce52
+    - f9e9890c889118051183900369d121ae9540cffd78b1faac1a740cd886fc3493b09cbfccc5e10af9124f07baa5972191961a11d65652ab53192276c8ac81ebca
+    - 1806d8679e9a8ca85f9358c44609466abf031580f9e10e550d4f9505efe4906c07a8771c90e7aeef2b7f9e264db1d80d2093077701464868292b3309268f39c3
+    - de69e36ea4430727fed43f004c142dc650a323065abb1cbe00641bb1fc4aff2e3769801e35925a6afedda0c0323c8bf2f4a26dbe71f9f2e35480badf0195acd0
     - 47b167ab4d761f4cf8351fef14e46c714dacae6d9a1b6d281bb87129499ee520f55f35f47c16b55ea2ecf41c67aad12439a99d3363d381b2511659b01f0b6ef0
 pkgname:
   - name: php-mongodb
