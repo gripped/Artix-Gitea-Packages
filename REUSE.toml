@@ -20,3 +20,10 @@ path = [
 ]
 SPDX-FileCopyrightText = "Arch Linux contributors"
 SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+    "infinity-1.5-drop-six.patch",
+]
+SPDX-FileCopyrightText = "python-infinity contributors"
+SPDX-License-Identifier = "BSD-3-Clause"

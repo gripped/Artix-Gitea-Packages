@@ -1,0 +1,28 @@
+--- infinity-1.5/test_infinity.py	2016-04-01 06:12:09.000000000 +0000
++++ infinity-fixed/test_infinity.py	2026-10-20 20:13:22.196184007 +0000
+@@ -2,7 +2,6 @@
+ from datetime import datetime
+ 
+ import pytest
+-import six
+ 
+ from infinity import inf, Infinity
+ 
+@@ -59,7 +58,7 @@
+     value = -inf
+ 
+     def test_unicode_coercion(self):
+-        assert six.text_type(-inf) == '-inf'
++        assert str(-inf) == '-inf'
+ 
+     def test_repr(self):
+         assert repr(-inf) == '-inf'
+@@ -125,7 +124,7 @@
+ 
+ class TestInfinity(InfinityTestCase):
+     def test_unicode_coercion(self):
+-        assert six.text_type(inf) == 'inf'
++        assert str(inf) == 'inf'
+ 
+     def test_float_coercion(self):
+         assert float(inf) == float('inf')
