@@ -1,0 +1,48 @@
+From 556efcc7354cb80fc4b5eb216c31b63ec24aa26a Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Ball=C3=B3=20Gy=C3=B6rgy?= <ballogyor@gmail.com>
+Date: Mon, 14 Dec 2026 02:26:06 +0100
+Subject: [PATCH] Fix window size growing with client-side decorations
+
+Use the size-allocate signal and gtk_window_get_size() to
+save the window dimensions instead of relying on the
+GdkEventConfigure dimensions.
+
+This prevents the window size from increasing each time the
+application is opened with client-side decorations enabled.
+---
+ src/diffuse/window.py | 14 ++++++++------
+ 1 file changed, 8 insertions(+), 6 deletions(-)
+
+diff --git a/src/diffuse/window.py b/src/diffuse/window.py
+index 78c45f69..259e36bc 100644
+--- a/src/diffuse/window.py
++++ b/src/diffuse/window.py
+@@ -694,7 +694,7 @@ def __init__(self, rc_dir, **kwargs):
+         }
+ 
+         # window state signals
+-        self.connect('configure-event', self.configure_cb)
++        self.connect('size-allocate', self.size_allocate_cb)
+         self.connect('window-state-event', self.window_state_cb)
+ 
+         # search history is application wide
+@@ -979,12 +979,14 @@ def focus_in_cb(self, widget, event):
+                     page.open_file(f, True)
+ 
+     # record the window's position and size
+-    def configure_cb(self, widget: Gtk.Widget, event: Gdk.EventConfigure) -> None:
++    def size_allocate_cb(self, widget: Gtk.Widget, allocation: Gdk.Rectangle) -> None:
+         # read the state directly instead of using window_maximized as the order
+-        # of configure/window_state events is undefined
+-        if (widget.get_window().get_state() & Gdk.WindowState.MAXIMIZED) == 0:
+-            self.int_state['window_width'] = event.width
+-            self.int_state['window_height'] = event.height
++        # of size_allocate/window_state events is undefined
++        gdk_window = self.get_window()
++        if gdk_window is not None and (gdk_window.get_state() & Gdk.WindowState.MAXIMIZED) == 0:
++            width, height = self.get_size()
++            self.int_state['window_width'] = width
++            self.int_state['window_height'] = height
+ 
+     # record the window's maximized state
+     def window_state_cb(self, widget: Gtk.Widget, event: Gdk.EventWindowState) -> None:

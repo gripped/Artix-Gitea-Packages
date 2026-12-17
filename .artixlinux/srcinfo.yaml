@@ -1,26 +1,32 @@
 ---
-version: 0.11.0-1
+version: 0.11.0-3
 pkgbase:
   name: diffuse
   pkgdesc: Graphical tool for merging and comparing text files
   pkgver: 0.11.0
-  pkgrel: 1
+  pkgrel: 3
   url: https://github.com/MightyCreak/diffuse
   arch:
     - any
   license:
-    - GPL
+    - GPL-2.0-or-later
   makedepends:
+    - appstream
     - git
     - meson
     - ninja
   depends:
+    - gtk3
     - python-cairo
     - python-gobject
   source:
     - git+https://github.com/MightyCreak/diffuse#tag=v0.11.0
+    - diffuse-window-icon.patch
+    - diffuse-window-size.patch
   b2sums:
     - ed9eaf929eb1daebb942d992626f3367d924dae6c3337f464efcd1438a26e537792205b83751e3e923ec1ad3d3ae76293e6dddcb0c583309149376910e59dd12
+    - cbdbfd804802b4cb611594c8eaf15e5cc25709b9ab5cbed0d60167852ccc61bd90b940440cbcc02aabc97869ed8324a0213929222288208b07fdca3863c7badf
+    - 63ff90103ae13861bbad26beb1ff1989ba3ccf22f5555734776b65820fb596dc7cb50024bc6652fb64f25949c0f228603cf566e0e710eefcdc953f35bcd8405c
 pkgname:
   - name: diffuse
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
