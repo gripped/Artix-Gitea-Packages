@@ -3,7 +3,7 @@
 # Contributor: Kaizhao Zhang <zhangkaizhao@gmail.com>
 
 pkgname=python-google-api-core
-pkgver=2.46.0
+pkgver=2.46.2
 pkgrel=1
 pkgdesc="Google API client core library"
 arch=('any')
@@ -13,7 +13,7 @@ depends=('python-pytz' 'python-requests' 'python-googleapis-common-protos' 'pyth
 makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 optdepends=('python-grpcio: for grpc support')
 source=("https://pypi.org/packages/source/g/google-api-core/google_api_core-${pkgver}.tar.gz")
-sha256sums=('366e15efcac99677d83dc5f8abc3a533b9e41be771389624e307c44d60819f9b')
+sha256sums=('5904871e1779d85dbf44768ec8f3927c736816bc4a18ad824e2aa18e9e91623f')
 
 build() {
   cd "google_api_core-${pkgver}"

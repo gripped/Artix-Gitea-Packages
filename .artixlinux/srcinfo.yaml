@@ -1,9 +1,9 @@
 ---
-version: 2.46.0-1
+version: 2.46.2-1
 pkgbase:
   name: python-google-api-core
   pkgdesc: Google API client core library
-  pkgver: 2.46.0
+  pkgver: 2.46.2
   pkgrel: 1
   url: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-api-core
   arch:
@@ -23,9 +23,9 @@ pkgbase:
   optdepends:
     - 'python-grpcio: for grpc support'
   source:
-    - https://pypi.org/packages/source/g/google-api-core/google_api_core-2.46.0.tar.gz
+    - https://pypi.org/packages/source/g/google-api-core/google_api_core-2.46.2.tar.gz
   sha256sums:
-    - 366e15efcac99677d83dc5f8abc3a533b9e41be771389624e307c44d60819f9b
+    - 5904871e1779d85dbf44768ec8f3927c736816bc4a18ad824e2aa18e9e91623f
 pkgname:
   - name: python-google-api-core
 # generated with artixpkg 0.40.1-1-any
