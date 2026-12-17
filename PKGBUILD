@@ -3,7 +3,7 @@
 
 _name=google-auth
 pkgname=python-google-auth
-pkgver=2.63.3
+pkgver=2.63.7
 pkgrel=1
 pkgdesc="Google Authentication Library"
 url="https://github.com/googleapis/google-cloud-python"
@@ -49,7 +49,7 @@ optdepends=(
   'python-urllib3: for HTTP support'
 )
 source=("${url}/archive/refs/tags/${_name}-v${pkgver}.tar.gz")
-sha512sums=('755e06e09f041ba00c46342b87e314540208a0e3463f4e0d92b24dd8779cabfff49f27b712bb936bc95fe7c0f9fcd51b30dadc329967418797ad4ec15296e97e')
+sha512sums=('889d2e0dd0f2843384385c5762345f7c639adac5fba96b72c1ca7db66c12c4005e527cb87b02af3296cc28ef1ae65def6b816177b5daa9e0292e72310944b5cb')
 
 build() {
   	cd "google-cloud-python-${_name}-v${pkgver}/packages/${_name}"
