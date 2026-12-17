@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-wand
-pkgver=0.7.3
+pkgver=0.7.4
 pkgrel=1
 pkgdesc="Ctypes-based simple MagickWand API binding for Python"
 url="https://github.com/emcconville/wand"
@@ -11,7 +11,7 @@ depends=('imagemagick' 'python')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 checkdepends=('libjpeg-turbo' 'python-pytest')
 source=("git+https://github.com/emcconville/wand.git#tag=$pkgver")
-sha512sums=('e45aed1d4efab56254e4bef11295dcb8a86c98e764e8e702964f86ae722a13fde2b0f763d75485b8ce13637202edfd03e013a0616f5a675dd5cc1ba3a3cb3206')
+sha512sums=('aa2f713555ca1ef011dfc3c91b835f69f5469f5c30b2289597643cdcaa8c1b5161cb4962f77cbe1a8abef6514dda5d0dfc0f8cfbbdc121cd73ebdf6bd4846c85')
 
 build() {
   cd wand
