@@ -7,7 +7,7 @@
 # Contributor: Pieter Lexis <pieter[dot]lexis[at]powerdns[dot]com>
 
 pkgname=powerdns
-pkgver=5.1.7
+pkgver=5.1.8
 pkgrel=1
 pkgdesc='Authoritative DNS server'
 url='https://www.powerdns.com/'
@@ -30,7 +30,7 @@ conflicts=('pdns')
 backup=('etc/powerdns/pdns.conf')
 source=(https://downloads.powerdns.com/releases/pdns-${pkgver}.tar.bz2{,.asc}
         sysusers.conf)
-sha512sums=('c33864fd70968ae6a9be241ab2f579e172487f7f60b26614614ffd2698a283751088f879ed3c8d6b87700abd303ac3138f35a67e9dafaeb4600b22e344788e63'
+sha512sums=('daa25a025fd0a60bbe9ef4c0614fd7d473a40eea3330fa87109df47b6f7ef6efb908e0aadbe0008e3b073580ae173fdd11fa0f6246afd13690af75567961a6c7'
             'SKIP'
             'c18fc317082b93d52e59526af2df0f1b45cc37622526cc727cac9e6d73dc343ab3d33ad6b5365b30e079650f1c220096f7baf2f750bf1a558d89c144fbc583ac')
 validpgpkeys=('16E12866B7738C73976A57436FFC33439B0D04DF'   # Winkels, Erik <erik.winkels@open-xchange.com>

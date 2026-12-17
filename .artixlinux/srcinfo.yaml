@@ -1,9 +1,9 @@
 ---
-version: 5.1.7-1
+version: 5.1.8-1
 pkgbase:
   name: powerdns
   pkgdesc: Authoritative DNS server
-  pkgver: 5.1.7
+  pkgver: 5.1.8
   pkgrel: 1
   url: https://www.powerdns.com/
   arch:
@@ -47,15 +47,15 @@ pkgbase:
   backup:
     - etc/powerdns/pdns.conf
   source:
-    - https://downloads.powerdns.com/releases/pdns-5.1.7.tar.bz2
-    - https://downloads.powerdns.com/releases/pdns-5.1.7.tar.bz2.asc
+    - https://downloads.powerdns.com/releases/pdns-5.1.8.tar.bz2
+    - https://downloads.powerdns.com/releases/pdns-5.1.8.tar.bz2.asc
     - sysusers.conf
   validpgpkeys:
     - 16E12866B7738C73976A57436FFC33439B0D04DF
     - FBAE0323821C7706A5CA151BDCF513FA7EED19F3
     - D6300CABCBF469BBE392E503A208ED4F8AF58446
   sha512sums:
-    - c33864fd70968ae6a9be241ab2f579e172487f7f60b26614614ffd2698a283751088f879ed3c8d6b87700abd303ac3138f35a67e9dafaeb4600b22e344788e63
+    - daa25a025fd0a60bbe9ef4c0614fd7d473a40eea3330fa87109df47b6f7ef6efb908e0aadbe0008e3b073580ae173fdd11fa0f6246afd13690af75567961a6c7
     - SKIP
     - c18fc317082b93d52e59526af2df0f1b45cc37622526cc727cac9e6d73dc343ab3d33ad6b5365b30e079650f1c220096f7baf2f750bf1a558d89c144fbc583ac
 pkgname:
