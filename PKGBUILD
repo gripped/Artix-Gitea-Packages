@@ -4,7 +4,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=jxrlib
-pkgver=1.4.8
+pkgver=1.4.9
 pkgrel=1
 pkgdesc="Open source implementation of jpegxr"
 arch=('x86_64')
@@ -14,7 +14,7 @@ depends=(glibc)
 makedepends=(cmake
              git)
 source=(git+https://github.com/mircomir/jxrlib#tag=$pkgver)
-sha256sums=('82b4678d12b386e625e670343c750d6c142797a598b6dca5cd9d4382e97d602d')
+sha256sums=('0cd7172f38d63638becdcfae09ff9c86bd522c460a9a31afdf513d3aa8f9d0ef')
 
 prepare() {
   cd $pkgname
