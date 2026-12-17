@@ -1,9 +1,9 @@
 ---
-version: 0.13.16-1
+version: 0.13.17-1
 pkgbase:
   name: uv
   pkgdesc: An extremely fast Python package installer and resolver written in Rust
-  pkgver: 0.13.16
+  pkgver: 0.13.17
   pkgrel: 1
   url: https://github.com/astral-sh/uv
   arch:
@@ -25,9 +25,9 @@ pkgbase:
     - xz
     - zstd
   source:
-    - git+https://github.com/astral-sh/uv.git#tag=0.13.16
+    - git+https://github.com/astral-sh/uv.git#tag=0.13.17
   sha256sums:
-    - 19c899a0aec1205b46ea148c68782594a08c133b80f09c7090f5554503f94d12
+    - 489429f3eab186a1a16f03b76a9f0fd5c01e40fdaf65ae4388dee42b4a5d681c
 pkgname:
   - name: uv
     depends:
@@ -40,7 +40,7 @@ pkgname:
     pkgdesc: An extremely fast Python package installer and resolver written in Rust - Python wrapper
     depends:
       - python
-      - uv=0.13.16
+      - uv=0.13.17
   - name: python-uv-build
     pkgdesc: An extremely fast Python package installer and resolver written in Rust - Python build backend
     groups:
