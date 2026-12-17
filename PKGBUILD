@@ -3,7 +3,7 @@
 
 _pkgname=typer
 pkgname=python-typer
-pkgver=0.29.3
+pkgver=0.29.4
 pkgrel=1
 pkgdesc="Build great CLIs. Easy to code. Based on Python type hints"
 arch=('any')
@@ -12,7 +12,7 @@ license=('MIT')
 depends=('python-pydantic' 'python-rich' 'python-shellingham' 'python-annotated-doc')
 makedepends=('python-setuptools' 'python-build' 'python-installer' 'python-flit-core' 'python-pdm-backend')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/tiangolo/typer/archive/${pkgver}.tar.gz")
-sha512sums=('9a2bba011e742edcc3f645851a762c8e85a91dc9218905199d05b4a5b636d486e56775ddc2e5792515073c892eabacf1cadc881ccf191446035536ea4601f0f8')
+sha512sums=('b05c0fa1aac0f775aa8d1fac986dbeb5ec6e5a47c08d7f1362a5cdd1c8d7fb647c779febc73d0735e96ed55e9d64a11f4ba0d79bb561cdb6632f5bb081527ebb')
 
 prepare() {
   cd typer-$pkgver
