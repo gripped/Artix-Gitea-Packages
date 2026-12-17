@@ -1,10 +1,10 @@
 ---
-version: 1.1.2-2
+version: 1.1.3-1
 pkgbase:
   name: python-precis_i18n
   pkgdesc: PRECIS framework (RFC 8264, RFC 8265, RFC 8266)
-  pkgver: 1.1.2
-  pkgrel: 2
+  pkgver: 1.1.3
+  pkgrel: 1
   url: https://github.com/byllyfish/precis_i18n
   arch:
     - any
@@ -20,11 +20,11 @@ pkgbase:
   depends:
     - python
   source:
-    - https://github.com/byllyfish/precis_i18n/archive/v1.1.2/python-precis_i18n-1.1.2.tar.gz
+    - https://github.com/byllyfish/precis_i18n/archive/v1.1.3/python-precis_i18n-1.1.3.tar.gz
   sha512sums:
-    - 7b5b12f1dad22dd90731c47a8b3fe36ed273d56fb454173284e776dc3ac19ac19be6936b9b7f70df1b1de3b7de2fa5ce8cd08f2f120440c1850ea2c5885163d2
+    - 6350a81c3da56cacc6a23e1dfeae504eace635d08b3b85a18cc34bc7099d5acccc8bc92dd7aa7cf86e86630134aaf8a7e73b87e00ebac39e00925a5650ebe062
   b2sums:
-    - a3b313118faebf89ead8b38fe7923b6f91b032925b99f384f252e35b9b70953222c200005de4c37c712d17860210ee518081ad92dfec3cadf518e585920ad9a0
+    - ded5245c547d053dd51422218eb923d6d5eb0e7bdb340532ca4b2a2fcc6d76e9b143262c24507becec977228ad9bd787241f08c7d514919bb0f1db7491845148
 pkgname:
   - name: python-precis_i18n
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
