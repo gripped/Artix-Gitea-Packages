@@ -1,9 +1,9 @@
 ---
-version: 3.2026.1202-1
+version: 3.2026.1209-1
 pkgbase:
   name: ruby-mime-types-data
   pkgdesc: provides a registry for information about MIME media type definitions
-  pkgver: 3.2026.1202
+  pkgver: 3.2026.1209
   pkgrel: 1
   url: https://github.com/mime-types/mime-types-data/
   arch:
@@ -17,9 +17,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - ruby-mime-types-data-3.2026.1202.tar.gz::https://github.com/mime-types/mime-types-data/archive/refs/tags/v3.2026.1202.tar.gz
+    - ruby-mime-types-data-3.2026.1209.tar.gz::https://github.com/mime-types/mime-types-data/archive/refs/tags/v3.2026.1209.tar.gz
   sha256sums:
-    - ff042db37d3e2a7ab5db14f0e807fce4b46448edad6eca22d295680a3edb469b
+    - 4078c4e8ef6e81a44c4812ff7e0c15e7608f932f5c941c6d549bf0536a44f6e9
 pkgname:
   - name: ruby-mime-types-data
 # generated with artixpkg 0.40.1-1-any
