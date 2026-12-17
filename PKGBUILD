@@ -1,4 +1,5 @@
-# Maintainer: Konstantin Gizdov <arch at kge dot pw>
+# Maintainer: Claudia Pellegrino <auerhuhn@archlinux.org>
+# Contributor: Konstantin Gizdov <arch at kge dot pw>
 # Contributor: Sébastien Luttringer
 # Contributor: Peter Richard Lewis <plewis@aur.archlinux.org>
 # Contributor: Jan de Groot <jgc@archlinux.org>
@@ -6,7 +7,7 @@
 
 pkgname=quilt
 pkgver=0.69
-pkgrel=1
+pkgrel=2
 pkgdesc='Manage a series of patches by keeping track of the changes each patch makes'
 arch=('any')
 url='https://savannah.nongnu.org/projects/quilt/'
@@ -25,7 +26,8 @@ depends=(
 )
 checkdepends=('ed')
 validpgpkeys=('7CA69F4460F1BDC41FD2C858A5526B9BB3CD4E6A') # Jean Delvare
-source=("https://savannah.nongnu.org/download/quilt/$pkgname-$pkgver.tar.gz"{,.sig})
+backup=('etc/quilt.quiltrc')
+source=("https://download.savannah.gnu.org/releases/quilt/$pkgname-$pkgver.tar.gz"{,.sig})
 sha256sums=('555ddffde22da3c86d1caf5a9c1fb8a152ac2b84730437bd39cc08849c9f4852'
             'SKIP')
 

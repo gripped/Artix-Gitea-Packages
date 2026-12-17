@@ -1,10 +1,10 @@
 ---
-version: 0.69-1
+version: 0.69-2
 pkgbase:
   name: quilt
   pkgdesc: Manage a series of patches by keeping track of the changes each patch makes
   pkgver: 0.69
-  pkgrel: 1
+  pkgrel: 2
   url: https://savannah.nongnu.org/projects/quilt/
   arch:
     - any
@@ -23,9 +23,11 @@ pkgbase:
     - gzip
     - patch
     - perl
+  backup:
+    - etc/quilt.quiltrc
   source:
-    - https://savannah.nongnu.org/download/quilt/quilt-0.69.tar.gz
-    - https://savannah.nongnu.org/download/quilt/quilt-0.69.tar.gz.sig
+    - https://download.savannah.gnu.org/releases/quilt/quilt-0.69.tar.gz
+    - https://download.savannah.gnu.org/releases/quilt/quilt-0.69.tar.gz.sig
   validpgpkeys:
     - 7CA69F4460F1BDC41FD2C858A5526B9BB3CD4E6A
   sha256sums:
@@ -33,4 +35,4 @@ pkgbase:
     - SKIP
 pkgname:
   - name: quilt
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
