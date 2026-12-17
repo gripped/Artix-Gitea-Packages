@@ -1,9 +1,9 @@
 ---
-version: 3.4.0-1
+version: 3.4.1-1
 pkgbase:
   name: qbs
   pkgdesc: Cross platform build tool
-  pkgver: 3.4.0
+  pkgver: 3.4.1
   pkgrel: 1
   url: https://wiki.qt.io/Qbs
   arch:
@@ -20,11 +20,9 @@ pkgbase:
     - qt6-base
     - qt6-5compat
   source:
-    - git+https://code.qt.io/qbs/qbs#tag=v3.4.0
-    - qt-6.10.patch
+    - git+https://code.qt.io/qbs/qbs#tag=v3.4.1
   sha256sums:
-    - b78f40a28242854f112c807ff324c66b1d4856ac15d4f47ab34b37a08e7c4f60
-    - 463fc358c4693048b7db61ad5f6ba2801c54e1ead5daa4f8fc4ca8d70558088b
+    - 46632caed59294f0a31e2e14f78ed04c1c7b40b4657c600541ffdccdb484f2e5
 pkgname:
   - name: qbs
 # generated with artixpkg 0.40.1-1-any

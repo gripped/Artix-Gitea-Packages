@@ -4,27 +4,27 @@
 # Contributor: Jake Petroules <jake.petroules@qt.io>
 
 pkgname=qbs
-pkgver=3.4.0
+pkgver=3.4.1
 pkgrel=1
 pkgdesc='Cross platform build tool'
 arch=(x86_64)
 url='https://wiki.qt.io/Qbs'
 license=(LGPL-2.1-only)
-depends=(glibc
-         libgcc
-         libstdc++
-         qt6-base
-         qt6-5compat)
-makedepends=(cmake
-             git)
-source=(git+https://code.qt.io/qbs/qbs#tag=v$pkgver
-        qt-6.10.patch)
-sha256sums=('b78f40a28242854f112c807ff324c66b1d4856ac15d4f47ab34b37a08e7c4f60'
-            '463fc358c4693048b7db61ad5f6ba2801c54e1ead5daa4f8fc4ca8d70558088b')
-
-prepare() {
-  patch -d $pkgname -p1 < qt-6.10.patch
-}
+depends=(
+  glibc
+  libgcc
+  libstdc++
+  qt6-base
+  qt6-5compat
+)
+makedepends=(
+  cmake
+  git
+)
+source=(
+  git+https://code.qt.io/qbs/qbs#tag=v$pkgver
+)
+sha256sums=('46632caed59294f0a31e2e14f78ed04c1c7b40b4657c600541ffdccdb484f2e5')
 
 build() {
   cmake -B build -S $pkgname \
