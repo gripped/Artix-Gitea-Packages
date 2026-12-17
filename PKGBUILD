@@ -3,31 +3,32 @@
 # Contributor: Andrew Simmons <andrew.simmons@gmail.com>
 
 pkgname=perl-archive-zip
-pkgver=1.68
-pkgrel=12
+pkgver=1.69
+pkgrel=1
 pkgdesc="Provide a perl interface to ZIP archive files"
 arch=('any')
-license=('GPL' 'PerlArtistic')
+license=('Artistic-1.0-Perl' 'GPL-1.0-or-later')
 url="https://search.cpan.org/dist/Archive-Zip/"
 depends=('perl')
-checkdepends=('perl-test-mockmodule')
+makedepends=('git')
+checkdepends=('perl-io-string' 'unzip')
 options=('!emptydirs')
-source=(https://search.cpan.org/CPAN/authors/id/P/PH/PHRED/Archive-Zip-${pkgver}.tar.gz)
-sha512sums=('40c3ba26b1c27a8b15b919934e7fcd531f208bec73de3454e123ac1fb771831e287b8fade421be40e243498beb6dad9b6133ef07d2e5d407afbd1f3d6a30b916')
+source=("git+https://github.com/redhotpenguin/perl-Archive-Zip.git#tag=v$pkgver")
+sha512sums=('00832f64af76f04cc0e4e5c201cc5f64a6b5b0ba618b7877909d681aecda0b8099294fb4833cd85c5f1c4938074e5219cf40c27a792072b66ee2851daafa46de')
 
 build() {
-  cd Archive-Zip-${pkgver}
+  cd perl-Archive-Zip
   perl Makefile.PL INSTALLDIRS=vendor
   make
 }
 
 check() {
-  cd Archive-Zip-${pkgver}
+  cd perl-Archive-Zip
   make test
 }
 
 
 package() {
-  cd Archive-Zip-${pkgver}
+  cd perl-Archive-Zip
   make DESTDIR="${pkgdir}" install
 }
