@@ -1,9 +1,9 @@
 ---
-version: 3.9.0-1
+version: 3.9.3-1
 pkgbase:
   name: radicale
   pkgdesc: Simple calendar (CalDAV) and contact (CardDAV) server
-  pkgver: 3.9.0
+  pkgver: 3.9.3
   pkgrel: 1
   url: https://radicale.org/
   install: radicale.install
@@ -38,17 +38,17 @@ pkgbase:
     - etc/radicale/rights
     - etc/radicale/users
   source:
-    - radicale-3.9.0.tar.gz::https://github.com/Kozea/radicale/archive/v3.9.0.tar.gz
+    - radicale-3.9.3.tar.gz::https://github.com/Kozea/radicale/archive/v3.9.3.tar.gz
     - radicale-sysusers.conf
     - radicale-tmpfiles.conf
   sha512sums:
-    - 2229d1ee40f72ef649f54846e5eb283f4817d7a5a8689cd2087409329daeb15c9250ea5165c010fe24f09ad2dab68ba2922c2a3ad67ec026adfbbdaa9e0e3a18
+    - 368d21579851d50d0eecd73756c74ab656d7bfdc7bb1e1767edf981ff56970ecca32e090913d556f7905ab03b5533065d2b0a5bec1d0991181d4694d834ba410
     - 602b29275f9b15f7d57a4f965bba3327dfa0e4d1d961f6969ba99bb4dbc212ea04afa2878109210a8ff0e70f958abb233c59389ce4f9781bd21ca823026b1f04
     - 9d0dd88e4a34e9f97abda1785698e4b2a5e8202063deeb91b84e13c05e00b07e45b8d4d9eca09b9241b1138bbbfdc999dba0135c18f5bc0c08d65b0cd83b367b
   b2sums:
-    - 2af5e2939f934061136e654bdb11ddfde6e0573e52d92462686943e777018c92eb1b7c5a92b7165eeaccf37a525c265fdb94cf72c8e84b05beb974c3677a1acb
+    - 7db61062456c412e62e2afb36d0d536cd1914d24fde6eacc4487c7c17d106beac4f14baad9b2fd8941e158f17b494f5bd0afde419cea0823f03680cfac8c5bfd
     - 399e6ffbe1fe2d4ab36439efda22e44fda08d059ff82bdf30c3db55adcddc5c96aedf2ac94f9d1dea1d1cb9fe6cc9e2e7fcb49e2f0006b844dd2906d49d6df65
     - 41916d62f5e3f1060bd21db0722abe837754a4cb915af218c904dafac4b06794f8fde2e34486fb7392777b4738502f3df4c1390b835050045337585b064e23bb
 pkgname:
   - name: radicale
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
