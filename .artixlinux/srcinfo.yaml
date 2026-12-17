@@ -1,9 +1,9 @@
 ---
-version: 10.0.14.sdk114-2
+version: 11.0.1.sdk101-1
 pkgbase:
   name: dotnet-core
-  pkgver: 10.0.14.sdk114
-  pkgrel: 2
+  pkgver: 11.0.1.sdk101
+  pkgrel: 1
   url: https://dotnet.microsoft.com
   arch:
     - x86_64
@@ -24,6 +24,7 @@ pkgbase:
     - lldb
     - llvm20
     - lttng-ust2.12
+    - ninja
     - nodejs
     - openssl-3
     - udev
@@ -34,9 +35,9 @@ pkgbase:
     - '!lto'
     - staticlibs
   source:
-    - git+https://github.com/dotnet/dotnet.git#tag=v10.0.114
+    - git+https://github.com/dotnet/dotnet.git#tag=v11.0.101
   b2sums:
-    - 19124368332117509759f20b2034f5dbee9e0c6c8da454f8a46c681307fefd53d084871577b118157b115dd3868aceaf49b68c9d081b8fdd342477684dc4c510
+    - 769268c3c6153e7b351d150e4056b2126f64f22cee4141f721c785c95608b707e966e3230c405fa2902e6aebd8d4d0725eec8b706431cea1d7644800f484747e
 pkgname:
   - name: dotnet-host
     pkgdesc: A generic driver for the .NET Core Command Line Interface
@@ -61,19 +62,19 @@ pkgname:
     optdepends:
       - 'lttng-ust2.12: CoreCLR tracing'
     provides:
-      - dotnet-runtime=10.0
-      - dotnet-runtime-10.0
+      - dotnet-runtime=11.0
+      - dotnet-runtime-11.0
     conflicts:
-      - dotnet-runtime-10.0
+      - dotnet-runtime-11.0
   - name: aspnet-runtime
     pkgdesc: The ASP.NET Core runtime
     depends:
       - dotnet-runtime
     provides:
-      - aspnet-runtime=10.0
-      - aspnet-runtime-10.0
+      - aspnet-runtime=11.0
+      - aspnet-runtime-11.0
     conflicts:
-      - aspnet-runtime-10.0
+      - aspnet-runtime-11.0
   - name: dotnet-sdk
     pkgdesc: The .NET Core SDK
     depends:
@@ -85,31 +86,31 @@ pkgname:
     optdepends:
       - 'aspnet-targeting-pack: Build ASP.NET Core applications'
     provides:
-      - dotnet-sdk=10.0
-      - dotnet-sdk-10.0
+      - dotnet-sdk=11.0
+      - dotnet-sdk-11.0
     conflicts:
-      - dotnet-sdk-10.0
+      - dotnet-sdk-11.0
   - name: dotnet-targeting-pack
     pkgdesc: The .NET Core targeting pack
     provides:
-      - dotnet-targeting-pack=10.0
-      - dotnet-targeting-pack-10.0
+      - dotnet-targeting-pack=11.0
+      - dotnet-targeting-pack-11.0
     conflicts:
-      - dotnet-targeting-pack-10.0
+      - dotnet-targeting-pack-11.0
   - name: aspnet-targeting-pack
     pkgdesc: The ASP.NET Core targeting pack
     depends:
       - dotnet-targeting-pack
     provides:
-      - aspnet-targeting-pack=10.0
-      - aspnet-targeting-pack-10.0
+      - aspnet-targeting-pack=11.0
+      - aspnet-targeting-pack-11.0
     conflicts:
-      - aspnet-targeting-pack-10.0
+      - aspnet-targeting-pack-11.0
   - name: dotnet-source-built-artifacts
     pkgdesc: Internal package for building the .NET Core SDK
     provides:
-      - dotnet-source-built-artifacts=10.0
-      - dotnet-source-built-artifacts-10.0
+      - dotnet-source-built-artifacts=11.0
+      - dotnet-source-built-artifacts-11.0
     conflicts:
-      - dotnet-source-built-artifacts-10.0
-# generated with artixpkg 0.40.0-1-any
+      - dotnet-source-built-artifacts-11.0
+# generated with artixpkg 0.40.1-1-any

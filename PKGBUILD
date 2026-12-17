@@ -14,8 +14,8 @@ pkgname=(
  aspnet-targeting-pack
  dotnet-source-built-artifacts
 )
-pkgver=10.0.14.sdk114
-pkgrel=2
+pkgver=11.0.1.sdk101
+pkgrel=1
 arch=(x86_64)
 url=https://dotnet.microsoft.com
 license=(MIT)
@@ -34,6 +34,7 @@ makedepends=(
   lldb
   llvm20
   lttng-ust2.12
+  ninja
   nodejs
   openssl-3
   udev
@@ -45,7 +46,7 @@ options=(
   staticlibs
 )
 source=(git+https://github.com/dotnet/dotnet.git#tag=v${pkgver/.*.sdk/.0.})
-b2sums=('19124368332117509759f20b2034f5dbee9e0c6c8da454f8a46c681307fefd53d084871577b118157b115dd3868aceaf49b68c9d081b8fdd342477684dc4c510')
+b2sums=('769268c3c6153e7b351d150e4056b2126f64f22cee4141f721c785c95608b707e966e3230c405fa2902e6aebd8d4d0725eec8b706431cea1d7644800f484747e')
 
 prepare() {
   cd dotnet
