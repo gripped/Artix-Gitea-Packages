@@ -1,0 +1,29 @@
+---
+version: 1.5.2-1
+pkgbase:
+  name: python-kdl-py
+  pkgdesc: A parser for the KDL language
+  pkgver: 1.5.2
+  pkgrel: 1
+  url: https://github.com/tabatkins/kdlpy
+  arch:
+    - any
+  license:
+    - MIT
+  checkdepends:
+    - python-pytest
+  makedepends:
+    - git
+    - python-build
+    - python-installer
+    - python-setuptools
+    - python-wheel
+  depends:
+    - python
+  source:
+    - git+https://github.com/tabatkins/kdlpy.git#tag=v1.5.2
+  sha512sums:
+    - 09a333fa021c211591eb11e77f0f3e68196609b0c0456f192726f3f657fd63a3d5cae1df571167a0998a214f1f552ddbe1c125ccc2820a2747239988a98297d4
+pkgname:
+  - name: python-kdl-py
+# generated with artixpkg 0.40.1-1-any
