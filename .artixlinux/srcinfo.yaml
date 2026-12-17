@@ -1,10 +1,10 @@
 ---
-version: 2.9.0-1
+version: 2.9.0-2
 pkgbase:
   name: chess-tui
   pkgdesc: Play chess in your terminal
   pkgver: 2.9.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/thomas-mauran/chess-tui
   arch:
     - x86_64
@@ -15,10 +15,9 @@ pkgbase:
   depends:
     - alsa-lib
     - glibc
+    - libcrypto-awslc
     - libgcc
     - openssl
-  options:
-    - '!lto'
   source:
     - chess-tui-2.9.0.tar.gz::https://github.com/thomas-mauran/chess-tui/archive/2.9.0.tar.gz
   sha512sums:

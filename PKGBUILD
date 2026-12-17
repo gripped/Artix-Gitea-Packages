@@ -3,16 +3,15 @@
 
 pkgname=chess-tui
 pkgver=2.9.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Play chess in your terminal"
 arch=('x86_64')
 url="https://github.com/thomas-mauran/chess-tui"
 license=('MIT')
-depends=('alsa-lib' 'glibc' 'libgcc' 'openssl')
+depends=('alsa-lib' 'glibc' 'libcrypto-awslc' 'libgcc' 'openssl')
 makedepends=('cargo')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
 sha512sums=('7fdf5e973c0fc014e0e73882447aef3a2e77cc62e8c1d2bcd3e1cf0f4dd80808617fb333794cd49312cffb5c1adc725af3f048d5bc38363bab082f509b0c6664')
-options=('!lto')
 
 prepare() {
   cd "$pkgname-$pkgver"
@@ -21,7 +20,7 @@ prepare() {
 
 build() {
   cd "$pkgname-$pkgver"
-  cargo build --release --frozen
+  AWS_LC_SYS_USE_SYSTEM=1 cargo build --release --frozen
 }
 
 check() {
