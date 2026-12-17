@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-facets
-pkgver=4.2.0
+pkgver=4.3.0
 pkgrel=1
 pkgdesc='Premiere collection of general purpose method extensions and standard additions for the Ruby programming language'
 arch=(any)
@@ -24,7 +24,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/rubyworks/facets.git#tag=$pkgver)
-sha256sums=('edea74f1de9717d78b40903c4982a3d3317ce74fc6d1c679fe268c27f8821bb3')
+sha256sums=('7e933c6c6ff1e475ceafb620dbb815d4e0f29955da8274fc43ebfaea8e0c8f3e')
 
 build() {
   local _gemdir="$(gem env gemdir)"
