@@ -3,7 +3,7 @@
 # Contributor: Limao Luo <luolimao+AUR@gmail.com>
 
 pkgname=python-jsonpatch
-pkgver=1.48
+pkgver=1.49
 pkgrel=1
 pkgdesc="An implementation of the JSON Patch format"
 arch=("any")
@@ -13,7 +13,7 @@ depends=("python-jsonpointer")
 makedepends=("git" "python-build" "python-installer" "python-setuptools" "python-wheel")
 checkdepends=("mypy" "python-hypothesis" "python-simplejson")
 source=("git+https://github.com/stefankoegl/python-json-patch.git#tag=v$pkgver")
-sha512sums=('e319eaee77a0f4ededb2e14b968479db9732c79c2e8bc41ff9705e62153b7c7d769c457cf7dcbba7cd03d85172e5a98e952d32d32e4478a510de6eb87f2ee275')
+sha512sums=('9fec2ea6d4ba585156d27f06c43721c219fda6ef82dacd51bd97ca4a2e875ade21dd5db27b633d997858de8c3605a1065efa317440e6af8306001f7493d4321c')
 
 build() {
   cd python-json-patch
