@@ -6,7 +6,7 @@
 pkgbase=firewalld
 pkgname=('firewalld' 'python-firewall' 'firewall-config' 'firewall-applet' 'firewalld-test')
 pkgver=2.5.2
-pkgrel=1
+pkgrel=2
 url="https://firewalld.org"
 arch=('any')
 license=('GPL-2.0-or-later')
@@ -134,6 +134,7 @@ package_firewall-config() {
 package_firewall-applet() {
 	pkgdesc="Systray applet for firewallD"
 	depends=('firewalld' 'firewall-config' 'libnotify' 'python-pyqt6' 'hicolor-icon-theme')
+        optdepends=('nm-connection-editor: change connection zones')
 
 	# Selectively install files
 	# Can be dropped in favor of https://gitlab.archlinux.org/-/snippets/3770 once available
