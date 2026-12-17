@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=pyenv
-pkgver=2.9.0
+pkgver=2.9.1
 pkgrel=1
 epoch=1
 pkgdesc="Easily switch between multiple versions of Python"
@@ -15,9 +15,9 @@ source=(
   "$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz"
   "pyenv.zsh"
 )
-sha512sums=('da5da842b59cc5745feafcef7bcb3aa131cf988a54fbb18e32eeaa069a4d64dd7d750d0f216980150eac5994e95af9c83211b205fadf4ee6e66e14eb5192d3dc'
+sha512sums=('1aea565f6aed8cf489226cc7f5ae520260e5dd5467bc212012399abbe01f16c7b9d565fd34b654af1050775e3c416cfbc41323441131f5851d1a7f7bc60858ee'
             '0db4e464d3f79a3402fca8457ef5fe66078c360596c8d899f1fe2759700171299100421ebcaa12ab6a96ec4c4450fa9245879f3d0058632b10c8acff2ceeb106')
-b2sums=('0c1e4fb3d9ad3ad0a9861be2d9cbe9d71bd8db90449c0f0758b28e583207ef4ef05cf00ea0c31c473e3f7f628f89e2f18f8d2b41a3158f1de8f5553fd32102e3'
+b2sums=('50ab3e647a3a0a3a91b824539fb8e3a66a50639339dcb4c6807bbb9bca4d611a2114fff9c0a58e35542f7ccc1a7d381362dd403ae3c37b4f32b909fdfcd1ede1'
         '853a2e62a3d1c1963bf32e297a086d74e3142784f32b16df0738e5694587719954e868744d66e4a265aa6197a1fa1ae74b0b1300bda5b924feb6854bcb1f4aaf')
 
 package() {
