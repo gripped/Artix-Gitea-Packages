@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-patron
-pkgver=1.1.0
+pkgver=1.2.0
 pkgrel=1
 pkgdesc='Ruby HTTP client library based on libcurl'
 arch=(x86_64)
@@ -27,12 +27,16 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/toland/patron#tag=v$pkgver)
-sha256sums=('40363e34d41adeb6b3ba28cce0b2505e71fd5446784853bb563eca1f0fc08889')
+sha256sums=('5d7e501435e17ef9a1a0249043b9eb66587183cd28b3719e65a2aa78f64aeecd')
 
 prepare() {
   cd patron
   # Cookie and certificate paths still need Pathname after the 1.0 rewrite.
   sed -i "/^require 'uri'$/a require 'pathname'" lib/patron/session.rb
+  # Current libcurl requires a SAN on the test certificate.
+  openssl req -x509 -new -batch -key spec/support/certs/privkey.pem -sha256 \
+    -subj /CN=localhost -addext subjectAltName=DNS:localhost -days 3650 \
+    -out spec/support/certs/cacert.pem
 }
 
 build() {
