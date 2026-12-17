@@ -2,7 +2,7 @@
 
 pkgname=js140-pgo-data
 pkgver=140.17.0
-pkgrel=2
+pkgrel=3
 pkgdesc="PGO profile used to build js140"
 url="https://spidermonkey.dev/"
 arch=(x86_64)
@@ -58,8 +58,11 @@ b2sums=('b317814f3baa1b188fce53d657530fbed9543f248817f7ce342f79b3a9294b6dab10f84
         '3d51383d407f7d9c5da8df55899e2ff6a0fdbbf07583af0e06c8bcefda73b1fcecd89ffea52f822ae605a14d498f11b0e492b686ad711d0e3dc97a2c601fdaa0')
 
 prepare() {
+  # Keep source paths stable for PGO
+  mv firefox-$pkgver firefox
+
   mkdir mozbuild
-  cd firefox-$pkgver
+  cd firefox
 
   local src
   for src in "${source[@]}"; do
@@ -105,7 +108,7 @@ END
 }
 
 build() {
-  cd firefox-$pkgver
+  cd firefox
 
   export MACH_BUILD_PYTHON_NATIVE_PACKAGE_SOURCE=pip
   export MOZBUILD_STATE_PATH="$srcdir/mozbuild"
@@ -120,17 +123,20 @@ build() {
 
   export LLVM_PROFILE_FILE="$PWD/js-%p-%m.profraw"
 
-  ./mach jsshell-bench ares6
-  ./mach jsshell-bench octane
-  ./mach jsshell-bench six-speed
-  ./mach jsshell-bench sunspider
-  ./mach jsshell-bench web-tooling-benchmark
+  setarch -R ./mach jsshell-bench ares6
+  setarch -R ./mach jsshell-bench octane
+  setarch -R ./mach jsshell-bench six-speed
+  setarch -R ./mach jsshell-bench sunspider
+  setarch -R ./mach jsshell-bench web-tooling-benchmark
 
-  llvm-profdata merge -o merged.profdata ./*.profraw
+  # Fixup paths
+  llvm-profdata merge --text -o merged.proftext ./*.profraw
+  sed -i "s|^$srcdir/|/build/js140/src/|" merged.proftext
+  llvm-profdata merge -o merged.profdata merged.proftext
 }
 
 package() {
-  cd firefox-$pkgver
+  cd firefox
   install -Dm644 merged.profdata -t "$pkgdir/usr/lib/pgo-data/js140"
 }
 
