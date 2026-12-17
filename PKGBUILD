@@ -5,7 +5,7 @@
 # Contributor: Henning Garus <henning.garus@gmail.com>
 
 pkgname=xdelta3
-pkgver=3.2.2
+pkgver=3.3.0
 pkgrel=1
 pkgdesc='Diff utility for binary files'
 arch=(x86_64)
@@ -15,8 +15,8 @@ depends=(xz)
 makedepends=(git cmake ninja)
 provides=(libxdelta3.so)
 source=("$pkgname::git+$url#tag=v$pkgver")
-sha512sums=('e1c0cd33ba9b951e3d48e9144f3553ccbee6e10dc30f29d61b363b8ba9907495cb86bcdfb1c5e1f976d3d3b0ade1fa7b0933efa84968ae10c1f9fb0e55b4a2d0')
-b2sums=('0a0438e5b0b822b21319fa5c770cef313b9ccd80755b67089cdec8a9a4c386077bff29fc45f9abbc6e7be4905c806b9729b5d66916f71a81bcddaa125e71bcc2')
+sha512sums=('55a19a53b470e68a4e4cc303ab84a8fa8b011639c065e958a55d26c588dfd25eef19298493197fa988d123e96b196946a9caf06b2fa15da7d42600a672d7efc3')
+b2sums=('b57698b80de459e929f030a91be4f4c4752cc095deeab80c8a1eb495076cfbf5c96825246b974a7eac022cd02baceb1e7c7962e77e3a85f4d67c092769935f85')
 
 build() {
   cd "$pkgname"
