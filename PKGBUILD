@@ -2,7 +2,7 @@
 # Maintainer: Justin Kromlinger <hashworks@archlinux.org>
 
 pkgname=prometheus
-pkgver=3.16.0
+pkgver=3.17.0
 pkgrel=1
 
 pkgdesc='An open-source systems monitoring and alerting toolkit'
@@ -20,7 +20,7 @@ source=("prometheus-v$pkgver.tar.gz::https://github.com/prometheus/prometheus/ar
         prometheus.sysusers
         )
 
-sha256sums=('2709a3bd43f9d15e0cecfc33ab473d011e2a69ab29265b91398cc1b8561403c0'
+sha256sums=('a55fa2e4434299eea144768fa77a6eef0d3bda52db35927e5b2d48d9bf2383d1'
             '0d995040e441e07bae7517d852fdc1bce2e1f3ae9ae206a1e1e127563e122015')
 
 prepare() {
