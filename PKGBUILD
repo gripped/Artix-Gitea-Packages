@@ -4,22 +4,23 @@
 # Contributor: Andrew Rabert <ar@nullsum.net>
 
 pkgname=scrcpy
-pkgver=5.0.1
+pkgver=5.1
 pkgrel=1
 pkgdesc='Display and control your Android device'
 arch=(x86_64)
 url='https://github.com/Genymobile/scrcpy'
 license=(Apache-2.0)
-depends=(android-tools ffmpeg sdl3 glibc libusb)
+depends=(android-tools ffmpeg glibc libusb sdl3)
 makedepends=(git meson)
 source=("git+$url#tag=v$pkgver"
         "$pkgname-server-$pkgver.apk::$url/releases/download/v$pkgver/$pkgname-server-v$pkgver")
-b2sums=('2eb702f0d046175ecf56abe3a8a4c1da991016f7232cf2d8083c36a74f64502eda571ff1df104474cc8f646b4940ecd688b09cbb116211bd726bbe285428bd94'
-        'd28bcadb1c8b82f49d2c7a97f36284a29d7ddcfac17b89c3627d95ff0f149839bd25914d02dfaad543acf6fbc5c3fee4f2a4893016f8dbc4213e777bc09cf6f6')
+b2sums=('a1570f0e711951365175fa7eb2c426e4a8c4057aa2ee3c93a513bad26db36b0431c527f3064e8219cde87dd2907d997f9169fa9c5ecd10e63d4fb22b86164fa6'
+        '0a35bf78740c05f8f29e836dfd5e7914f5d3d0c0b327cc8748ef132d5ea6f08cb8eaf266d944f86ad24204642efb796d457056bfc9ff2c3a0de5ead5b592ad15')
 
 build() {
   mkdir -p build
-  artix-meson build $pkgname --buildtype release \
+  artix-meson build $pkgname \
+    --buildtype release \
     -D b_lto=true \
     -D b_ndebug=true \
     -D prebuilt_server=../$pkgname-server-$pkgver.apk

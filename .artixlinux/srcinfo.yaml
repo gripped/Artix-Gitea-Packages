@@ -1,9 +1,9 @@
 ---
-version: 5.0.1-1
+version: 5.1-1
 pkgbase:
   name: scrcpy
   pkgdesc: Display and control your Android device
-  pkgver: 5.0.1
+  pkgver: 5.1
   pkgrel: 1
   url: https://github.com/Genymobile/scrcpy
   arch:
@@ -16,15 +16,15 @@ pkgbase:
   depends:
     - android-tools
     - ffmpeg
-    - sdl3
     - glibc
     - libusb
+    - sdl3
   source:
-    - git+https://github.com/Genymobile/scrcpy#tag=v5.0.1
-    - scrcpy-server-5.0.1.apk::https://github.com/Genymobile/scrcpy/releases/download/v5.0.1/scrcpy-server-v5.0.1
+    - git+https://github.com/Genymobile/scrcpy#tag=v5.1
+    - scrcpy-server-5.1.apk::https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-server-v5.1
   b2sums:
-    - 2eb702f0d046175ecf56abe3a8a4c1da991016f7232cf2d8083c36a74f64502eda571ff1df104474cc8f646b4940ecd688b09cbb116211bd726bbe285428bd94
-    - d28bcadb1c8b82f49d2c7a97f36284a29d7ddcfac17b89c3627d95ff0f149839bd25914d02dfaad543acf6fbc5c3fee4f2a4893016f8dbc4213e777bc09cf6f6
+    - a1570f0e711951365175fa7eb2c426e4a8c4057aa2ee3c93a513bad26db36b0431c527f3064e8219cde87dd2907d997f9169fa9c5ecd10e63d4fb22b86164fa6
+    - 0a35bf78740c05f8f29e836dfd5e7914f5d3d0c0b327cc8748ef132d5ea6f08cb8eaf266d944f86ad24204642efb796d457056bfc9ff2c3a0de5ead5b592ad15
 pkgname:
   - name: scrcpy
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
