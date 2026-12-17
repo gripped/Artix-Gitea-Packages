@@ -3,7 +3,7 @@
 # Contributor: dnuux <dnuuxx@gmail.com>
 
 pkgname=python-faker
-pkgver=40.64.0
+pkgver=40.69.0
 pkgrel=1
 pkgdesc='Faker generates fake data for you.'
 arch=('any')
@@ -16,7 +16,7 @@ makedepends=('git' 'python-build' 'python-installer' 'python-pytest' 'python-set
 checkdepends=('python-validators' 'python-ukpostcodeparser' 'python-freezegun' 'python-pillow'
               'python-xmltodict' 'python-stdnum')
 source=("git+https://github.com/joke2k/faker.git#tag=v$pkgver")
-sha512sums=('a1eebbdde08db6a8bbe526c22e8acd32bbca9c21ff7942ad82ff313d7b4c2038ee1f49bc1fb4e608fd23388778a23385d03ba38868430270110ce565df80194a')
+sha512sums=('3051f7978bc3da9a7072f5ab665dd6f973b052ffdda0afe0ca5f6521460e46eadaf5b497846bcad80495574e33974485f925d315d923bbe5bee3d45c9cfee75c')
 
 build() {
   cd faker
@@ -36,6 +36,6 @@ package() {
   # Symlink license file
   local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
   install -d "$pkgdir"/usr/share/licenses/$pkgname
-  ln -s "$site_packages"/faker-$pkgver.dist-info/LICENSE.txt \
+  ln -s "$site_packages"/faker-$pkgver.dist-info/licenses/LICENSE.txt \
     "$pkgdir"/usr/share/licenses/$pkgname/LICENSE.txt
 }
