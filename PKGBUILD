@@ -1,31 +1,31 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-pytest-fixture-classes
-pkgver=1.1.0
+pkgver=2.0.0
 pkgrel=1
-pkgdesc="Fixtures as classes that work well with dependency injection and type checkers"
+pkgdesc="Typed factory fixtures for pytest with dependency injection and editor support"
 arch=(any)
 url="https://github.com/zmievsa/pytest-fixture-classes"
 license=(MIT)
 depends=(
   python
   python-pytest
-  python-typing_extensions
 )
 makedepends=(
   git
   python-build
-  python-hatchling
   python-installer
+  python-uv-build
 )
 checkdepends=(
+  python-httpx
   python-pytest-asyncio
 )
 optdepends=(
   'python-pytest-asyncio: async fixture support'
 )
 source=("git+https://github.com/zmievsa/pytest-fixture-classes.git#tag=$pkgver")
-sha512sums=('8dd41a0ddc29b338de70583eb3853461b8212533a9871b6237f2cd0039842660643058a65dcac0c57698ef6d201f4a285cf4e99e2c12fd33de4936952698584d')
+sha512sums=('50caf1f6c73d48e617031126895614e6df4424703fcf461e91562d98f12f2d0135f8bb29d50310858590374104635863522d505086ee15721a7203f81a7b61f8')
 
 build() {
   cd pytest-fixture-classes
