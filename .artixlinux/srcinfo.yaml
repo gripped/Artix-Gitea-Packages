@@ -10,6 +10,7 @@ pkgbase:
   license:
     - GPL-3.0-only AND (GPL-3.0-only OR CDDL-1.0)
   makedepends:
+    - acpica
     - alsa-lib
     - cdrkit
     - curl
@@ -18,7 +19,6 @@ pkgbase:
     - glu
     - gsoap
     - glslang
-    - iasl
     - jdk8-openjdk
     - libidl2
     - liblzf
@@ -36,6 +36,7 @@ pkgbase:
     - libxtst
     - linux-headers
     - mesa
+    - nasm
     - python
     - python-setuptools
     - qt6-base
@@ -64,6 +65,7 @@ pkgbase:
     - 0013-support-building-from-dkms.patch
     - 0018-upate-xclient-script.patch
     - 0020-python-3-12.patch
+    - virtualbox-7.2.22-qt6-6.12-support.patch
   sha256sums:
     - 5edaf2571f419052470d2884ec38896867300b6314b2acf752591854c07c82d8
     - f753501352054576c510aa81e83f4935079ea620e601057784b02b4d4d1eeb04
@@ -81,12 +83,15 @@ pkgbase:
     - 00f68b86d32a1fada900c2da8dad2ab4215106cd58004f049bded99727cda2ff
     - def0d47f8e11af317d59f2d422b11495e51d3a65c0c1b0a7b6d3674acce60391
     - ddb2092a5a000aa6ef854796f39dcdf86e72c06d53b24bac3835350571182df6
+    - bdf93bb97d91e5546b5ad11165f95cc335857797d069d2d72bf9c0cc73016d7e
 pkgname:
   - name: virtualbox
     pkgdesc: Powerful x86 virtualization for enterprise as well as home use
     depends:
       - curl
       - libcurl.so
+      - device-mapper
+      - libdevmapper.so
       - glibc
       - libgcc
       - libgcc_s.so
@@ -162,12 +167,12 @@ pkgname:
       - xorg-xrandr
       - VIRTUALBOX-GUEST-MODULES
     conflicts:
-      - virtualbox-artixlinux-additions
+      - virtualbox-archlinux-additions
       - virtualbox-guest-additions
       - virtualbox-guest-utils-nox
       - virtualbox-guest-dkms
     replaces:
-      - virtualbox-artixlinux-additions
+      - virtualbox-archlinux-additions
       - virtualbox-guest-additions
       - virtualbox-guest-dkms
   - name: virtualbox-guest-utils-nox
@@ -193,11 +198,13 @@ pkgname:
     provides:
       - VIRTUALBOX-HOST-MODULES
     conflicts:
-      - virtualbox-host-modules-artix
+      - virtualbox-host-modules-arch
+      - virtualbox-host-modules-lts
       - virtualbox-host-source
       - virtualbox-source
     replaces:
-      - virtualbox-host-modules-artix
+      - virtualbox-host-modules-arch
+      - virtualbox-host-modules-lts
       - virtualbox-host-source
       - virtualbox-source
   - name: virtualbox-sdk

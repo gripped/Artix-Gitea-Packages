@@ -15,7 +15,8 @@ pkgrel=1
 arch=('x86_64')
 url='https://virtualbox.org/'
 license=('GPL-3.0-only AND (GPL-3.0-only OR CDDL-1.0)')
-makedepends=('alsa-lib'
+makedepends=('acpica'
+             'alsa-lib'
              'cdrkit'
              'curl'
              'device-mapper'
@@ -23,7 +24,6 @@ makedepends=('alsa-lib'
              'glu'
              'gsoap'
              'glslang'
-             'iasl'
              'jdk8-openjdk'
              'libidl2'
              'liblzf'
@@ -41,6 +41,7 @@ makedepends=('alsa-lib'
              'libxtst'
              'linux-headers'
              'mesa'
+             'nasm'
              'python'
              'python-setuptools'
              'qt6-base'
@@ -67,7 +68,8 @@ source=("https://download.virtualbox.org/virtualbox/${pkgver}/VirtualBox-${_tarv
         '0012-vbglR3GuestCtrlDetectPeekGetCancelSupport.patch'
         '0013-support-building-from-dkms.patch'
         '0018-upate-xclient-script.patch'
-        '0020-python-3-12.patch')
+        '0020-python-3-12.patch'
+        'virtualbox-7.2.22-qt6-6.12-support.patch')
 sha256sums=('5edaf2571f419052470d2884ec38896867300b6314b2acf752591854c07c82d8'
             'f753501352054576c510aa81e83f4935079ea620e601057784b02b4d4d1eeb04'
             '2101ebb58233bbfadf3aa74381f22f7e7e508559d2b46387114bc2d8e308554c'
@@ -83,7 +85,8 @@ sha256sums=('5edaf2571f419052470d2884ec38896867300b6314b2acf752591854c07c82d8'
             '8c64b3617e597390dd25cf85c9afac0ebbe369d620349d7f5c8056d834acb6c6'
             '00f68b86d32a1fada900c2da8dad2ab4215106cd58004f049bded99727cda2ff'
             'def0d47f8e11af317d59f2d422b11495e51d3a65c0c1b0a7b6d3674acce60391'
-            'ddb2092a5a000aa6ef854796f39dcdf86e72c06d53b24bac3835350571182df6')
+            'ddb2092a5a000aa6ef854796f39dcdf86e72c06d53b24bac3835350571182df6'
+            'bdf93bb97d91e5546b5ad11165f95cc335857797d069d2d72bf9c0cc73016d7e')
 
 prepare() {
     cd "VirtualBox-${pkgver}"
@@ -128,6 +131,7 @@ build() {
 package_virtualbox() {
     pkgdesc='Powerful x86 virtualization for enterprise as well as home use'
     depends=('curl' 'libcurl.so'
+             'device-mapper' 'libdevmapper.so'
              'glibc'
              'libgcc' 'libgcc_s.so'
              'libglvnd' 'libGL.so'
@@ -170,20 +174,29 @@ package_virtualbox() {
     install -m0755 *.so -t "${pkgdir}/usr/lib/virtualbox"
     install -m0644 *.r0 VBoxEFI*.fd -t "${pkgdir}/usr/lib/virtualbox"
     ## setuid root binaries
-    install -m4755 VirtualBoxVM VBoxSDL VBoxHeadless VBoxNetAdpCtl VBoxNetDHCP VBoxNetNAT -t "${pkgdir}/usr/lib/virtualbox"
+    install -m4755 VirtualBoxVM VBoxSDL VBoxHeadless VBoxNetAdpCtl VBoxNetDHCP \
+        VBoxNetNAT VBoxVolInfo -t "${pkgdir}/usr/lib/virtualbox"
     ## other binaries
-    install -m0755 VirtualBox VBoxManage VBoxSVC VBoxExtPackHelperApp VBoxBalloonCtrl vbox-img vboximg-mount vboxwebsrv webtest -t "${pkgdir}/usr/lib/virtualbox"
+    install -m0755 VirtualBox VBoxManage VBoxSVC VBoxExtPackHelperApp \
+        VBoxAutostart VBoxBalloonCtrl VBoxBugReport VBoxAudioTest VBoxDTrace \
+        vbox-img vboximg-mount vboxwebsrv webtest -t "${pkgdir}/usr/lib/virtualbox"
 
     # binaries (in /usr/bin)
     install -d -m0755 "${pkgdir}/usr/bin"
     install -m0755 VBox.sh "${pkgdir}/usr/bin/VBox"
-    for i in VirtualBox VirtualBoxVM VBoxManage VBoxSDL VBoxHeadless VBoxBugReport VBoxBalloonCtrl VBoxAutostart vboxwebsrv; do
+    for i in VirtualBox VirtualBoxVM VBoxManage VBoxSDL VBoxHeadless VBoxBugReport \
+            VBoxBalloonCtrl VBoxAutostart VBoxDTrace vboxwebsrv; do
         ln -sf VBox "${pkgdir}/usr/bin/${i}"
         ln -sf VBox "${pkgdir}/usr/bin/${i,,}"
     done
     for i in vbox-img vboximg-mount; do
         ln -s ../lib/virtualbox/"${i}" "${pkgdir}/usr/bin/${i}"
     done
+
+    # DTrace libraries used by VBoxDTrace
+    install -d -m0755 "${pkgdir}/usr/share/virtualbox/dtrace/lib/${BUILD_PLATFORM_ARCH}"
+    install -m0644 dtrace/lib/${BUILD_PLATFORM_ARCH}/*.d \
+        -t "${pkgdir}/usr/share/virtualbox/dtrace/lib/${BUILD_PLATFORM_ARCH}"
 
     # components
     install -d -m0755 "${pkgdir}/usr/lib/virtualbox/components"
@@ -270,11 +283,11 @@ package_virtualbox-guest-utils() {
              'xorg-xrandr'
              # virtual:
              'VIRTUALBOX-GUEST-MODULES')
-    conflicts=('virtualbox-artixlinux-additions'
+    conflicts=('virtualbox-archlinux-additions'
                'virtualbox-guest-additions'
                'virtualbox-guest-utils-nox'
                'virtualbox-guest-dkms')
-    replaces=('virtualbox-artixlinux-additions'
+    replaces=('virtualbox-archlinux-additions'
               'virtualbox-guest-additions'
               'virtualbox-guest-dkms')
 
@@ -328,10 +341,12 @@ package_virtualbox-host-dkms() {
     depends=('dkms'
              'gcc'
              'make')
-    conflicts=('virtualbox-host-modules-artix'
+    conflicts=('virtualbox-host-modules-arch'
+               'virtualbox-host-modules-lts'
                'virtualbox-host-source'
                'virtualbox-source')
-    replaces=('virtualbox-host-modules-artix'
+    replaces=('virtualbox-host-modules-arch'
+              'virtualbox-host-modules-lts'
               'virtualbox-host-source'
               'virtualbox-source')
     provides=('VIRTUALBOX-HOST-MODULES')
