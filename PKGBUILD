@@ -2,7 +2,7 @@
 # Contributor: Daniel Wallace <danielwallace at gtmanfred dot com>
 
 pkgname=python-openstacksdk
-pkgver=4.26.0
+pkgver=4.27.0
 pkgrel=1
 pkgdesc="An SDK for building applications to work with OpenStack"
 arch=('any')
@@ -13,12 +13,12 @@ depends=('python-cryptography' 'python-decorator' 'python-dogpile.cache' 'python
          'python-pbr' 'python-platformdirs' 'python-psutil' 'python-typing_extensions'
          'python-yaml')
 makedepends=('git' 'python-build' 'python-installer' 'python-wheel')
-checkdepends=('python-fixtures' 'python-hacking' 'python-jsonschema'
+checkdepends=('python-ddt' 'python-fixtures' 'python-hacking' 'python-jsonschema'
               'python-oslo-config' 'python-oslotest' 'python-prometheus_client'
               'python-requests-mock' 'python-stestr' 'python-testscenarios' 'python-testtools'
               'python-keyring')
 source=("git+https://github.com/openstack/openstacksdk.git#tag=$pkgver")
-sha512sums=('4b8a300c11d3ee4823e3dad1563deb981f70188d82bca34288a38a87bb3b158933864cf462ae8013b5719c69f1a4c5f841c8f61e47b46787be327604e124f4ae')
+sha512sums=('2ddc9b405cf0237d89117a36c5d23004f8c283be524e773f53669a525ef8a0433fce489f84c372fd041cb59535e7f8fe3bc99e613df3d163c5ef2b6d41c4b066')
 
 build() {
   cd openstacksdk
