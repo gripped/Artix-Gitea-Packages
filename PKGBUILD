@@ -1,6 +1,5 @@
-# Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: George Rawlinson <grawlinson@archlinux.org>
-# Contributor: Carl Smedstad <carsme@archlinux.org>
+# Maintainer: George Rawlinson <grawlinson@archlinux.org>
+# Maintainer: Carl Smedstad <carsme@archlinux.org>
 # Contributor: Pavel Borzenkov <pavel@voidptr.ru>
 # Contributor: aksr <aksr at t-com dot me>
 

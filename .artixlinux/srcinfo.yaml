@@ -46,4 +46,4 @@ pkgbase:
     - f70b3d496d67007a3cdc51716facdacf11331bc1e2a9db97218c0f66e45143aecdbcd14fb6e66b668380dc7e9840e8e655dcce7246447787600ae6ec4ce12895
 pkgname:
   - name: criu
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
