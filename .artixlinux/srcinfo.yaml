@@ -1,11 +1,11 @@
 ---
-version: 6.12.1-1
+version: 6.12.1-2
 pkgbase:
   name: qt6-imageformats
   pkgdesc:
-    Plugins for additional image formats: TIFF, MNG, TGA, WBMP
+    Plugins for additional image formats: TIFF, TGA, WBMP, WEBP
   pkgver: 6.12.1
-  pkgrel: 1
+  pkgrel: 2
   url: https://www.qt.io
   arch:
     - x86_64
@@ -22,8 +22,6 @@ pkgbase:
     - ninja
   depends:
     - glibc
-    - jasper
-    - libmng
     - libstdc++
     - libtiff
     - libwebp

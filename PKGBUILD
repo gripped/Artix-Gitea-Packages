@@ -5,17 +5,15 @@
 pkgname=qt6-imageformats
 _pkgver=6.12.1
 pkgver=${_pkgver/-/}
-pkgrel=1
+pkgrel=2
 arch=(x86_64)
 url='https://www.qt.io'
 license=(GPL-3.0-only
          LGPL-3.0-only
          LicenseRef-Qt-Commercial
          Qt-GPL-exception-1.0)
-pkgdesc='Plugins for additional image formats: TIFF, MNG, TGA, WBMP'
+pkgdesc='Plugins for additional image formats: TIFF, TGA, WBMP, WEBP'
 depends=(glibc
-         jasper
-         libmng
          libstdc++
          libtiff
          libwebp
