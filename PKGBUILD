@@ -4,17 +4,17 @@
 # Contributor: Angel 'angvp' Velasquez <angvp[at]archlinux.com.ve>
 
 pkgname=python-pycurl
-pkgver=7.49.0
-pkgrel=2
+pkgver=7.49.1
+pkgrel=1
 pkgdesc="A Python 3.x interface to libcurl"
 arch=('x86_64')
 url="https://github.com/pycurl/pycurl"
 license=('LGPL-2.1-only' 'MIT')
 depends=('curl' 'glibc' 'openssl' 'python')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel')
-checkdepends=('python-flaky' 'python-flask' 'python-numpy' 'python-paramiko' 'python-pyflakes' 'python-pytest' 'python-pytest-run-parallel' 'python-pytest-timeout' 'python-websockets' 'vsftpd')
+checkdepends=('python-flaky' 'python-flask' 'python-numpy' 'python-paramiko' 'python-pytest' 'python-pytest-run-parallel' 'python-pytest-timeout' 'python-websockets' 'vsftpd')
 source=("git+https://github.com/pycurl/pycurl.git#tag=v$pkgver")
-sha512sums=('f81406de44a38be8c2bb2a109573bfd6da6c89a65ddb785e0f5daded54f32270225433f3ce5ebc5efa3bb4b98b46df00a2fd42d9ab557f5f16e0de2a01c124e0')
+sha512sums=('cf96264940be6e0e3f09061794fe43a2fbbadd57a4dfa334a3adfe5745ce4bc0fb14568e290bc2bcfaebdecf7c123b607010c3cc278b22f69e8f35141bd95365')
 
 build() {
   cd pycurl

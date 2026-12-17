@@ -1,10 +1,10 @@
 ---
-version: 7.49.0-2
+version: 7.49.1-1
 pkgbase:
   name: python-pycurl
   pkgdesc: A Python 3.x interface to libcurl
-  pkgver: 7.49.0
-  pkgrel: 2
+  pkgver: 7.49.1
+  pkgrel: 1
   url: https://github.com/pycurl/pycurl
   arch:
     - x86_64
@@ -16,7 +16,6 @@ pkgbase:
     - python-flask
     - python-numpy
     - python-paramiko
-    - python-pyflakes
     - python-pytest
     - python-pytest-run-parallel
     - python-pytest-timeout
@@ -34,9 +33,9 @@ pkgbase:
     - openssl
     - python
   source:
-    - git+https://github.com/pycurl/pycurl.git#tag=v7.49.0
+    - git+https://github.com/pycurl/pycurl.git#tag=v7.49.1
   sha512sums:
-    - f81406de44a38be8c2bb2a109573bfd6da6c89a65ddb785e0f5daded54f32270225433f3ce5ebc5efa3bb4b98b46df00a2fd42d9ab557f5f16e0de2a01c124e0
+    - cf96264940be6e0e3f09061794fe43a2fbbadd57a4dfa334a3adfe5745ce4bc0fb14568e290bc2bcfaebdecf7c123b607010c3cc278b22f69e8f35141bd95365
 pkgname:
   - name: python-pycurl
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
