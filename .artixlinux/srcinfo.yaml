@@ -167,12 +167,12 @@ pkgname:
       - xorg-xrandr
       - VIRTUALBOX-GUEST-MODULES
     conflicts:
-      - virtualbox-archlinux-additions
+      - virtualbox-artixlinux-additions
       - virtualbox-guest-additions
       - virtualbox-guest-utils-nox
       - virtualbox-guest-dkms
     replaces:
-      - virtualbox-archlinux-additions
+      - virtualbox-artixlinux-additions
       - virtualbox-guest-additions
       - virtualbox-guest-dkms
   - name: virtualbox-guest-utils-nox
@@ -198,12 +198,12 @@ pkgname:
     provides:
       - VIRTUALBOX-HOST-MODULES
     conflicts:
-      - virtualbox-host-modules-arch
+      - virtualbox-host-modules-artix
       - virtualbox-host-modules-lts
       - virtualbox-host-source
       - virtualbox-source
     replaces:
-      - virtualbox-host-modules-arch
+      - virtualbox-host-modules-artix
       - virtualbox-host-modules-lts
       - virtualbox-host-source
       - virtualbox-source

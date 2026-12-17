@@ -283,11 +283,11 @@ package_virtualbox-guest-utils() {
              'xorg-xrandr'
              # virtual:
              'VIRTUALBOX-GUEST-MODULES')
-    conflicts=('virtualbox-archlinux-additions'
+    conflicts=('virtualbox-artixlinux-additions'
                'virtualbox-guest-additions'
                'virtualbox-guest-utils-nox'
                'virtualbox-guest-dkms')
-    replaces=('virtualbox-archlinux-additions'
+    replaces=('virtualbox-artixlinux-additions'
               'virtualbox-guest-additions'
               'virtualbox-guest-dkms')
 
@@ -341,11 +341,11 @@ package_virtualbox-host-dkms() {
     depends=('dkms'
              'gcc'
              'make')
-    conflicts=('virtualbox-host-modules-arch'
+    conflicts=('virtualbox-host-modules-artix'
                'virtualbox-host-modules-lts'
                'virtualbox-host-source'
                'virtualbox-source')
-    replaces=('virtualbox-host-modules-arch'
+    replaces=('virtualbox-host-modules-artix'
               'virtualbox-host-modules-lts'
               'virtualbox-host-source'
               'virtualbox-source')
