@@ -3,7 +3,7 @@
 
 pkgname=python-sqlmodel
 _pkgname=${pkgname#python-}
-pkgver=0.0.50
+pkgver=0.0.51
 pkgrel=1
 pkgdesc="SQL databases in Python, designed for simplicity, compatibility, and robustness"
 url="https://sqlmodel.tiangolo.com"
@@ -13,7 +13,7 @@ depends=('python' 'python-pydantic' 'python-sqlalchemy' 'python-fastapi')
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-pdm-backend')
 checkdepends=('python-pytest' 'python-httpx2' 'python-dirty-equals' 'pre-commit' 'python-typer' 'python-alembic' 'python-aiosqlite' 'python-jinja')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/fastapi/sqlmodel/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('5361685c2f2268e5899c82fc864c6c2af13d3bec74717d80391ddd567530b440')
+sha256sums=('1bdde6fccbb7a3f80879ce9ef52e970a1491aa903c52b0ee70a48f4c42a90ed8')
 
 build() {
 	cd "${_pkgname}-${pkgver}"
