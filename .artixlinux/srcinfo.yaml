@@ -1,11 +1,11 @@
 ---
-version: 5.15.19+kde+r2-1
+version: 5.15.19+kde+r2-2
 pkgbase:
   name: qt5-imageformats
   pkgdesc:
-    Plugins for additional image formats: TIFF, MNG, TGA, WBMP
+    Plugins for additional image formats: TIFF, MNG, WBMP, WEBP
   pkgver: 5.15.19+kde+r2
-  pkgrel: 1
+  pkgrel: 2
   url: https://www.qt.io
   arch:
     - x86_64
@@ -20,8 +20,6 @@ pkgbase:
     - git
   depends:
     - qt5-base
-    - jasper
-    - libmng
     - libwebp
   source:
     - kde-qtimageformats::git+https://invent.kde.org/qt/qt/qtimageformats#commit=4076e38d68f05f5e1bcdedb79442d9008f18702c
@@ -29,4 +27,4 @@ pkgbase:
     - 08ed721ca9ea48d0769d39d56fc8c82068fd8595e98feba43189a84e12fbd155
 pkgname:
   - name: qt5-imageformats
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

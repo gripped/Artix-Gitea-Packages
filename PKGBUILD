@@ -4,13 +4,13 @@
 pkgname=qt5-imageformats
 _basever=5.15.19
 pkgver=5.15.19+kde+r2
-pkgrel=1
+pkgrel=2
 _commit=4076e38d68f05f5e1bcdedb79442d9008f18702c
 arch=('x86_64')
 url='https://www.qt.io'
 license=('GPL3' 'LGPL3' 'FDL' 'custom')
-pkgdesc='Plugins for additional image formats: TIFF, MNG, TGA, WBMP'
-depends=('qt5-base' 'jasper' 'libmng' 'libwebp')
+pkgdesc='Plugins for additional image formats: TIFF, MNG, WBMP, WEBP'
+depends=('qt5-base' 'libwebp')
 makedepends=('git')
 groups=('qt5')
 _pkgfqn=${pkgname/5-/}
