@@ -3,17 +3,17 @@
 
 _pkgname=python-multipart
 pkgname=python-$_pkgname
-pkgver=0.0.34
+pkgver=0.0.36
 pkgrel=1
 pkgdesc='streaming multipart parser for Python'
 arch=('any')
 url='https://multipart.fastapiexpert.com'
 license=('Apache-2.0')
 depends=('python')
-makedepends=('python-build' 'python-installer' 'python-hatchling')
+makedepends=('python-build' 'python-installer' 'python-hatchling' 'python-uv-dynamic-versioning')
 checkdepends=('python-pytest' 'python-yaml')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/kludex/python-multipart/archive/$pkgver.tar.gz")
-sha512sums=('5cf83f77f3dc26c387f63239870b2a97f8169592aabf288fcb6a95abe9333f1e6da6d1ae1c5c0fd094a13af240ff6e56bf4a5712e8b118f96aa3b17b66fbea90')
+sha512sums=('7730a50bad73a3692cab7beb88385907570b26e4115e206e1e1fe36dfc680a7a6001beef94b2089852f8ae6d6a980155934e810166ed9df37a4b7563460a1488')
 
 build() {
   cd $_pkgname-$pkgver
