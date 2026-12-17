@@ -2,7 +2,7 @@
 
 pkgname=python-django-allauth
 _name=${pkgname#python-}
-pkgver=65.23.1
+pkgver=65.23.2
 pkgrel=1
 pkgdesc="Authentication, registration, account management and 3rd party account authentication"
 arch=(any)
@@ -56,8 +56,8 @@ optdepends=(
   'python-saml: for SAML support'
 )
 source=("$pkgname::git+https://codeberg.org/allauth/django-allauth.git#tag=${pkgver}")
-sha512sums=('53029bbb57010f822caafe026305b79faee0459f5bf48de16e0573f0a692c29ccec8673be73a7172db784face129a5d4934d731d4b17fd02141fdb650620db44')
-b2sums=('109e9196b596daa25f00567562e8282356eea068b1eabb2643e9cf36855f34f7e19b4999fb958e4138047bce84da567f32183d3b0bca8f7ebc91ff9f126d20f4')
+sha512sums=('c5023795ac94c086487188b4f2c41ade5e17ad2cee8c423cc93d6aef379f3ec7b8c3234f74314e88a55f394c38152cd03ff41242ebb45875ba7071ef16b24c6b')
+b2sums=('59c8acef9e2cc13edf26c9acbbabb1a167bd2f9ca53e853c8275fc2172fc121af06d55b94da192aed556cc5df8618ca63b2302eefbab8055b9bc24d2e9e36acd')
 
 build() {
   cd $pkgname
