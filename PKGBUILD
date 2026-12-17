@@ -2,7 +2,7 @@
 
 pkgname=libcerf
 epoch=1
-pkgver=3.9
+pkgver=3.10
 pkgrel=1
 pkgdesc='Self-contained numeric library that provides an efficient and accurate implementation of complex error functions'
 arch=(x86_64)
@@ -13,7 +13,7 @@ depends=(glibc
 makedepends=(cmake
              git)
 source=(git+https://jugit.fz-juelich.de/mlz/libcerf#tag=v$pkgver)
-sha256sums=('d1967807ba085e78f39a719b4a618d82a6b5468566bcb71342244767d3f4ad92')
+sha256sums=('11673db170028b652782e65aa84f504e1ec2a25ba609dbff64b165f66164ec3a')
 
 build() {
   cmake -B build -S $pkgname \
