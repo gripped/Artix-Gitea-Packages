@@ -1,10 +1,10 @@
 ---
-version: 2.1.1-3
+version: 2.2.0-1
 pkgbase:
   name: python-base58
   pkgdesc: Base58 and Base58Check implementation compatible with what is used by the bitcoin network
-  pkgver: 2.1.1
-  pkgrel: 3
+  pkgver: 2.2.0
+  pkgrel: 1
   url: https://github.com/keis/base58
   arch:
     - any
@@ -18,9 +18,9 @@ pkgbase:
   depends:
     - python
   source:
-    - python-base58-2.1.1.tar.gz::https://github.com/keis/base58/archive/v2.1.1.tar.gz
+    - python-base58-2.2.0.tar.gz::https://github.com/keis/base58/archive/v2.2.0.tar.gz
   b2sums:
-    - 445bc3a44509c1de86b1131a02de6871e7bc4e58ec74ee1b2e3deff1f9227f2f359aeb25bcc4a46a728078bc062ee06f7dba7cf77542c1f21e836bfb582f8745
+    - 1084abd3d3405cebc90a0bdfb247e38eb7498226abfac3ba4f915e3fbc29cc7869d75ddee20b13048ee5d5199f797427a8266886acbd11f767e596613d0c72ef
 pkgname:
   - name: python-base58
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
