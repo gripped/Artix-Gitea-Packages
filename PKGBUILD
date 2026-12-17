@@ -13,8 +13,8 @@ pkgname=(
  aspnet-targeting-pack-8.0
  dotnet-source-built-artifacts-8.0
 )
-pkgver=8.0.33.sdk133
-pkgrel=2
+pkgver=8.0.34.sdk134
+pkgrel=1
 arch=(x86_64)
 url=https://dotnet.microsoft.com
 license=(MIT)
@@ -46,7 +46,7 @@ options=(
 )
 _tag=56fc147a7ac76b53fb65b82756da001129b26cc4
 source=(git+https://github.com/dotnet/dotnet.git#tag=v${pkgver/.*.sdk/.0.})
-b2sums=('9e6db7c92e037da65fae1299119cab7e8785de053e1ed598f8d92496e7277cfb229b942e93c2fc6c687d917c1241cf2aa92c55c1e6e08c111d153d02128a6da4')
+b2sums=('6597da215cbc36efe31359ef9b41f021806b67540a36d277d693edbfdf144effa90b2713a4cf595f2519374cb47fd977dcc7ff5e5141eff74536772d8848a019')
 
 prepare() {
   cd dotnet

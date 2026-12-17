@@ -1,9 +1,9 @@
 ---
-version: 8.0.33.sdk133-2
+version: 8.0.34.sdk134-1
 pkgbase:
   name: dotnet-core-8.0
-  pkgver: 8.0.33.sdk133
-  pkgrel: 2
+  pkgver: 8.0.34.sdk134
+  pkgrel: 1
   url: https://dotnet.microsoft.com
   arch:
     - x86_64
@@ -35,9 +35,9 @@ pkgbase:
     - '!lto'
     - staticlibs
   source:
-    - git+https://github.com/dotnet/dotnet.git#tag=v8.0.133
+    - git+https://github.com/dotnet/dotnet.git#tag=v8.0.134
   b2sums:
-    - 9e6db7c92e037da65fae1299119cab7e8785de053e1ed598f8d92496e7277cfb229b942e93c2fc6c687d917c1241cf2aa92c55c1e6e08c111d153d02128a6da4
+    - 6597da215cbc36efe31359ef9b41f021806b67540a36d277d693edbfdf144effa90b2713a4cf595f2519374cb47fd977dcc7ff5e5141eff74536772d8848a019
 pkgname:
   - name: dotnet-runtime-8.0
     pkgdesc: The .NET Core runtime
@@ -90,4 +90,4 @@ pkgname:
     pkgdesc: Internal package for building the .NET Core SDK
     provides:
       - dotnet-source-built-artifacts=8.0
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
