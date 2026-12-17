@@ -2,7 +2,7 @@
 # Contributor: Rafael Fontenelle <rafaelff@gnome.org>
 
 pkgname=python-pytest-env
-pkgver=1.10.2
+pkgver=1.11.1
 pkgrel=1
 pkgdesc='pytest plugin to set environment variables in pytest.ini or pyproject.toml file'
 arch=(any)
@@ -21,11 +21,12 @@ makedepends=(
   python-hatch-vcs
   python-hatch-fancy-pypi-readme
   python-python-sbom
+  python-python-sbom-backend
 )
 checkdepends=(python-pytest-mock)
 source=("$pkgname::git+$url#tag=$pkgver")
-sha512sums=('ef0b15cfaefb0a5a3873f133868d46a5863b36201dbb49934c0ca67584a1013731264f94fad05e5d0c6a57d261484f35b9bb53ed132ea6d3bbaa0da8c09f16b1')
-b2sums=('08a82b71e84eb6111985dbaf4c160a6f5f1ac0e31978a02d888a921d16a85e3316f46feab57bc67ba9b64b693990a87a143a4424159c3c413d3b9db363e17f89')
+sha512sums=('50939b3c7c9d0892667ad295532282baeca82c85cf573efd956cb636613a1e2681e29bd053a123539b097c0907ce36b706c3e60db8d4e62eb42d378e16d98da7')
+b2sums=('20202fadcc2bf17635a131478f527df62c4b3419ebea95858100321ee46952d4cfcdd337618564b96c1345653583bda3fd51b5937b6c92edff93df0ad8e1abfc')
 
 build() {
   cd "$pkgname"
