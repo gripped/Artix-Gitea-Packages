@@ -1,9 +1,9 @@
 ---
-version: 3.1.1-1
+version: 3.1.2-1
 pkgbase:
   name: spandsp
   pkgdesc: Low-level signal processing library that modulates and demodulates signals commonly used in telephony
-  pkgver: 3.1.1
+  pkgver: 3.1.2
   pkgrel: 1
   url: https://github.com/freeswitch/spandsp
   arch:
@@ -19,9 +19,9 @@ pkgbase:
     - libjpeg-turbo
     - libtiff
   source:
-    - git+https://github.com/freeswitch/spandsp#tag=v3.1.1
+    - git+https://github.com/freeswitch/spandsp#tag=v3.1.2
   b2sums:
-    - ec185e4a60bb64b1ce59ac9af66f80bed878d4c20bc31de12960abc085a8059a985f5ea2c40852e7896bd11e3fb55f42ed51a4c6c567b364932116797c4a0c08
+    - cb54213086abcdcce6a5e5ba6a2784489aa014e269d0e4309c00548988ed6973cf4472df35fa99dec58229b331daceb33c6d2c4745abcb55798533913f09a201
 pkgname:
   - name: spandsp
     provides:
@@ -29,4 +29,4 @@ pkgname:
   - name: spandsp-docs
     pkgdesc: Developer documentation for spandsp
     depends: []
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

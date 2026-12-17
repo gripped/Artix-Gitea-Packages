@@ -1,4 +1,4 @@
 [spandsp]
-source = "regex"
-url = "https://www.soft-switch.org/downloads/spandsp/"
-regex = "spandsp-([^\"]*).tar.gz"
+source = "git"
+git = "https://github.com/freeswitch/spandsp.git"
+prefix = "v"
