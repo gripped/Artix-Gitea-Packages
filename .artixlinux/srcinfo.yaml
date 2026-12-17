@@ -1,8 +1,8 @@
 ---
-version: 21.1.26-1
+version: 26.1.0-1
 pkgbase:
   name: xorg-server
-  pkgver: 21.1.26
+  pkgver: 26.1.0
   pkgrel: 1
   url: https://xorg.freedesktop.org
   arch:
@@ -58,16 +58,13 @@ pkgbase:
     - meson
     - git
   source:
-    - xorg-server::git+https://gitlab.freedesktop.org/xorg/xserver.git?signed#tag=xorg-server-21.1.26
+    - xorg-server::git+https://gitlab.freedesktop.org/xorg/xserver.git?signed#tag=xorg-server-26.1.0
     - xvfb-run
     - xvfb-run.1
   validpgpkeys:
-    - 3C2C43D9447D5938EF4551EBE23B7E70B467F0BF
-    - 67DC86F2623FC5FD4BB5225D14706DBE1E4B4540
-    - FD0004A26EADFE43A4C3F249C6F7AE200374452D
-    - 3BB639E56F861FA2E86505690FDD682D974CA72A
+    - 3AB285232C46AE43D8E192F4DAB0F78EA6E7E2D2
   sha512sums:
-    - 3480d0ebecf8a9ac9e756571dc2c4c53c4adcd82d96f0f5973d992d91c26c284934d9fde050cbdafb55d94c8d7837ced59b34815f33cd5621a933d1480bdfe51
+    - 8dfaca3786ea53044a5abcadefd818d7b650d3a5d76182e009e74105b437376c964d5621e86a7609e0ce6ac247371e3e62ee7d2d327b0d104598f2b22c7732f9
     - 672375cb5028ba9cda286e317d17bd8c9a9039483e7f79c21f223fd08ba07655729e9f59a082f4b8f5d8de45a77a9e9affce1002fb8c6657e26ef1a490654e49
     - de5e2cb3c6825e6cf1f07ca0d52423e17f34d70ec7935e9dd24be5fb9883bf1e03b50ff584931bd3b41095c510ab2aa44d2573fd5feaebdcb59363b65607ff22
 pkgname:
@@ -99,7 +96,6 @@ pkgname:
       - X-ABI-XINPUT_VERSION=24.4
       - X-ABI-EXTENSION_VERSION=10.0
       - x-server
-      - x11win-server
     conflicts:
       - nvidia-utils<=331.20
       - glamor-egl
@@ -193,4 +189,4 @@ pkgname:
     pkgdesc: Source files of the X.Org X server
     replaces:
       - xlibre-xserver-src
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
