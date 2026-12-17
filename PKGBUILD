@@ -6,7 +6,7 @@
 
 epoch=1
 pkgname=python-urwid
-pkgver=5.2.1
+pkgver=5.3.1
 pkgrel=1
 pkgdesc='Curses-based user interface library'
 arch=('any')
@@ -43,8 +43,8 @@ optdepends=(
   'python-twisted: for twisted integration'
 )
 source=("git+https://github.com/urwid/urwid.git#tag=$pkgver")
-sha512sums=('3bf69a105448b151c9595d958056e1843dbe71f9244d7b658430094f93f3f835a71db86e575dac982c4f7583d345b7874a6c41694d433996bbca196c5d73e33f')
-b2sums=('76d017eaf438055c7d1b127c3cab78e68337f5d70118dce2acfcb63887939295c63ea896ca2f28c0830aba045e38c71a4941254384d09113f29b19580abbc669')
+sha512sums=('c29e6e73664899a6a1c5c45ca6725a07b3c93652bc9874075e7eebd7edab231fa972b684ae467a8ab9a429e6a0076811a4ac2ba782154fa4f81cb355c178a051')
+b2sums=('ed35e23cc784cc6d208f122141b2f952fc7a1e70d217206100bda37ec1ba047abb305a22b7986f27893b5779695ac4a35cc2db320ba946c8ba2a15c0b9144875')
 
 build() {
   cd ${pkgname#python-}
