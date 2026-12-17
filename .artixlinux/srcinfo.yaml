@@ -1,7 +1,7 @@
 ---
 version: 0.5.0.56-1
 pkgbase:
-  name: sl-artixinstall-git
+  name: sl-artixinstall
   pkgdesc: Multi-init Artix edition of Arch Linux Installer TUI
   pkgver: 0.5.0.56
   pkgrel: 1
@@ -29,5 +29,5 @@ pkgbase:
     - SKIP
     - SKIP
 pkgname:
-  - name: sl-artixinstall-git
+  - name: sl-artixinstall
 # generated with artixpkg 0.40.1-1-any

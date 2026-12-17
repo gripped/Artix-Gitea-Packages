@@ -1,11 +1,11 @@
 ---
 team: galaxy
 actions:
-  addRepo: null
+  addRepo: galaxy
   removeRepo: null
-  triggersBuild: false
+  triggersBuild: true
   triggersRebuild: false
-  triggersRepoAdd: false
+  triggersRepoAdd: true
   triggersRepoRemove: false
   triggersNoCheck: false
 repos:
@@ -56,5 +56,5 @@ repos:
   galaxy:
     version: 0.5.0.56-1
     packages:
-      - sl-artixinstall-git-0.5.0.56-1-any.pkg.tar.zst
+      - sl-artixinstall-0.5.0.56-1-any.pkg.tar.zst
     debug: []
