@@ -3,21 +3,23 @@
 
 _pkgname=lupa
 pkgname=python-lupa
-pkgver=2.8
+pkgver=2.9
 pkgrel=1
 pkgdesc='Python wrapper around Lua and LuaJIT'
 arch=(x86_64)
 url="https://github.com/scoder/$_pkgname"
 license=(MIT)
-depends=(gcc-libs # libgcc_s.so
-         glibc # libc.so
-         python)
+depends=(
+  libgcc
+  glibc
+  python
+)
 makedepends=(cython
              python-{build,installer,wheel}
              python-setuptools)
 _archive="$_pkgname-$pkgver"
 source=("https://files.pythonhosted.org/packages/source/${_pkgname::1}/$_pkgname/$_archive.tar.gz")
-sha256sums=('d8022641b9ec8ecf2c5ecbe9f47e5a70e0b87c4b5ae921b92cb02a638e0acd08')
+sha256sums=('885a3c95ff7fad998bced6c576c69fa69ce6e245239a209be4693e9c8110fd6f')
 
 build() {
 	cd "$_archive"
