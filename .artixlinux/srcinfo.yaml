@@ -1,10 +1,10 @@
 ---
-version: 1.18.4-2
+version: 1.21.7-1
 pkgbase:
   name: python-pipx
   pkgdesc: Install and Run Python Applications in Isolated Environments
-  pkgver: 1.18.4
-  pkgrel: 2
+  pkgver: 1.21.7
+  pkgrel: 1
   url: https://github.com/pypa/pipx
   arch:
     - any
@@ -15,9 +15,9 @@ pkgbase:
     - python-build
     - python-installer
     - python-hatchling
-    - python-wheel
     - python-hatch-vcs
     - python-docutils
+    - python-hatch-fancy-pypi-readme
   depends:
     - python
     - python-userpath
@@ -26,9 +26,9 @@ pkgbase:
     - python-platformdirs
     - python-filelock
   source:
-    - git+https://github.com/pypa/pipx.git#tag=1.18.4
+    - git+https://github.com/pypa/pipx.git#tag=1.21.7
   sha512sums:
-    - 2d32583262f7797eb604a4cfb5ee1a99a40a942308facb32044b9beb5e5ddffd3c579de3e50b6edbd138a31c1dc07a19744ad7759db0dc211f9b3c87f24d0921
+    - 54357fe08bf1fac17d9bc43f552bff4948859a63246683f23fa32f34a0a25a59b9e8c23975f6ff8ed773c1493cfd91d98b0b066e3bb0c319519024c3e8ef0846
 pkgname:
   - name: python-pipx
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

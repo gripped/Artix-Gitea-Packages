@@ -2,17 +2,25 @@
 
 _pkgname=pipx
 pkgname=python-$_pkgname
-pkgver=1.18.4
-pkgrel=2
+pkgver=1.21.7
+pkgrel=1
 pkgdesc='Install and Run Python Applications in Isolated Environments'
 arch=('any')
 url='https://github.com/pypa/pipx'
 license=('MIT')
 depends=('python' 'python-userpath' 'python-argcomplete' 'python-packaging' 'python-platformdirs' 'python-filelock')
-makedepends=('git' 'python-build' 'python-installer' 'python-hatchling' 'python-wheel' 'python-hatch-vcs' 'python-docutils')
+makedepends=('git' 'python-build' 'python-installer' 'python-hatchling' 'python-hatch-vcs' 'python-docutils' 'python-hatch-fancy-pypi-readme')
 #checkdepends=('python-tox' 'python-pytest')
 source=(git+https://github.com/pypa/pipx.git#tag=${pkgver})
-sha512sums=('2d32583262f7797eb604a4cfb5ee1a99a40a942308facb32044b9beb5e5ddffd3c579de3e50b6edbd138a31c1dc07a19744ad7759db0dc211f9b3c87f24d0921')
+sha512sums=('54357fe08bf1fac17d9bc43f552bff4948859a63246683f23fa32f34a0a25a59b9e8c23975f6ff8ed773c1493cfd91d98b0b066e3bb0c319519024c3e8ef0846')
+
+prepare() {
+  cd $_pkgname
+
+  # Build with Hatchling directly to skip the unpackaged SBOM backend.
+  sed -i -e 's/^build-backend = "python_sbom_backend:hatchling"$/build-backend = "hatchling.build"/' \
+         -e '/^\[build-system\]/,/^\[project\]/{ /^  "python-sbom-backend>=0\.1",$/d; }' pyproject.toml
+}
 
 build() {
   cd $_pkgname
