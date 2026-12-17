@@ -1,9 +1,9 @@
 ---
-version: 2.0-1
+version: 2.1.1-1
 pkgbase:
   name: goverlay
   pkgdesc: A GUI to help manage Vulkan/OpenGL overlays
-  pkgver: 2.0
+  pkgver: 2.1.1
   pkgrel: 1
   url: https://github.com/benjamimgois/goverlay
   arch:
@@ -31,9 +31,9 @@ pkgbase:
     - 'vkbasalt: Configure vkBasalt'
     - 'git: Clone reshade repository'
   source:
-    - goverlay-2.0.tar.gz::https://github.com/benjamimgois/goverlay/archive/2.0.tar.gz
+    - goverlay-2.1.1.tar.gz::https://github.com/benjamimgois/goverlay/archive/2.1.1.tar.gz
   sha256sums:
-    - a087e6f13cc4adca765467c11ece2370e886667aba347ba19e172cae6a76302c
+    - addadf50ab70e902eba360055dd1c11b140a5375662ef17057b7b6c8c76024ac
 pkgname:
   - name: goverlay
 # generated with artixpkg 0.40.1-1-any
