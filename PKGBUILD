@@ -1,7 +1,7 @@
 # Maintainer: George Rawlinson <grawlinson@archlinux.org>
 
 pkgname=python-python-sbom
-pkgver=0.5.0
+pkgver=0.6.0
 pkgrel=1
 pkgdesc='SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels'
 arch=(any)
@@ -30,8 +30,8 @@ optdepends=(
   'python-spdx-tools: sbom validation'
 )
 source=("$pkgname::git+https://github.com/tox-dev/python-sbom#tag=$pkgver")
-sha512sums=('b8ea311bf7825bf27f3436bbe54f402433b1989f0c4781f0f202f32e39e7838ae8023519c0678edfbac9f33dd5398f14dd76baf4064d1854bfd0b8fc64bdb324')
-b2sums=('8180df98308d726c7e150c9bd857b8dcb2b968cce8bfd6daf5d79acd5448c896860e0a23c84ea6daee4ac777e8c175e9983cf45b529600807f50d59500b7fd39')
+sha512sums=('1c478d08da3c4e899966f24f386b371ff249d2772daffa4b89692141314346f69391b73a11e8aef53470a00ff75f60b3ecf1f4eb5ec23050d17a90fbe5fa65ce')
+b2sums=('4b1c52be0580fa3f7db1d0ed3c10710ed0bd99cde968a579705afad36777a7309569be46c0b9c63f781cd2471d79a1f5f1266c48b41ce8f8e4a61a2c663d3dc9')
 
 build() {
   cd "$pkgname"
