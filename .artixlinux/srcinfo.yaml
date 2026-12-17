@@ -1,0 +1,32 @@
+---
+version: 0.1.1-1
+pkgbase:
+  name: python-python-sbom-backend
+  pkgdesc: Add a PEP 770 software bill of materials (SBOM) to each wheel.
+  pkgver: 0.1.1
+  pkgrel: 1
+  url: https://python-sbom.readthedocs.io/
+  arch:
+    - any
+  license:
+    - MIT
+  checkdepends:
+    - python-flit-core
+    - python-pytest
+    - python-pytest-mock
+  makedepends:
+    - git
+    - python-build
+    - python-installer
+    - python-uv-build
+  depends:
+    - python
+  source:
+    - git+https://github.com/tox-dev/python-sbom#tag=python-sbom-backend/0.1.1
+  sha512sums:
+    - f643059bf50b281c4135dc58b3915cca687061ec010a046b46ea319713ac976b4ccb5c35f16f4ea93854bd018d82d0935b59446cf9054240e18dc87f27e348d1
+  b2sums:
+    - 62c83342ab626088f37bbaa912ff52dbbe66867c221aeb05128a305f5817e90d37ed2524f5a01750e8d51847e7bcc01157130a5102167e05589ca50c28feda9f
+pkgname:
+  - name: python-python-sbom-backend
+# generated with artixpkg 0.40.1-1-any

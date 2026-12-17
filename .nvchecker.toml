@@ -1,0 +1,5 @@
+[python-python-sbom-backend]
+source = "git"
+git = "https://github.com/tox-dev/python-sbom.git"
+include_regex = "python-sbom-backend/.*"
+prefix = "python-sbom-backend/"
