@@ -1,9 +1,9 @@
 ---
-version: 9.3-1
+version: 9.4-1
 pkgbase:
   name: nano
   pkgdesc: Pico editor clone with enhancements
-  pkgver: 9.3
+  pkgver: 9.4
   pkgrel: 1
   url: https://www.nano-editor.org
   arch:
@@ -19,13 +19,13 @@ pkgbase:
   backup:
     - etc/nanorc
   source:
-    - https://www.nano-editor.org/dist/v9/nano-9.3.tar.xz
-    - https://www.nano-editor.org/dist/v9/nano-9.3.tar.xz.asc
+    - https://www.nano-editor.org/dist/v9/nano-9.4.tar.xz
+    - https://www.nano-editor.org/dist/v9/nano-9.4.tar.xz.asc
   validpgpkeys:
     - 168E6F4297BFD7A79AFD4496514BBE2EB8E1961F
   sha256sums:
-    - a9affc52c9596ee0682bcdd4ceb3c0b235eb221d83d733dfd9b0dff45897cb0d
+    - f3b688f50d7458cd6cfcea1200a8dad7405fe92da7036200eb7ecf42480c99be
     - SKIP
 pkgname:
   - name: nano
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
