@@ -1,9 +1,9 @@
 ---
-version: 4.70.1-1
+version: 4.70.2-1
 pkgbase:
   name: python-tqdm
   pkgdesc: Fast, Extensible Progress Meter
-  pkgver: 4.70.1
+  pkgver: 4.70.2
   pkgrel: 1
   url: https://github.com/tqdm/tqdm
   arch:
@@ -32,9 +32,9 @@ pkgbase:
   optdepends:
     - 'python-requests: telegram'
   source:
-    - git+https://github.com/tqdm/tqdm.git#commit=v4.70.1
+    - git+https://github.com/tqdm/tqdm.git#commit=v4.70.2
   sha512sums:
-    - 1eb2fbe475c6d619ce4231e53ef3eb52762a5aab1a3c820f7fb22b119ff9ba1283e73f9402770cdb90e1ec29a441d90a52f42655494d43ac83c0d42e700fba15
+    - 40ba9a8054004b8bd201bbcf7875a800ed8c1335389011fc0ef41a3df02483789e80e62925d4a839ebba17322a7f96d04399e6729a052e520df4a6710e00df9c
 pkgname:
   - name: python-tqdm
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
