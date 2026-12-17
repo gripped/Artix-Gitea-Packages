@@ -1,9 +1,9 @@
 ---
-version: 7.3.8.artix1-1
+version: 7.3.9.artix1-1
 pkgbase:
   name: linux
   pkgdesc: Linux
-  pkgver: 7.3.8.artix1
+  pkgver: 7.3.9.artix1
   pkgrel: 1
   url: https://github.com/archlinux/linux
   arch:
@@ -39,30 +39,30 @@ pkgbase:
     - '!debug'
     - '!strip'
   source:
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.sign
-    - https://github.com/archlinux/linux/releases/download/v7.3.8-arch1/linux-v7.3.8-arch1.patch.zst
-    - https://github.com/archlinux/linux/releases/download/v7.3.8-arch1/linux-v7.3.8-arch1.patch.zst.sig
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign
+    - https://github.com/archlinux/linux/releases/download/v7.3.9-arch1/linux-v7.3.9-arch1.patch.zst
+    - https://github.com/archlinux/linux/releases/download/v7.3.9-arch1/linux-v7.3.9-arch1.patch.zst.sig
   validpgpkeys:
     - ABAF11C65A2970B130ABE3C479BE3E4300411886
     - 647F28654894E3BD457199BE38DBBDC86092693E
     - 83BC8889351B5DEBBB68416EB8AC08600F108CDF
   sha256sums:
-    - 92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec
+    - 0b4e36affa68dcfe85fee4575e1760060fbf5d47b1794d63f9509c1a5dcc34ae
     - SKIP
-    - a0ec177eb3a93f03227724b7a509f2aa91f78ed25cbfa24f0758b0b8fc927133
+    - c9cf57a470d6a2bd2151929e0f74e78364629221f567ee61b957f12134d64b2e
     - SKIP
   b2sums:
-    - 5873e9fbacb6f5e5e8fbea280bd0372bc3b4dfd532716ec64910fda23191e7890e9b63e7da2eb9349211e3bf8f7e33a55f5385c6febd389a78b49498e00971ad
+    - bbf6ef24a9c9b334dc8d2c8cbc58c804ba03a1dd925de5d8c23e9e7cc40d48496269da3b668b8e2be6d9ea92100d55e14c5feaa5ef81b4da6ff2cf6c9630a324
     - SKIP
-    - 3e04101dd7f3cd9f5d50f70a7d719e06be1e01e8d581c588198d43295297f4eb20ac34971860bb85515aa6169f24ecc27314debff79e3e8b15bc1c07f4de9798
+    - 541e2ef4fc3da2365a6b4cd5dbf920116abc17b33d0eeb6278d9f7068b47e3e3e0c96cca992a8a2dea364fa886a370ba87c117aa401838a7a7842a322c5969a3
     - SKIP
   source_x86_64:
     - config.x86_64
   sha256sums_x86_64:
-    - a456e81400e8b4ab5007e49fc12f6b718ec114498838ab21847a0d0588b0d6b4
+    - 3684fc47c6288f3dc3bcc5ded0954d715601fd8a1bd976b193f0985cb6ef7cb8
   b2sums_x86_64:
-    - 6c5320ef8c884afaf7b696e55c1fef85f1d1e14f97cda80140ccbf59b7d8c944c91b29266390eaf886118897c3129e4dafe1ecba7df84852dde6a65ee4373d13
+    - 752d2791278bf18edda4aa0250ad3b7e42557e2cc5beed6b7845381cb2048e181c3aec60a49672c965206cff30da170cb3cec9c682771e9a18070c97b528a08f
 pkgname:
   - name: linux
     pkgdesc: The Linux kernel and modules
