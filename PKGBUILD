@@ -36,7 +36,6 @@ makedepends=(
   python-installer
 )
 checkdepends=(
-  chromium
   inkscape
   pandoc
   python-flaky
