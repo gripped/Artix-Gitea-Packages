@@ -2,14 +2,14 @@
 
 pkgname=xf86-video-amdgpu
 pkgver=25.0.0
-pkgrel=1.2
+pkgrel=2
 pkgdesc="X.org amdgpu video driver"
 arch=('x86_64')
 url="https://xorg.freedesktop.org/"
 license=('MIT')
 depends=('libudev' 'mesa' 'libdrm' 'glibc')
-makedepends=('xorg-server-devel' 'udev' 'X-ABI-VIDEODRV_VERSION=25.2' 'meson')
-conflicts=('xorg-server<1.20.0' 'X-ABI-VIDEODRV_VERSION<25' 'X-ABI-VIDEODRV_VERSION>=26')
+makedepends=('xorg-server-devel' 'udev' 'X-ABI-VIDEODRV_VERSION=28.0' 'meson')
+conflicts=('xorg-server<1.20.0' 'X-ABI-VIDEODRV_VERSION<28' 'X-ABI-VIDEODRV_VERSION>=29')
 replaces=(${pkgname//xf86/xlibre})
 groups=('xorg-drivers')
 source=(${url}/releases/individual/driver/${pkgname}-${pkgver}.tar.xz{,.sig})
