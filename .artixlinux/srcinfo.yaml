@@ -1,9 +1,9 @@
 ---
-version: 0.16.29-1
+version: 0.16.30-1
 pkgbase:
   name: rtorrent
   pkgdesc: Ncurses BitTorrent client based on libTorrent
-  pkgver: 0.16.29
+  pkgver: 0.16.30
   pkgrel: 1
   url: https://rakshasa.github.io/rtorrent/
   arch:
@@ -13,13 +13,13 @@ pkgbase:
   makedepends:
     - git
   depends:
-    - libtorrent=0.16.29
+    - libtorrent=0.16.30
     - curl
     - tinyxml2
   source:
-    - git+https://github.com/rakshasa/rtorrent.git#tag=v0.16.29
+    - git+https://github.com/rakshasa/rtorrent.git#tag=v0.16.30
   sha256sums:
-    - 7a8d0c1f118c88fe66bd371551145cb71866a2b4e93783e90c84ad3460e49b3e
+    - 2744306b3fc6c78f00c78f4294833f60437ce3a797d45e2980875cc3fc8af5cc
 pkgname:
   - name: rtorrent
 # generated with artixpkg 0.40.1-1-any

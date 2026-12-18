@@ -6,7 +6,7 @@
 # Contributor: sh__
 
 pkgname=rtorrent
-pkgver=0.16.29
+pkgver=0.16.30
 pkgrel=1
 pkgdesc='Ncurses BitTorrent client based on libTorrent'
 url='https://rakshasa.github.io/rtorrent/'
@@ -15,7 +15,7 @@ arch=('x86_64')
 makedepends=('git')
 depends=("libtorrent=${pkgver}" 'curl' 'tinyxml2')
 source=("git+https://github.com/rakshasa/rtorrent.git#tag=v${pkgver}")
-sha256sums=('7a8d0c1f118c88fe66bd371551145cb71866a2b4e93783e90c84ad3460e49b3e')
+sha256sums=('2744306b3fc6c78f00c78f4294833f60437ce3a797d45e2980875cc3fc8af5cc')
 
 prepare() {
   cd ${pkgname}
