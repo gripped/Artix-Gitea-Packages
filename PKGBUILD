@@ -5,7 +5,7 @@
 
 pkgname=xf86-video-qxl
 pkgver=0.1.6
-pkgrel=3
+pkgrel=4
 pkgdesc='Xorg X11 qxl video driver'
 arch=('x86_64')
 url='https://www.x.org'
@@ -13,9 +13,9 @@ license=('MIT')
 groups=('xorg-drivers')
 depends=('spice' 'libudev' 'libxfont2' 'glibc')
 optdepends=('python: for Xspice')
-makedepends=('xorg-server-devel' 'X-ABI-VIDEODRV_VERSION=25.2' 'spice-protocol'
+makedepends=('xorg-server-devel' 'X-ABI-VIDEODRV_VERSION=28.0' 'spice-protocol'
     'xorgproto' 'git' 'libcacard')
-conflicts=('X-ABI-VIDEODRV_VERSION<25' 'X-ABI-VIDEODRV_VERSION>=26')
+conflicts=('xf86-video-qxl-git' 'X-ABI-VIDEODRV_VERSION<28' 'X-ABI-VIDEODRV_VERSION>=29')
 replaces=(${pkgname//xf86/xlibre})
 source=("https://xorg.freedesktop.org/releases/individual/driver/${pkgname}-${pkgver}.tar.xz"{,.sig})
 sha256sums=('2ad39558db47a8fcc036e290e0b084671e58d43344a57b279abd870c4c67965f'

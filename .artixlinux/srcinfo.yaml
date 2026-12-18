@@ -1,10 +1,10 @@
 ---
-version: 0.1.6-3
+version: 0.1.6-4
 pkgbase:
   name: xf86-video-qxl
   pkgdesc: Xorg X11 qxl video driver
   pkgver: 0.1.6
-  pkgrel: 3
+  pkgrel: 4
   url: https://www.x.org
   arch:
     - x86_64
@@ -14,7 +14,7 @@ pkgbase:
     - MIT
   makedepends:
     - xorg-server-devel
-    - X-ABI-VIDEODRV_VERSION=25.2
+    - X-ABI-VIDEODRV_VERSION=28.0
     - spice-protocol
     - xorgproto
     - git
@@ -27,8 +27,9 @@ pkgbase:
   optdepends:
     - 'python: for Xspice'
   conflicts:
-    - X-ABI-VIDEODRV_VERSION<25
-    - X-ABI-VIDEODRV_VERSION>=26
+    - xf86-video-qxl-git
+    - X-ABI-VIDEODRV_VERSION<28
+    - X-ABI-VIDEODRV_VERSION>=29
   replaces:
     - xlibre-video-qxl
   source:
@@ -41,4 +42,4 @@ pkgbase:
     - SKIP
 pkgname:
   - name: xf86-video-qxl
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
