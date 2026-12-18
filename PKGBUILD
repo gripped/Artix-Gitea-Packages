@@ -5,7 +5,7 @@ pkgbase=xorg-server
 pkgname=('xorg-server' 'xorg-server-xephyr' 'xorg-server-xvfb' 'xorg-server-xnest'
          'xorg-server-common' 'xorg-server-devel' 'xorg-server-src')
 pkgver=26.1.0
-pkgrel=2
+pkgrel=3
 arch=('x86_64')
 license=('LicenseRef-Adobe-Display-PostScript'
          'BSD-3-Clause' 
@@ -112,9 +112,10 @@ package_xorg-server-common() {
 package_xorg-server() {
   pkgdesc="Xorg X server"
   depends=(libepoxy libxfont2 pixman xorg-server-common libunwind
-           dbus libgl xf86-input-libinput nettle
+           dbus libgl nettle
            libxdmcp sh glibc libxau libelogind libtirpc
            libpciaccess libdrm libxshmfence libxcvt) # FS#52949
+  # depends+=(xf86-input-libinput)
   # see xorg-server-*/hw/xfree86/common/xf86Module.h for ABI versions - we provide major numbers that drivers can depend on
   # and /usr/lib/pkgconfig/xorg-server.pc in xorg-server-devel pkg
   abi_def=fakeinstall/usr/include/xorg/xf86Module.h
