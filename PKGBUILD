@@ -5,7 +5,7 @@ pkgbase=xorg-server
 pkgname=('xorg-server' 'xorg-server-xephyr' 'xorg-server-xvfb' 'xorg-server-xnest'
          'xorg-server-common' 'xorg-server-devel' 'xorg-server-src')
 pkgver=26.1.0
-pkgrel=1.1
+pkgrel=2
 arch=('x86_64')
 license=('LicenseRef-Adobe-Display-PostScript'
          'BSD-3-Clause' 
@@ -117,7 +117,18 @@ package_xorg-server() {
            libpciaccess libdrm libxshmfence libxcvt) # FS#52949
   # see xorg-server-*/hw/xfree86/common/xf86Module.h for ABI versions - we provide major numbers that drivers can depend on
   # and /usr/lib/pkgconfig/xorg-server.pc in xorg-server-devel pkg
-  provides=('X-ABI-VIDEODRV_VERSION=25.2' 'X-ABI-XINPUT_VERSION=24.4' 'X-ABI-EXTENSION_VERSION=10.0' 'x-server' 'x11win-server')
+  abi_def=fakeinstall/usr/include/xorg/xf86Module.h
+  abi_videodrv="=$(sed -nE 's|.*ABI_VIDEODRV_VERSION.*\((.*), (.*)\)|\1.\2|p' $abi_def)"
+  abi_xinput="=$(sed -nE 's|.*ABI_XINPUT_VERSION.*\((.*), (.*)\)|\1.\2|p' $abi_def)"
+  abi_extension="=$(sed -nE 's|.*ABI_EXTENSION_VERSION.*\((.*), (.*)\)|\1.\2|p' $abi_def)"
+  provides=(
+    "X-ABI-VIDEODRV_VERSION${abi_videodrv}"
+    "X-ABI-XINPUT_VERSION${abi_xinput}"
+    "X-ABI-EXTENSION_VERSION${abi_extension}"
+    x-server
+    x11win-server
+  )
+
   conflicts=('nvidia-utils<=331.20' 'glamor-egl' 'xf86-video-modesetting' 'xlibre-xserver')
   replaces=('glamor-egl' 'xf86-video-modesetting' ${pkgname//xorg-/xlibre-x})
   install=xorg-server.install

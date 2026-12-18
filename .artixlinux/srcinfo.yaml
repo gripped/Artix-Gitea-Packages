@@ -1,9 +1,9 @@
 ---
-version: 26.1.0-1.1
+version: 26.1.0-2
 pkgbase:
   name: xorg-server
   pkgver: 26.1.0
-  pkgrel: 1.1
+  pkgrel: 2
   url: https://xorg.freedesktop.org
   arch:
     - x86_64
@@ -92,9 +92,9 @@ pkgname:
       - libxshmfence
       - libxcvt
     provides:
-      - X-ABI-VIDEODRV_VERSION=25.2
-      - X-ABI-XINPUT_VERSION=24.4
-      - X-ABI-EXTENSION_VERSION=10.0
+      - X-ABI-VIDEODRV_VERSION
+      - X-ABI-XINPUT_VERSION
+      - X-ABI-EXTENSION_VERSION
       - x-server
       - x11win-server
     conflicts:
