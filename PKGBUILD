@@ -6,7 +6,7 @@ pkgname=xf86-video-intel
 # https://gitlab.freedesktop.org/xorg/driver/xf86-video-intel/commits/master
 _commit=4a64400ec6a7d8c0aba0e6a39b16a5e86d0af843 # master 2025-03-21
 pkgver=2.99.917+939+g4a64400e
-pkgrel=1.2
+pkgrel=2
 epoch=1
 arch=(x86_64)
 url="https://gitlab.freedesktop.org/xorg/driver/xf86-video-intel"
@@ -16,7 +16,7 @@ pkgdesc="X.org Intel i810/i830/i915/945G/G965+ video drivers"
 depends=('mesa' 'libxvmc' 'pixman' 'xcb-util>=0.3.9' 'libudev'
          'libxcb' 'libxfixes' 'libxshmfence' 'libdrm' 'libxrender'
          'libx11' 'libxdamage' 'libxext' 'libpciaccess' 'glibc')
-makedepends=('xorg-server-devel' 'X-ABI-VIDEODRV_VERSION=25.2' 'libxv'
+makedepends=('xorg-server-devel' 'X-ABI-VIDEODRV_VERSION=28.0' 'libxv'
              # additional deps for intel-virtual-output
              'libxrandr' 'libxinerama' 'libxcursor' 'libxtst' 'libxss'
              # additional for git snapshot
@@ -28,7 +28,7 @@ optdepends=('libxrandr: for intel-virtual-output'
             'libxss: for intel-virtual-output')
 replaces=('xf86-video-intel-uxa' 'xf86-video-intel-sna' ${pkgname//xf86/xlibre})
 provides=('xf86-video-intel-uxa' 'xf86-video-intel-sna')
-conflicts=('xorg-server<21.1.1' 'X-ABI-VIDEODRV_VERSION<25' 'X-ABI-VIDEODRV_VERSION>=26'
+conflicts=('xorg-server<21.1.1' 'X-ABI-VIDEODRV_VERSION<28' 'X-ABI-VIDEODRV_VERSION>=29'
            'xf86-video-intel-sna' 'xf86-video-intel-uxa' 'xf86-video-i810' 'xf86-video-intel-legacy')
 groups=('xorg-drivers')
 source=("git+https://anongit.freedesktop.org/git/xorg/driver/xf86-video-intel#commit=$_commit")
