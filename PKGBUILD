@@ -1,25 +1,34 @@
 # Maintainer: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=python-scs
-pkgver=3.3.2
+pkgver=3.4.0
 pkgrel=1
 pkgdesc='Splitting Conic Solver'
 url='https://github.com/bodono/scs-python'
 license=(MIT)
 arch=(x86_64)
-depends=(blas
-         glibc
-         lapack
-         python
-         python-scipy)
-makedepends=(git
-             meson-python
-             python-build
-             python-installer)
-checkdepends=(python-pytest)
-source=(git+https://github.com/bodono/scs-python#tag=$pkgver
-        git+https://github.com/cvxgrp/scs)
-sha256sums=('cd4e8774f5a7dc74b6b230417fff2ae62cc946979c3b5e5f0f27c7271de91960'
+depends=(
+  blas
+  glibc
+  lapack
+  python
+  python-numpy
+  python-scipy
+)
+makedepends=(
+  git
+  meson-python
+  python-build
+  python-installer
+)
+checkdepends=(
+  python-pytest
+)
+source=(
+  git+https://github.com/bodono/scs-python#tag=$pkgver
+  git+https://github.com/cvxgrp/scs
+)
+sha256sums=('e825fb452df36e87305ddfbd20878d70bd11b21b99e2038a8cd67fbb5965e99a'
             'SKIP')
 
 prepare() {
