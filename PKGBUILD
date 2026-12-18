@@ -3,14 +3,14 @@
 
 pkgname=xf86-input-vmmouse
 pkgver=13.2.1
-pkgrel=2
+pkgrel=3
 pkgdesc="X.org VMWare Mouse input driver"
 arch=(x86_64)
 license=('X11-distribute-modifications-variant')
 url="https://gitlab.freedesktop.org/xorg/driver/xf86-input-vmmouse"
 depends=('libelogind' 'glibc')
-makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=24.4' 'xorgproto')
-conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<24' 'X-ABI-XINPUT_VERSION>=25')
+makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=26.0' 'xorgproto')
+conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<26' 'X-ABI-XINPUT_VERSION>=27')
 replaces=(${pkgname//xf86/xlibre})
 groups=('xorg-drivers')
 source=(https://xorg.freedesktop.org/releases/individual/driver/${pkgname}-${pkgver}.tar.xz{,.sig})
