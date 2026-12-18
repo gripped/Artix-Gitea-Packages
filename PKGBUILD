@@ -4,15 +4,15 @@
 
 pkgname=xf86-video-ati
 pkgver=22.0.0
-pkgrel=3.2
+pkgrel=4
 epoch=1
 pkgdesc="X.org ati video driver"
 arch=('x86_64')
 url="https://xorg.freedesktop.org/"
 license=('MIT')
 depends=('libudev' 'mesa' 'libpciaccess' 'libdrm' 'glibc')
-makedepends=('xorg-server-devel' 'udev' 'X-ABI-VIDEODRV_VERSION=25.2') # 'git')
-conflicts=('xorg-server<21.1.1' 'X-ABI-VIDEODRV_VERSION<25' 'X-ABI-VIDEODRV_VERSION>=26')
+makedepends=('xorg-server-devel' 'udev' 'X-ABI-VIDEODRV_VERSION=28.0') # 'git')
+conflicts=('xorg-server<21.1.1' 'X-ABI-VIDEODRV_VERSION<28' 'X-ABI-VIDEODRV_VERSION>=29')
 replaces=(${pkgname//xf86/xlibre})
 groups=('xorg-drivers')
 source=(${url}/releases/individual/driver/${pkgname}-${pkgver}.tar.xz{,.sig})

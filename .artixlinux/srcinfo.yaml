@@ -1,10 +1,10 @@
 ---
-version: 1:22.0.0-3.2
+version: 1:22.0.0-4
 pkgbase:
   name: xf86-video-ati
   pkgdesc: X.org ati video driver
   pkgver: 22.0.0
-  pkgrel: 3.2
+  pkgrel: 4
   epoch: 1
   url: https://xorg.freedesktop.org/
   arch:
@@ -16,7 +16,7 @@ pkgbase:
   makedepends:
     - xorg-server-devel
     - udev
-    - X-ABI-VIDEODRV_VERSION=25.2
+    - X-ABI-VIDEODRV_VERSION=28.0
   depends:
     - libudev
     - mesa
@@ -25,8 +25,8 @@ pkgbase:
     - glibc
   conflicts:
     - xorg-server<21.1.1
-    - X-ABI-VIDEODRV_VERSION<25
-    - X-ABI-VIDEODRV_VERSION>=26
+    - X-ABI-VIDEODRV_VERSION<28
+    - X-ABI-VIDEODRV_VERSION>=29
   replaces:
     - xlibre-video-ati
   source:
@@ -39,4 +39,4 @@ pkgbase:
     - SKIP
 pkgname:
   - name: xf86-video-ati
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
