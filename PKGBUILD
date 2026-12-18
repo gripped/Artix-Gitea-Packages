@@ -9,56 +9,68 @@
 pkgbase=qtcreator
 pkgname=(qtcreator
          qtcreator-devel)
-pkgver=21.0.0
+pkgver=21.0.1
 pkgrel=1
 pkgdesc='Lightweight, cross-platform integrated development environment'
 arch=(x86_64)
 url='https://www.qt.io'
 license=(GPL-3.0-only)
-depends=(clang
-         clazy
-         glib2
-         glibc
-         libarchive
-         libelf
-         libgcc
-         libstdc++
-         litehtml
-         llvm-libs
-         python
-         qt6-base
-         qt6-charts
-         qt6-declarative
-         qt6-quick3d
-         qt6-quicktimeline
-         qt6-tools
-         qt6-serialport
-         qt6-svg
-         qt6-webengine
-         sh
-         yaml-cpp
-         zstd)
+depends=(
+  clang
+  clazy
+  glib2
+  glibc
+  libarchive
+  libelf
+  libgcc
+  libstdc++
+  litehtml
+  llvm-libs
+  python
+  qt6-base
+  qt6-canvaspainter
+  qt6-charts
+  qt6-declarative
+  qt6-httpserver
+  qt6-quick3d
+  qt6-quicktimeline
+  qt6-tools
+  qt6-serialport
+  qt6-svg
+  qt6-tasktree
+  qt6-webengine
+  sh
+  yaml-cpp
+)
 # syntax-highlighting
-makedepends=(cmake
-             git
-             go
-             llvm)
-optdepends=('qt6-doc: integrated Qt documentation'
-            'qt6-examples: welcome page examples'
-            'gdb: debugger'
-            'cmake: cmake project support'
-            'x11-ssh-askpass: ssh support'
-            'git: git support'
-            'mercurial: mercurial support'
-            'breezy: bazaar support'
-            'valgrind: analyze support'
-            'perf: performer analyzer'
-            'mlocate: locator filter')
-source=(git+https://code.qt.io/qt-creator/qt-creator#tag=v$pkgver
-        git+https://code.qt.io/playground/qlitehtml)
-sha256sums=('a3a53bfca8549267afa5abd3b10dd5117051af792444a446564c873e5d3c2413'
+makedepends=(
+  cmake
+  git
+  go
+  llvm
+)
+optdepends=(
+  'breezy: bazaar support'
+  'cmake: cmake project support'
+  'gdb: debugger'
+  'git: git support'
+  'mercurial: mercurial support'
+  'mlocate: locator filter'
+  'perf: performer analyzer'
+  'qt6-doc: integrated Qt documentation'
+  'qt6-examples: welcome page examples'
+  'valgrind: analyze support'
+  'x11-ssh-askpass: ssh support'
+)
+source=(
+  git+https://code.qt.io/qt-creator/qt-creator#tag=v$pkgver
+  git+https://code.qt.io/playground/qlitehtml
+)
+sha256sums=('0af0ed9a8f7470e7917b31434d82bf9cced8da34f12b8e541b6c7bce5b96812a'
             'SKIP')
-options=(docs)
+options=(
+  docs
+)
 
 prepare() {
   cd qt-creator

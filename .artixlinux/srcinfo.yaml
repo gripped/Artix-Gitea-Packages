@@ -1,9 +1,9 @@
 ---
-version: 21.0.0-1
+version: 21.0.1-1
 pkgbase:
   name: qtcreator
   pkgdesc: Lightweight, cross-platform integrated development environment
-  pkgver: 21.0.0
+  pkgver: 21.0.1
   pkgrel: 1
   url: https://www.qt.io
   arch:
@@ -28,36 +28,38 @@ pkgbase:
     - llvm-libs
     - python
     - qt6-base
+    - qt6-canvaspainter
     - qt6-charts
     - qt6-declarative
+    - qt6-httpserver
     - qt6-quick3d
     - qt6-quicktimeline
     - qt6-tools
     - qt6-serialport
     - qt6-svg
+    - qt6-tasktree
     - qt6-webengine
     - sh
     - yaml-cpp
-    - zstd
   optdepends:
-    - 'qt6-doc: integrated Qt documentation'
-    - 'qt6-examples: welcome page examples'
-    - 'gdb: debugger'
+    - 'breezy: bazaar support'
     - 'cmake: cmake project support'
-    - 'x11-ssh-askpass: ssh support'
+    - 'gdb: debugger'
     - 'git: git support'
     - 'mercurial: mercurial support'
-    - 'breezy: bazaar support'
-    - 'valgrind: analyze support'
-    - 'perf: performer analyzer'
     - 'mlocate: locator filter'
+    - 'perf: performer analyzer'
+    - 'qt6-doc: integrated Qt documentation'
+    - 'qt6-examples: welcome page examples'
+    - 'valgrind: analyze support'
+    - 'x11-ssh-askpass: ssh support'
   options:
     - docs
   source:
-    - git+https://code.qt.io/qt-creator/qt-creator#tag=v21.0.0
+    - git+https://code.qt.io/qt-creator/qt-creator#tag=v21.0.1
     - git+https://code.qt.io/playground/qlitehtml
   sha256sums:
-    - a3a53bfca8549267afa5abd3b10dd5117051af792444a446564c873e5d3c2413
+    - 0af0ed9a8f7470e7917b31434d82bf9cced8da34f12b8e541b6c7bce5b96812a
     - SKIP
 pkgname:
   - name: qtcreator
