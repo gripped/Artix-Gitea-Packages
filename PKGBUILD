@@ -3,14 +3,14 @@
 
 pkgname=xf86-input-void
 pkgver=1.4.3
-pkgrel=1
+pkgrel=2
 pkgdesc="X.org void input driver"
 arch=(x86_64)
 license=('MIT')
 url="https://gitlab.freedesktop.org/xorg/driver/xf86-input-void"
 depends=('glibc')
-makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=24.4' 'xorgproto')
-conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<24' 'X-ABI-XINPUT_VERSION>=25')
+makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=26.0' 'xorgproto')
+conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<26' 'X-ABI-XINPUT_VERSION>=27')
 replaces=(${pkgname//xf86/xlibre})
 groups=('xorg-drivers')
 source=(https://xorg.freedesktop.org/releases/individual/driver/${pkgname}-${pkgver}.tar.xz{,.sig})

@@ -1,10 +1,10 @@
 ---
-version: 1.4.3-1
+version: 1.4.3-2
 pkgbase:
   name: xf86-input-void
   pkgdesc: X.org void input driver
   pkgver: 1.4.3
-  pkgrel: 1
+  pkgrel: 2
   url: https://gitlab.freedesktop.org/xorg/driver/xf86-input-void
   arch:
     - x86_64
@@ -14,14 +14,14 @@ pkgbase:
     - MIT
   makedepends:
     - xorg-server-devel
-    - X-ABI-XINPUT_VERSION=24.4
+    - X-ABI-XINPUT_VERSION=26.0
     - xorgproto
   depends:
     - glibc
   conflicts:
     - xorg-server<21.1.1
-    - X-ABI-XINPUT_VERSION<24
-    - X-ABI-XINPUT_VERSION>=25
+    - X-ABI-XINPUT_VERSION<26
+    - X-ABI-XINPUT_VERSION>=27
   replaces:
     - xlibre-input-void
   source:
