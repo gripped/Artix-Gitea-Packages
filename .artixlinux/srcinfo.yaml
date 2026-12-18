@@ -1,10 +1,10 @@
 ---
-version: 1.2.4-1.2
+version: 1.2.4-2
 pkgbase:
   name: xf86-input-wacom
   pkgdesc: X.Org Wacom tablet driver
   pkgver: 1.2.4
-  pkgrel: 1.2
+  pkgrel: 2
   url: https://github.com/linuxwacom/xf86-input-wacom
   arch:
     - x86_64
@@ -12,7 +12,7 @@ pkgbase:
     - GPL-2.0-or-later
   makedepends:
     - xorg-server-devel
-    - X-ABI-XINPUT_VERSION=24.4
+    - X-ABI-XINPUT_VERSION=26.0
     - meson
     - gobject-introspection
     - python-libevdev
@@ -31,8 +31,8 @@ pkgbase:
     - x11win-input-wacom
   conflicts:
     - xorg-server<21.1.1
-    - X-ABI-XINPUT_VERSION<24
-    - X-ABI-XINPUT_VERSION>=25
+    - X-ABI-XINPUT_VERSION<26
+    - X-ABI-XINPUT_VERSION>=27
   replaces:
     - xlibre-input-wacom
   source:
@@ -41,4 +41,4 @@ pkgbase:
     - cbc5fccda8994b9314e60da6933d8e5f901e4c3f208dd9fc09a611fe25b71a0d
 pkgname:
   - name: xf86-input-wacom
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

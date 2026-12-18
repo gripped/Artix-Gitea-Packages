@@ -5,17 +5,17 @@
 
 pkgname=xf86-input-wacom
 pkgver=1.2.4
-pkgrel=1.2
+pkgrel=2
 pkgdesc="X.Org Wacom tablet driver"
 arch=(x86_64)
 url="https://github.com/linuxwacom/xf86-input-wacom"
 license=('GPL-2.0-or-later')
 depends=('libxi' 'libxinerama' 'libxrandr' 'libudev' 'libx11' 'glibc')
-makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=24.4' 'meson'
+makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=26.0' 'meson'
             'gobject-introspection'
             # for tests
             'python-libevdev' 'python-pytest' 'python-yaml' 'python-gobject' 'python-attrs')
-conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<24' 'X-ABI-XINPUT_VERSION>=25')
+conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<26' 'X-ABI-XINPUT_VERSION>=27')
 replaces=(${pkgname//xf86/xlibre})
 provides=("x11win-input-wacom")
 source=(https://github.com/linuxwacom/xf86-input-wacom/releases/download/$pkgname-$pkgver/$pkgname-$pkgver.tar.bz2) #{,.sig}
