@@ -2,8 +2,8 @@
 # Maintainer: Gaetan Bisson <bisson@archlinux.org>
 
 pkgname='cronie'
-pkgver=1.7.2
-pkgrel=2
+pkgver=1.8.0
+pkgrel=1
 pkgdesc='Daemon that runs specified programs at scheduled times and related tools'
 url='https://github.com/cronie-crond/cronie/'
 license=('custom:BSD')
@@ -18,7 +18,7 @@ source=("git+https://github.com/cronie-crond/cronie.git#tag=cronie-${pkgver}"
         'cron-deny'
         'crontab'
         'default-anacron')
-sha256sums=('c649a60150409a6bd4e74a27697256a6dba8f77c7ffba355e02b726fd8175fe7'
+sha256sums=('796e82dc9c7e2e2afb538a0d2f59b60a43612a4d85957f2648c152f4242ccc67'
             'ae6e533ecdfc1bd2dd80a9e25acb0260cbe9f00c4e4abee93d552b3660f263fc'
             '64d517a8d011b5cfa6b2433d528498e80fa8d0748c91f1b73e6ded70e776dc35'
             'c5772fd0df22d807ed6b62edf4052db529aafb626b1bfe8961229fb864039a5c')
@@ -32,10 +32,6 @@ backup=('etc/anacrontab'
 
 prepare() {
   cd "${srcdir}/${pkgname}"
-
-  # load_entry(): Make error_func prototype complete
-  git cherry-pick -n \
-    '09c630c654b2aeff06a90a412cce0a60ab4955a4'
 
   autoreconf -fi
 }
