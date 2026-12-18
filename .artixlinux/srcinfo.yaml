@@ -1,9 +1,9 @@
 ---
-version: 1.21.7-1
+version: 1.21.8-1
 pkgbase:
   name: python-pipx
   pkgdesc: Install and Run Python Applications in Isolated Environments
-  pkgver: 1.21.7
+  pkgver: 1.21.8
   pkgrel: 1
   url: https://github.com/pypa/pipx
   arch:
@@ -26,9 +26,9 @@ pkgbase:
     - python-platformdirs
     - python-filelock
   source:
-    - git+https://github.com/pypa/pipx.git#tag=1.21.7
+    - git+https://github.com/pypa/pipx.git#tag=1.21.8
   sha512sums:
-    - 54357fe08bf1fac17d9bc43f552bff4948859a63246683f23fa32f34a0a25a59b9e8c23975f6ff8ed773c1493cfd91d98b0b066e3bb0c319519024c3e8ef0846
+    - 490b83d62bc6245ac654e76c81c6b823fd9f668375aa547532cc68711b9dc25746c39bbfbbd91d21f20f9b3a8fdd2c4558ab2b45adb119f83117560f1fcb1631
 pkgname:
   - name: python-pipx
 # generated with artixpkg 0.40.1-1-any

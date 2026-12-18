@@ -2,7 +2,7 @@
 
 _pkgname=pipx
 pkgname=python-$_pkgname
-pkgver=1.21.7
+pkgver=1.21.8
 pkgrel=1
 pkgdesc='Install and Run Python Applications in Isolated Environments'
 arch=('any')
@@ -12,7 +12,7 @@ depends=('python' 'python-userpath' 'python-argcomplete' 'python-packaging' 'pyt
 makedepends=('git' 'python-build' 'python-installer' 'python-hatchling' 'python-hatch-vcs' 'python-docutils' 'python-hatch-fancy-pypi-readme')
 #checkdepends=('python-tox' 'python-pytest')
 source=(git+https://github.com/pypa/pipx.git#tag=${pkgver})
-sha512sums=('54357fe08bf1fac17d9bc43f552bff4948859a63246683f23fa32f34a0a25a59b9e8c23975f6ff8ed773c1493cfd91d98b0b066e3bb0c319519024c3e8ef0846')
+sha512sums=('490b83d62bc6245ac654e76c81c6b823fd9f668375aa547532cc68711b9dc25746c39bbfbbd91d21f20f9b3a8fdd2c4558ab2b45adb119f83117560f1fcb1631')
 
 prepare() {
   cd $_pkgname
