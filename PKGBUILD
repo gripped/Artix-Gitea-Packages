@@ -1,8 +1,8 @@
 # Maintainer: Florian Pritz <bluewind@archlinux.org>
 
 pkgname=perl-cryptx
-pkgver=0.091
-pkgrel=2.1
+pkgver=0.092
+pkgrel=1
 pkgdesc='Cryptographic toolkit'
 arch=(x86_64)
 license=(PerlArtistic GPL)
@@ -10,8 +10,8 @@ options=(!emptydirs)
 depends=('perl>=5.6')
 url=https://metacpan.org/release/CryptX
 source=("https://cpan.metacpan.org/authors/id/M/MI/MIK/CryptX-$pkgver.tar.gz")
-md5sums=('34791fd930c5acb8c959f0e5da0ddd92')
-sha512sums=('cb71020ef1339b54c86200bae9f474b8fd2e639c8d206127ad3e6a12e00f98f1736e93e4a5c471d61c5fe0724ba840c7b744097a76301cff7188c72332901823')
+md5sums=('55a408aef7d689b4b55a4adb84a7baa0')
+sha512sums=('170165042648390501f2f3a80a7be7375adc9a2425a16bf8381a8e9fe378056497971b1f3ce9ab5edd2a17a5113954269e15703bfe53549d4df0ac377a08e301')
 _ddir="CryptX-$pkgver"
 
 build()
