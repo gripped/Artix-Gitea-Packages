@@ -4,14 +4,14 @@
 
 pkgname=xf86-input-evdev
 pkgver=2.11.0
-pkgrel=1.3
+pkgrel=2
 pkgdesc="X.org evdev input driver"
 arch=(x86_64)
 url="https://xorg.freedesktop.org/"
 license=('HPND-sell-variant AND MIT')
 depends=('libudev' 'mtdev' 'libevdev' 'glibc')
-makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=24.4' 'xorgproto')
-conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<24' 'X-ABI-XINPUT_VERSION>=25')
+makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=26.0' 'xorgproto')
+conflicts=('xorg-server<21.1.1' 'X-ABI-XINPUT_VERSION<26' 'X-ABI-XINPUT_VERSION>=27')
 replaces=(${pkgname//xf86/xlibre})
 # options=('!makeflags')
 groups=('xorg-drivers')
