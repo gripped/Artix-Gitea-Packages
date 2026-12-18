@@ -26,9 +26,9 @@ repos:
     packages: []
     debug: []
   world-gremlins:
-    version: 0.346.1-1
+    version: 0.347.0-1
     packages:
-      - python-strawberry-graphql-0.346.1-1-any.pkg.tar.zst
+      - python-strawberry-graphql-0.347.0-1-any.pkg.tar.zst
     debug: []
   world:
     version: 0.345.3-1
