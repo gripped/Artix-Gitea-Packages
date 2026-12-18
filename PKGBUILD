@@ -2,7 +2,7 @@
 # Contributor: artist for Artix Linux
 
 pkgname=helium-browser
-pkgver=0.23.1.1
+pkgver=0.23.4.1
 _hlmver="${pkgver%.*}"
 pkgrel=1
 pkgdesc="Private, fast, and honest web browser based on - Ungoogled - Chromium"
@@ -27,8 +27,8 @@ _url_linux="https://github.com/imputnet/helium-linux"
 source=("${_url_main}/archive/refs/tags/${_hlmver}.tar.gz"
         "${_url_linux}/archive/refs/tags/${pkgver}.tar.gz")
 
-sha256sums=('c521f30204a2148f4961658e26d5e7bd02fe552659d45224ece000291fdeb517'
-            '83c37e6f2e805d097752b36503de14565e5845ea9b6efc9a294a4032d57ba205')
+sha256sums=('cfb601153be9e1965b0ce4a5c10bde6ee5dd78047649297d6bddb00d12f4ac9e'
+            '3801cb10c1481a17d0069ea6107fee0ae3facf59595ba31bedfa111bee21549a')
 
 prepare() {
   mv -v "helium-${_hlmver}" helium-chromium

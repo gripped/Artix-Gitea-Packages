@@ -1,9 +1,9 @@
 ---
-version: 0.23.1.1-1
+version: 0.23.4.1-1
 pkgbase:
   name: helium-browser
   pkgdesc: Private, fast, and honest web browser based on - Ungoogled - Chromium
-  pkgver: 0.23.1.1
+  pkgver: 0.23.4.1
   pkgrel: 1
   url: https://github.com/imputnet/helium-linux
   arch:
@@ -49,11 +49,11 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - https://github.com/imputnet/helium/archive/refs/tags/0.23.1.tar.gz
-    - https://github.com/imputnet/helium-linux/archive/refs/tags/0.23.1.1.tar.gz
+    - https://github.com/imputnet/helium/archive/refs/tags/0.23.4.tar.gz
+    - https://github.com/imputnet/helium-linux/archive/refs/tags/0.23.4.1.tar.gz
   sha256sums:
-    - c521f30204a2148f4961658e26d5e7bd02fe552659d45224ece000291fdeb517
-    - 83c37e6f2e805d097752b36503de14565e5845ea9b6efc9a294a4032d57ba205
+    - cfb601153be9e1965b0ce4a5c10bde6ee5dd78047649297d6bddb00d12f4ac9e
+    - 3801cb10c1481a17d0069ea6107fee0ae3facf59595ba31bedfa111bee21549a
 pkgname:
   - name: helium-browser
 # generated with artixpkg 0.40.1-1-any
