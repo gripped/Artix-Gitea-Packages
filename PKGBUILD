@@ -3,14 +3,14 @@
 
 pkgname=xf86-video-nouveau
 pkgver=1.0.18
-pkgrel=1.4
+pkgrel=2
 pkgdesc="Open Source 3D acceleration driver for nVidia cards"
 arch=('x86_64')
 url="https://nouveau.freedesktop.org/"
 license=('MIT')
 depends=('libudev' 'mesa' 'libdrm' 'glibc')
-makedepends=('xorg-server-devel' 'X-ABI-VIDEODRV_VERSION=25.2' 'udev')
-conflicts=('xorg-server<21.1.1' 'X-ABI-VIDEODRV_VERSION<25' 'X-ABI-VIDEODRV_VERSION>=26')
+makedepends=('xorg-server-devel' 'X-ABI-VIDEODRV_VERSION=28.0' 'udev')
+conflicts=('xorg-server<21.1.1' 'X-ABI-VIDEODRV_VERSION<28' 'X-ABI-VIDEODRV_VERSION>=29')
 replaces=(${pkgname//xf86/xlibre})
 groups=('xorg-drivers')
 source=(https://xorg.freedesktop.org/archive/individual/driver/$pkgname-$pkgver.tar.xz{,.sig})
