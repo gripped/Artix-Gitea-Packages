@@ -1,9 +1,9 @@
 ---
-version: 0.0.6-1
+version: 0.0.7-1
 pkgbase:
   name: librevenge
   pkgdesc: library for REVerses ENGineered formats filters
-  pkgver: 0.0.6
+  pkgver: 0.0.7
   pkgrel: 1
   url: https://sf.net/p/libwpd/librevenge/
   arch:
@@ -21,9 +21,9 @@ pkgbase:
     - libstdc++
     - libgcc
   source:
-    - https://sourceforge.net/projects/libwpd/files/librevenge/librevenge-0.0.6/librevenge-0.0.6.tar.xz
+    - https://sourceforge.net/projects/libwpd/files/librevenge/librevenge-0.0.7/librevenge-0.0.7.tar.xz
   sha256sums:
-    - 19eacf5ce55d7fe6a990a45142589cdf7da0c7b68701797f133482cb44f189fa
+    - 8ffaf60e29ba53a2becb662502987044d718cd5a79ee0dee173a8839b0f31360
 pkgname:
   - name: librevenge
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
