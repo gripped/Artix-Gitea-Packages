@@ -1,9 +1,9 @@
 ---
-version: 2.90.2-1
+version: 2.90.3-1
 pkgbase:
   name: glib2
   pkgdesc: Low level core library
-  pkgver: 2.90.2
+  pkgver: 2.90.3
   pkgrel: 1
   url: https://gitlab.gnome.org/GNOME/glib
   arch:
@@ -36,7 +36,7 @@ pkgbase:
     - util-linux-libs
     - zlib
   source:
-    - git+https://gitlab.gnome.org/GNOME/glib.git?signed#tag=2.90.2
+    - git+https://gitlab.gnome.org/GNOME/glib.git?signed#tag=2.90.3
     - git+https://gitlab.gnome.org/GNOME/gvdb.git
     - 0001-glib-compile-schemas-Remove-noisy-deprecation-warnin.patch
     - 0002-gdesktopappinfo-Add-more-known-terminals.patch
@@ -48,7 +48,7 @@ pkgbase:
     - 53EF3DC3B63E2899271BD26322E8091EEA11BBB7
     - 923B7025EE03C1C59F42684CF0942E894B2EAFA0
   b2sums:
-    - 4cea5e4e9a64c1bb7ca62c9f5eb1e4daa051a5fd07f747146e21911546f3f9cf5585cacf2edae059a3b60a1c00413f45b44230c4eaff79cadf17ffc5a2a62411
+    - d5e9aabc413ce51dafafdabdc26df34af337b25cf68d67d9ff30540a2d7d2ee04944492c97bcda38a2f89369c3f3ef4328f3417589399f774dc68259df73641c
     - SKIP
     - 4ddbd31f5f466fce99d82890292ff922555a9ab379d22202aeea5127f58798668f871dea0485cc0f458069276ad512412285ede6c8f3e36bea899358f49e931a
     - 85c76f7b649eb16c63d318c9646b88caea64cadb4706ff6e56ff2384f018e58f939c9b66e7ed360197ba00c548a8020b42880e0fcfc73af0e0d75bcda07c85e6
@@ -95,4 +95,4 @@ pkgname:
       - LGPL-2.1-or-later
       - LicenseRef-Public-Domain
     depends: []
-# generated with artixpkg 0.40.1-2.1-any
+# generated with artixpkg 0.40.1-1-any
