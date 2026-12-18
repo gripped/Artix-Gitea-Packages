@@ -5,8 +5,8 @@
 
 pkgbase=mediainfo
 pkgname=(mediainfo mediainfo-gui)
-pkgver=26.10
-pkgrel=2
+pkgver=26.12
+pkgrel=1
 pkgdesc='Supplies technical and tag information about media files'
 arch=(x86_64)
 url='https://mediaarea.net'
@@ -20,8 +20,8 @@ depends=(
 )
 makedepends=(wxwidgets-gtk3)
 source=("$pkgname-$pkgver.tar.gz::https://github.com/MediaArea/MediaInfo/archive/v$pkgver.tar.gz")
-sha512sums=('9233defc6d77e639537d4217745556f1ca1369395651c728213cf0a087dc35f69f2f7630134bc0ddd51d1521f600e09985167f3bc98d9237780b5aea425874c0')
-b2sums=('6a731b771bcc4370f9974d1d691a1a6615a5c5d6448fe049f8537284750270a096ad241bd042be22016964fc99bf040235cc317aa984409612934ce51926e268')
+sha512sums=('b6de8289219390ca363985df764b6f2fa3d5a9d5d6772148f2ab066b4890ba6c8270c537fd8e7daaa7fd0e29418c8afa5410d1408b2e8afb46a891e3f9403d49')
+b2sums=('ee1b38d5d4a93949fe69e3270ddaeacec5d92abe83237ac922b114dd5bd8469c2d06c38b18d1f09a5dd0a709376516f4acc12a9f367c3bd560802de580665d1b')
 
 prepare() {
   cd MediaInfo-$pkgver
