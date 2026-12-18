@@ -21,15 +21,15 @@ repos:
     packages: []
     debug: []
   world-goblins:
-    version: 26.1.0-3
+    version: 26.1.0-4
     packages:
-      - xorg-server-26.1.0-3-x86_64.pkg.tar.zst
-      - xorg-server-xephyr-26.1.0-3-x86_64.pkg.tar.zst
-      - xorg-server-xvfb-26.1.0-3-x86_64.pkg.tar.zst
-      - xorg-server-xnest-26.1.0-3-x86_64.pkg.tar.zst
-      - xorg-server-common-26.1.0-3-x86_64.pkg.tar.zst
-      - xorg-server-devel-26.1.0-3-x86_64.pkg.tar.zst
-      - xorg-server-src-26.1.0-3-x86_64.pkg.tar.zst
+      - xorg-server-26.1.0-4-x86_64.pkg.tar.zst
+      - xorg-server-xephyr-26.1.0-4-x86_64.pkg.tar.zst
+      - xorg-server-xvfb-26.1.0-4-x86_64.pkg.tar.zst
+      - xorg-server-xnest-26.1.0-4-x86_64.pkg.tar.zst
+      - xorg-server-common-26.1.0-4-x86_64.pkg.tar.zst
+      - xorg-server-devel-26.1.0-4-x86_64.pkg.tar.zst
+      - xorg-server-src-26.1.0-4-x86_64.pkg.tar.zst
     debug: []
   world-gremlins:
     version: 26.1.0-1.1
