@@ -1,9 +1,9 @@
 ---
-version: 0.16.29-1
+version: 0.16.30-1
 pkgbase:
   name: libtorrent
   pkgdesc: BitTorrent library with a focus on high performance
-  pkgver: 0.16.29
+  pkgver: 0.16.30
   pkgrel: 1
   url: https://rakshasa.github.io/rtorrent/
   arch:
@@ -15,9 +15,9 @@ pkgbase:
   depends:
     - openssl
   source:
-    - git+https://github.com/rakshasa/libtorrent.git#tag=v0.16.29
+    - git+https://github.com/rakshasa/libtorrent.git#tag=v0.16.30
   sha256sums:
-    - 061507b1e8c9d9703d0e80f479440ffd8311eb28f560612043fdfce94881e9d9
+    - e0c3c4a1d07657997259f0481d8f3ee3fb196a2c322b01ba4c8a220bc42fc063
 pkgname:
   - name: libtorrent
 # generated with artixpkg 0.40.1-1-any
