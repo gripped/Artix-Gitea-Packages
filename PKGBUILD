@@ -6,7 +6,7 @@
 pkgbase=llvm
 pkgname=('llvm' 'llvm-libs' 'llvm-lit' 'clang' 'clang-libs' 'compiler-rt' 'lld' 'lldb' 'polly' 'llvm-bolt' 'openmp' 'offload' 'libc++' 'libc++abi' 'libclc' 'wasi-compiler-rt' 'wasi-libc++' 'wasi-libc++abi')
 pkgver=23.1.7
-pkgrel=2
+pkgrel=3
 arch=('x86_64')
 url="https://llvm.org/"
 license=('Apache-2.0 WITH LLVM-exception')
@@ -19,6 +19,7 @@ makedepends=('cmake' 'ninja' 'zlib' 'zstd' 'curl' 'libffi' 'libedit' 'libxml2' '
 # PGO profile, trained natively per architecture
 makedepends_x86_64=('lib32-gcc-libs'
                     "llvm-pgo-data>=${pkgver%%.*}" "llvm-pgo-data<$((${pkgver%%.*} + 1))")
+makedepends_aarch64=("llvm-pgo-data>=${pkgver%%.*}" "llvm-pgo-data<$((${pkgver%%.*} + 1))")
 checkdepends=('llvm-libs')
 # GCC LTO breaks tools/llvm-shlib/typeids.test; ThinLTO is enabled via CMake instead
 options=('staticlibs' '!lto')
@@ -270,7 +271,8 @@ _build_stage1() {
     -DLLVM_INCLUDE_EXAMPLES=OFF \
     -DLLVM_INCLUDE_DOCS=OFF \
     -DLLVM_ENABLE_BINDINGS=OFF \
-    -DCLANG_DEFAULT_PIE_ON_LINUX=ON
+    -DCLANG_DEFAULT_PIE_ON_LINUX=ON \
+    -DENABLE_LINKER_BUILD_ID=ON
   ninja -C build-stage1 clang lld llvm-ar llvm-ranlib
 }
 
@@ -283,7 +285,7 @@ build() {
 
   _build_stage1
   local _stage1=$PWD/build-stage1/bin _profdata
-  if [[ $CARCH == x86_64 ]]; then
+  if [[ $CARCH == x86_64 || $CARCH == aarch64 ]]; then
     _profdata=/usr/lib/pgo-data/llvm/llvm.profdata
     # CMake silently skips PGO if the profile is missing
     test -s "$_profdata"
