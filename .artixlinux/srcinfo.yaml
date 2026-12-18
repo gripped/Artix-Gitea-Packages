@@ -1,9 +1,9 @@
 ---
-version: 1:0.23.1-1
+version: 1:0.23.2-1
 pkgbase:
   name: python-docutils
   pkgdesc: Set of tools for processing plaintext docs into formats such as HTML, XML, or LaTeX
-  pkgver: 0.23.1
+  pkgver: 0.23.2
   pkgrel: 1
   epoch: 1
   url: http://docutils.sourceforge.net
@@ -15,6 +15,7 @@ pkgbase:
   checkdepends:
     - python-pillow
   makedepends:
+    - git
     - python-build
     - python-flit-core
     - python-installer
@@ -25,9 +26,9 @@ pkgbase:
     - 'python-pillow: for some image manipulation operations'
     - 'python-pygments: for syntax highlighting of code directives and roles'
   source:
-    - https://downloads.sourceforge.net/docutils/docutils-0.23.1.tar.gz
+    - git+https://repo.or.cz/docutils.git#tag=docutils-0.23.2
   b2sums:
-    - b55fa0f9452bbb03dac00ecc6182e799a97cde7ef8cd7bf1e3d23899a4b6cc7e1173f0f8b5054457714d797be42031dc2d05564660f585b86e6abebe25cabeb8
+    - fa6e3c7858ce42b617734d3c34679ac923253c78fcf88d5effaa7a611a097ac5d205bed3d5b2d0c150db8420b93eecdc6b7202aace637386fbe808beb4bd65b2
 pkgname:
   - name: python-docutils
 # generated with artixpkg 0.40.1-1-any
