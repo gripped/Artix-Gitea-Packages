@@ -1,10 +1,10 @@
 ---
-version: 1.10.1-1
+version: 1.10.1-2
 pkgbase:
   name: xf86-input-synaptics
   pkgdesc: Synaptics driver for notebook touchpads
   pkgver: 1.10.1
-  pkgrel: 1
+  pkgrel: 2
   url: https://xorg.freedesktop.org/
   install: xf86-input-synaptics.install
   arch:
@@ -15,7 +15,7 @@ pkgbase:
     - MIT
   makedepends:
     - xorg-server-devel
-    - X-ABI-XINPUT_VERSION=24.4
+    - X-ABI-XINPUT_VERSION=26.0
     - xorgproto
   depends:
     - libxtst
@@ -26,9 +26,6 @@ pkgbase:
   provides:
     - synaptics
   conflicts:
-    - xorg-server<21.1.2
-    - X-ABI-XINPUT_VERSION<24
-    - X-ABI-XINPUT_VERSION>=25
     - synaptics
   replaces:
     - synaptics
