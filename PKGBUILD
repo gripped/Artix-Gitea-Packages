@@ -2,7 +2,7 @@
 
 _pyname=turbohtml
 pkgname=python-turbohtml
-pkgver=1.17.3
+pkgver=1.17.4
 pkgrel=1
 pkgdesc='A fast, fully typed HTML toolkit for Python'
 arch=(x86_64)
@@ -27,7 +27,7 @@ checkdepends=(
 source=(
   git+https://github.com/tox-dev/turbohtml#tag=$pkgver
 )
-sha256sums=('7bcaff04b92a7e01993da4832df85a6abcf04d1795a0b02a614e32dcf059fb13')
+sha256sums=('acd10a5e6efaef9c9ac9caf5215b7deb6f5e5b0b8819ead30ee112ab61afde2c')
 
 prepare() {
   cd $_pyname
