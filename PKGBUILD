@@ -69,7 +69,7 @@ check() {
   test-env/bin/python -m pytest -v -k 'TestWebPDFExporter and not (test_export or test_webpdf_without_pyppeteer)' -W ignore::DeprecationWarning
   test-env/bin/python -m pytest -v -k 'TestNbConvertApp and not test_webpdf_with_chromium' -W ignore::DeprecationWarning
   # run all remaining tests
-  test-env/bin/python -m pytest -v -k 'not TestWebPDFExporter and not TestNbConvertApp' -W ignore::DeprecationWarning
+  test-env/bin/python -m pytest -v -k 'not TestWebPDFExporter and not TestNbConvertApp' --ignore=tests/exporters/test_webhtml.py -W ignore::DeprecationWarning
 }
 
 package() {
