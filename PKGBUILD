@@ -3,14 +3,14 @@
 
 pkgname=xf86-input-libinput
 pkgver=1.5.0
-pkgrel=1.3
+pkgrel=3
 pkgdesc="Generic input driver for the X.Org server based on libinput"
 arch=('x86_64')
 license=('MIT')
 url="http://xorg.freedesktop.org/"
 depends=('libinput' 'glibc')
-makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=24.4' 'libxi' 'libx11' 'xorgproto')
-conflicts=('xorg-server<1.19.0' 'X-ABI-XINPUT_VERSION<24' 'X-ABI-XINPUT_VERSION>=25')
+makedepends=('xorg-server-devel' 'X-ABI-XINPUT_VERSION=26.0' 'libxi' 'libx11' 'xorgproto')
+conflicts=('xorg-server<1.19.0' 'X-ABI-XINPUT_VERSION<26' 'X-ABI-XINPUT_VERSION>=27')
 replaces=(${pkgname//xf86/xlibre})
 provides=("x11win-input-libinput")
 groups=('xorg-drivers')
