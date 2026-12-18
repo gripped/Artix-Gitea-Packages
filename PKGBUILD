@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=certbot-dns-rfc2136
-pkgver=5.12.0
+pkgver=5.12.1
 pkgrel=1
 pkgdesc='RFC2136 DNS Authenticator plugin for Certbot'
 arch=(any)
@@ -26,8 +26,8 @@ checkdepends=(python-pytest)
 # hundred tarballs.
 _repo='github.com-certbot-certbot'
 source=("$_repo::git+https://github.com/certbot/certbot#tag=v$pkgver")
-sha512sums=('dd08196d8fb1bde2897964bbc79b700b8a451665dbca285757c280c884edc1d346f1172a8d944ecbc5a0b2f4ba0a3a300579fb3444c33cec708ea683f31c1f6e')
-b2sums=('111f7d9f44c4af1940bc09671628d39c38a2729f1a6aacdfe15d83ec560c086277c8b00b01392191d832e68f7597a6a9132e6d827a0bdbf74ff4d5380aa7976c')
+sha512sums=('9c2ae17c7cea5644cfb00f83888d10de3dbe44dfb5d7573720831dce67be48eabb3ec5edb32b43fda7269a812e9d95d7163be47007d29a19a4b81f46bcbe8b86')
+b2sums=('6d8785a3d6659346f5adefc7cfb0293cbfafb2b375112aac51fd977b29e29a0690fb3b40be58d7bd2d72205842aa6a1a545f75319b1fa88658842c7e6ebd6143')
 
 build() {
   cd "$_repo/$pkgname"
