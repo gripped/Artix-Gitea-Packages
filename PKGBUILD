@@ -2,8 +2,8 @@
 # Maintainer: Christian Heusel <gromit@archlinux.org>
 
 pkgname=libnvme
-pkgver=1.16.2
-pkgrel=3
+pkgver=1.17
+pkgrel=1
 pkgdesc="C Library for NVM Express on Linux"
 arch=('x86_64')
 url="https://github.com/linux-nvme/libnvme"
@@ -25,7 +25,7 @@ depends=(
     'openssl'
 )
 source=("$pkgname-$pkgver.tar.gz::https://github.com/linux-nvme/${pkgname}/archive/v${pkgver}.tar.gz")
-sha256sums=('1d850d5a871559abf641d6e6b63bb86047e4cb26f3ad144597c2c64b3cff7231')
+sha256sums=('a73e9d3d14bbd7d9d5c79c6d470bf136e94c76d89ce2dfbc384945ad9467d8d0')
 
 build() {
     local meson_options=(

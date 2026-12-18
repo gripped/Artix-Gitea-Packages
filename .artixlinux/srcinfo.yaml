@@ -1,10 +1,10 @@
 ---
-version: 1.16.2-3
+version: 1.17-1
 pkgbase:
   name: libnvme
   pkgdesc: C Library for NVM Express on Linux
-  pkgver: 1.16.2
-  pkgrel: 3
+  pkgver: 1.17
+  pkgrel: 1
   url: https://github.com/linux-nvme/libnvme
   arch:
     - x86_64
@@ -25,9 +25,9 @@ pkgbase:
     - liburing
     - openssl
   source:
-    - libnvme-1.16.2.tar.gz::https://github.com/linux-nvme/libnvme/archive/v1.16.2.tar.gz
+    - libnvme-1.17.tar.gz::https://github.com/linux-nvme/libnvme/archive/v1.17.tar.gz
   sha256sums:
-    - 1d850d5a871559abf641d6e6b63bb86047e4cb26f3ad144597c2c64b3cff7231
+    - a73e9d3d14bbd7d9d5c79c6d470bf136e94c76d89ce2dfbc384945ad9467d8d0
 pkgname:
   - name: libnvme
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
