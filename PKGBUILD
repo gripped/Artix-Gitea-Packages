@@ -3,7 +3,7 @@
 # Contributor: Andrew Simmons <andrew.simmons@gmail.com>
 
 pkgname=perl-archive-zip
-pkgver=1.69
+pkgver=1.70
 pkgrel=1
 pkgdesc="Provide a perl interface to ZIP archive files"
 arch=('any')
@@ -14,7 +14,7 @@ makedepends=('git')
 checkdepends=('perl-io-string' 'unzip')
 options=('!emptydirs')
 source=("git+https://github.com/redhotpenguin/perl-Archive-Zip.git#tag=v$pkgver")
-sha512sums=('00832f64af76f04cc0e4e5c201cc5f64a6b5b0ba618b7877909d681aecda0b8099294fb4833cd85c5f1c4938074e5219cf40c27a792072b66ee2851daafa46de')
+sha512sums=('ffd327083955c361f448904da07f9e58ae42aa11618fec90bf95506b9093a423b7cbab35e59b371b04d322cce1016b2fa2c65c35b623cbe83b4e240409818032')
 
 build() {
   cd perl-Archive-Zip
