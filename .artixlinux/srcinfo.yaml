@@ -1,11 +1,11 @@
 ---
-version: 26.04-1
+version: 26.04-2
 pkgbase:
   name: niri
   pkgdesc: A scrollable-tiling Wayland compositor
   pkgver: 26.04
-  pkgrel: 1
-  url: https://github.com/YaLTeR/niri
+  pkgrel: 2
+  url: https://github.com/niri-wm/niri
   arch:
     - x86_64
   license:
@@ -43,11 +43,14 @@ pkgbase:
   provides:
     - wayland-compositor
   source:
-    - niri-26.04.tar.gz::https://github.com/YaLTeR/niri/archive/refs/tags/v26.04.tar.gz
+    - git+https://github.com/niri-wm/niri.git#tag=v26.04
+    - switch_to_libdisplay-info-rs_0.4.0_fork.patch
   sha512sums:
-    - ae30446fbf529155907726cf2cba7402bcfc5be2032370d66f9f980efb257f29353b47d495f1218b81ac32c643f15bbb74834dc35882849a4479021b4b9fa97f
+    - abd2a2e523ffebfc08b178d9e55cdb836216c570459e0d3b3cd6d792e3fbde187a14072d27a495317f23aad4630169797b523503855cff705aa9dccad46bdd44
+    - 2fbaa4cf7d6609006b29b532e8702ed65446c681abb98a30bf579da3c0a9a56320c6cedb8d50abdabf896db92cec837dbac28648048a7c4f692db2f45f5fcbcb
   b2sums:
-    - 65fc4df85ab40c1a7a82900a9812c542a8a00467a0f1742f2dede50c0e323bd8957149e91b181a6c71ad077735f6a4db53451bbad0deb768f7d4840ebe798a20
+    - 8249fffaa4bc22d198c5bc26c87c3c04dff80d1afda01a37aa79e9b754d5b92dc173debe251a242de0d96752205184f07e926699dae1cb70121eda8e7485ff51
+    - 47e5bb21e3aaf0330a28e3898c269c687911d3bdde58c07a484d2fc1b739fcf0aac2c1d034de379f5fd86369424cfa74de6a999bcc1a5b31ce8b3cc6384b8d5c
 pkgname:
   - name: niri
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

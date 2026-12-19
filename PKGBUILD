@@ -4,84 +4,99 @@
 
 pkgname=niri
 pkgver=26.04
-pkgrel=1
+pkgrel=2
 pkgdesc="A scrollable-tiling Wayland compositor"
-arch=(x86_64)
-url="https://github.com/YaLTeR/niri"
-license=(GPL-3.0-or-later)
+url="https://github.com/niri-wm/niri"
+arch=('x86_64')
+license=('GPL-3.0-or-later')
 depends=(
-  cairo
-  glib2
-  glibc
-  libdisplay-info
-  libgcc
-  libinput
-  libpipewire
-  libxkbcommon
-  mesa
-  pango
-  pixman
-  seatd
-  xdg-desktop-portal-impl
+	cairo
+	glib2
+	glibc
+	libdisplay-info
+	libgcc
+	libinput
+	libpipewire
+	libxkbcommon
+	mesa
+	pango
+	pixman
+	seatd
+	xdg-desktop-portal-impl
 )
 makedepends=(
-  clang
-  git
-  rust
+	clang
+	git
+	rust
 )
 optdepends=(
-  'alacritty: a suggested GPU-accelerated terminal emulator'
-  'bash: for niri-session script'
-  'fuzzel: a suggested Wayland application launcher'
-  'mako: a suggested Wayland notification daemon'
-  'org.freedesktop.secrets: for apps to rely on secrets portal'
-  'swaybg: a suggested Wayland wallpaper tool'
-  'swaylock: a suggested Wayland screen locker'
-  'waybar: a suggested Wayland customizable desktop bar'
-  'xwayland-satellite: for running X11 apps in XWayland'
-  'xdg-desktop-portal-gtk: a suggested XDG desktop portal'
-  'xdg-desktop-portal-gnome: a XDG desktop portal required for screencasting'
+	"alacritty: a suggested GPU-accelerated terminal emulator"
+	"bash: for niri-session script"
+	"fuzzel: a suggested Wayland application launcher"
+	"mako: a suggested Wayland notification daemon"
+	"org.freedesktop.secrets: for apps to rely on secrets portal"
+	"swaybg: a suggested Wayland wallpaper tool"
+	"swaylock: a suggested Wayland screen locker"
+	"waybar: a suggested Wayland customizable desktop bar"
+	"xwayland-satellite: for running X11 apps in XWayland"
+	"xdg-desktop-portal-gtk: a suggested XDG desktop portal"
+	"xdg-desktop-portal-gnome: a XDG desktop portal required for screencasting"
 )
-provides=(wayland-compositor)
-source=($pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
-sha512sums=('ae30446fbf529155907726cf2cba7402bcfc5be2032370d66f9f980efb257f29353b47d495f1218b81ac32c643f15bbb74834dc35882849a4479021b4b9fa97f')
-b2sums=('65fc4df85ab40c1a7a82900a9812c542a8a00467a0f1742f2dede50c0e323bd8957149e91b181a6c71ad077735f6a4db53451bbad0deb768f7d4840ebe798a20')
+provides=('wayland-compositor')
+source=("git+${url}.git#tag=v${pkgver}"
+	'switch_to_libdisplay-info-rs_0.4.0_fork.patch')
+sha512sums=('abd2a2e523ffebfc08b178d9e55cdb836216c570459e0d3b3cd6d792e3fbde187a14072d27a495317f23aad4630169797b523503855cff705aa9dccad46bdd44'
+            '2fbaa4cf7d6609006b29b532e8702ed65446c681abb98a30bf579da3c0a9a56320c6cedb8d50abdabf896db92cec837dbac28648048a7c4f692db2f45f5fcbcb')
+b2sums=('8249fffaa4bc22d198c5bc26c87c3c04dff80d1afda01a37aa79e9b754d5b92dc173debe251a242de0d96752205184f07e926699dae1cb70121eda8e7485ff51'
+        '47e5bb21e3aaf0330a28e3898c269c687911d3bdde58c07a484d2fc1b739fcf0aac2c1d034de379f5fd86369424cfa74de6a999bcc1a5b31ce8b3cc6384b8d5c')
 
 prepare() {
-  cd $pkgname-$pkgver
-  cargo fetch --locked --target "$(rustc --print host-tuple)"
+	cd "${pkgname}"
+
+	# Patch to switch to a libdisplay-info-rs fork with support for libdisplay 0.4.0
+	# See https://github.com/Smithay/libdisplay-info-rs/issues/19#issuecomment-7752252866
+	# and https://github.com/niri-wm/niri/pull/4916
+  sed -i "s/niri-session/dbus-launch --exit-with-session niri --session/" resources/$pkgname.desktop
+	patch -Np1 -i "${srcdir}/switch_to_libdisplay-info-rs_0.4.0_fork.patch"
+
+	cargo fetch --locked --target "$(rustc --print host-tuple)"
 }
 
 build() {
-  cd $pkgname-$pkgver
-  export NIRI_BUILD_COMMIT="$(zcat ../$pkgname-$pkgver.tar.gz | git get-tar-commit-id | cut -c1-7)"
-  CFLAGS+=(' -ffat-lto-objects')
-  sed -i "s/niri-session/dbus-launch --exit-with-session niri --session/" resources/$pkgname.desktop
-  cargo build --frozen --release --no-default-features --features "dbus xdp-gnome-screencast"
+	cd "${pkgname}"
 
-  # generate shell completions
-  for shell in bash fish zsh; do
-    cargo run --frozen --release --bin niri -- \
-      completions "$shell" > "$shell-completions"
-  done
+	CFLAGS+=(' -ffat-lto-objects')
+	cargo build --frozen --release --no-default-features --features "dbus xdp-gnome-screencast"
+
+	# Generate shell completions
+	for shell in bash fish zsh; do
+		cargo run --frozen --release --bin niri -- \
+			completions "${shell}" > "${shell}-completions"
+	done
 }
 
 check() {
-  cd "$pkgname-$pkgver"
-  export XDG_RUNTIME_DIR="$(mktemp -d)"
-  export RAYON_NUM_THREADS=1  # required so we can build in environments with _many_ threads
-  cargo test --all --exclude niri-visual-tests --frozen
+	cd "${pkgname}"
+
+	export XDG_RUNTIME_DIR="$(mktemp -d)"
+	export RAYON_NUM_THREADS=1 # required so we can build in environments with _many_ threads
+	cargo test --all --exclude niri-visual-tests --frozen
 }
 
 package() {
-  cd $pkgname-$pkgver
-  install -vDm 755 {target/release/$pkgname,resources/$pkgname-session} -t "$pkgdir/usr/bin/"
-  install -vDm 644 resources/$pkgname.desktop -t "$pkgdir/usr/share/wayland-sessions/"
-  install -vDm 644 resources/$pkgname-portals.conf -t "$pkgdir/usr/share/xdg-desktop-portal/"
-  install -vDm 644 resources/default-config.kdl README.md -t "$pkgdir/usr/share/doc/$pkgname/"
-  # shell auto-completions
-  install -vDm 644 bash-completions "$pkgdir/usr/share/bash-completion/completions/niri"
-  install -vDm 644 fish-completions "$pkgdir/usr/share/fish/vendor_completions.d/niri.fish"
-  install -vDm 644 zsh-completions "$pkgdir/usr/share/zsh/site-functions/_niri"
+	cd "${pkgname}"
 
+	install -Dm 755 "target/release/${pkgname}" "${pkgdir}/usr/bin/${pkgname}"
+	install -Dm 755 "resources/${pkgname}-session" "${pkgdir}/usr/bin/${pkgname}-session"
+
+
+	install -Dm 644 "resources/${pkgname}.desktop" "${pkgdir}/usr/share/wayland-sessions/${pkgname}.desktop"
+	install -Dm 644 "resources/${pkgname}-portals.conf" "${pkgdir}/usr/share/xdg-desktop-portal/${pkgname}-portals.conf"
+
+	install -Dm 644 resources/default-config.kdl "${pkgdir}/usr/share/doc/${pkgname}/default-config.kdl"
+	install -Dm 644 README.md "${pkgdir}/usr/share/doc/${pkgname}/README.md"
+
+	install -Dm 644 bash-completions "${pkgdir}/usr/share/bash-completion/completions/niri"
+	install -Dm 644 fish-completions "${pkgdir}/usr/share/fish/vendor_completions.d/niri.fish"
+	install -Dm 644 zsh-completions "${pkgdir}/usr/share/zsh/site-functions/_niri"
 }
