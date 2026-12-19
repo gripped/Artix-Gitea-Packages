@@ -16,7 +16,7 @@
 # Contributor: Caleb Maclennan <caleb@alerque.com>
 
 pkgname=ungoogled-chromium
-pkgver=159.0.8154.107
+pkgver=159.0.8154.112
 pkgrel=1
 _launcher_ver=8
 _manual_clone=0
@@ -25,7 +25,7 @@ _system_clang=1
 _crubit_rev=6cdbd6b427cbaf539e32c84d8df42a4830981304
 # ungoogled chromium variables
 _uc_usr=ungoogled-software
-_uc_ver=159.0.8154.107-1
+_uc_ver=159.0.8154.112-1
 pkgdesc="A lightweight approach to removing Google web service dependency"
 arch=('x86_64')
 url="https://github.com/ungoogled-software/ungoogled-chromium"
@@ -120,9 +120,9 @@ source=(https://commondatastorage.googleapis.com/chromium-browser-official/chrom
         enable-widevine-arm64.patch
         use-oauth2-client-switches-as-default.patch
         glibc-2.42-baud-rate-fix.patch)
-sha256sums=('393c87b5e5d2d7c4a4ee6c2f69bdb744ae4b08c5edce2b66c206028010f1eff7'
+sha256sums=('3a8baafad4d3c8d02d4be08255a64494e5f00487aaeb678a1a15f33b91d8b9ba'
             'f2119ac50e75bde8591829e090f4b78b45361e92e799ab972a619ea27c7aa9ea'
-            '6462b229549c1ca2958e9464e2d9f4933006201cd696b202962b50c4ef476252'
+            '4dceeef97226a866d3c797f723a35c9b681fa1d40812c17f7d826950d7121ff4'
             '213e50f48b67feb4441078d50b0fd431df34323be15be97c55302d3fdac4483a'
             '11a96ffa21448ec4c63dd5c8d6795a1998d8e5cd5a689d91aea4d2bdd13fb06e'
             '4fc040a0656a0a524dd8ad090cd129fc5b6cb21adcc66be82080165789e8c13e'
@@ -171,9 +171,7 @@ declare -gA _system_libs=(
   #[libvpx]=libvpx
   [libwebp]=libwebp
   [libxml]=libxml2
-  # Bundle until CVE-2026-153182, CVE-2026-153231, CVE-2026-153258 are patched in libxslt
-  # https://gitlab.archlinux.org/archlinux/packaging/packages/libxslt/-/merge_requests/2
-  #[libxslt]=libxslt
+  [libxslt]=libxslt
   [openh264]=openh264
   [opus]=opus
   #[re2]=re2          # needs libstdc++
