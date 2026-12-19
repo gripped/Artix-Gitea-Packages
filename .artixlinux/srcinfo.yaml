@@ -1,9 +1,9 @@
 ---
-version: 1.109.0-1
+version: 2.1.0-1
 pkgbase:
   name: ruby-sass-embedded
   pkgdesc: Embedded Sass Host for Ruby
-  pkgver: 1.109.0
+  pkgver: 2.1.0
   pkgrel: 1
   url: https://github.com/sass-contrib/sass-embedded-host-ruby
   arch:
@@ -23,10 +23,10 @@ pkgbase:
     - ruby-google-protobuf
     - ruby-rake
   source:
-    - ruby-sass-embedded-1.109.0::https://github.com/sass-contrib/sass-embedded-host-ruby/archive/refs/tags/v1.109.0.tar.gz
+    - ruby-sass-embedded-2.1.0::https://github.com/sass-contrib/sass-embedded-host-ruby/archive/refs/tags/v2.1.0.tar.gz
     - no-rubocop-build.patch
   sha256sums:
-    - cea014b9a33eaafc7280b70c897bc482c830bb2ecdda0eb46e9da4d86323b673
+    - 3d4a0b0e60e1fb752f93ff33257ef443503ba8558c9d3502dc0123ea21647555
     - 400bf05b863d1e29245c48a211b524b12ec72e0f11ee65cca2e5a5fc052ea042
 pkgname:
   - name: ruby-sass-embedded

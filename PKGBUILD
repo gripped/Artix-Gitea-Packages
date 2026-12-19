@@ -2,7 +2,7 @@
 # Contributor: Bert Peters <bertptrs@archlinux.org>
 _name="sass-embedded"
 pkgname="ruby-$_name"
-pkgver=1.109.0
+pkgver=2.1.0
 pkgrel=1
 pkgdesc="Embedded Sass Host for Ruby"
 arch=("any")
@@ -13,7 +13,7 @@ makedepends=("ruby-rake" "ruby-rdoc" "protobuf")
 checkdepends=("ruby-bundler" "ruby-rspec")
 source=("$pkgname-$pkgver::https://github.com/sass-contrib/sass-embedded-host-ruby/archive/refs/tags/v$pkgver.tar.gz"
         "no-rubocop-build.patch")
-sha256sums=('cea014b9a33eaafc7280b70c897bc482c830bb2ecdda0eb46e9da4d86323b673'
+sha256sums=('3d4a0b0e60e1fb752f93ff33257ef443503ba8558c9d3502dc0123ea21647555'
             '400bf05b863d1e29245c48a211b524b12ec72e0f11ee65cca2e5a5fc052ea042')
 
 prepare() {
