@@ -4,7 +4,7 @@
 
 _name=mime-types-data
 pkgname=ruby-$_name
-pkgver=3.2026.1209
+pkgver=3.2026.1216
 pkgrel=1
 pkgdesc='provides a registry for information about MIME media type definitions'
 arch=(any)
@@ -14,7 +14,7 @@ depends=(ruby)
 makedepends=('ruby-rdoc')
 options=(!emptydirs)
 source=("$pkgname-$pkgver.tar.gz::https://github.com/mime-types/$_name/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('4078c4e8ef6e81a44c4812ff7e0c15e7608f932f5c941c6d549bf0536a44f6e9')
+sha256sums=('c7237205e3a8cd9e55aa50b9506884ac5f56698f5ae1bf78c374bcdfc743f5b7')
 
 prepare() {
   cd "${_name}-${pkgver}"
