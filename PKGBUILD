@@ -2,25 +2,29 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=libetebase
-pkgver=0.5.8
-pkgrel=3
+pkgver=0.6.0
+pkgrel=1
 pkgdesc='Etebase C library'
 arch=(x86_64)
 url='https://github.com/etesync/libetebase'
 license=(BSD-3-Clause)
-depends=(glibc
-         libgcc
-         libsodium
-         openssl)
-makedepends=(git
-             rust)
-source=(git+https://github.com/etesync/libetebase#tag=v$pkgver)
-sha256sums=('9c73782d81b9f459cf96b33d35787340dd266d397e70eca3bc31fd9dd2d86f07')
+depends=(
+  glibc
+  libgcc
+  libsodium
+  openssl
+)
+makedepends=(
+  git
+  rust
+)
+source=(
+  git+https://github.com/etesync/libetebase#tag=v$pkgver
+)
+sha256sums=('584608693f22a8c56bcac31e82d8410ee7c5e3056e0450fea7226b728936fe72')
 
 prepare() {
   cd $pkgname
-  cargo update -p openssl-sys --precise 0.9.117 # Support OpenSSL 4
-  cargo update -p openssl --precise 0.10.81 # Support OpenSSL 4
   cargo fetch --locked --target "$(rustc --print host-tuple)"
 }
 

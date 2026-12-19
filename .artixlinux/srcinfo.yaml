@@ -1,10 +1,10 @@
 ---
-version: 0.5.8-3
+version: 0.6.0-1
 pkgbase:
   name: libetebase
   pkgdesc: Etebase C library
-  pkgver: 0.5.8
-  pkgrel: 3
+  pkgver: 0.6.0
+  pkgrel: 1
   url: https://github.com/etesync/libetebase
   arch:
     - x86_64
@@ -19,9 +19,9 @@ pkgbase:
     - libsodium
     - openssl
   source:
-    - git+https://github.com/etesync/libetebase#tag=v0.5.8
+    - git+https://github.com/etesync/libetebase#tag=v0.6.0
   sha256sums:
-    - 9c73782d81b9f459cf96b33d35787340dd266d397e70eca3bc31fd9dd2d86f07
+    - 584608693f22a8c56bcac31e82d8410ee7c5e3056e0450fea7226b728936fe72
 pkgname:
   - name: libetebase
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
