@@ -1,10 +1,10 @@
 ---
-version: 0.16.0-1
+version: 0.16.0-2
 pkgbase:
   name: aquamarine
   pkgdesc: a very light linux rendering backend library
   pkgver: 0.16.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/hyprwm/aquamarine
   arch:
     - x86_64
@@ -44,4 +44,4 @@ pkgbase:
     - 42339c3096c9de6582c0d71bc86b7e63334a3faf6a2b917d385ad093caf66c3c
 pkgname:
   - name: aquamarine
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
