@@ -1,10 +1,10 @@
 ---
-version: 12.4-1
+version: 12.4-2
 pkgbase:
   name: jellyfin-server
   pkgdesc: Jellyfin server backend
   pkgver: 12.4
-  pkgrel: 1
+  pkgrel: 2
   url: https://jellyfin.org
   arch:
     - x86_64
@@ -12,13 +12,13 @@ pkgbase:
     - GPL-2.0-or-later
   makedepends:
     - git
-    - dotnet-sdk-10.0
-    - aspnet-targeting-pack-10.0
+    - dotnet-sdk=10.0
+    - aspnet-targeting-pack=10.0
   depends:
     - glibc
     - libgcc
     - libstdc++
-    - aspnet-runtime-10.0
+    - aspnet-runtime=10.0
     - bash
     - sqlite
     - fontconfig
@@ -55,4 +55,4 @@ pkgbase:
     - 32019a53b03e548d8f80e8ba602cd83cdfcd0fcc72993c3eaa56072088e1654350b0d283ebe4f2df749fd3c0253586435e1fb57f15b349b7b9d9a70320daca72
 pkgname:
   - name: jellyfin-server
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

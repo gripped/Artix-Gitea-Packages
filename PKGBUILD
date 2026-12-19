@@ -5,7 +5,7 @@
 pkgname=jellyfin-server
 _pkgname="${pkgname%-server}"
 pkgver=12.4
-pkgrel=1
+pkgrel=2
 pkgdesc='Jellyfin server backend'
 arch=(x86_64)
 url='https://jellyfin.org'
@@ -15,7 +15,7 @@ depends=(
   glibc
   libgcc
   libstdc++
-  aspnet-runtime-10.0
+  aspnet-runtime=10.0
   bash
   sqlite
   fontconfig
@@ -24,8 +24,8 @@ depends=(
 )
 makedepends=(
   git
-  dotnet-sdk-10.0
-  aspnet-targeting-pack-10.0
+  dotnet-sdk=10.0
+  aspnet-targeting-pack=10.0
 )
 optdepends=(
   'jellyfin-web: to run web-app on the same machine'
