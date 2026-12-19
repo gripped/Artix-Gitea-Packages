@@ -4,8 +4,8 @@
 # Contributor: tobias [tobias [at] archlinux.org]
 
 pkgname=mutt
-pkgver=2.4.3
-pkgrel=2
+pkgver=2.5
+pkgrel=1
 pkgdesc="Small but very powerful text-based mail client"
 arch=(x86_64)
 url="http://www.mutt.org/"
@@ -39,8 +39,8 @@ optdepends=(
 )
 backup=(etc/$pkgname/Muttrc)
 source=("git+https://gitlab.com/muttmua/mutt.git#tag=mutt-${pkgver//./-}-rel?signed")
-sha512sums=('14044297f2ab9353a765057e80a728d5f7ad0edb0e1c8125acb8028c98052f3f12b6d183d6809a414e8d159a6ddf2d1a836a4680c788d6cb0b3f851dd1a0e3a4')
-b2sums=('a4c99e13b6ac029c770d6da07752a66b1b6b95f5321d3c0464e9a5020f9b5e1afb3771e477699c8ded03f05f828ac5bfcef17335c3f77091d993efd976ae11e8')
+sha512sums=('e0665de1399ed7e267beab4d314571c463655bc24ac9f817be3ffb53c45e86696249a404924b8842ed4d294d93412aac83b55bdc8b583b9e082bdc8caa833a5c')
+b2sums=('d7d802323487ffa6a0e68a5d5a79e2b55a7ef00b4119a8d4fd4e78349006d4dbd1a8f9faacea319047eb1e5f9433205f8741570ed54f782b5d0642a292f77230')
 validpgpkeys=('8975A9B33AA37910385C5308ADEF768480316BDA') # Kevin J. McCarthy <kevin@8t8.us>
 
 prepare() {
