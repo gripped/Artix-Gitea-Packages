@@ -1,27 +1,27 @@
-From d4d8dd2bec1edbad182a9d331a11461214cadfb9 Mon Sep 17 00:00:00 2001
+From d6a4111b937e1a359221af83681cc8d15f84f2aa Mon Sep 17 00:00:00 2001
 From: artoo <artoo@artixlinux.org>
-Date: Wed, 28 Oct 2026 19:07:42 +0100
+Date: Sat, 19 Dec 2026 18:02:14 +0100
 Subject: [PATCH] udev standalone install
 
 ---
- meson.build                       | 16 +++++++++---
- meson_options.txt                 |  3 +++
+ meson.build                       | 16 +++++++++--
+ meson_options.txt                 |  2 ++
  rules.d/meson.build               |  2 +-
- shell-completion/bash/meson.build | 42 -------------------------------
- shell-completion/zsh/meson.build  | 36 --------------------------
- src/core/meson.build              | 26 ++++++++++---------
+ shell-completion/bash/meson.build | 47 -------------------------------
+ shell-completion/zsh/meson.build  | 43 ----------------------------
+ src/core/meson.build              | 36 ++++++++++++-----------
  src/hwdb/meson.build              |  2 +-
- src/libudev/meson.build           |  9 ++++++-
- src/udev/meson.build              | 13 +++++++---
+ src/libudev/meson.build           |  9 +++++-
+ src/udev/meson.build              |  4 +--
  src/udev/udevd.c                  |  2 +-
  test/meson.build                  |  2 +-
- 11 files changed, 51 insertions(+), 102 deletions(-)
+ 11 files changed, 48 insertions(+), 117 deletions(-)
 
 diff --git a/meson.build b/meson.build
-index 25276e494e..86e7d63060 100644
+index f58220743b..179fe469d1 100644
 --- a/meson.build
 +++ b/meson.build
-@@ -103,6 +103,7 @@ standalone_binaries = get_option('standalone-binaries').split(',')
+@@ -113,6 +113,7 @@ standalone_binaries = get_option('standalone-binaries').split(',')
  if standalone_binaries == ['']
          standalone_binaries = []
  endif
@@ -29,7 +29,7 @@ index 25276e494e..86e7d63060 100644
  
  conf.set10('CREATE_LOG_DIRS', get_option('create-log-dirs'))
  
-@@ -2132,7 +2133,7 @@ module_additional_kwargs = {
+@@ -2382,7 +2383,7 @@ module_additional_kwargs = {
  
  # 'src/core' embeds a built-in copy of some unit files, so the unit file list
  # from 'units' must be defined first.
@@ -38,7 +38,7 @@ index 25276e494e..86e7d63060 100644
  # systemd-analyze requires 'libcore'
  subdir('src/core')
  # systemd-networkd requires 'libsystemd_network'
-@@ -2744,6 +2745,13 @@ install_data('LICENSE.GPL2',
+@@ -3116,6 +3117,13 @@ install_data('LICENSE.GPL2',
  install_subdir('LICENSES',
                 install_dir : docdir)
  
@@ -52,7 +52,7 @@ index 25276e494e..86e7d63060 100644
  #####################################################################
  
  # Ensure that changes to the docs/ directory do not break the
-@@ -2959,10 +2967,12 @@ udev_targets = []
+@@ -3385,10 +3393,12 @@ udev_targets = []
  foreach bin : udev_binaries
          udev_targets += executables_by_name.get(bin, [])
  endforeach
@@ -68,18 +68,17 @@ index 25276e494e..86e7d63060 100644
  
  alt_time_epoch = run_command('date', '-Is', '-u', '-d', f'@@time_epoch@', check : false)
 diff --git a/meson_options.txt b/meson_options.txt
-index 007780664e..9df71f918a 100644
+index 0acd97c4be..3b65f70eea 100644
 --- a/meson_options.txt
 +++ b/meson_options.txt
-@@ -580,3 +580,6 @@ option('default-mountfsd-trusted-directories', type : 'boolean', value: false,
- 
- option('default-oci-registry', type : 'string', value : 'docker.io',
-        description : 'Default OCI registry name')
-+
+@@ -635,3 +635,5 @@ option('llvm-fuzz', type : 'boolean', value : false,
+ option('geoip-endpoint', type : 'string',
+        description : 'default URL of the IP geolocation web service queried by systemd-report-geoip',
+        value : 'https://reallyfreegeoip.org/json/')
 +option('standalone-udev', type : 'boolean', value : false,
 +       description : 'build standalone version of udev')
 diff --git a/rules.d/meson.build b/rules.d/meson.build
-index b47bc781de..f965edaec0 100644
+index 419213ef95..bbdfff5f39 100644
 --- a/rules.d/meson.build
 +++ b/rules.d/meson.build
 @@ -2,6 +2,7 @@
@@ -90,7 +89,7 @@ index b47bc781de..f965edaec0 100644
          install_dir : udevrulesdir)
  
  rules = [
-@@ -70,7 +71,6 @@ rules_in = [
+@@ -73,7 +74,6 @@ rules_in = [
          ['50-udev-default.rules'],
          ['60-persistent-storage.rules'],
          ['64-btrfs.rules'],
@@ -99,11 +98,11 @@ index b47bc781de..f965edaec0 100644
          ['70-uaccess.rules',   conf.get('ENABLE_LOGIND') == 1 and conf.get('HAVE_ACL') == 1],
          ['71-seat.rules',      conf.get('ENABLE_LOGIND') == 1],
 diff --git a/shell-completion/bash/meson.build b/shell-completion/bash/meson.build
-index 1b8000e8a2..0181111975 100644
+index 518722b5fc..3743c05d4b 100644
 --- a/shell-completion/bash/meson.build
 +++ b/shell-completion/bash/meson.build
-@@ -20,49 +20,7 @@ custom_target(
-         install_dir : bashcompletiondir)
+@@ -31,54 +31,7 @@ if want_ukify
+ endif
  
  foreach item : [
 -        ['bootctl',             ''],
@@ -120,9 +119,10 @@ index 1b8000e8a2..0181111975 100644
 -        ['networkctl',          'ENABLE_NETWORKD'],
 -        ['oomctl',              'ENABLE_OOMD'],
 -        ['portablectl',         'ENABLE_PORTABLED'],
+-        ['ptyctl',              'ENABLE_PTYBROKER'],
 -        ['resolvectl',          'ENABLE_RESOLVE'],
 -        ['run0',                ''],
--        ['storagectl',          ''],
+-        ['storagectl',          'ENABLE_STORAGE'],
 -        ['systemd-analyze',     ''],
 -        ['systemd-cat',         ''],
 -        ['systemd-cgls',        ''],
@@ -135,8 +135,12 @@ index 1b8000e8a2..0181111975 100644
 -        ['systemd-dissect',     'HAVE_BLKID'],
 -        ['systemd-hwdb',        'ENABLE_HWDB'],
 -        ['systemd-id128',       ''],
+-        ['systemd-manifest',    ''],
+-        ['systemd-notify',      ''],
 -        ['systemd-nspawn',      'ENABLE_NSPAWN'],
 -        ['systemd-path',        ''],
+-        ['systemd-pty-forward', ''],
+-        ['systemd-repart',      'ENABLE_REPART'],
 -        ['systemd-resolve',     'ENABLE_RESOLVE'],
 -        ['systemd-run',         ''],
 -        ['systemd-sysext',      'ENABLE_SYSEXT'],
@@ -153,11 +157,11 @@ index 1b8000e8a2..0181111975 100644
  
          if item[1] == '' or conf.get(item[1]) == 1
 diff --git a/shell-completion/zsh/meson.build b/shell-completion/zsh/meson.build
-index e8add29e82..5758d95479 100644
+index 8540738449..5d2befd1c2 100644
 --- a/shell-completion/zsh/meson.build
 +++ b/shell-completion/zsh/meson.build
-@@ -15,43 +15,7 @@ custom_target(
-         install_dir : zshcompletiondir)
+@@ -26,50 +26,7 @@ if want_ukify
+ endif
  
  foreach item : [
 -        ['_bootctl',                  ''],
@@ -171,6 +175,7 @@ index e8add29e82..5758d95479 100644
 -        ['_machinectl',               'ENABLE_MACHINED'],
 -        ['_networkctl',               'ENABLE_NETWORKD'],
 -        ['_oomctl',                   'ENABLE_OOMD'],
+-        ['_ptyctl',                   'ENABLE_PTYBROKER'],
 -        ['_resolvectl',               'ENABLE_RESOLVE'],
 -        ['_run0',                     ''],
 -        ['_sd_bus_address',           ''],
@@ -178,20 +183,26 @@ index e8add29e82..5758d95479 100644
 -        ['_sd_machines',              'ENABLE_MACHINED'],
 -        ['_sd_outputmodes',           ''],
 -        ['_sd_unit_files',            ''],
--        ['_storagectl',               ''],
+-        ['_storagectl',               'ENABLE_STORAGE'],
 -        ['_systemd',                  ''],
 -        ['_systemd-analyze',          ''],
 -        ['_systemd-cryptenroll',      'HAVE_LIBCRYPTSETUP'],
 -        ['_systemd-delta',            ''],
+-        ['_systemd-dissect',          'HAVE_BLKID'],
 -        ['_systemd-hwdb',             'ENABLE_HWDB'],
 -        ['_systemd-id128',            ''],
 -        ['_systemd-inhibit',          'ENABLE_LOGIND'],
+-        ['_systemd-manifest',         ''],
 -        ['_systemd-nspawn',           ''],
 -        ['_systemd-path',             ''],
+-        ['_systemd-pty-forward',      ''],
+-        ['_systemd-repart',           'ENABLE_REPART'],
 -        ['_systemd-run',              ''],
 -        ['_systemd-sysinstall',       'ENABLE_SYSINSTALL'],
 -        ['_systemd-sysupdate',        'ENABLE_SYSUPDATE'],
 -        ['_systemd-tmpfiles',         'ENABLE_TMPFILES'],
+-        ['_systemd-vmspawn',          'ENABLE_VMSPAWN'],
+-        ['_systemd-vpick',            ''],
 -        ['_timedatectl',              'ENABLE_TIMEDATED'],
          ['_udevadm',                  ''],
 -        ['_updatectl',                'ENABLE_SYSUPDATED'],
@@ -201,7 +212,7 @@ index e8add29e82..5758d95479 100644
  
          if item[1] == '' or conf.get(item[1]) == 1
 diff --git a/src/core/meson.build b/src/core/meson.build
-index 80418bfe57..3dc9fd62bb 100644
+index 1e704a0556..f5918bdbdd 100644
 --- a/src/core/meson.build
 +++ b/src/core/meson.build
 @@ -135,12 +135,12 @@ load_fragment_gperf_nulstr_c = custom_target(
@@ -233,26 +244,36 @@ index 80418bfe57..3dc9fd62bb 100644
 +# libcore_sources += [load_fragment_gperf_c, load_fragment_gperf_nulstr_c, bpf_delegate_configs_inc, builtin_units_inc]
 +generated_sources += [load_fragment_gperf_c, load_fragment_gperf_nulstr_c, bpf_delegate_configs_inc]
 +libcore_sources += [load_fragment_gperf_c, load_fragment_gperf_nulstr_c, bpf_delegate_configs_inc]
- libcore_build_dir = meson.current_build_dir()
  libcore_name = 'systemd-core-@0@'.format(shared_lib_tag)
  core_includes = [include_directories('.'), includes]
-@@ -345,10 +347,10 @@ if install_sysconfdir
-                         install_dir : sysconfdir / 'xdg/systemd')
- endif
  
--assert(fs.parent(sbindir) / 'lib/systemd' == libexecdir)
--install_symlink('init',
--                pointing_to : '../lib/systemd/systemd',
--                install_dir : sbindir)
-+# assert(fs.parent(sbindir) / 'lib/systemd' == libexecdir)
-+# install_symlink('init',
-+#                 pointing_to : '../lib/systemd/systemd',
-+#                 install_dir : sbindir)
+@@ -338,15 +340,15 @@ install_emptydir(systemgeneratordir)
+ install_emptydir(userenvgeneratordir)
+ install_emptydir(usergeneratordir)
+ 
+-if install_sysconfdir
+-        install_emptydir(pkgsysconfdir / 'system')
+-        install_emptydir(pkgsysconfdir / 'user')
+-
+-        assert(sysconfdir / 'systemd' == pkgsysconfdir)
+-        install_symlink('user',
+-                        pointing_to : '../../systemd/user',
+-                        install_dir : sysconfdir / 'xdg/systemd')
+-endif
++# if install_sysconfdir
++#         install_emptydir(pkgsysconfdir / 'system')
++#         install_emptydir(pkgsysconfdir / 'user')
++#
++#         assert(sysconfdir / 'systemd' == pkgsysconfdir)
++#         install_symlink('user',
++#                         pointing_to : '../../systemd/user',
++#                         install_dir : sysconfdir / 'xdg/systemd')
++# endif
  
  ############################################################
  
 diff --git a/src/hwdb/meson.build b/src/hwdb/meson.build
-index cb1d3562bd..064b55192b 100644
+index be13418ed8..671f108f30 100644
 --- a/src/hwdb/meson.build
 +++ b/src/hwdb/meson.build
 @@ -2,7 +2,7 @@
@@ -261,15 +282,15 @@ index cb1d3562bd..064b55192b 100644
          executable_template + {
 -                'name' : 'systemd-hwdb',
 +                'name' : 'udev-hwdb',
-                 'public' : true,
                  'conditions' : ['ENABLE_HWDB'],
                  'sources' : files('hwdb.c'),
+                 'install' : get_option('link-udev-shared') ? 'yes' : 'static',
 diff --git a/src/libudev/meson.build b/src/libudev/meson.build
-index 854628aed4..ffed0018e6 100644
+index 6feb85f9b9..7d5c900332 100644
 --- a/src/libudev/meson.build
 +++ b/src/libudev/meson.build
-@@ -25,6 +25,13 @@ libudev_sym_path = libudev_dir_path / 'libudev.sym'
- install_headers('libudev.h')
+@@ -26,6 +26,13 @@ install_headers('libudev.h')
+ libudev_h = files('libudev.h')
  libudev_h_path = libudev_dir_path / 'libudev.h'
  
 +if have_standalone_udev
@@ -282,7 +303,7 @@ index 854628aed4..ffed0018e6 100644
  libudev_basic = static_library(
          'udev-basic',
          libudev_sources,
-@@ -42,5 +49,5 @@ libudev_pc = custom_target(
+@@ -43,5 +50,5 @@ libudev_pc = custom_target(
          output : 'libudev.pc',
          command : [jinja2_cmdline, '@INPUT@', '@OUTPUT@'],
          install : pkgconfiglibdir != 'no',
@@ -290,28 +311,19 @@ index 854628aed4..ffed0018e6 100644
 +        install_tag : 'libudev-devel',
          install_dir : pkgconfiglibdir)
 diff --git a/src/udev/meson.build b/src/udev/meson.build
-index 15d140398b..7832bde47b 100644
+index f784c1c59b..f2ef494652 100644
 --- a/src/udev/meson.build
 +++ b/src/udev/meson.build
-@@ -244,9 +244,14 @@ executables += [
+@@ -146,7 +146,7 @@ udev_binaries_dict = [
+                 'install' : get_option('link-udev-shared') ? 'yes' : 'static',
+                 'install_tag' : 'udev',
+                 'symlinks' : [
+-                        { 'name' : 'systemd-udevd', 'install_dir' : libexecdir },
++                        { 'name' : 'udevd', 'install_dir' : bindir },
+                 ],
          },
- ]
- 
--install_symlink('systemd-udevd',
--                pointing_to : libexecdir_to_bin + 'udevadm',
--                install_dir : libexecdir,
-+# install_symlink('systemd-udevd',
-+#                 pointing_to : libexecdir_to_bin + 'udevadm',
-+#                 install_dir : libexecdir,
-+#                 install_tag : 'udev')
-+
-+install_symlink('udevd',
-+                pointing_to : bindir / 'udevadm',
-+                install_dir : bindir,
-                 install_tag : 'udev')
- 
- if install_sysconfdir_samples
-@@ -263,7 +268,7 @@ udev_pc = custom_target(
+         udev_plugin_template + {
+@@ -261,7 +261,7 @@ udev_pc = custom_target(
          output : 'udev.pc',
          command : [jinja2_cmdline, '@INPUT@', '@OUTPUT@'],
          install : pkgconfigdatadir != 'no',
@@ -334,7 +346,7 @@ index 593eee89b8..1e11406e92 100644
                  /* connect /dev/null to stdin, stdout, stderr */
                  if (log_get_max_level() < LOG_DEBUG) {
 diff --git a/test/meson.build b/test/meson.build
-index d58ff3a637..202295db40 100644
+index 3be7e95850..0b34b89c0e 100644
 --- a/test/meson.build
 +++ b/test/meson.build
 @@ -40,7 +40,7 @@ endif
@@ -347,5 +359,5 @@ index d58ff3a637..202295db40 100644
               files('hwdb-test.sh'),
               suite : 'dist',
 -- 
-2.56.0
+2.56.1
 

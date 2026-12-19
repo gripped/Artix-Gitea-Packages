@@ -6,7 +6,7 @@
 _pkgbase=systemd
 
 _alpm=3.0
-_tag='262.2'
+_tag='263'
 
 pkgbase=udev
 pkgname=(
@@ -44,6 +44,8 @@ makedepends=(
     'bash-completion'
     'python-pyelftools'
     'python-pefile'
+    'rust'
+    'rust-bindgen'
 )
 validpgpkeys=('63CDA1E5D3FC22B998D20DD6327F26951A015CC4'  # Lennart Poettering <lennart@poettering.net>
               'A9EA9081724FFAE0484C35A1A81CEA22BC8C7E2E'  # Luca Boccassi <luca.boccassi@gmail.com>
@@ -54,10 +56,10 @@ source=("git+https://github.com/systemd/systemd#tag=v${_tag}?signed"
         0001-Use-Arch-Linux-device-access-groups.patch
         0001-udev-standalone-install.patch
 )
-sha512sums=('b4d5c9847ce5f724b826ac4226f1f509e88e3f1a5862283177f46f20b00bc91e06681641245dd5b7d049417db93a84f3f16771b293665077da18ff88ec2316ae'
+sha512sums=('37a59de78dc0b27b5a21e5ff0c747f30b11887ca07ce119cea3b2c80faf44e6b579d4ea05344757286654a826c2528784d92cfef7216ca74327e58b9113f2b23'
             'e5fec179ae4753b7ed844906d140d3efe525cfdf6675435e80e13a548dd087b0973e262011da5a41b3278edd967aadc5c800fcfddf41987c00fa02c4fdcc91c0'
             'ddb9401e47d0bf01874f255803a4b2167ec631484189d29d03694101fd9c77724e735f16d99c5f4ffd8061ae78839b2826ff0e0a925a6f0dbca25f2cfb271a82'
-            'afaaca390ff73524e4ccf592549bdca7afbf5ce9ec6e9f9a8ebae1b600016aaec1148f2229721578320504d92e3622e9c15628c33dd6ee93f173217c074cb8ec')
+            'ec249fd1997934b744f1d7459c70a726e3beef0645a820ebe7a4089d854e623b610b77ad7143233efff7fb98dbf5a7b03ec499e5d5e352aa872d29c26faa12b8')
 
 _backports=(
     # hwdb/keyboard: fix match for for X+ Piccolo, again
@@ -224,6 +226,9 @@ build() {
         -Dnspawn=disabled
         -Dimds=disabled
         -Dsysinstall=false
+        -Dmeasure=disabled
+        -Dintegritysetup=disabled
+        -Dveritysetup=disabled
     )
 
     artix-meson "$_pkgbase" build "${_meson_options[@]}"
