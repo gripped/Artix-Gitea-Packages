@@ -2,8 +2,8 @@
 # Contributor: Dan McGee <dan@archlinux.org>
 
 pkgname=pgbouncer
-pkgver=1.26.0
-pkgrel=2
+pkgver=1.26.2
+pkgrel=1
 pkgdesc='Lightweight connection pooler for PostgreSQL'
 url='https://www.pgbouncer.org/'
 arch=(x86_64)
@@ -36,7 +36,7 @@ source=(
   pgbouncer.tmpfiles
   pgbouncer.sysusers
 )
-sha512sums=('ada8440759e51f1a8690b700a64e21ee2929f3ef60a204ac93681bf85369c79380c44375e9261826d5d37e3d789379c505532ac27bc4ab997c56b75974ab0718'
+sha512sums=('bc25ee484ff350a08ff6947e894bdb797e4625fe835a66c17f811592782df4e3aef36e4068c88506a39ebdc5277102f418d47291ffffcf1f7f40fb28ecd618c7'
             '39abc7b11c9d7a2593941b4d2a82db998ac1b1e3da131ae276da73c7afc4eda7b69bbfd0acd39f7bce20ecb911baf0adba341ff58dcab1a57e419708e7c8d26f'
             '1dc86704fce211b23afe7962c947c7de80a15bef219928acbf486b915d80d44a6590fbc509fe650c97b694a508bcf95d2152663863f0c372323286e644c6d60a'
             '0757205e5cb5f679bab00bdbed2c828a536239f380d537498bc893c77162e0978308a5f38fae4cb6470f18d6ed0fe4a3ce8f00e85aef89b14bcf6e2eab05a696'
