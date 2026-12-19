@@ -1,10 +1,10 @@
 ---
-version: 15-3
+version: 16-1
 pkgbase:
   name: jose
   pkgdesc: C-language implementation of Javascript Object Signing and Encryption
-  pkgver: 15
-  pkgrel: 3
+  pkgver: 16
+  pkgrel: 1
   url: https://github.com/latchset/jose
   arch:
     - x86_64
@@ -21,11 +21,11 @@ pkgbase:
     - openssl
     - zlib
   source:
-    - jose::git+https://github.com/latchset/jose#tag=v15
+    - jose::git+https://github.com/latchset/jose#tag=v16
   sha512sums:
-    - 32ab77dd54930dfbc228d44bdc303ae0be7fecec1d9c508ba4db936a55d83f8ab62c8256d1588118992857d75a7519e475a632ab99c1ca2c89b9e774ed6a8ab1
+    - d642f8abf6f63c1a1fc2441605783e1133948a4804dc761edfbd4a5a719d8a47636da196e064b558efc52eaf0e298efe5083abe65d3d00d9266a29b8468fd8e9
   b2sums:
-    - 37cf2c02c96cf941506ad816373f2e7dfa64e1e2cc3ed785d2f2031716bbb1253974d9b671783feb4b087af5953259cc82aa64a4480e75cc3285dbd2693fcdfd
+    - 2b7b812665bc512c1af416be7cf4f36d6fb4e79fe750e7c0cdf7a1f0564d9f32d3cfcc3c928c851c90ee38bdfe43a16232416fafc3050a2f6d0c364e9621265a
 pkgname:
   - name: jose
-# generated with artixpkg 0.40.0-1.4-any
+# generated with artixpkg 0.40.1-2.1-any
