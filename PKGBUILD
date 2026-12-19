@@ -4,7 +4,7 @@
 # Contributor: Tobias Powalowski <tpowa@archlinux.org>
 
 pkgname=cfitsio
-pkgver=4.7.0
+pkgver=4.8.0
 pkgrel=1
 epoch=1
 pkgdesc='A library of C and Fortran subroutines for reading and writing data files in FITS (Flexible Image Transport System) data format'
@@ -17,7 +17,7 @@ depends=(curl
 makedepends=(cmake
              git)
 source=(git+https://github.com/HEASARC/cfitsio#tag=cfitsio-$pkgver)
-sha256sums=('ed385431b1b87d9d693cdd85908cd8d70839a84fb80b955456965643847fcda1')
+sha256sums=('96beb032e0d9293fb5d974b4df78f32f359003c108f30ce9c2388a50aab52e36')
 
 build() {
   cmake -B build -S $pkgname \

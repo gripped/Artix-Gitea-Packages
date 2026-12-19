@@ -1,9 +1,9 @@
 ---
-version: 1:4.7.0-1
+version: 1:4.8.0-1
 pkgbase:
   name: cfitsio
   pkgdesc: A library of C and Fortran subroutines for reading and writing data files in FITS (Flexible Image Transport System) data format
-  pkgver: 4.7.0
+  pkgver: 4.8.0
   pkgrel: 1
   epoch: 1
   url: https://heasarc.gsfc.nasa.gov/fitsio/
@@ -19,9 +19,9 @@ pkgbase:
     - glibc
     - zlib
   source:
-    - git+https://github.com/HEASARC/cfitsio#tag=cfitsio-4.7.0
+    - git+https://github.com/HEASARC/cfitsio#tag=cfitsio-4.8.0
   sha256sums:
-    - ed385431b1b87d9d693cdd85908cd8d70839a84fb80b955456965643847fcda1
+    - 96beb032e0d9293fb5d974b4df78f32f359003c108f30ce9c2388a50aab52e36
 pkgname:
   - name: cfitsio
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
