@@ -4,7 +4,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=gopass
-pkgver=1.17.6
+pkgver=1.17.8
 pkgrel=1
 pkgdesc="The slightly more awesome standard unix password manager for teams."
 arch=('x86_64')
@@ -18,7 +18,7 @@ optdepends=('xdotool: for typing passwords selected by dmenu'
             'wl-clipboard: clipboard support (wayland)')
 options=("!lto")
 source=("git+${url}.git#tag=v${pkgver}?signed")
-sha512sums=('38dc09cc8a1280054206ca683210dd2d471fb5a32169779ad623b90385e1d3a6a1b69b85306f3a375ed43d656055367a74b2ca8233515b2752929879836181a6')
+sha512sums=('80b207b2757da5f7f799ccbc6cd8e47780c1edf64570bbf24a12882e41778f120e06f30d27d53c050a8b2cab947da91a0b2cb828a646cca5028a8921eef851a1')
 validpgpkeys=('7BCE61F400F3CD911EF86EF1D31FA054C85AEFAC') # Dominik Schulz <dominik.schulz@gmail.com>
 
 prepare() {
