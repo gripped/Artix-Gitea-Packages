@@ -1,10 +1,10 @@
 ---
-version: 7.2.15.rt3.artix1-5
+version: 7.3.9.rt2.artix1-2
 pkgbase:
   name: linux-rt
   pkgdesc: Linux RT
-  pkgver: 7.2.15.rt3.artix1
-  pkgrel: 5
+  pkgver: 7.3.9.rt2.artix1
+  pkgrel: 2
   url: https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt
   arch:
     - x86_64
@@ -37,37 +37,37 @@ pkgbase:
     - '!debug'
     - '!strip'
   source:
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.15.tar.xz
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.15.tar.sign
-    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.2.15-rt3-arch1/downloads/linux-rt-v7.2.15-rt3.patch.sig
-    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.2.15-rt3-arch1/downloads/linux-rt-v7.2.15-rt3.patch.zst
-    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.2.15-rt3-arch1/downloads/linux-rt-v7.2.15-rt3-arch1.patch.sig
-    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.2.15-rt3-arch1/downloads/linux-rt-v7.2.15-rt3-arch1.patch.zst
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign
+    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.9-rt2-arch1/downloads/linux-rt-v7.3.9-rt2.patch.sig
+    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.9-rt2-arch1/downloads/linux-rt-v7.3.9-rt2.patch.zst
+    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.9-rt2-arch1/downloads/linux-rt-v7.3.9-rt2-arch1.patch.sig
+    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.9-rt2-arch1/downloads/linux-rt-v7.3.9-rt2-arch1.patch.zst
   validpgpkeys:
     - 647F28654894E3BD457199BE38DBBDC86092693E
     - 64254695FFF0AA4466CC19E67B96E8162A8CF5D1
     - 991F6E3F0765CF6295888586139B09DA5BF0D338
     - 05C7775A9E8B977407FE08E69D4C5AA15426DA0A
   sha512sums:
-    - 43219cf7139b75f463eb98dcb13a17175d441c8d2d401162c6ef7a776d757f5def180c5b32e59c08abd5829b3582aa1f30b48caf1d3d829475967d4e2a9748dc
+    - 69b2e991c5343886a690e254f6621514cac09b8d9be33941105cf9d094c21eec184529937c0cbaac2ab36008694d915daa99a30ba91a1d15b9112e7e20b7118d
     - SKIP
     - SKIP
-    - 441caf18c8baf82c9e531cd8b09c47c15207eef5c0f9ee42f765651f28db2481795aaddf980322ddb0213eab5270d50d711765c5a99b3dc5b41f9e76590995a6
+    - cd30b7be3119a71f749605f1c09db2d94a4a4bf556e3a5cda753f1cd4f99f99a86c76bb9fc6b6ae4045b58518962ff9d9eefef77a3d878fc697a1099773b212a
     - SKIP
-    - 48052b96c54e58bf1200f3c7eb65a039a98df53d353d30ef0f7d214c3207aa7e968153ca90f2bf916bfa5a423d3c4804f449dd302e9bd7cbbdfc83ba7eb91e3a
+    - b9494b2da14a9e86b5241d7dffe7d6b22305ad807b05143f8d6e4933978ac3a820fc5f7340074229ad2d1f2095a1abdb0cb74c70268e0fc4fc86f305ef8897a4
   b2sums:
-    - a1d1a6572667dfd75f7dde083a8d461db98e08bbc67cdd395e2d73a422ee487bd14392ce69b9511c386b63d9c3c02255978a33149278d6e3bace35937ceda495
+    - bbf6ef24a9c9b334dc8d2c8cbc58c804ba03a1dd925de5d8c23e9e7cc40d48496269da3b668b8e2be6d9ea92100d55e14c5feaa5ef81b4da6ff2cf6c9630a324
     - SKIP
     - SKIP
-    - 7b539734652b93ae57ab7208e837a1f0c50607ded9bfe87a8c810df32fb21fd328e178fbd68a0c101a238915eb69dc67b522f9f1cff5625222c73ed31a0d2769
+    - 85f8e1f58d1cdacd3c51badcaa54dc6ee901d38d30a683a009f9ccdc3df7cc6173ea32b10ce7fa423e11ba757c67977db154886678a8bd28383647b0f90dc094
     - SKIP
-    - 5652f254609539db43c0d584ff6e2450e0a52ccbf06fef3798bfcbee92e3947df6bc806f2ae8d57b76ea1ea9071b4bb8bc26e1b19b3a355e31c1f210f55a84bf
+    - 9fb65f92fbe3c9619f25510ce7e57e00308debff4ce2d1310e9dce4d3a602eb60abb8ecd2e02002a6bfd2ed7d04360c27ee424630438670247a0e8f9d8f8023d
   source_x86_64:
     - config.x86_64
   sha512sums_x86_64:
-    - 3069afadd3925df0d1018428917ffcc44ce5a0ed407a880683baa4ddd5fd81719c877edfebeba3d1d6d3f010669b5219e017a20aaec3c2c47fdd0e180d32b4aa
+    - eb2b9e394918a32789a18ca8fe173df201a018083ef85c3ee5c14f34f0dc0ff15cf655693e29db8f43287a204232c29638cc6d4dad8bd8e7154440cca394acbf
   b2sums_x86_64:
-    - f75f972414605989ddc1b0c4e9b5d2847062efb2f26b61aa567dca088cd922ff85baf00147f9c7b7ae179307337950d55220e5f42673ed62b9855f6a597dd538
+    - a3a4ccaaa8018ecb1096db794a7b2c17a9f057dc1ce6b9bf9c234def5df99dbdac967b77ddcf80e8867ff41cc0cc9823b6645a279aa01efe60c66d693bb228c2
 pkgname:
   - name: linux-rt
     pkgdesc: The Linux RT kernel and modules
