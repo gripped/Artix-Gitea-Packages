@@ -3,7 +3,7 @@
 # Contributor: Alessandro Sagratini
 
 pkgname=inotify-tools
-pkgver=4.26.291
+pkgver=4.26.298
 pkgrel=1
 pkgdesc="a C library and a set of command-line programs for Linux providing a simple interface to inotify."
 arch=('x86_64')
@@ -13,7 +13,7 @@ depends=('libgcc')
 makedepends=('gcc' 'make' 'doxygen' 'rust')
 options=('docs')
 source=($pkgname-$pkgver.tar.gz::https://github.com/inotify-tools/inotify-tools/archive/refs/tags/$pkgver.tar.gz)
-sha256sums=('46b1a5569772011b23f0059330bc46affa8aaaf0ed790edc28114d6c10e690eb')
+sha256sums=('b9f2b95e08b424b89f95c4cd8f154750d4f23c7435904cc0652864211225154d')
 
 prepare() {
   cd "$srcdir"/$pkgname-$pkgver
