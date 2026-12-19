@@ -10,9 +10,9 @@ _pkgname="${pkgname}"
 __pkgname=konform
 pkgdesc="Firefox ESR fork with increased security, privacy, and customizability"
 url="https://konform-browser.codeberg.page"
-_l10n_commit=2727528d7a299d3d8f6d1b4f5cbbcb23a4c848c7
+_l10n_commit=7098ff573b1c7bd1983e7fbb8ac33f18717a923f
 
-pkgver=153.9.0.101rc1
+pkgver=153.9.0.101
 
 pkgrel=1
 _ffbuild=1
