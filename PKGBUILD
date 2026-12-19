@@ -2,7 +2,7 @@
 
 _name=pysequoia
 pkgname=python-pysequoia
-pkgver=0.1.36
+pkgver=0.1.37
 pkgrel=1
 pkgdesc="Provides OpenPGP facilities in Python through the Sequoia PGP library"
 arch=(x86_64)
@@ -22,8 +22,8 @@ makedepends=(
   python-wheel
 )
 source=($_name-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz)
-sha512sums=('98a322152a81785e269ecd2dfc50389df20cff377a7dd8ecfd32b0d950a286fb43bd499b708402fd8dfceb22dd4696390574f12d343cf9d21bdcd04bfc900f99')
-b2sums=('d0523694654008926f7921446bfde40522957853655dd686dc00e619032c5aa059007989f61f61fd3d4449f965f370ebb6838dba7eca92dc55baf71e27e034e9')
+sha512sums=('0059d59972281d3e0f1ab492dc777bb9af3809b50a880d6441c43937bae1994b18f3b1c646cc33444aac4e73b0b4cdaf778107cfaa4980e1edd2f9a4e8dd35e0')
+b2sums=('2dabb537450f451e68307a113a5d649c5d64692d56b513dbcefc34b6860c06201d862091b289b8d14e9e624e33149ebeefd0fe6bf309740a6746158544fb49fc')
 
 build() {
   cd $_name-$pkgver
