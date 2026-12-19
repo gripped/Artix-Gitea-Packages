@@ -5,7 +5,7 @@
 
 pkgname=cosmic-comp
 pkgver=1.12.0
-pkgrel=1
+pkgrel=2
 epoch=1
 pkgdesc='Compositor for the COSMIC desktop environment'
 arch=(x86_64)
@@ -32,11 +32,18 @@ makedepends=(
   just
   lld
 )
-source=(git+https://github.com/pop-os/cosmic-comp.git#tag=epoch-${pkgver})
-b2sums=('f771c3c6589a7676c1640e82a61b12a6d6336c4dfc85fd6950faafce67b2dad9c4164990d8439204574d8541a1460649fb30e26d8bab217d9cf3a0c5641b1f66')
+source=(git+https://github.com/pop-os/cosmic-comp.git#tag=epoch-${pkgver}
+        switch_to_libdisplay-info-rs_0.4.0_fork.patch)
+b2sums=('f771c3c6589a7676c1640e82a61b12a6d6336c4dfc85fd6950faafce67b2dad9c4164990d8439204574d8541a1460649fb30e26d8bab217d9cf3a0c5641b1f66'
+        'd53963550416a4ea50ba5633a79ad60fded11fe94915a3a00b4de6a1c1efd7a174fcf42255edf321d7ca3028e8eaeeeabffd9a2b6667919abf971a6cd86bf7e1')
 
 prepare() {
   cd cosmic-comp
+
+  # Patch to switch to a libdisplay-info-rs fork with support for libdisplay 0.4.0
+  # See https://github.com/Smithay/libdisplay-info-rs/issues/19#issuecomment-7752252866
+  # and https://github.com/pop-os/cosmic-comp/pull/3230
+  patch -Np1 -i "${srcdir}/switch_to_libdisplay-info-rs_0.4.0_fork.patch"
 
   cargo fetch --locked
   sed 's/lto = "fat"/lto = "thin"/' -i Cargo.toml

@@ -1,10 +1,10 @@
 ---
-version: 1:1.12.0-1
+version: 1:1.12.0-2
 pkgbase:
   name: cosmic-comp
   pkgdesc: Compositor for the COSMIC desktop environment
   pkgver: 1.12.0
-  pkgrel: 1
+  pkgrel: 2
   epoch: 1
   url: https://github.com/pop-os/cosmic-comp
   arch:
@@ -33,8 +33,10 @@ pkgbase:
     - wayland
   source:
     - git+https://github.com/pop-os/cosmic-comp.git#tag=epoch-1.12.0
+    - switch_to_libdisplay-info-rs_0.4.0_fork.patch
   b2sums:
     - f771c3c6589a7676c1640e82a61b12a6d6336c4dfc85fd6950faafce67b2dad9c4164990d8439204574d8541a1460649fb30e26d8bab217d9cf3a0c5641b1f66
+    - d53963550416a4ea50ba5633a79ad60fded11fe94915a3a00b4de6a1c1efd7a174fcf42255edf321d7ca3028e8eaeeeabffd9a2b6667919abf971a6cd86bf7e1
 pkgname:
   - name: cosmic-comp
 # generated with artixpkg 0.40.1-1-any

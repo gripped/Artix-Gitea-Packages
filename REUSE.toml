@@ -6,10 +6,13 @@ path = [
     "README.md",
     "keys/**",
     ".SRCINFO",
+    ".gitignore",
     ".nvchecker.toml",
     "*.install",
     "*.sysusers",
+    "*sysusers.conf",
     "*.tmpfiles",
+    "*tmpfiles.conf",
     "*.logrotate",
     "*.pam",
     "*.service",
@@ -17,7 +20,13 @@ path = [
     "*.timer",
     "*.desktop",
     "*.hook",
-    "update_to_libdisplay-info_3.patch",
 ]
 SPDX-FileCopyrightText = "Arch Linux contributors"
 SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+    "switch_to_libdisplay-info-rs_0.4.0_fork.patch",
+]
+SPDX-FileCopyrightText = "cosmic-comp contributors"
+SPDX-License-Identifier = "GPL-3.0-only"
