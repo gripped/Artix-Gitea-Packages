@@ -1,9 +1,9 @@
 ---
-version: 580.196.11-1
+version: 580.196.11-2
 pkgbase:
   name: nvidia-580xx-utils
   pkgver: 580.196.11
-  pkgrel: 1
+  pkgrel: 2
   url: http://www.nvidia.com/
   arch:
     - x86_64
@@ -13,6 +13,7 @@ pkgbase:
     - '!strip'
   source:
     - nvidia-drm-outputclass.conf
+    - nvidia-ignore-abi.conf
     - nvidia-utils.sysusers
     - nvidia.rules
     - nvidia-580xx-utils.conf
@@ -25,6 +26,7 @@ pkgbase:
     - nvidia-sleep.patch
   sha256sums:
     - be99ff3def641bb900c2486cce96530394c5dc60548fc4642f19d3a4c784134d
+    - 60188b81ada67344f252b4c9347606192035e114a344ac1fded69a44add8165c
     - f77a5247a3ba63e9fad3a3b2822d0fcfa51e0f79b5a90bd79bf08ea34b64ab07
     - 0e54249a7754b668b436f0f7aa7e95fff68edbb12a93dbee4660e09a8c695f84
     - ca8a5fdb8ea9ad868d3313fa00b1d4eec5272c4369f84f7e711e1e70a5358f9e

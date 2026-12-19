@@ -8,13 +8,14 @@
 pkgbase=nvidia-580xx-utils
 pkgname=('nvidia-580xx-utils' 'opencl-nvidia-580xx' 'nvidia-580xx-dkms')
 pkgver=580.196.11
-pkgrel=1
+pkgrel=2
 arch=('x86_64')
 url="http://www.nvidia.com/"
 license=('custom')
 options=('!strip')
 _pkg="NVIDIA-Linux-x86_64-${pkgver}"
 source=('nvidia-drm-outputclass.conf'
+        'nvidia-ignore-abi.conf'
         'nvidia-utils.sysusers'
         'nvidia.rules'
         'nvidia-580xx-utils.conf'
@@ -27,6 +28,7 @@ source=('nvidia-drm-outputclass.conf'
         'nvidia-sleep.patch')
 
 sha256sums=('be99ff3def641bb900c2486cce96530394c5dc60548fc4642f19d3a4c784134d'
+            '60188b81ada67344f252b4c9347606192035e114a344ac1fded69a44add8165c'
             'f77a5247a3ba63e9fad3a3b2822d0fcfa51e0f79b5a90bd79bf08ea34b64ab07'
             '0e54249a7754b668b436f0f7aa7e95fff68edbb12a93dbee4660e09a8c695f84'
             'ca8a5fdb8ea9ad868d3313fa00b1d4eec5272c4369f84f7e711e1e70a5358f9e'
@@ -285,7 +287,8 @@ package_nvidia-580xx-utils() {
 
     # distro specific files must be installed in /usr/share/X11/xorg.conf.d
     install -Dm644 "${srcdir}/nvidia-drm-outputclass.conf" "${pkgdir}/usr/share/X11/xorg.conf.d/10-nvidia-drm-outputclass.conf"
-
+    install -Dm644 "${srcdir}/nvidia-ignore-abi.conf" "${pkgdir}/usr/share/X11/xorg.conf.d/20-nvidia-ignore-abi.conf"
+    
     install -Dm644 "${srcdir}/nvidia-utils.sysusers" "${pkgdir}/usr/lib/sysusers.d/$pkgname.conf"
 
     install -Dm644 "${srcdir}/nvidia.rules" "$pkgdir"/usr/lib/udev/rules.d/60-nvidia.rules
