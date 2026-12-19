@@ -1,9 +1,9 @@
 ---
-version: 1.109.0-1
+version: 2.1.0-1
 pkgbase:
   name: dart-sass
   pkgdesc: Sass makes CSS fun again
-  pkgver: 1.109.0
+  pkgver: 2.1.0
   pkgrel: 1
   url: http://sass-lang.com/
   arch:
@@ -23,13 +23,13 @@ pkgbase:
   options:
     - '!strip'
   source:
-    - dart-sass::git+https://github.com/sass/dart-sass.git#tag=1.109.0
+    - dart-sass::git+https://github.com/sass/dart-sass.git#tag=2.1.0
     - github.com-sass-sass::git+https://github.com/sass/sass.git#tag=embedded-protocol-3.4.0
   sha512sums:
-    - d5f36a2fff038bf7bac6ce43db9ea6f279b6d02b863fbda95cad7ab5e5622d7a66e5991926ed91ddbe4a50abcf51009f05cc7e18c52cef09f9e65335dc0ee4b2
+    - a50a1fcc3e2c2f1a2694fb1fcc78a7cb4721efc74444eb945baeb637bca44cb9e9fd73b2230bb36157546b8fa845e5842bd0d8e5870128ca6bb18b2064e5eeb1
     - 26989a56b4c8b6f9bbe4e26fe017a6223f7f205dc3837da96d35c6918964cf5b12e83e4a02c309293ca4d30750f6a2524632c056989f0a0574b7680947fa8144
   b2sums:
-    - 41a6578df65e67a5028095c62efbb0e2fcaac66f5fe9eb0c7a45a3c98b9abd39f4aa3624acc958f13cd42f1a057f9a95da35fc13459cd5e4533580c5a2c9d8fc
+    - e26293d3962f15070ef4f12c09c3bbc710a95e0452b8d5f149840595876c44131672bf81fccf9a117edf95ad09ac3725655caa52eae0406f825606b9eb86727d
     - 381a420a60e43dc40b03f52efa2d15b01143e997bbe9283ea84ab1d15403a5c43dcc1f3ea9415fcb678b88ea17557f49256ea7454abea393ae467e658fd9ba0c
 pkgname:
   - name: dart-sass
