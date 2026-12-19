@@ -6,7 +6,7 @@
 # Contributor: Jesus Alvarez <jeezusjr@gmail.com>
 
 pkgname=nim
-pkgver=2.4.2
+pkgver=2.4.4
 pkgrel=1
 pkgdesc='Imperative, multi-paradigm, compiled programming language'
 url='https://nim-lang.org/'
@@ -40,10 +40,10 @@ source=(
   build-docs.patch
   'nim-gh-pr-24405.patch::https://patch-diff.githubusercontent.com/raw/nim-lang/Nim/pull/24405.patch'
 )
-sha512sums=('3bc8b9c4827025d53f0d56fc4a83ae33bc86ba3ab4bc5e7c2e1a7a92fb754b3194c3f507743cd04520b4d93cfde677c09ba30fefb0ed5a975683ba1155204e2b'
+sha512sums=('5bb83807d54a4e7efbdc3e4431ae2ac6b1256961b9043bd17e8f6d0dc345041ceb3aa426777f8a146c54dff279f8652c96e9e497a7d6f5e012ae28770f5a28c5'
             '73e359917fa721d069bf4c3de63a217624aedc334529161f1976fd9d6b38b8d24c5bfca4e2f0ba34e3e6e0fc3394268c4d785e76ad7d24355bb8394db0f0fbf0'
             '82b63ffded3672ca42ba2185d3c2478989685974ee96d8a791b0f660cd273a79ec8916a2da9f29f1bd31a444377f31aa046f6b6e6974c4bea58e54b2befebf9a')
-b2sums=('441f92ec0878c441c8908b4328be9194c2580ed647c541176a568f717533dadc72d455eb41b099fc2c239c8217cfc7a2ace045b12c9708299e9c24cd265b4e62'
+b2sums=('1f25afb0d6069c6198bbb5edede5a4b3098b5fbd75ad7021d949b5cfee19e56fe3a5906895b79c8c7263795d2c9e84bfefec3deb002c480daf801e5f25fb4f5f'
         'adfffe6b6df889e0cf3c1e37f43ba5c147ce50636150f74b2d73d8dd7df7f60b570c835af3d84d8b249852fa00eb180a4c54330d830947c4e829a2c87b22c4d0'
         '1e28435933d66178bf718851d6e93e714434a53ddab28175d20bd89f6327a8bcb451a4178318bc7b13ae30a4617d1a5137031ad7c082f382c868d6ce8a41918b')
 
