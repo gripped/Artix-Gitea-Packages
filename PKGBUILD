@@ -1,7 +1,7 @@
 # Maintainer: Levente Polyak <anthraxx[at]archlinux[dot]org>
 
 pkgname=krb5
-pkgver=1.22.4
+pkgver=1.22.5
 _pkgvermajor=${pkgver%.*}
 [[ $_pkgvermajor == *.* ]] || _pkgvermajor=$pkgver
 pkgrel=1
@@ -46,7 +46,7 @@ options=('!emptydirs')
 source=(
   https://web.mit.edu/kerberos/dist/krb5/${_pkgvermajor}/${pkgname}-${pkgver}.tar.gz{,.asc}
 )
-sha512sums=('969021454c4bf0c0498dfe39741df95162df00245bffb60e48686f3ff49df63456639071b61e87fa8880aff706d63f21826cd71e51070b885152e985afce00e5'
+sha512sums=('dd49c36e06e1df8cfc1ddc81f37c46488c26370cffc8e0468d40736da8a87bc464449826233d53acd8f5c7c7d72d2541235f2d888f17a7dbd92ac362397c7691'
             'SKIP')
 validpgpkeys=('2C732B1C0DBEF678AB3AF606A32F17FD0055C305'  # Tom Yu <tlyu@mit.edu>
               'C4493CB739F4A89F9852CBC20CBA08575F8372DF') # Greg Hudson <ghudson@mit.edu>
