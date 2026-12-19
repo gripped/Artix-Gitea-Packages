@@ -5,7 +5,7 @@
 
 pkgname=python-icalendar
 _name=${pkgname#python-}
-pkgver=7.3.2
+pkgver=7.3.3
 pkgrel=1
 pkgdesc='A parser/generator of iCalendar files (RFC 2445)'
 arch=(any)
@@ -30,7 +30,7 @@ checkdepends=(
 source=(
   "git+$url.git#tag=v$pkgver"
 )
-b2sums=('7ed85bb897c188c182766a1f0df9a3b86827c654d0b9181ba354d68d4dee76f1e46f2aa7318fb1d90b6cf22d5b5a3b9018b2dbcc80edba11854d1cfd9ed0ac3d')
+b2sums=('366c7a4cfc6de459306705d548e1226e88780f180da6364e9dab4070a00793e275740ff9bfbe02bb4017c20eee00ac0aa7805f155e3bd1a8f22f06afafd0b6ab')
 
 prepare() {
   sed '/tzdata/d' -i $_name/pyproject.toml
