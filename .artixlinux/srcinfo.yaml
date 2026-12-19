@@ -1,9 +1,9 @@
 ---
-version: 0.20.2-1
+version: 0.20.3-1
 pkgbase:
   name: wlroots0.20
   pkgdesc: Modular Wayland compositor library
-  pkgver: 0.20.2
+  pkgver: 0.20.3
   pkgrel: 1
   url: https://gitlab.freedesktop.org/wlroots/wlroots
   arch:
@@ -44,13 +44,15 @@ pkgbase:
   provides:
     - libwlroots-0.20.so
   source:
-    - wlroots0.20::git+https://gitlab.freedesktop.org/wlroots/wlroots.git#tag=0.20.2?signed
+    - wlroots0.20::git+https://gitlab.freedesktop.org/wlroots/wlroots.git#tag=0.20.3?signed
+    - libinput_1.33_support.patch::https://gitlab.freedesktop.org/wlroots/wlroots/-/commit/34faf7a8f48513729856b505324b9dcefc5247c9.patch
   validpgpkeys:
     - 34FF9526CFEF0E97A340E2E40FDE7BE0E88F5E48
     - 9DDA3B9FA5D58DD5392C78E652CB6609B22DA89A
     - 4100929B33EEB0FD1DB852797BC79407090047CA
   sha256sums:
-    - 6c8595da579a8df74bc307294c2485e90f5379b84390381f500da33ff3f276d2
+    - adc0f8f769c3ae755b719e8a3e2ebb7dc95943addd8b9cf43f93a6e5b514b59b
+    - 2593618feeabf2471130cc58d4951c30d8c6251733407d4be25dadb21cd208c4
 pkgname:
   - name: wlroots0.20
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

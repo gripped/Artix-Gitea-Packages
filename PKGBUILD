@@ -3,7 +3,7 @@
 
 pkgname=wlroots0.20
 _pkgname=wlroots
-pkgver=0.20.2
+pkgver=0.20.3
 pkgrel=1
 pkgdesc="Modular Wayland compositor library"
 url="https://gitlab.freedesktop.org/wlroots/wlroots"
@@ -16,11 +16,19 @@ makedepends=('git' 'glslang' 'meson' 'ninja' 'vulkan-headers' 'xorg-xwayland')
 optdepends=('xorg-xwayland: Xwayland support'
             'vulkan-validation-layers: validation layers for the experimental vulkan renderer backend')
 provides=("libwlroots-${pkgver%.*}.so")
-source=("${pkgname}::git+${url}.git#tag=${pkgver}?signed")
-sha256sums=('6c8595da579a8df74bc307294c2485e90f5379b84390381f500da33ff3f276d2')
+source=("${pkgname}::git+${url}.git#tag=${pkgver}?signed"
+        "libinput_1.33_support.patch::https://gitlab.freedesktop.org/wlroots/wlroots/-/commit/34faf7a8f48513729856b505324b9dcefc5247c9.patch")
+sha256sums=('adc0f8f769c3ae755b719e8a3e2ebb7dc95943addd8b9cf43f93a6e5b514b59b'
+            '2593618feeabf2471130cc58d4951c30d8c6251733407d4be25dadb21cd208c4')
 validpgpkeys=('34FF9526CFEF0E97A340E2E40FDE7BE0E88F5E48'  # Simon Ser
               '9DDA3B9FA5D58DD5392C78E652CB6609B22DA89A'  # Drew DeVault
               '4100929B33EEB0FD1DB852797BC79407090047CA') # Sway signing key)
+
+prepare() {
+	cd "${pkgname}"
+	# Add support for libinput 1.33
+	patch -Np1 -i "${srcdir}/libinput_1.33_support.patch"
+}
 
 build() {
 	artix-meson "${pkgname}" build
