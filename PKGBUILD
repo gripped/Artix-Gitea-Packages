@@ -2,8 +2,8 @@
 # Contributor: Joel Teichroeb <joel@teichroeb.net>
 
 pkgname=weston
-pkgver=15.0.1
-pkgrel=3
+pkgver=16.0.93
+pkgrel=1
 pkgdesc='Reference implementation of a Wayland compositor'
 arch=('x86_64')
 url='https://wayland.freedesktop.org/'
@@ -29,11 +29,9 @@ validpgpkeys=('7032877A3EB1EAE3E4DC9DFBF63412E60947D6EF' # Marius Vlad <marius.v
               'C0066D7DB8E9AC6844D728715E54498E697F11D7') # Derek Foreman
 source=(
   "https://gitlab.freedesktop.org/wayland/weston/-/releases/$pkgver/downloads/weston-$pkgver.tar.xz"{,.sig}
-  "weston-neatvnc1.patch"
 )
-sha256sums=('551d039bfb0c837ba5a4d027cdb8ee16bded0eedb789821f8025d8a64b791f6d'
-            'SKIP'
-            '753d04e7f7acf2e4dfc7956ac2f8c75b8f592316fdc15971393d339d58bb077a')
+sha256sums=('6c5c3e88c1efe9986a14f5449b402ae8185d588ab5b66ebc6846dfaa11ed69fe'
+            'SKIP')
 
 prepare() {
   cd $pkgname-$pkgver
