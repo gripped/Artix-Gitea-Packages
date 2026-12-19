@@ -1,9 +1,10 @@
 # Maintainer: Sébastien "Seblu" Luttringer
+# Maintainer: Hyacinthe Cartiaux <hyacinthe@archlinux.org>
 # Contributor: Le_suisse <lesuisse.dev+aur at gmail dot com>
 # Contributor: Jason Rodriguez <jason-aur@catloaf.net>
 
 pkgname=sslh
-pkgver=2.3.1
+pkgver=2.3.2
 pkgrel=1
 pkgdesc='SSL/SSH/OpenVPN/XMPP/tinc port multiplexer'
 arch=('x86_64')
@@ -16,7 +17,7 @@ install=$pkgname.install
 source=("git+https://github.com/yrutschle/sslh.git#tag=v${pkgver}?signed"
         'sslh.cfg')
 validpgpkeys=('CDDDBADBEA4B72748E007D326C056F7AC7934136') # Yves Rutschle <yves@rutschle.net>
-sha256sums=('3893e89e0aee8256d065c739be22aac5049de59a80dbd71caefe36b8c9ef708d'
+sha256sums=('dbd928825c2c76104b7f37250f373d19ec5d7bbe9e0b8bb5e44bd8f207ee1eaf'
             '7db2e873ed4c8770e3c38d7ac3ced94221356a3ceafa9d6c8cdc65dd8f09a18e')
 
 build() {

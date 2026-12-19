@@ -1,9 +1,9 @@
 ---
-version: 2.3.1-1
+version: 2.3.2-1
 pkgbase:
   name: sslh
   pkgdesc: SSL/SSH/OpenVPN/XMPP/tinc port multiplexer
-  pkgver: 2.3.1
+  pkgver: 2.3.2
   pkgrel: 1
   url: https://www.rutschle.net/tech/sslh/README.html
   install: sslh.install
@@ -23,13 +23,13 @@ pkgbase:
   backup:
     - etc/sslh.cfg
   source:
-    - git+https://github.com/yrutschle/sslh.git#tag=v2.3.1?signed
+    - git+https://github.com/yrutschle/sslh.git#tag=v2.3.2?signed
     - sslh.cfg
   validpgpkeys:
     - CDDDBADBEA4B72748E007D326C056F7AC7934136
   sha256sums:
-    - 3893e89e0aee8256d065c739be22aac5049de59a80dbd71caefe36b8c9ef708d
+    - dbd928825c2c76104b7f37250f373d19ec5d7bbe9e0b8bb5e44bd8f207ee1eaf
     - 7db2e873ed4c8770e3c38d7ac3ced94221356a3ceafa9d6c8cdc65dd8f09a18e
 pkgname:
   - name: sslh
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
