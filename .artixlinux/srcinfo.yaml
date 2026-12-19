@@ -1,9 +1,9 @@
 ---
-version: 21.3-15
+version: 21.3-15.1
 pkgbase:
   name: kodi
   pkgver: 21.3
-  pkgrel: 15
+  pkgrel: 15.1
   url: https://kodi.tv
   arch:
     - x86_64

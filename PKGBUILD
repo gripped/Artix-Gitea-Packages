@@ -20,7 +20,7 @@
 pkgbase=kodi
 pkgname=('kodi' 'kodi-gles' 'kodi-eventclients' 'kodi-tools-texturepacker' 'kodi-dev')
 pkgver=21.3
-pkgrel=15
+pkgrel=15.1
 arch=('x86_64')
 url="https://kodi.tv"
 license=('GPL-2.0-or-later')
