@@ -1,9 +1,9 @@
 ---
-version: 23.1.7-3
+version: 23.1.7-4
 pkgbase:
   name: llvm
   pkgver: 23.1.7
-  pkgrel: 3
+  pkgrel: 4
   url: https://llvm.org/
   arch:
     - x86_64
@@ -96,7 +96,7 @@ pkgname:
   - name: clang
     pkgdesc: C language family frontend for LLVM
     depends:
-      - clang-libs=23.1.7-3
+      - clang-libs=23.1.7-4
       - llvm-libs
       - llvm
       - gcc
@@ -189,7 +189,7 @@ pkgname:
   - name: libc++
     pkgdesc: LLVM C++ standard library
     depends:
-      - libc++abi=23.1.7-3
+      - libc++abi=23.1.7-4
       - libgcc
       - glibc
   - name: libc++abi
@@ -208,7 +208,7 @@ pkgname:
     depends:
       - wasi-libc
       - wasi-compiler-rt
-      - wasi-libc++abi=23.1.7-3
+      - wasi-libc++abi=23.1.7-4
   - name: wasi-libc++abi
     pkgdesc: Low level support for the LLVM C++ standard library (WASI)
     depends:
