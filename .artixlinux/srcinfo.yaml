@@ -1,9 +1,9 @@
 ---
-version: 4.0.3-1
+version: 4.0.4-1
 pkgbase:
   name: opensips
   pkgdesc: An Open Source SIP Server able to act as a SIP proxy, registrar, location server, redirect server ...
-  pkgver: 4.0.3
+  pkgver: 4.0.4
   pkgrel: 1
   url: https://www.opensips.org
   arch:
@@ -38,9 +38,9 @@ pkgbase:
     - etc/opensips/osipsconsolerc
     - etc/opensips/opensipsctlrc
   source:
-    - git+https://github.com/OpenSIPS/opensips.git#tag=4.0.3
+    - git+https://github.com/OpenSIPS/opensips.git#tag=4.0.4
   sha256sums:
-    - f5e981958b9a72cf41cc0da66de8db81b13e6c65d59a0d19d505780d5583d524
+    - 444c66f1c3c7b95b9355c6b6a701edf4e2dd6cfa17f963b453b14306e39319cf
 pkgname:
   - name: opensips
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

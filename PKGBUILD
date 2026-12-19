@@ -1,7 +1,7 @@
 # Maintainer: Sergej Pupykin <pupykin.s+arch@gmail.com>
 
 pkgname=opensips
-pkgver=4.0.3
+pkgver=4.0.4
 pkgrel=1
 pkgdesc="An Open Source SIP Server able to act as a SIP proxy, registrar, location server, redirect server ..."
 url="https://www.opensips.org"
@@ -24,7 +24,7 @@ license=('GPL-2.0-only')
 options=('!emptydirs' '!makeflags')
 #source=(https://opensips.org/pub/opensips/${pkgver}/opensips-${pkgver}.tar.gz)
 source=("git+https://github.com/OpenSIPS/opensips.git#tag=$pkgver")
-sha256sums=('f5e981958b9a72cf41cc0da66de8db81b13e6c65d59a0d19d505780d5583d524')
+sha256sums=('444c66f1c3c7b95b9355c6b6a701edf4e2dd6cfa17f963b453b14306e39319cf')
 
 _modules="db_http db_mysql db_postgres db_unixodbc h350 httpd ldap presence presence_xml proto_tls tls_mgm tls_openssl tm rr"
 
@@ -32,7 +32,7 @@ prepare() {
   cd "$srcdir"/$pkgname/
 
   # Use ASN.1 accessors with OpenSSL 4: https://github.com/OpenSIPS/opensips/pull/3956
-  git cherry-pick -n f07b6dd61611ccd9b7b420d0ebae345d8bf12ca6
+#  git cherry-pick -n f07b6dd61611ccd9b7b420d0ebae345d8bf12ca6
 }
 
 build() {
