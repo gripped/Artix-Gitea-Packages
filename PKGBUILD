@@ -1,7 +1,7 @@
 # Maintainer: Jakub Klinkovský <lahwaacz@archlinux.org>
 
 pkgname=cccl
-pkgver=3.5.0
+pkgver=3.6.1
 pkgrel=1
 pkgdesc="CUDA Core Compute Libraries"
 arch=(any)
@@ -9,7 +9,7 @@ url="https://github.com/NVIDIA/cccl"
 license=(Apache-2.0)
 makedepends=(cmake)
 source=($pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
-b2sums=('0e0c8eca00caef4094c1274dd6e95d33034daf8b1141e6e5c487bf1e46c90a68720d828e0397aa33c258d6c5dbaf04eed1d822da55f7aafa4b48639305f4cd68')
+b2sums=('893264cf7981cee8796e90a8d42078a234e3b44abcf59172402d241d8f7a486bebdde43a0e160ffc9976fe5aee6bc2804a7314a06519eace18ceb54c46e648be')
 
 build() {
   local cmake_options=(
