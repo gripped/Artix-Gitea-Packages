@@ -4,7 +4,7 @@
 
 pkgname=python-argcomplete
 _pyname=argcomplete
-pkgver=3.9.1
+pkgver=3.9.3
 pkgrel=1
 pkgdesc='Easy, extensible command line tab completion of arguments for your Python script'
 url='https://github.com/kislyuk/argcomplete'
@@ -14,7 +14,7 @@ depends=('python')
 makedepends=('git' 'python-build' 'python-hatch-vcs' 'python-hatchling' 'python-installer' 'python-wheel')
 checkdepends=('fish' 'python-pexpect' 'python-pip' 'python-setuptools' 'tcsh' 'zsh')
 source=(${_pyname}::"git+$url#tag=v$pkgver")
-sha512sums=('fcadfd9b868cb3011fc56db5b3ae23cbaf09aa3219471585f20070aaae3fb6ff12f4e0e547f59b172a2ff4fc8a75b20e01946f63538f3f5ccf08372a9f28d690')
+sha512sums=('dccfd387f3cd178e055fd2c27d882b908f735d59ea8178c0aa1cc5ab863374c530c9d11847c1fa74046cfac714e10632bbc605e9219375b5170a200361e633cf')
 validpgpkeys=('29BCBADB4ECAAAC2382699388AFAFCD242818A52') # Andrey Kislyuk <kislyuk@gmail.com>
 
 build() {
