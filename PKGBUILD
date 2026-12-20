@@ -3,31 +3,32 @@
 # Contributor: Manolis Tzanidakis
 
 pkgname=perl-timedate
-pkgver=2.38
+pkgver=2.39
 pkgrel=1
 pkgdesc="Date formating subroutines"
 arch=('any')
 license=('GPL-1.0-or-later' 'Artistic-1.0-Perl')
 url="https://search.cpan.org/dist/TimeDate/"
 depends=('perl')
+makedepends=('git')
 replaces=('timedate')
 provides=('timedate')
 options=('!emptydirs')
-source=("https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/TimeDate-$pkgver.tar.gz")
-sha512sums=('b7eddf2fbefa4817e2b33be29b91529e2191cee413f0649a65afac10cd5d1cbdc9e04095c95eb9906903feb8d2185ec09a36155a41731f9b6c1cf37e9f8a729a')
+source=("git+https://github.com/cpan-authors/TimeDate.git#tag=v$pkgver")
+sha512sums=('135a0255f18e2b82310bc9f942a05a6cf36de483b1ab3ee7cc27f16277abd6a991466e4bc986a9a935e9186b423aaff3c9f494b45e741b06c121a5021eef222f')
 
 build() {
-  cd TimeDate-$pkgver
+  cd TimeDate
   perl Makefile.PL INSTALLDIRS=vendor
   make
 }
 
 check() {
-  cd TimeDate-$pkgver
+  cd TimeDate
   make test
 }
 
 package() {
-  cd TimeDate-$pkgver
+  cd TimeDate
   make install DESTDIR="$pkgdir"
 }

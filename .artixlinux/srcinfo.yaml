@@ -1,9 +1,9 @@
 ---
-version: 2.38-1
+version: 2.39-1
 pkgbase:
   name: perl-timedate
   pkgdesc: Date formating subroutines
-  pkgver: 2.38
+  pkgver: 2.39
   pkgrel: 1
   url: https://search.cpan.org/dist/TimeDate/
   arch:
@@ -11,6 +11,8 @@ pkgbase:
   license:
     - GPL-1.0-or-later
     - Artistic-1.0-Perl
+  makedepends:
+    - git
   depends:
     - perl
   provides:
@@ -20,9 +22,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/TimeDate-2.38.tar.gz
+    - git+https://github.com/cpan-authors/TimeDate.git#tag=v2.39
   sha512sums:
-    - b7eddf2fbefa4817e2b33be29b91529e2191cee413f0649a65afac10cd5d1cbdc9e04095c95eb9906903feb8d2185ec09a36155a41731f9b6c1cf37e9f8a729a
+    - 135a0255f18e2b82310bc9f942a05a6cf36de483b1ab3ee7cc27f16277abd6a991466e4bc986a9a935e9186b423aaff3c9f494b45e741b06c121a5021eef222f
 pkgname:
   - name: perl-timedate
 # generated with artixpkg 0.40.1-1-any
