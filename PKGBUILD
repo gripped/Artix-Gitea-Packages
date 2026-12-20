@@ -3,7 +3,7 @@
 
 _gemname='io-stream'
 pkgname="ruby-${_gemname}"
-pkgver=0.14.0
+pkgver=0.15.0
 pkgrel=1
 pkgdesc='Provides a generic stream wrapper for IO instances'
 arch=('any')
@@ -30,8 +30,8 @@ checkdepends=(
 )
 options=('!emptydirs')
 source=("git+https://github.com/socketry/io-stream.git#tag=v${pkgver}")
-sha512sums=('8f8fe6a2e4d6dd9c9632877ebd8d289309bf157a9abe9de7839228de6990a473fbba3faaf3181ed4bc9819daaf11c042bfe6a543577865a041614f386dfd6623')
-b2sums=('56394c850cfcf466bfc9f62e2ccc4c95acb5f8a32cd94e9feeaab2fb463c37900c8d76e6a56ef56ebac4bb281a2cc3fa1a8c1da79acae3b2380297d23fb7ede6')
+sha512sums=('8b72118f89d225e1f4775b5786c38ac7719a08adcec10bf02fc1c6ad660ceb6038b972bafdb308bbb20ea30b16e0802148d1ea2ca5fe3975b96e0642d98d4a47')
+b2sums=('d7b2300b9ac85e4f16e10af245796fe154c33f8bb94ded329573d6dbb5feb2592090f233ba03c821a42c4857cd719e3ef3f24d01a0960afe51d463a03c810071')
 
 prepare() {
   cd io-stream
