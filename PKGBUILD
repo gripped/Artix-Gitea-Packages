@@ -3,7 +3,7 @@
 # Contributor: Duck Hunt <vaporeon@tfwno.gf>
 
 pkgname=libretro-mgba
-pkgver=20260917.021300.g7a12d6d4b9ac
+pkgver=20261208.102528.g0756cfb071bf
 pkgrel=1
 pkgdesc='Nintendo Game Boy Advance core'
 arch=(x86_64)
@@ -20,7 +20,7 @@ makedepends=(
   ninja
 )
 source=(libretro-mgba::git+https://github.com/libretro/mgba.git#commit=${pkgver##*.g})
-b2sums=('27124d8a74be979810c860fcc086e16b516d61e85c83babbcd7f7d8a51a8d4023ee01ef5ba3b51bc6c3a9cbe5087c846fdaaaf9b757659ebc73df3e187e4200e')
+b2sums=('5c5140a547ebe9316e06afced30320934f2c42f164aa21b15db03db9299d173f5c71264f2909b73779ece792210370f9ad5a7d0a5db10780f50be6a6a72ab83d')
 
 build() {
   cmake -S libretro-mgba -B build -G Ninja \

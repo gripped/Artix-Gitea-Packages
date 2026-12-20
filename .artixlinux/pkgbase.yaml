@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 20260917.021300.g7a12d6d4b9ac-1
+    version: 20261208.102528.g0756cfb071bf-1
     packages:
-      - libretro-mgba-20260917.021300.g7a12d6d4b9ac-1-x86_64.pkg.tar.zst
+      - libretro-mgba-20261208.102528.g0756cfb071bf-1-x86_64.pkg.tar.zst
     debug: []
 team: galaxy
