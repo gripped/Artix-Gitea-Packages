@@ -1,9 +1,9 @@
 ---
-version: 1:20261022.205042.g15bada859065-1
+version: 1:20261124.132649.g8623e490a877-1
 pkgbase:
   name: libretro-mupen64plus-next
   pkgdesc: Nintendo 64 core
-  pkgver: 20261022.205042.g15bada859065
+  pkgver: 20261124.132649.g8623e490a877
   pkgrel: 1
   epoch: 1
   url: https://github.com/libretro/mupen64plus-libretro-nx
@@ -32,9 +32,9 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - libretro-mupen64plus-next::git+https://github.com/libretro/mupen64plus-libretro-nx.git#commit=15bada859065
+    - libretro-mupen64plus-next::git+https://github.com/libretro/mupen64plus-libretro-nx.git#commit=8623e490a877
   b2sums:
-    - ecad8013b433ff781a00bf7a782e8ed5481898da70a8ad9d62089358e94ed1be5b3c4a9b315461af5ab3c76802cd9bdf3fccea30a4ea6b41fdaea84c7314b644
+    - e8bf6e06dd5ce38d486289efb00798d41f17c8f5bc6c1b93ab0a85babe0ce37fd56513b571c394132f4ea887603f6899841ee9a8d305a85f45fb38cfa6c3bd03
 pkgname:
   - name: libretro-mupen64plus-next
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
