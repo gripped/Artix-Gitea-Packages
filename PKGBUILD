@@ -3,8 +3,8 @@
 
 _name=PyMuPDF
 pkgname=python-pymupdf
-pkgver=2.2
-pkgrel=2
+pkgver=2.3
+pkgrel=1
 pkgdesc="Python bindings for MuPDF's rendering library"
 arch=(x86_64)
 url="https://github.com/pymupdf/PyMuPDF"
@@ -46,10 +46,10 @@ source=(
   remove-clang-and-swig-dependencies.patch
   remove-pip-call-in-tests.patch
 )
-sha512sums=('289a22b112df590f5c5fdb50872148d50aeebeacfe7dd47dfb6257dae6f649568e08d6bfe5c7a805e2a8265c708c8351145a964590440d576d95736692236ee7'
+sha512sums=('122907e5c9621543a12e940c8baa473e500195811c54686b25fc3227aee49373715ddc87792a1f36fa48a76a11f1fb479d8a90af3f11b6abc19c06ee62f41c1e'
             '62c1c1abd896aee3ba3b456ad5bc03c488a30c9e5f00e7623a68005827ffc6698359b475d5aa164e68fee5d5ff586d92573c430026bf4fd86b34f4a064905009'
             '8ddd524e124d579091f98b75ab02ed87a7dc431c1d85cf9b8da645a4935d3f7c1361d6796618cb1da05be95be05a694ab9b039a42c92012434cda6283158a0e7')
-b2sums=('0a90dd87515cdf6777f22446d73d5c6f462ea1081b4ad41a552177d311b71ccbcaf4571dbd854f0cd981c0af19a986a1e23db16c82d3902dc8d4b9e093827f16'
+b2sums=('d41fad02dd09deb926c355ff78914f1d034c31800b2a5b57806945181b8cd155d4f5014bf79e277db880e6165826bc87709cddcf0b6a219c13d89f5f15229201'
         '49b7b808bb67a484c98771e330a7cae0bd41b8bce896e25413bef068353c95158163b03dd4cb8f217d571e59ae5b22d5902b96451148be0a2d7827c568dfd893'
         '411b25296ed19f033270fe62afe12fe635c6c11e7d5d078188c76bef193e28ec2b461450d1366c80e2edad919baf730342ca84f02d9adbfbe7f3bce912884d88')
 
@@ -109,6 +109,10 @@ check() {
     --deselect tests/test_general.py::test_subset_fonts
     --deselect tests/test_general.py::test_4533
     --deselect tests/test_general.py::test_4702
+    # Require the pymupdf4llm dependency, which we don't have in the repo
+    --deselect tests/test_markdown_support.py::test_5343
+    --deselect tests/test_tables.py::test_5198
+    --deselect tests/test_tables.py::test_5327
     # we do not care about flake8
     --deselect tests/test_flake8.py::test_flake8
     # no point testing code quality or spellcheck on our side
