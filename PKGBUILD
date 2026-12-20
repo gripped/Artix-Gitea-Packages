@@ -5,7 +5,7 @@
 
 pkgbase=doublecmd
 pkgname=('doublecmd-qt5' 'doublecmd-qt6')
-pkgver=1.2.11
+pkgver=1.2.12
 pkgrel=1
 url="http://doublecmd.sourceforge.net/"
 arch=('x86_64')
@@ -25,7 +25,7 @@ optdepends=(
 source=(
     "https://downloads.sourceforge.net/project/$pkgbase/Double%20Commander%20Source/$pkgbase-$pkgver-src.tar.gz"
 )
-sha512sums=('097aa648b0504da4964611864c010e22246743473eed1f25b6ae9673167a2053d5728815fb0acd50d066610f839187599559503e0253389948913fcd0ebccb2d')
+sha512sums=('3e0b9d365261ec620dc317bc2e19c1ef6769a3516c231d242f7f27720b85f767eae97fce2f06553a0b7abe3073942e2a31bb1e0cf40a4863fd2ac86f2d830046')
 
 prepare() {
     cp -a /usr/lib/lazarus ./
