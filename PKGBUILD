@@ -1,7 +1,7 @@
 # Maintainer: Frederik Schwan <freswa at archlinux dot org>
 
 pkgname=python-wcmatch
-pkgver=13.0.1
+pkgver=13.0.2
 pkgrel=1
 pkgdesc='Wilcard File Name matching library'
 arch=('any')
@@ -10,7 +10,7 @@ license=('MIT')
 depends=('python-bracex')
 makedepends=('python-build' 'python-hatchling' 'python-installer' 'python-wheel')
 source=("https://github.com/facelessuser/wcmatch/archive/${pkgver}/wcmatch-${pkgver}.tar.gz")
-b2sums=('45258507eafd737f761d3697730f330f3b6c8ee811675d55d7022faaa4e8e4bba9cfce7816b6815fc857b62c4a4357558c13f94f0f0ac592623606c8779fc7f7')
+b2sums=('b64e67608de479aed53b74811efab683aecc140e4fb4b7c9048c55aeda317dded3a9974053c92e6638f7c5573ae16db707a1ce4b40663716fefa5b059205f444')
 
 build() {
   cd wcmatch-${pkgver}
