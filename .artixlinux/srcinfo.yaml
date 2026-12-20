@@ -1,9 +1,9 @@
 ---
-version: 1:20260919.102324.gfae2fea08f74-1
+version: 1:20261213.203041.gaf870e0e46e0-1
 pkgbase:
   name: libretro-snes9x
   pkgdesc: Super Nintendo Entertainment System core
-  pkgver: 20260919.102324.gfae2fea08f74
+  pkgver: 20261213.203041.gaf870e0e46e0
   pkgrel: 1
   epoch: 1
   url: https://github.com/libretro/snes9x
@@ -23,9 +23,9 @@ pkgbase:
     - libstdc++
     - zlib
   source:
-    - libretro-snes9x::git+https://github.com/libretro/snes9x.git#commit=fae2fea08f74
+    - libretro-snes9x::git+https://github.com/libretro/snes9x.git#commit=af870e0e46e0
   b2sums:
-    - 45254087b2aba1f4b59b4ed95547ea5af2e273caacf2eaa738c6b9d06ed462af6985411116a6bf4bf3e1f5f0414e12736589ae402368956de1aca8a6ee94c716
+    - b1e54e7d36382302e3d39f09f74e9d98f493bbd68cbc1e6f1417ae85a92551c591210385901204707cd4af90cf9d5c567e44932e201f18d9d7974bcbea95a047
 pkgname:
   - name: libretro-snes9x
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
