@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=okteta
-pkgver=0.26.28
+pkgver=0.26.29
 pkgrel=1
 epoch=1
 pkgdesc='KDE hex editor for viewing and editing the raw data of files'
@@ -41,7 +41,7 @@ makedepends=(extra-cmake-modules
              qt5-tools)
 optdepends=('konsolepart5: terminal plugin')
 source=(https://download.kde.org/stable/$pkgname/$pkgver/src/$pkgname-$pkgver.tar.xz{,.sig})
-sha256sums=('e22cdf1d05713f60348f8ed6a85fbb92111a25a9d2fad8bf2999c4a9d0fb4ec7'
+sha256sums=('0ea0eb468101550c5f78d214ea6c10c64eb1dcbc94acff220d78678755438d0e'
             'SKIP')
 validpgpkeys=(E191FD5BE6F46870F09E82B2024E7FB43D015474  # Friedrich W. H. Kossebau <kossebau@kde.org>
               0A48BC961075B4BA8523E3790A345FB086E797D9  # https://share.kde.org/s/8dKaJTw8pR8iiwJ

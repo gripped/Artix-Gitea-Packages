@@ -1,6 +1,4 @@
 [okteta]
-source = 'gitlab'
-gitlab = 'utilities/okteta'
-host = 'invent.kde.org'
-use_max_tag = true
-prefix = 'v'
+source = 'regex'
+url = 'https://download.kde.org/stable/okteta/'
+regex = 'href="([\d.]+)/"'
