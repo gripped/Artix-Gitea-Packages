@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-filelock
-pkgver=4.2.9
+pkgver=4.2.12
 pkgrel=1
 pkgdesc="A platform-independent file lock"
 arch=('any')
@@ -16,6 +16,7 @@ makedepends=(
   'python-hatch-vcs'
   'python-hatchling'
   'python-installer'
+  'python-python-sbom'
 )
 checkdepends=(
   'python-coverage'
@@ -27,7 +28,16 @@ checkdepends=(
   'python-virtualenv'
 )
 source=("git+$url.git#tag=$pkgver")
-b2sums=('0b1e5d46d5de9cfa937736ed36aa29f0b41a542cf8e54e4e946166fe413ece3494ea60cda9da1d553e6a359dd72997815f6865d66f3d9f0d1e73bbaee21d157f')
+b2sums=('2eb02414eaa664b26eb2d10994874af1fc44322be19d714c8cd60cdb83878e9cabd92dacab5a62411e231d0053d666aa780507987a1fa30e1e723e0907e7e913')
+
+prepare() {
+  cd ${pkgname#python-}
+
+  # Skip the Windows-only cleanup test on non-Windows platforms.
+  sed -i \
+    '/^def test_soft_windows_unlink_gives_up_after_every_attempt_is_denied/i @_WINDOWS_ONLY' \
+    tests/test_soft_stale.py
+}
 
 build() {
   cd ${pkgname#python-}
