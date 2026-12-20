@@ -6,7 +6,7 @@ pkgname=(
   libretro-beetle-psx
   libretro-beetle-psx-hw
 )
-pkgver=20261024.114641.gea14d6a877f8
+pkgver=20261215.162908.gc68abaddad18
 pkgrel=1
 pkgdesc='Sony PlayStation core'
 arch=(x86_64)
@@ -26,7 +26,7 @@ makedepends=(
   vulkan-icd-loader
 )
 source=(libretro-beetle-psx::git+https://github.com/libretro/beetle-psx-libretro.git#commit=${pkgver##*.g})
-b2sums=('789c2faa12dd5e5afb75e24675f0c21c6988e57bd46c3cb5a9093ef5637b1a3485b19f58e018914d3c3d1b32ccdadd23cbbd9a87aa7f36545af873402fa75a08')
+b2sums=('d6f51435fddc4aa5be6b8460fe40ea8801da4fb608d760a04d6fc8b2baf67f6ad846fb54b789e8081832b4e0506d2a3182293b544a70a65d2b3ae085c2d11d3e')
 
 prepare() {
   cp -r libretro-beetle-psx{,-hw}
