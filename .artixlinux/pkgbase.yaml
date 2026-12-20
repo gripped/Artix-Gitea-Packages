@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 20261023.101947.ga467ddaf904c-1
+    version: 20261210.020109.gdf52ac47ba39-1
     packages:
-      - libretro-parallel-n64-20261023.101947.ga467ddaf904c-1-x86_64.pkg.tar.zst
+      - libretro-parallel-n64-20261210.020109.gdf52ac47ba39-1-x86_64.pkg.tar.zst
     debug: []
 team: galaxy
