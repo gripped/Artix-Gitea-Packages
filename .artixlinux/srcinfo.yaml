@@ -1,9 +1,9 @@
 ---
-version: 20261024.114650.g13ffe2873f06-1
+version: 20261215.141359.gcc3cfdcbf64a-1
 pkgbase:
   name: libretro-ppsspp
   pkgdesc: Sony PlayStation Portable core
-  pkgver: 20261024.114650.g13ffe2873f06
+  pkgver: 20261215.141359.gcc3cfdcbf64a
   pkgrel: 1
   url: https://github.com/hrydgard/ppsspp
   arch:
@@ -23,11 +23,10 @@ pkgbase:
     - libstdc++
     - ppsspp-assets
   source:
-    - libretro-ppsspp::git+https://github.com/hrydgard/ppsspp.git#commit=13ffe2873f06
+    - libretro-ppsspp::git+https://github.com/hrydgard/ppsspp.git#commit=cc3cfdcbf64a
     - git+https://github.com/Kethen/aemu_postoffice.git
     - git+https://github.com/Kingcom/armips.git
     - git+https://github.com/google/cpu_features.git
-    - git+https://github.com/hrydgard/ppsspp-ffmpeg.git
     - armips-filesystem::git+https://github.com/Kingcom/filesystem.git
     - ppsspp-glslang::git+https://github.com/hrydgard/glslang.git
     - git+https://github.com/hrydgard/ppsspp-lang.git
@@ -42,8 +41,7 @@ pkgbase:
     - git+https://github.com/facebook/zstd.git
     - libretro-ppsspp-assets-path.patch
   b2sums:
-    - fa12c6b37cc156b56cb2c0062fc70f35255c0c8df90ec83cc7ff544a50f9f51c682083ca4b366395ba47be7759104186d94d71d2158524ef73f74ea9a5d84035
-    - SKIP
+    - 8ef545cf72bf0b8480d3e950b0e13386e8fb90a081b085b7b292e76662c7e3a305021a23709ff92d7b101a43d8b16ccdecf4aa544deea73a00b7a2726e73bb6e
     - SKIP
     - SKIP
     - SKIP
@@ -62,4 +60,4 @@ pkgbase:
     - b46c8f4a147f1b8fddb8664982c4568e9cac74afad65cb16adbccaba26b93baf0f59dd51693a422bd64782c4a95cf8e2ff55e848701b2fb1e1e785ca611d1dc6
 pkgname:
   - name: libretro-ppsspp
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

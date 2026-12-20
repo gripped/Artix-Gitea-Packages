@@ -4,7 +4,7 @@
 # Contributor: Duck Hunt <vaporeon@tfwno.gf>
 
 pkgname=libretro-ppsspp
-pkgver=20261024.114650.g13ffe2873f06
+pkgver=20261215.141359.gcc3cfdcbf64a
 pkgrel=1
 pkgdesc='Sony PlayStation Portable core'
 arch=(x86_64)
@@ -28,7 +28,6 @@ source=(
   git+https://github.com/Kethen/aemu_postoffice.git
   git+https://github.com/Kingcom/armips.git
   git+https://github.com/google/cpu_features.git
-  git+https://github.com/hrydgard/ppsspp-ffmpeg.git
   armips-filesystem::git+https://github.com/Kingcom/filesystem.git
   ppsspp-glslang::git+https://github.com/hrydgard/glslang.git
   git+https://github.com/hrydgard/ppsspp-lang.git
@@ -43,8 +42,7 @@ source=(
   git+https://github.com/facebook/zstd.git
   libretro-ppsspp-assets-path.patch
 )
-b2sums=('fa12c6b37cc156b56cb2c0062fc70f35255c0c8df90ec83cc7ff544a50f9f51c682083ca4b366395ba47be7759104186d94d71d2158524ef73f74ea9a5d84035'
-        'SKIP'
+b2sums=('8ef545cf72bf0b8480d3e950b0e13386e8fb90a081b085b7b292e76662c7e3a305021a23709ff92d7b101a43d8b16ccdecf4aa544deea73a00b7a2726e73bb6e'
         'SKIP'
         'SKIP'
         'SKIP'
@@ -65,7 +63,7 @@ b2sums=('fa12c6b37cc156b56cb2c0062fc70f35255c0c8df90ec83cc7ff544a50f9f51c682083c
 prepare() {
   cd libretro-ppsspp
   patch -Np1 -i ../libretro-ppsspp-assets-path.patch
-  for submodule in ffmpeg assets/lang ext/glslang ext/lua; do
+  for submodule in assets/lang ext/glslang ext/lua; do
     git submodule init ${submodule}
     git config submodule.${submodule}.url ../ppsspp-${submodule#*/}
     git -c protocol.file.allow=always submodule update ${submodule}
