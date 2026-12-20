@@ -4,7 +4,7 @@
 # Contributor: tobias <tobias funnychar archlinux.org>
 
 pkgname=xfce4-session
-pkgver=4.20.4
+pkgver=4.20.5
 pkgrel=1
 pkgdesc="Xfce's session manager"
 arch=('x86_64')
@@ -22,7 +22,7 @@ optdepends=('gnome-keyring: for keyring support when GNOME compatibility is enab
 source=("git+https://gitlab.xfce.org/xfce/xfce4-session.git#tag=$pkgname-$pkgver"
         source-system-xinitrc-scripts.patch
         xfce-polkit-gnome-authentication-agent-1.desktop)
-sha256sums=('839418e820ad5223541e3efb54ffef719c43bc6f440db02bc73781ca74921b71'
+sha256sums=('402fb34d31cf4aa8aebe96de01e65779e8a052096e4594a9ea92bf2b4dfb33b8'
             '26b198b55f283bece4d435549cafa84a556ef2a2fef96d1b93b73c1b91cba59d'
             '74c94c5f7893d714e04ec7d8b8520c978a5748757a0cdcf5128492f09f31b643')
 
