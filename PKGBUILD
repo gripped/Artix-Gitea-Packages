@@ -3,7 +3,7 @@
 # Contributor: Eric Bélanger <eric@archlinux.org>
 
 pkgname=keychain
-pkgver=3.0.11
+pkgver=3.0.12
 pkgrel=1
 pkgdesc='A front-end to ssh-agent, allowing one long-running ssh-agent process per system, rather than per login'
 arch=(any)
@@ -15,7 +15,7 @@ makedepends=(git
              python-installer
              python-setuptools)
 source=("git+https://github.com/danielrobbins/keychain#tag=$pkgver")
-sha256sums=('a0a993f6e0bba03f6180bcf5b5ddd073076e754ae13861f136cc551af14d2b2e')
+sha256sums=('0ad2298b1aa9fb75bdcf1c585217adefdb1f6af6044cfa68b36bacef63d108e3')
 
 build() {
   cd $pkgname

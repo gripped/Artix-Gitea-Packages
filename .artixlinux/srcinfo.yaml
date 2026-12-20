@@ -1,9 +1,9 @@
 ---
-version: 3.0.11-1
+version: 3.0.12-1
 pkgbase:
   name: keychain
   pkgdesc: A front-end to ssh-agent, allowing one long-running ssh-agent process per system, rather than per login
-  pkgver: 3.0.11
+  pkgver: 3.0.12
   pkgrel: 1
   url: https://www.funtoo.org/Keychain
   arch:
@@ -18,9 +18,9 @@ pkgbase:
   depends:
     - python
   source:
-    - git+https://github.com/danielrobbins/keychain#tag=3.0.11
+    - git+https://github.com/danielrobbins/keychain#tag=3.0.12
   sha256sums:
-    - a0a993f6e0bba03f6180bcf5b5ddd073076e754ae13861f136cc551af14d2b2e
+    - 0ad2298b1aa9fb75bdcf1c585217adefdb1f6af6044cfa68b36bacef63d108e3
 pkgname:
   - name: keychain
 # generated with artixpkg 0.40.1-2.1-any
