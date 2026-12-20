@@ -7,7 +7,7 @@
 
 pkgname=soundconverter
 pkgver=4.1.3
-pkgrel=2
+pkgrel=3
 pkgdesc='A simple sound converter application for GNOME'
 arch=(any)
 license=(GPL-3.0-only)
@@ -21,6 +21,7 @@ depends=(gst-plugins-base
 makedepends=(python-{build,installer,wheel}
              python-distutils-extra)
 optdepends=('gst-plugins-bad: Convert to AAC format'
+            'gst-plugins-ugly: Add Xing header to MP3 format'
             'gst-libav: Convert to WMA format')
 _archive="$pkgname-$pkgver"
 source=("$_url/archive/refs/tags/$pkgver/$_archive.tar.gz")
