@@ -3,7 +3,7 @@
 
 pkgname=gssproxy
 pkgver=0.9.3
-pkgrel=2
+pkgrel=3
 pkgdesc="GSSAPI Proxy"
 arch=(x86_64)
 url="https://github.com/gssapi/gssproxy"
