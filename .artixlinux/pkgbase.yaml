@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 20261023.115053.g3aac3f052f73-1
+    version: 20261213.105303.g255dd775a7b3-1
     packages:
-      - libretro-dolphin-20261023.115053.g3aac3f052f73-1-x86_64.pkg.tar.zst
+      - libretro-dolphin-20261213.105303.g255dd775a7b3-1-x86_64.pkg.tar.zst
     debug: []
 team: galaxy

@@ -2,7 +2,7 @@
 # Contributor: Maxime Gauduin <alucryd@archlinux.org>
 
 pkgname=libretro-dolphin
-pkgver=20261023.115053.g3aac3f052f73
+pkgver=20261213.105303.g255dd775a7b3
 pkgrel=1
 pkgdesc='Nintendo GC/Wii core'
 arch=(x86_64)
@@ -55,7 +55,7 @@ source=(
   git+https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator.git
   git+https://github.com/e-dant/watcher.git
 )
-b2sums=('a3a550688bec914838d43bc0c5357aa48f455835bbf3572fe8ac83a0e1bcc634c0c1422be27e2fbeaae4fbc13a45149259ab2de77c4e65e4edeb2f7b083f5717'
+b2sums=('bdb2a26921e81f9d06b4a0b9a9d5a65083d4e376320fd20d7c74fe351054c949aee04525aae74ce4bc1949d981cdd6e0fd7d8957013831d2316700dbc5b6c8a8'
         'SKIP'
         'SKIP'
         'SKIP'
