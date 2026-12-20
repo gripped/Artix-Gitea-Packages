@@ -3,8 +3,8 @@
 # Contributor: Daniel Eklöf <daniel at ekloef dot se>
 
 pkgname=fuzzel
-pkgver=1.15.0
-pkgrel=3
+pkgver=1.15.1
+pkgrel=1
 pkgdesc='Application launcher for wlroots based Wayland compositors'
 url="https://codeberg.org/dnkl/$pkgname"
 arch=(x86_64)
@@ -23,11 +23,13 @@ makedepends=(meson
              tllist
              wayland-protocols)
 backup=('etc/xdg/fuzzel/fuzzel.ini')
-source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
-sha256sums=('95b6c022fc1f1c7ab586d47c1594417cc311bf41ea8f5f8b5641478da7b5cf3b')
+source=("$url/releases/download/$pkgver/fuzzel-$pkgver.tar.gz"{,.sig})
+sha256sums=('4e2099d53c9944f0eb2565d61caee028fac4e2e79c049a822d4e2cd67998e912'
+            'SKIP')
+validpgpkeys=('B19964FBBA09664CC81027ED5BBD4992C116573F') # Daniel Eklöf (Git signing) <daniel@ekloef.se>
 
 build() {
-	cd "$pkgname"
+	cd "$pkgname-$pkgver"
 	# Between meson-1.10.1 and 1.11.2 the header finder stopped finding resvg.h in
 	# the place it has always been which made this package unreproducible (even
 	# accounting for the checksum change that happened at the same time thanks to
@@ -42,7 +44,7 @@ build() {
 }
 
 package() {
-	cd "$pkgname"
+	cd "$pkgname-$pkgver"
 	meson install -C build --destdir "$pkgdir"
 	install -Dm0644 -t "$pkgdir/usr/share/licenses/$pkgname/" LICENSE
 }

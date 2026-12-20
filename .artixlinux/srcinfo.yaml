@@ -1,10 +1,10 @@
 ---
-version: 1.15.0-3
+version: 1.15.1-1
 pkgbase:
   name: fuzzel
   pkgdesc: Application launcher for wlroots based Wayland compositors
-  pkgver: 1.15.0
-  pkgrel: 3
+  pkgver: 1.15.1
+  pkgrel: 1
   url: https://codeberg.org/dnkl/fuzzel
   arch:
     - x86_64
@@ -28,9 +28,13 @@ pkgbase:
   backup:
     - etc/xdg/fuzzel/fuzzel.ini
   source:
-    - fuzzel-1.15.0.tar.gz::https://codeberg.org/dnkl/fuzzel/archive/1.15.0.tar.gz
+    - https://codeberg.org/dnkl/fuzzel/releases/download/1.15.1/fuzzel-1.15.1.tar.gz
+    - https://codeberg.org/dnkl/fuzzel/releases/download/1.15.1/fuzzel-1.15.1.tar.gz.sig
+  validpgpkeys:
+    - B19964FBBA09664CC81027ED5BBD4992C116573F
   sha256sums:
-    - 95b6c022fc1f1c7ab586d47c1594417cc311bf41ea8f5f8b5641478da7b5cf3b
+    - 4e2099d53c9944f0eb2565d61caee028fac4e2e79c049a822d4e2cd67998e912
+    - SKIP
 pkgname:
   - name: fuzzel
 # generated with artixpkg 0.40.1-1-any
