@@ -1,9 +1,9 @@
 ---
-version: 20261023.110651.g7809bb68ee96-1
+version: 20261215.011324.gc29be25df4e6-1
 pkgbase:
   name: libretro-gambatte
   pkgdesc: Nintendo Game Boy/Game Boy Color core
-  pkgver: 20261023.110651.g7809bb68ee96
+  pkgver: 20261215.011324.gc29be25df4e6
   pkgrel: 1
   url: https://github.com/libretro/gambatte-libretro
   arch:
@@ -19,9 +19,9 @@ pkgbase:
     - libretro-core-info
     - libstdc++
   source:
-    - libretro-gambatte::git+https://github.com/libretro/gambatte-libretro.git#commit=7809bb68ee96
-  sha256sums:
-    - 86e844fce731bd8d86ab646eedd800406ae8b0964228136186917b7462fe49e5
+    - libretro-gambatte::git+https://github.com/libretro/gambatte-libretro.git#commit=c29be25df4e6
+  b2sums:
+    - 85afeef3bfa64e0f7ba8641ac6bf5174e74004b1db7faa7b866e76b050f49a1bf06a6502be10c33a63985a1de36c2894830aa53252f48f3796592d613de31579
 pkgname:
   - name: libretro-gambatte
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

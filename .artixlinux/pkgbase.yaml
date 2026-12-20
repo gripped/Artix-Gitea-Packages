@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 20261023.110651.g7809bb68ee96-1
+    version: 20261215.011324.gc29be25df4e6-1
     packages:
-      - libretro-gambatte-20261023.110651.g7809bb68ee96-1-x86_64.pkg.tar.zst
+      - libretro-gambatte-20261215.011324.gc29be25df4e6-1-x86_64.pkg.tar.zst
     debug: []
 team: galaxy
