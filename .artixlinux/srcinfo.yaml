@@ -1,10 +1,10 @@
 ---
-version: 1.10.0-1
+version: 1.11.2-2
 pkgbase:
   name: python-starlette
   pkgdesc: The little ASGI framework that shines
-  pkgver: 1.10.0
-  pkgrel: 1
+  pkgver: 1.11.2
+  pkgrel: 2
   url: https://github.com/encode/starlette
   arch:
     - any
@@ -24,9 +24,11 @@ pkgbase:
     - python-httpx2
     - python-sqlalchemy
   makedepends:
+    - git
     - python-build
-    - python-installer
     - python-hatchling
+    - python-installer
+    - python-uv-dynamic-versioning
     - python-wheel
   depends:
     - python
@@ -38,11 +40,11 @@ pkgbase:
     - 'python-pyyaml: for schema generator'
     - 'python-httpx2: for test client'
   source:
-    - starlette-1.10.0.tar.gz::https://github.com/encode/starlette/archive/1.10.0.tar.gz
+    - git+https://github.com/encode/starlette.git#tag=1.11.2
   sha512sums:
-    - 8ed98cfbeef2220191ccb7fba38c3eda37f5724480a3e6376467c2f4806a154e34491a0c31ffe78f80b8098c79244941629b403fd586e0f08f02f7b1fcb8bfc7
+    - 97ebeb9ed4ad7843c940f29c5fd114042184ade745ee062f89f3d020b2e5a9344cea2ba275e67c078bc415f045df3d5cbca76090f481ba169d4de9d82de18f94
   b2sums:
-    - 67d9a8dbdc807b7c25baf14f23cd997fff029872f72de4876ea964c5130995cb69ba5af8e49ac013d61ff82ad5307de9e8cbe566193c8a158a81538fc3714ef7
+    - 69bfe635b69048fc607e96e1e5ee16d2ad005b593bafb84092c1b3b8270799e8fdd44f7076c9a2016bde955465e54b4bb5833f6cf3379fed2fe4c011e31313e3
 pkgname:
   - name: python-starlette
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
