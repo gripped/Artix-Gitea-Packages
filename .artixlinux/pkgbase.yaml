@@ -1,7 +1,7 @@
 ---
 team: galaxy
 actions:
-  addRepo: galaxy-goblins
+  addRepo: galaxy-gremlins
   removeRepo: null
   triggersBuild: true
   triggersRebuild: false
@@ -51,9 +51,9 @@ repos:
       - blender-17:5.3.0-2-x86_64.pkg.tar.zst
     debug: []
   galaxy-gremlins:
-    version: 17:5.3.0-1
+    version: 17:5.3.1-2
     packages:
-      - blender-17:5.3.0-1-x86_64.pkg.tar.zst
+      - blender-17:5.3.1-2-x86_64.pkg.tar.zst
     debug: []
   galaxy:
     version: 17:5.2.3-5

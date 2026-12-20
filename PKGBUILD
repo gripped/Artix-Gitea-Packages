@@ -4,13 +4,15 @@
 # Contributor: John Sowiak <john@archlinux.org>
 # Contributor: tobias <tobias@archlinux.org>
 
-# For legal reasons, we can't separately package the Optix headers so we'll
-# just build the package against them. I checked with NVIDIA and this way is
-# fine with them.
+# For legal reasons, we can't separately package the Optix headers nor the DLSS
+# SDK so we'll just build the package against them. I checked with NVIDIA and
+# this way is fine with them.
 
 pkgname=blender
+# Also check build_files/buildbot/config/blender_version.cmake for these versions.
 _optix_version=9.1.0
-pkgver=5.3.0
+_dlss_version=310.9.16
+pkgver=5.3.1
 pkgrel=2
 epoch=17
 pkgdesc="A fully integrated 3D graphics creation suite"
@@ -134,16 +136,16 @@ optdepends=('cuda: Cycles renderer CUDA support'
 options=('!lto')
 source=("git+https://projects.blender.org/blender/blender.git#tag=v$pkgver"
         optix-${_optix_version}.tar.gz::https://github.com/NVIDIA/optix-dev/archive/refs/tags/v${_optix_version}.tar.gz
+        DLSS-${_dlss_version}.tar.gz::https://github.com/NVIDIA/DLSS/archive/refs/tags/v${_dlss_version}.tar.gz
         blender-usd-26.11.patch
         blender-hiprt-3-sdk-headers.patch
-        blender-hiprt-3-log-level.patch
-        blender-onetbb-af82c3ca2d0f.patch::https://github.com/blender/blender/commit/af82c3ca2d0f94978bc8b4178c623fbed9767068.patch)
-sha512sums=('3a7462afe35a393abdc0144e6a2f43e893d8d42951e7c725fdfb6d9798f3d172aecfad3cb9b026fc4cd36d80debdbfa6736c33489f6c6cb3f9eba091d3326f9b'
+        blender-hiprt-3-log-level.patch)
+sha512sums=('81173a2fc2b887fee22c5a25774a9ceaeaeff39a0c25d2f78372589ac69d3df7f16fa0120ef5212d3e1a6277bc95edd1b72a6084263f9cd9ec22d362e020a8b9'
             '3d4887d4032487363ac1a382c73d1cc99d77c8ce92751097ca4481b29b3164838cf1e2fa69b67be7eedafea4b217fa4c3ebfd8415046fc14c36973d90f1a5a93'
+            '6289cb683bd15801b68718f8c54e2cb96f20e7b902d638c15bbb8390866274036eb40e00e3a916a2242a92bb3fa017dfcb85ec13d53fc7e8c7a3e153703982de'
             'fed89343989c861dcbb28561f9e9c871907e121620ab45453b07e98a5a5799dde8f35e175ffe1801d0140b0aea7a0a4f12553aae444543552a970363ba095440'
             '0e12cd7c234629c32fa516c99a76be1a64f2ed352d2f88e668b8af4b8c4cd651bff6940af10d7afd7e43943d7a27278d32d5be1970ce94802e1bbfd0736468ec'
-            '877fbb908035b0ee6f2b872265951ef0a7a3390f74d3deb4ca6ecc7a0aa3e653e437a5e2dc83ab65c1c4bd78e9c7f2a8eb7f47269d0afdfa8fc3aad05fea6910'
-            '5bf67423f1383f3ab70050c659d85dd697294e390c8f6d9366e501edf0a5efe770e0177c5130a880f0a800022335389c06c82035f0c49a06492ec65edfec30e2')
+            '877fbb908035b0ee6f2b872265951ef0a7a3390f74d3deb4ca6ecc7a0aa3e653e437a5e2dc83ab65c1c4bd78e9c7f2a8eb7f47269d0afdfa8fc3aad05fea6910')
 
 prepare() {
   cd "$pkgname"
@@ -157,8 +159,6 @@ prepare() {
   # https://projects.blender.org/blender/blender/pulls/157753
   patch -Np1 -i ../blender-hiprt-3-sdk-headers.patch
   patch -Np1 -i ../blender-hiprt-3-log-level.patch
-  # Comparator arguments must be const for oneTBB parallel_sort
-  patch -Np1 -i ../blender-onetbb-af82c3ca2d0f.patch
 
   # DEPENDS is not a valid install() option and is rejected as of cmake 4.5
   sed -i '/DEPENDS blender/d' source/creator/CMakeLists.txt
@@ -191,6 +191,7 @@ build() {
     -D WITH_LINKER_MOLD=ON
     -D CUDA_HOST_COMPILER="$NVCC_CCBIN"
     -D CYCLES_CUDA_BINARIES_ARCH="$cuda_archs"
+    -D DLSS_SDK_ROOT="$srcdir"/DLSS-${_dlss_version}
     -D HIP_ROOT_DIR=/opt/rocm
     # FindHIPRT.cmake searches the library only below HIPRT_ROOT_DIR
     -D HIPRT_ROOT_DIR=/opt/rocm

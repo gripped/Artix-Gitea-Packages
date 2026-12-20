@@ -1,9 +1,9 @@
 ---
-version: 17:5.3.0-2
+version: 17:5.3.1-2
 pkgbase:
   name: blender
   pkgdesc: A fully integrated 3D graphics creation suite
-  pkgver: 5.3.0
+  pkgver: 5.3.1
   pkgrel: 2
   epoch: 17
   url: https://www.blender.org
@@ -119,19 +119,19 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - git+https://projects.blender.org/blender/blender.git#tag=v5.3.0
+    - git+https://projects.blender.org/blender/blender.git#tag=v5.3.1
     - optix-9.1.0.tar.gz::https://github.com/NVIDIA/optix-dev/archive/refs/tags/v9.1.0.tar.gz
+    - DLSS-310.9.16.tar.gz::https://github.com/NVIDIA/DLSS/archive/refs/tags/v310.9.16.tar.gz
     - blender-usd-26.11.patch
     - blender-hiprt-3-sdk-headers.patch
     - blender-hiprt-3-log-level.patch
-    - blender-onetbb-af82c3ca2d0f.patch::https://github.com/blender/blender/commit/af82c3ca2d0f94978bc8b4178c623fbed9767068.patch
   sha512sums:
-    - 3a7462afe35a393abdc0144e6a2f43e893d8d42951e7c725fdfb6d9798f3d172aecfad3cb9b026fc4cd36d80debdbfa6736c33489f6c6cb3f9eba091d3326f9b
+    - 81173a2fc2b887fee22c5a25774a9ceaeaeff39a0c25d2f78372589ac69d3df7f16fa0120ef5212d3e1a6277bc95edd1b72a6084263f9cd9ec22d362e020a8b9
     - 3d4887d4032487363ac1a382c73d1cc99d77c8ce92751097ca4481b29b3164838cf1e2fa69b67be7eedafea4b217fa4c3ebfd8415046fc14c36973d90f1a5a93
+    - 6289cb683bd15801b68718f8c54e2cb96f20e7b902d638c15bbb8390866274036eb40e00e3a916a2242a92bb3fa017dfcb85ec13d53fc7e8c7a3e153703982de
     - fed89343989c861dcbb28561f9e9c871907e121620ab45453b07e98a5a5799dde8f35e175ffe1801d0140b0aea7a0a4f12553aae444543552a970363ba095440
     - 0e12cd7c234629c32fa516c99a76be1a64f2ed352d2f88e668b8af4b8c4cd651bff6940af10d7afd7e43943d7a27278d32d5be1970ce94802e1bbfd0736468ec
     - 877fbb908035b0ee6f2b872265951ef0a7a3390f74d3deb4ca6ecc7a0aa3e653e437a5e2dc83ab65c1c4bd78e9c7f2a8eb7f47269d0afdfa8fc3aad05fea6910
-    - 5bf67423f1383f3ab70050c659d85dd697294e390c8f6d9366e501edf0a5efe770e0177c5130a880f0a800022335389c06c82035f0c49a06492ec65edfec30e2
 pkgname:
   - name: blender
 # generated with artixpkg 0.40.1-1-any
