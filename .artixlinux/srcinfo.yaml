@@ -1,10 +1,10 @@
 ---
-version: 0.6.7-2
+version: 0.6.7-3
 pkgbase:
   name: spotify-launcher
   pkgdesc: Client for spotify's apt repository in Rust for Arch Linux
   pkgver: 0.6.7
-  pkgrel: 2
+  pkgrel: 3
   url: https://github.com/kpcyrd/spotify-launcher
   arch:
     - x86_64
@@ -22,8 +22,6 @@ pkgbase:
     - hicolor-icon-theme
     - libayatana-appindicator
     - libayatana-indicator
-    - libcrypto-awslc
-    - libcrypto-awslc.so
     - libcurl-gnutls
     - libgcc
     - libgcc_s.so
