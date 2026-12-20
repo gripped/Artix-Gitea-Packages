@@ -4,7 +4,7 @@
 
 _name=playwright-python
 pkgname=python-playwright
-pkgver=1.66.0
+pkgver=1.66.1
 pkgrel=1
 pkgdesc='A Python library to automate Chromium, Firefox and WebKit browsers with a single API'
 arch=(any)
@@ -40,7 +40,7 @@ source=(
   git+https://github.com/microsoft/$_name#tag=v$pkgver
   git+https://github.com/microsoft/playwright.git
 )
-sha256sums=('7d4aaaf81e6c3a0111ef3a07dc83d005a524e5731bbf649d37747d56b4c060ee'
+sha256sums=('1f1fefc424aca0e72d95c2128ffc7b2c470fdeaaaf981e219e6d72305444c3fc'
             'SKIP')
 
 prepare() {

@@ -1,9 +1,9 @@
 ---
-version: 1.66.0-1
+version: 1.66.1-1
 pkgbase:
   name: python-playwright
   pkgdesc: A Python library to automate Chromium, Firefox and WebKit browsers with a single API
-  pkgver: 1.66.0
+  pkgver: 1.66.1
   pkgrel: 1
   url: https://github.com/microsoft/playwright-python
   arch:
@@ -34,10 +34,10 @@ pkgbase:
     - python-greenlet
     - sh
   source:
-    - git+https://github.com/microsoft/playwright-python#tag=v1.66.0
+    - git+https://github.com/microsoft/playwright-python#tag=v1.66.1
     - git+https://github.com/microsoft/playwright.git
   sha256sums:
-    - 7d4aaaf81e6c3a0111ef3a07dc83d005a524e5731bbf649d37747d56b4c060ee
+    - 1f1fefc424aca0e72d95c2128ffc7b2c470fdeaaaf981e219e6d72305444c3fc
     - SKIP
 pkgname:
   - name: python-playwright
