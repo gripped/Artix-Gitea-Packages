@@ -1,0 +1,50 @@
+diff --git a/tests/CMakeLists.txt b/tests/CMakeLists.txt
+index a39e219..209a334 100644
+--- a/tests/CMakeLists.txt
++++ b/tests/CMakeLists.txt
+@@ -50,8 +50,8 @@ if (BUILD_TESTING AND INTEL_SUPPORT AND CMAKE_SYSTEM_NAME STREQUAL "Linux")
+   target_compile_definitions(intelTests PRIVATE _GNU_SOURCE ${NVTOP_DEVICE_DISCOVERY_DEFINITION}
+     clock_gettime=intel_test_clock_gettime fopen=intel_test_fopen ioctl=intel_test_ioctl
+     readlink=intel_test_readlink)
+-  # A fortified readlink is an inline wrapper that would call the real one
+-  target_compile_options(intelTests PRIVATE -U_FORTIFY_SOURCE)
++  # Arch passes FORTIFY_SOURCE through -Wp, so undefine it there before the test hooks.
++  target_compile_options(intelTests PRIVATE -Wp,-U_FORTIFY_SOURCE)
+   if (HAS_REALLOCARRAY)
+     target_compile_definitions(intelTests PRIVATE HAS_REALLOCARRAY)
+   endif()
+@@ -265,8 +265,6 @@ if(BUILD_TESTING AND CMAKE_SYSTEM_NAME STREQUAL "Linux")
+   endif()
+   set_property(TARGET replayTests PROPERTY C_STANDARD 11)
+   target_link_libraries(replayTests PRIVATE ncurses m ${CMAKE_DL_LIBS})
+-  # Records the label of the shortcut bar that the replay sets
+-  target_link_options(replayTests PRIVATE "-Wl,--wrap=interface_set_shortcut_bar_label")
+   add_sanitizers(replayTests)
+   foreach(test_case match_order missing_and_extra match_position wait_first_update busy_pipe file_updates pace pace_gap pace_live
+                     local_options join join_without_pci join_other_machine label faster_stream)
+diff --git a/tests/replayTests.c b/tests/replayTests.c
+index d9357c4..b69de26 100644
+--- a/tests/replayTests.c
++++ b/tests/replayTests.c
+@@ -4,7 +4,11 @@
+ #define main nvtop_main
+ #include "../src/nvtop.c"
+ #include "../src/nvtop_monitor.c"
++// Keep the replay hook in the source so LTO cannot bypass a linker wrapper.
++static void replay_test_set_shortcut_bar_label(const char *label);
++#define interface_set_shortcut_bar_label replay_test_set_shortcut_bar_label
+ #include "../src/nvtop_replay.c"
++#undef interface_set_shortcut_bar_label
+ #undef main
+ 
+ #include "nvtop/interface_internal_common.h"
+@@ -21,8 +25,7 @@
+ // The label of the shortcut bar last set, and how many times it was
+ static char shortcut_bar_label[512];
+ static unsigned shortcut_bar_label_sets;
+-void __wrap_interface_set_shortcut_bar_label(const char *label);
+-void __wrap_interface_set_shortcut_bar_label(const char *label) {
++static void replay_test_set_shortcut_bar_label(const char *label) {
+   snprintf(shortcut_bar_label, sizeof(shortcut_bar_label), "%s", label);
+   shortcut_bar_label_sets++;
+ }

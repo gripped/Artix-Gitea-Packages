@@ -1,9 +1,9 @@
 ---
-version: 3.4.0-1
+version: 4.0.0-1
 pkgbase:
   name: nvtop
   pkgdesc: GPUs process monitoring for AMD, Intel and NVIDIA
-  pkgver: 3.4.0
+  pkgver: 4.0.0
   pkgrel: 1
   url: https://github.com/Syllo/nvtop
   arch:
@@ -12,6 +12,7 @@ pkgbase:
     - GPL-3.0-or-later
   checkdepends:
     - gtest
+    - procps-ng
   makedepends:
     - git
     - cmake
@@ -20,9 +21,11 @@ pkgbase:
     - ncurses
     - libudev
   source:
-    - git+https://github.com/Syllo/nvtop.git#tag=3.4.0
+    - git+https://github.com/Syllo/nvtop.git#tag=4.0.0
+    - nvtop-fix-tests.patch
   sha512sums:
-    - 420ade60d29177a77b03c6d725099d06a55004597fda30f553826387fcd12789cb76016c6f5d7d77be620e9c6b552bd4a27b8f76cf0a025067bb3183776145a2
+    - d683b8ecfc50bfb72e583afec9b372508163368eb3bc08a29653af3d867a435d87b0843256b565ebccb3cc196825bdd0fc656c6244bde9cfa819b1f0f54975c5
+    - 60fec6640847688dd70455ab09a9b4c85d3effa4d1bad6a6fc1c659fd1c8a01078d266c292cfe045b2340a7a1321f80fe3df7b880c7ec447ada874db950dc6fe
 pkgname:
   - name: nvtop
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

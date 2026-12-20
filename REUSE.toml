@@ -20,3 +20,8 @@ path = [
 ]
 SPDX-FileCopyrightText = "Arch Linux contributors"
 SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = ["nvtop-fix-tests.patch"]
+SPDX-FileCopyrightText = "2026 Arch Linux contributors"
+SPDX-License-Identifier = "GPL-3.0-or-later"
