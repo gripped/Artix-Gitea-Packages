@@ -3,8 +3,8 @@
 
 pkgbase=onnx
 pkgname=(onnx python-onnx)
-pkgver=1.23.2
-pkgrel=3
+pkgver=1.24.0
+pkgrel=1
 epoch=1
 pkgdesc='Open standard for machine learning interoperability'
 arch=('x86_64')
@@ -25,7 +25,7 @@ makedepends=(
   python-scikit-build-core
 )
 source=("${pkgname}::git+https://github.com/onnx/onnx.git#tag=v${pkgver}")
-sha512sums=('0dd0d01eefb8bc76ac52fcde2bb06bfc7a1c8424498a1a187338093b62f5e87e69d831bef626395c2c5edb8aae089a03713347f217201b800449d50dea6f05dc')
+sha512sums=('c7f3871913b54ba46bf923ebdf24ac3b140ea0e3222f4960c1599dfa35d4166649c7780de7da637088148d0f125b161039ee9eee26ff2de5f50ba125b17656dd')
 
 
 prepare() {
