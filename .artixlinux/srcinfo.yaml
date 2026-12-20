@@ -1,9 +1,9 @@
 ---
-version: 2.21.2-1
+version: 2.21.3-1
 pkgbase:
   name: jupyter-server
   pkgdesc: Provides the backend for Jupyter web applications like Jupyter notebook, JupyterLab, and Voila
-  pkgver: 2.21.2
+  pkgver: 2.21.3
   pkgrel: 1
   url: https://jupyter.org/
   arch:
@@ -46,9 +46,9 @@ pkgbase:
   optdepends:
     - 'python-jupyter-server-terminals: terminals support'
   source:
-    - git+https://github.com/jupyter-server/jupyter_server#tag=v2.21.2
+    - git+https://github.com/jupyter-server/jupyter_server#tag=v2.21.3
   sha256sums:
-    - e3bcd148f5f64813036cc8fd5e4cb596bbd291c752d7cbaa14fb986f6152b362
+    - 4b538ef8318fa6262b3429080394f590d25040fa183302ea8dd4ededb523a44a
 pkgname:
   - name: jupyter-server
 # generated with artixpkg 0.40.1-1-any
