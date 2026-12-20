@@ -1,9 +1,9 @@
 ---
-version: 0.41.1-1
+version: 0.43.0-1
 pkgbase:
   name: ruby-protocol-http1
   pkgdesc: A low level implementation of the HTTP/1 protocol
-  pkgver: 0.41.1
+  pkgver: 0.43.0
   pkgrel: 1
   url: https://github.com/socketry/protocol-http1
   arch:
@@ -16,6 +16,7 @@ pkgbase:
     - ruby-bake-test-external
     - ruby-bundler
     - ruby-covered
+    - ruby-io-stream
     - ruby-sus
     - ruby-traces
   makedepends:
@@ -27,9 +28,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/socketry/protocol-http1.git#tag=v0.41.1
+    - git+https://github.com/socketry/protocol-http1.git#tag=v0.43.0
   sha512sums:
-    - c62e6af60c604debe7fb4bdd0b30ac4b191a4e0a87c4fb9f6554731122bb51380b9cc773ef5b8fe373732561ffa0b6b96e4e3a262d4e19b0afa6745ad25aaec9
+    - ace4cdbe1919e423c4351710927c29c749a643aa9efc5aaddc601516df6533c5ded79cb192a0941bae6fc8401667b6495f340163917a8d1b89cf14ba3e4ba644
 pkgname:
   - name: ruby-protocol-http1
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

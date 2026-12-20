@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-protocol-http1
-pkgver=0.41.1
+pkgver=0.43.0
 pkgrel=1
 pkgdesc='A low level implementation of the HTTP/1 protocol'
 arch=(any)
@@ -22,21 +22,18 @@ checkdepends=(
   ruby-bake-test-external
   ruby-bundler
   ruby-covered
+  ruby-io-stream
   ruby-sus
   ruby-traces
 )
 options=(!emptydirs)
 source=(git+https://github.com/socketry/protocol-http1.git#tag=v$pkgver)
-sha512sums=('c62e6af60c604debe7fb4bdd0b30ac4b191a4e0a87c4fb9f6554731122bb51380b9cc773ef5b8fe373732561ffa0b6b96e4e3a262d4e19b0afa6745ad25aaec9')
+sha512sums=('ace4cdbe1919e423c4351710927c29c749a643aa9efc5aaddc601516df6533c5ded79cb192a0941bae6fc8401667b6495f340163917a8d1b89cf14ba3e4ba644')
 
 prepare() {
   cd protocol-http1
 
-  sed -i -r \
-    -e 's|~>|>=|g' \
-    -e '/signing_key/d' \
-    protocol-http1.gemspec
-
+  # Exclude release, documentation, and lint tools from the test dependencies.
   sed --in-place \
     --expression '/group :maintenance/,/end/d' \
     --expression '/rubocop/d' \
