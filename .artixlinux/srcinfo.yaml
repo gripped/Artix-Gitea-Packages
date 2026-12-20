@@ -1,10 +1,10 @@
 ---
-version: 0.41-3
+version: 0.42-1
 pkgbase:
   name: perl-crypt-openssl-rsa
   pkgdesc: RSA encoding and decoding, using the openSSL libraries
-  pkgver: 0.41
-  pkgrel: 3
+  pkgver: 0.42
+  pkgrel: 1
   url: https://metacpan.org/release/Crypt-OpenSSL-RSA
   arch:
     - x86_64
@@ -19,11 +19,11 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - https://cpan.metacpan.org/authors/id/T/TI/TIMLEGGE/Crypt-OpenSSL-RSA-0.41.tar.gz
+    - https://cpan.metacpan.org/authors/id/T/TI/TIMLEGGE/Crypt-OpenSSL-RSA-0.42.tar.gz
   md5sums:
-    - 477e40637f2f22ad30bad0d319c0701e
+    - 084082054c21ee3f84e077456403a95d
   sha512sums:
-    - f4b4ce0f0bc2625f0cf2684194ddb8b5260ecc0f283e3ccd27fb794790ee31145907c732428ef3a99cd242dfe017d080a7b522ac13451e9702aeec57a486e3a7
+    - 4b6dda25130ac20665bcadc76636bd29fa64e62601be462be5eb31f7b67c23eea155d1d98170a365b8c43225445f7df844b81d9e7d380771946da99e75ddeca0
 pkgname:
   - name: perl-crypt-openssl-rsa
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
