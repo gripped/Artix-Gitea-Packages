@@ -1,23 +1,23 @@
 ---
-version: 5.1.28-1
+version: 5.2.0-1
 pkgbase:
   name: php-apcu
   pkgdesc: A userland caching module for PHP
-  pkgver: 5.1.28
+  pkgver: 5.2.0
   pkgrel: 1
-  url: https://pecl.php.net/package/APCu
+  url: https://github.com/krakjoe/apcu
   arch:
     - x86_64
   license:
-    - PHP
+    - PHP-3.01
   makedepends:
     - php
     - php-legacy
   source:
-    - https://pecl.php.net/get/apcu-5.1.28.tgz
+    - php-apcu-5.2.0.tar.gz::https://github.com/krakjoe/apcu/archive/refs/tags/v5.2.0.tar.gz
     - apcu.ini
   sha256sums:
-    - ca9c1820810a168786f8048a4c3f8c9e3fd941407ad1553259fb2e30b5f057bf
+    - e01d1d9398dfd3e156b8bde36da054711734ab8ee04e1bac9bdb84bf153c3a5c
     - 18b2d904848b185bdc7c0c6a5f7c82ec809e9ed3f137cd6d3420160f4756630f
 pkgname:
   - name: php-apcu
@@ -30,4 +30,4 @@ pkgname:
       - php-legacy
     backup:
       - etc/php-legacy/conf.d/apcu.ini
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -2,16 +2,16 @@
 
 pkgbase=php-apcu
 pkgname=('php-apcu' 'php-legacy-apcu')
-pkgver=5.1.28
+pkgver=5.2.0
 pkgrel=1
 arch=('x86_64')
 pkgdesc='A userland caching module for PHP'
-url='https://pecl.php.net/package/APCu'
+url='https://github.com/krakjoe/apcu'
 makedepends=('php' 'php-legacy')
-license=('PHP')
-source=("https://pecl.php.net/get/apcu-$pkgver.tgz"
+license=('PHP-3.01')
+source=("$pkgbase-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz"
         'apcu.ini')
-sha256sums=('ca9c1820810a168786f8048a4c3f8c9e3fd941407ad1553259fb2e30b5f057bf'
+sha256sums=('e01d1d9398dfd3e156b8bde36da054711734ab8ee04e1bac9bdb84bf153c3a5c'
             '18b2d904848b185bdc7c0c6a5f7c82ec809e9ed3f137cd6d3420160f4756630f')
 
 prepare() {
@@ -55,6 +55,7 @@ package_php-apcu() {
 
 	install -D -m644 "$srcdir/apcu.ini" "$pkgdir/etc/php/conf.d/apcu.ini"
 	install -D -m644 apc.php "$pkgdir/usr/share/webapps/php-apcu/apc.php"
+	install -D -m644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE NOTICE
 }
 
 package_php-legacy-apcu() {
@@ -67,4 +68,5 @@ package_php-legacy-apcu() {
 
 	install -D -m644 "$srcdir/apcu.ini" "$pkgdir/etc/php-legacy/conf.d/apcu.ini"
 	install -D -m644 apc.php "$pkgdir/usr/share/webapps/php-legacy-apcu/apc.php"
+	install -D -m644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE NOTICE
 }
