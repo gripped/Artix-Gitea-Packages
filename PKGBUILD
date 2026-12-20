@@ -4,7 +4,7 @@
 pkgname=wlroots0.20
 _pkgname=wlroots
 pkgver=0.20.3
-pkgrel=1
+pkgrel=2
 pkgdesc="Modular Wayland compositor library"
 url="https://gitlab.freedesktop.org/wlroots/wlroots"
 license=('MIT')
