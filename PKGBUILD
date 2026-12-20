@@ -4,7 +4,7 @@
 # Contributor: tobias <tobias funnychar archlinux.org>
 
 pkgname=xfce4-panel
-pkgver=4.20.8
+pkgver=4.20.9
 pkgrel=1
 pkgdesc="Panel for the Xfce desktop environment"
 arch=('x86_64')
@@ -15,7 +15,7 @@ depends=('exo' 'garcon' 'gtk-layer-shell' 'libxfce4ui' 'xfconf' 'libwnck3' 'libd
          'libxfce4windowing' 'hicolor-icon-theme' 'desktop-file-utils')
 makedepends=('git' 'glib2-devel' 'gobject-introspection' 'vala' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/xfce/xfce4-panel.git#tag=$pkgname-$pkgver")
-sha256sums=('2bcabaf673cc10e4a09bf758b85e30ff28ee4ad723b881ae6b4ab8124f586e62')
+sha256sums=('fdef9c70f3ca726f1120cf2c69bdbc9119001c1705d96d54b03c8804b21ae7e5')
 
 prepare() {
   cd $pkgname
