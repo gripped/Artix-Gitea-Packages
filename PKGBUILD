@@ -5,7 +5,7 @@ pkgbase=xorg-server
 pkgname=('xorg-server' 'xorg-server-xephyr' 'xorg-server-xvfb' 'xorg-server-xnest'
          'xorg-server-common' 'xorg-server-devel' 'xorg-server-src')
 pkgver=26.1.0
-pkgrel=4
+pkgrel=4.1
 arch=('x86_64')
 license=('LicenseRef-Adobe-Display-PostScript'
          'BSD-3-Clause' 
@@ -130,8 +130,8 @@ package_xorg-server() {
     x11win-server
   )
 
-  conflicts=('nvidia-utils<=331.20' 'glamor-egl' 'xf86-video-modesetting' 'xlibre-xserver')
-  replaces=('glamor-egl' 'xf86-video-modesetting' ${pkgname//xorg-/xlibre-x})
+  conflicts=('nvidia-utils<=331.20' 'glamor-egl' 'xf86-video-modesetting' 'xlibre-xserver' 'xorg-server-tearfree')
+  replaces=('glamor-egl' 'xf86-video-modesetting' ${pkgname//xorg-/xlibre-x} 'xorg-server-tearfree')
   install=xorg-server.install
 
   _install fakeinstall/usr/bin/{X,Xorg,gtf}

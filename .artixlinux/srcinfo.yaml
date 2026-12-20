@@ -1,9 +1,9 @@
 ---
-version: 26.1.0-4
+version: 26.1.0-4.1
 pkgbase:
   name: xorg-server
   pkgver: 26.1.0
-  pkgrel: 4
+  pkgrel: 4.1
   url: https://xorg.freedesktop.org
   arch:
     - x86_64
@@ -102,10 +102,12 @@ pkgname:
       - glamor-egl
       - xf86-video-modesetting
       - xlibre-xserver
+      - xorg-server-tearfree
     replaces:
       - glamor-egl
       - xf86-video-modesetting
       - xlibre-xserver
+      - xorg-server-tearfree
   - name: xorg-server-xephyr
     pkgdesc: A nested X server that runs as an X application
     depends:
