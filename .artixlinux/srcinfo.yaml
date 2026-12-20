@@ -1,0 +1,32 @@
+---
+version: 1.2.0-1
+pkgbase:
+  name: ruby-rspec-rerun
+  pkgdesc: rerun failed RSpec examples for brittle tests
+  pkgver: 1.2.0
+  pkgrel: 1
+  url: https://github.com/dblock/rspec-rerun
+  arch:
+    - any
+  license:
+    - MIT
+  checkdepends:
+    - ruby-bundler
+    - ruby-rake
+  makedepends:
+    - git
+    - ruby-rdoc
+  depends:
+    - ruby
+    - ruby-rspec
+  options:
+    - '!emptydirs'
+  source:
+    - ruby-rspec-rerun::git+https://github.com/dblock/rspec-rerun.git#tag=v1.2.0
+  sha512sums:
+    - e8e25b49ba5d3201bcbdf66fdda57c290a779d3ff8fa31f9ebe8e52bada7948cc4aa721dc8bae6b558e8b967d13dc5639176c758855558f9b3ae44fe171b5b46
+  b2sums:
+    - dd1a1703d1d381405aa7ba9da5a9d9a2cca9d7f63060c22f018842975393ebfd21c15788e5658363fe068ea261593e844157a7db37132b9b4eec03c891e1bef8
+pkgname:
+  - name: ruby-rspec-rerun
+# generated with artixpkg 0.40.1-1-any

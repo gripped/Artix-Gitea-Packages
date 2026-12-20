@@ -3,8 +3,8 @@
 
 _name=rspec-rerun
 pkgname=ruby-$_name
-pkgver=1.1.0
-pkgrel=5
+pkgver=1.2.0
+pkgrel=1
 pkgdesc='rerun failed RSpec examples for brittle tests'
 url='https://github.com/dblock/rspec-rerun'
 arch=('any')
@@ -23,8 +23,8 @@ checkdepends=(
 )
 options=('!emptydirs')
 source=(${pkgname}::git+https://github.com/dblock/${_name}.git#tag=v$pkgver)
-sha512sums=('009a8ca9036a78d944fa1444484954be9f15f3683629c19cc50b004c7d4beb916a1c4ed3b2170e5d4e1b811f132ffcdd151cc5dbfaed3f7731fbdb875e71806d')
-b2sums=('7817904c534ae5c2977d69d93d3e2c7ba6aa9603fa4ce1a02d862bcaa2591e633868116fa31b221f1af4ce7e7d4e4fb72a255d7ade2b5d602e6867c4cadc0bda')
+sha512sums=('e8e25b49ba5d3201bcbdf66fdda57c290a779d3ff8fa31f9ebe8e52bada7948cc4aa721dc8bae6b558e8b967d13dc5639176c758855558f9b3ae44fe171b5b46')
+b2sums=('dd1a1703d1d381405aa7ba9da5a9d9a2cca9d7f63060c22f018842975393ebfd21c15788e5658363fe068ea261593e844157a7db37132b9b4eec03c891e1bef8')
 
 prepare() {
   cd $pkgname
@@ -33,11 +33,10 @@ prepare() {
   sed --in-place --regexp-extended 's|~>|>=|g' "${_name}.gemspec"
 
   # Don't depend on rubycop, it's just linting
-  sed --in-place '/rubocop/d' "${_name}.gemspec"
-  sed --in-place '/rubocop/Id' Rakefile
+  sed --in-place '/rubocop/Id' "${_name}.gemspec" Gemfile
 
-  # Remove dependency on bump
-  sed --in-place '/bump/d' "${_name}.gemspec" Rakefile
+  # Delete other unused dependencies
+  sed --in-place -e '/commonmarker/d' -e '/ruby-gem-release/d' Gemfile
 }
 
 build() {
