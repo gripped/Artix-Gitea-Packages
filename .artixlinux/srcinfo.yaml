@@ -1,9 +1,9 @@
 ---
-version: 0.347.0-1
+version: 0.347.3-1
 pkgbase:
   name: python-strawberry-graphql
   pkgdesc: A GraphQL library for Python that leverages type annotations
-  pkgver: 0.347.0
+  pkgver: 0.347.3
   pkgrel: 1
   url: https://strawberry.rocks
   arch:
@@ -23,11 +23,13 @@ pkgbase:
     - python-rich
     - python-typing_extensions
     - python-pygments
+  conflicts:
+    - strawberry
   source:
-    - python-strawberry-graphql-0.347.0.tar.gz::https://github.com/strawberry-graphql/strawberry/archive/refs/tags/0.347.0.tar.gz
+    - python-strawberry-graphql-0.347.3.tar.gz::https://github.com/strawberry-graphql/strawberry/archive/refs/tags/0.347.3.tar.gz
     - remove-uv-build-version-upperbound.patch
   sha256sums:
-    - 98c84947b24070b27c208b3d2e0b50f270e619454211b0ac56d8643c82079d14
+    - f6c3d97897cf2e1e8af304dbb17746415fb9efd401dbeb3798a129140f883dea
     - 0272761c912686bc4791c88947975a4f0c50be2fdb214ef36cde397915657a96
 pkgname:
   - name: python-strawberry-graphql
