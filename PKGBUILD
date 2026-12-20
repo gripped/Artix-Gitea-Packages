@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=perl-ppi
-pkgver=1.294
+pkgver=1.296
 pkgrel=1
 pkgdesc="Parse, Analyze and Manipulate Perl (without perl)"
 arch=('any')
@@ -12,7 +12,7 @@ makedepends=('perl-class-inspector' 'perl-test-nowarnings' 'perl-test-object'
              'perl-test-subcalls')
 options=('!emptydirs')
 source=("https://cpan.metacpan.org/authors/id/M/MI/MITHALDU/PPI-$pkgver.tar.gz")
-sha512sums=('03d564a516b340cb70aa028283fd1096f7f5fc8a74dfc7a61b4678df1c520006cd5542bb815768ae373ae148b4fd0a0a9f263134f41888eed3a10d43e2b79ccf')
+sha512sums=('ef76ce0280fd030e429204758d3189227a3c0de9791fca054ffdcd50886b9ec658f6ca78c1f03df2e0c35c5f025875b36b69460c2dccc43db79fd130165c6ac5')
 
 build() {
   cd PPI-$pkgver
