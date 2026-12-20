@@ -1,8 +1,8 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-aiounittest
-pkgver=1.5.0
-pkgrel=4
+pkgver=1.6.0
+pkgrel=1
 pkgdesc="Test asyncio code more easily"
 url="https://github.com/kwarunek/aiounittest"
 license=('MIT')
@@ -11,12 +11,7 @@ depends=('python-wrapt')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools')
 checkdepends=('python-pytest')
 source=("git+https://github.com/kwarunek/aiounittest.git#tag=$pkgver")
-sha512sums=('ae8c3c2ff504f095e5b90dd898a60c6d8bfc844e7fa6f81c56bad1d183b55e723861844bbd820ff57ae6b69b1e336c70e67b5a4d4e2249fc8f3d7dea5ca55c8b')
-
-prepare() {
-  cd aiounittest
-  git cherry-pick -n 603ca4f57ee2f580d59066600e0ca886efcf8700 # Fix tests with python 3.14
-}
+sha512sums=('034c9655863b60f1540f11f24e9280fd04272c1e0c79cd674bad4217ebeb2829c6cdf5047a031d810a3129b7b4a0e5c049d5015718365c7ead442a51591149be')
 
 build() {
   cd aiounittest
