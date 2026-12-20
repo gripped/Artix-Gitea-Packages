@@ -5,7 +5,7 @@
 # Contributor: Richard Bradfield <bradfier@fstab.me>
 
 pkgname=github-cli
-pkgver=2.107.0
+pkgver=2.108.0
 pkgrel=1
 pkgdesc="The GitHub CLI"
 arch=("x86_64")
@@ -19,7 +19,7 @@ optdepends=("git: To interact with repositories"
 options=(!lto)
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz"
         disable-telemetry.patch)
-sha256sums=('ad3c9d7e9c307940753d0c7121563e33e5c1f7d5912f3a6cdba97c2cbce9b2b6'
+sha256sums=('930990fcedc2df8f434a0552c84619465bae4934713c04a5dc8286e5027d7b99'
             'e306ac9d4020095d2cab773f818e7fa5393106c68465892641b2efa0e34ebbfd')
 
 prepare() {
