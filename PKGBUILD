@@ -2,7 +2,7 @@
 # Contributor: Maxime Gauduin <alucryd@archlinux.org>
 
 pkgname=libretro-play
-pkgver=20261022.144909.g505dac73149f
+pkgver=20261204.190336.gc15873b58aea
 pkgrel=1
 pkgdesc='Sony PlayStation 2 core'
 arch=(x86_64)
@@ -36,7 +36,7 @@ source=(
   git+https://github.com/Cyan4973/xxHash.git
   git+https://github.com/facebook/zstd.git
 )
-b2sums=('3fb14aba7d2df631e725cfff64f2ff2e3cb871bea0794113da9a260fdce37588db0446db039b8b2af2de247fe84b160b759843601067358c7fc8c50e295a32cf'
+b2sums=('9d77f2ba540c80eda8e10359c3010c5ef93491d1a39e397e54049cd57a42270d0a0a74f53c59710d306fb11c0b6598faaa29781c45fe02ec8675cfaa84d2c4b2'
         'SKIP'
         'SKIP'
         'SKIP'
