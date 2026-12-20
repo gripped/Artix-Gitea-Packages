@@ -5,8 +5,8 @@
 # Contributor: Manolis Tzanidakis
 
 pkgname=spamassassin
-pkgver=4.0.2
-pkgrel=4
+pkgver=4.0.3
+pkgrel=1
 pkgdesc='A mail filter to identify spam'
 arch=(x86_64)
 license=(Apache-2.0)
@@ -42,7 +42,8 @@ backup=(etc/mail/spamassassin/local.cf
         etc/mail/spamassassin/v343.pre
         etc/mail/spamassassin/v400.pre
         etc/mail/spamassassin/v401.pre
-        etc/mail/spamassassin/v402.pre)
+        etc/mail/spamassassin/v402.pre
+        etc/mail/spamassassin/v403.pre)
 _archive="Mail-SpamAssassin-$pkgver"
 source=("https://ftp.fau.de/apache/$pkgname/source/$_archive.tar.gz"
         "https://www.apache.org/dist/$pkgname/source/$_archive.tar.gz.asc"
@@ -52,7 +53,7 @@ source=("https://ftp.fau.de/apache/$pkgname/source/$_archive.tar.gz"
         
         )
 validpgpkeys=(D8099BC79E17D7E49BC21E31FDE52F40F7D39814)
-sha256sums=('c521be978cef3d49b1e139477ca60a0bd498345fc98274796e44161fae49a17f'
+sha256sums=('b741c964bc2a821d887cb6e18ea50f1c97756b8e28b51b92ccb50f8dc17e46fd'
             'SKIP'
             '219ffc09a3373a026f82073075de386dd4dc0b88449f93e41db353485f5be5f6'
             '5b3137c7ccbe481bdad6f3cac585f728a5977378112f7f5191fe03ba745ab3e0')

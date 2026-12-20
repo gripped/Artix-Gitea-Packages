@@ -1,10 +1,10 @@
 ---
-version: 4.0.2-4
+version: 4.0.3-1
 pkgbase:
   name: spamassassin
   pkgdesc: A mail filter to identify spam
-  pkgver: 4.0.2
-  pkgrel: 4
+  pkgver: 4.0.3
+  pkgrel: 1
   url: https://spamassassin.apache.org
   arch:
     - x86_64
@@ -47,18 +47,19 @@ pkgbase:
     - etc/mail/spamassassin/v400.pre
     - etc/mail/spamassassin/v401.pre
     - etc/mail/spamassassin/v402.pre
+    - etc/mail/spamassassin/v403.pre
   source:
-    - https://ftp.fau.de/apache/spamassassin/source/Mail-SpamAssassin-4.0.2.tar.gz
-    - https://www.apache.org/dist/spamassassin/source/Mail-SpamAssassin-4.0.2.tar.gz.asc
+    - https://ftp.fau.de/apache/spamassassin/source/Mail-SpamAssassin-4.0.3.tar.gz
+    - https://www.apache.org/dist/spamassassin/source/Mail-SpamAssassin-4.0.3.tar.gz.asc
     - spamassassin.sysusers
     - spamassassin.tmpfiles
   validpgpkeys:
     - D8099BC79E17D7E49BC21E31FDE52F40F7D39814
   sha256sums:
-    - c521be978cef3d49b1e139477ca60a0bd498345fc98274796e44161fae49a17f
+    - b741c964bc2a821d887cb6e18ea50f1c97756b8e28b51b92ccb50f8dc17e46fd
     - SKIP
     - 219ffc09a3373a026f82073075de386dd4dc0b88449f93e41db353485f5be5f6
     - 5b3137c7ccbe481bdad6f3cac585f728a5977378112f7f5191fe03ba745ab3e0
 pkgname:
   - name: spamassassin
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
