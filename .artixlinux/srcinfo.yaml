@@ -1,9 +1,9 @@
 ---
-version: 5.5.5-1
+version: 5.5.6-1
 pkgbase:
   name: tesseract
   pkgdesc: An OCR program
-  pkgver: 5.5.5
+  pkgver: 5.5.6
   pkgrel: 1
   url: https://github.com/tesseract-ocr/tesseract
   arch:
@@ -153,9 +153,9 @@ pkgbase:
   provides:
     - libtesseract.so
   source:
-    - https://github.com/tesseract-ocr/tesseract/archive/5.5.5/tesseract-5.5.5.tar.gz
+    - https://github.com/tesseract-ocr/tesseract/archive/5.5.6/tesseract-5.5.6.tar.gz
   sha256sums:
-    - b02cf6f37cfc95be5bf7e4b2d39e51997b1ac41f7beb4e2bd16777bb67561c79
+    - 0344a7f4dee60cb59aa3898537db71e704657e7ed5d1ab3d4abf21f15c8a6cdd
 pkgname:
   - name: tesseract
     depends:
