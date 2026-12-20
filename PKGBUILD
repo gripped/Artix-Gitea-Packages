@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-testresources
-pkgver=2.1.2
+pkgver=2.2.0
 pkgrel=1
 pkgdesc="Testresources, a pyunit extension for managing expensive test resources"
 arch=('any')
@@ -11,7 +11,7 @@ depends=('python')
 makedepends=('git' 'python-build' 'python-hatch-vcs' 'python-hatchling' 'python-installer' 'python-wheel')
 checkdepends=('python-fixtures' 'python-testtools')
 source=("git+https://github.com/testing-cabal/testresources.git#tag=$pkgver")
-sha512sums=('13bb908d0984f6d522d8370ecb2a30e190fbca0b3d371c313c75607dcc22709e93c611e73eb93138ac8c36b99b080b2981d509d326ec2b9cb235aec76e851976')
+sha512sums=('76da8f496e8394f6e6029dd93403b0eda064940f8690083533733d95b09b75935981e4509488147a8d78509fa85787d67b62f8010cba829c7a820235e6be7913')
 
 build() {
   cd testresources
