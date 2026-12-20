@@ -1,7 +1,7 @@
 # Maintainer: Frederik Schwan <freswa at archlinux dot org>
 
 pkgname=python-bracex
-pkgver=3.3
+pkgver=3.4
 pkgrel=1
 pkgdesc='Bash style brace expansion for Python'
 arch=('any')
@@ -9,7 +9,7 @@ url='https://github.com/facelessuser/bracex'
 license=('MIT')
 makedepends=('python-build' 'python-hatchling' 'python-installer' 'python-wheel')
 source=("https://github.com/facelessuser/bracex/archive/${pkgver}/bracex-${pkgver}.tar.gz")
-b2sums=('1c5057b9c4687e05b43edf1152fa7c83ab5041a37f721a53b46009882a3f338df37cd6688302b3a9e543a4a6b0595598ce299a0db1d51f222ab457d2e2ccce46')
+b2sums=('11f834d3fb81e10f257ebbc28cb0ba6878601e6068156da55109ee4b47b5fa3ba7914ac6e4318b7c69fb231b2526ca2525660dea620d162e964bf912674cf0d7')
 
 build() {
   cd bracex-${pkgver}
