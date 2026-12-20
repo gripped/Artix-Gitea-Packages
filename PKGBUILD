@@ -1,12 +1,13 @@
 # Maintainer: Levente Polyak <anthraxx[at]archlinux[dot]org>
 # Maintainer: Christian Heusel <gromit@archlinux.org>
+# Maintainer: Hyacinthe Cartiaux <hyacinthe@archlinux.org>
 # Contributor: Timothy Redaelli <timothy.redaelli@gmail.com>
 # Contributor: Jim Ferguson <ferguson@ncsa.uiuc.edu>
 # Contributor: Xi0N <jonandermonleon@gmail.com>
 # Contributor: goll <adrian.goll+aur[at]gmail>
 
 pkgname=iperf3
-pkgver=3.22.1
+pkgver=3.22.2
 pkgrel=1
 pkgdesc='TCP, UDP, and SCTP network bandwidth measurement tool'
 url='https://github.com/esnet/iperf'
@@ -21,8 +22,8 @@ provides=(
   libiperf.so
 )
 source=("${url}/archive/refs/tags/${pkgver}/${pkgname}-${pkgver}.tar.gz")
-sha512sums=('4143e4090f7c8da068ca62f2a0993f3aa4e7a5898e1e2fa582f00185ee73bffbb212bb7d357727ec4b622968303def35214c0e51d32eb425fe61976f8d1b3491')
-b2sums=('3c03fd19863fd0b35d48ed934b68168a0494fbe3c1f60bae3bbc133fff8d2ce64043662f40a4170d6f115f537966eb55d62e6f306c660c90a9156b8e83310546')
+sha512sums=('1108298f222fc14492c66125750fd08545c52f4f8822ded06c30cf23e934fbbe99770388d21fa1f5f5317e54712ad0c4a318630253a9d65ec0543b315907d5c8')
+b2sums=('e51e95a0343b1bba927ab50c41fdbe92dd898384290264b6d483a0b1f795d64716f208eeee937f31b5ee9d14f675ea406d819fdb1ea1fdd8f2bf724d7bf4294f')
 
 build() {
   cd iperf-${pkgver}
