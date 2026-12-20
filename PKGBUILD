@@ -2,7 +2,7 @@
 # Contributor: Daniel Wallace <danielwallace at gtmanfred dot com>
 
 pkgname=python-oslo-utils
-pkgver=10.3.0
+pkgver=10.4.0
 pkgrel=1
 pkgdesc="Oslo Utility library"
 arch=('any')
@@ -15,7 +15,7 @@ checkdepends=('python-testscenarios' 'python-testtools' 'python-oslotest'
               'python-ddt' 'python-stestr' 'python-cryptography' 'qemu-img')
 optdepends=('python-cryptography: LUKS image inspection support')
 source=("git+https://github.com/openstack/oslo.utils.git#tag=$pkgver")
-sha512sums=('b343ced864b62baf0b91e3701e8310dea4ca0e9c08e2533622e9d4cf4fa1c3d301b47d47238a1d7b98468e8be214a5bd5ca7d3a7367e879a9c8bfb9139a579a5')
+sha512sums=('bc7809e1295e7008f53b8eb2da74a9c5e23af5410cfad409c852222493e7fe7843a3af2afbafad8e53431b3e42cfe7dbe65bf59fe4fab4e84adc41e7249733e7')
 
 build() {
   cd oslo.utils
