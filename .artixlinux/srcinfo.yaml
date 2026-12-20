@@ -1,10 +1,10 @@
 ---
-version: 6.1.0-2
+version: 6.2.0-1
 pkgbase:
   name: python-hyperframe
   pkgdesc: HTTP/2 framing layer for Python
-  pkgver: 6.1.0
-  pkgrel: 2
+  pkgver: 6.2.0
+  pkgrel: 1
   url: https://hyper.rtfd.org
   arch:
     - any
@@ -15,15 +15,16 @@ pkgbase:
   makedepends:
     - git
     - python-setuptools
+    - python-setuptools-scm
     - python-build
     - python-installer
     - python-wheel
   depends:
     - python
   source:
-    - git+https://github.com/python-hyper/hyperframe.git#tag=v6.1.0
+    - git+https://github.com/python-hyper/hyperframe.git#tag=v6.2.0
   sha512sums:
-    - c32a49914d50d10d0b46b84abb2d27902290eaa0ef0ba3094fa4fda9803a298a3bca63c444dbc7a74c50a086db30955f774d970d31a247796e7586b189efee4a
+    - 51c8f1b18632a1ce595ce702907cec9f507977bbf1b4c7381a563f2ada9b40a3d022e54df6aee01386d5b40dd452d83348aacf1fd3804829ad6244b6c9b8d158
 pkgname:
   - name: python-hyperframe
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
