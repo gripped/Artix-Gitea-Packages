@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-vcrpy
-pkgver=9.4.2
+pkgver=10.0.0
 pkgrel=1
 pkgdesc='Automatically mock your HTTP interactions to simplify and speed up testing'
 arch=('any')
@@ -11,7 +11,7 @@ depends=('python' 'python-pyyaml' 'python-wrapt')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 checkdepends=('python-aiohttp' 'python-boto3' 'python-httpx' 'python-pytest' 'python-pytest-aiohttp' 'python-pytest-asyncio' 'python-pytest-httpbin' 'python-requests' 'python-tornado')
 source=("git+https://github.com/kevin1024/vcrpy.git#tag=v$pkgver")
-sha512sums=('f9fdc0f8b8a018470b0ab68b6d82327ad9723e94107904cc7b87290eef219434d2f02ac016ead96310404d0961bc5a916f18799e5268113cf15b7c7dc39e86b9')
+sha512sums=('b060513f12b5ea4962af33915a2414b52bdcbb044bd1edef8422ae2528d733c0054ec555f93378906cf6d4ccccb9f57c4f6101fa3dfce4bbdfb943aeec6d265c')
 
 build() {
   cd vcrpy
