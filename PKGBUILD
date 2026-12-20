@@ -2,7 +2,7 @@
 # Contributor: George Rawlinson <grawlinson@archlinux.org>
 
 pkgname=python-xlsxwriter
-pkgver=3.3.6
+pkgver=3.3.7
 pkgrel=1
 pkgdesc='A Python module for creating Excel XLSX files'
 arch=(any)
@@ -17,8 +17,8 @@ makedepends=(
   python-setuptools
 )
 source=("$pkgname::git+$url#tag=RELEASE_$pkgver")
-sha512sums=('5a7403e1f994dea002ef1ad1e9efc267af3303123d440b45b35577d899de947fcd614a75a94bfe02a5898e608e1690297de88f3d60f9f62a94c1a10c03cfcc88')
-b2sums=('87224014ef39998578575c0cd618dfe65afc41b865358fbaceeac0008e86a0dc19262050e3cb3da57c4a6acc9630340b894d021cc6ec0566edc71ebd06582a2d')
+sha512sums=('2b115344424b85cc999764ef8fa2f8e757ac0afdec9387c95031f1b99c45b130f1a1b5317749ff4e640bce30dff614ce11c977b98f8b8623443a3b2dd9b81d67')
+b2sums=('7a301bb439d954d0463d09b44af72609a3da7a16b785d06748b65db7849c1afe402a53f668f4e2cd5616a256327204a4c51f0951be4e975db32501f2c46ea242')
 
 build() {
   cd "$pkgname"
