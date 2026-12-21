@@ -4,7 +4,7 @@
 pkgname=('lact')
 pkgbase=lact
 pkgver=0.10.1
-pkgrel=2
+pkgrel=2.1
 pkgdesc="Linux GPU Configuration Tool"
 arch=('x86_64')
 url="https://github.com/ilya-zlobintsev/LACT"

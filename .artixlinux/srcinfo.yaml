@@ -1,10 +1,10 @@
 ---
-version: 0.10.1-2
+version: 0.10.1-2.1
 pkgbase:
   name: lact
   pkgdesc: Linux GPU Configuration Tool
   pkgver: 0.10.1
-  pkgrel: 2
+  pkgrel: 2.1
   url: https://github.com/ilya-zlobintsev/LACT
   install: lact.install
   arch:
