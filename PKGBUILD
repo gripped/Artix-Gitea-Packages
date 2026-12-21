@@ -4,8 +4,8 @@
 # Contributor: Sebastien Piccand <sebcactus gmail com>
 
 pkgname=('handbrake' 'handbrake-cli')
-pkgver=1.11.2
-pkgrel=2
+pkgver=1.12.0
+pkgrel=1
 arch=('x86_64')
 url="https://handbrake.fr/"
 license=('GPL-2.0-only')
@@ -36,7 +36,7 @@ makedepends=('python' 'nasm' 'wget' 'cmake' 'meson' 'git' 'clang'
              "${_commondeps[@]}" "${_guideps[@]}")
 options=('!lto') # https://bugs.archlinux.org/task/72600
 source=("git+https://github.com/HandBrake/HandBrake.git?signed#tag=${pkgver}")
-sha256sums=('c300160d7a6062dbdecbfb82e38e11692edf371b9e766541b043b61d0cfc8610')
+sha256sums=('063d2e9e2805618046fee410070f98b023e5f0c47002535c15a11e5f3fd98bef')
 validpgpkeys=('1629C061B3DDE7EB4AE34B81021DB8B44E4A8645' # HandBrake Team <developers@handbrake.fr>
               'D57F6026431D68DFFB942F0D5759C8A0D1C34D47' # Damiano Galassi <damiog@gmail.com>
 )
