@@ -15,7 +15,7 @@ pkgname=(
   tcl-brltty
 )
 pkgver=6.9.1
-pkgrel=3
+pkgrel=4
 pkgdesc="Braille display driver for Linux/Unix"
 arch=(x86_64)
 url="https://brltty.app"
