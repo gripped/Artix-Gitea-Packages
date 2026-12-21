@@ -1,10 +1,10 @@
 ---
-version: 6.8.4-1
+version: 6.8.4-3
 pkgbase:
   name: kwin
   pkgdesc: An easy to use, but flexible, Wayland compositor
   pkgver: 6.8.4
-  pkgrel: 1
+  pkgrel: 3
   url: https://kde.org/plasma-desktop/
   arch:
     - x86_64
@@ -90,6 +90,7 @@ pkgbase:
   source:
     - https://download.kde.org/stable/plasma/6.8.4/kwin-6.8.4.tar.xz
     - https://download.kde.org/stable/plasma/6.8.4/kwin-6.8.4.tar.xz.sig
+    - https://invent.kde.org/plasma/kwin/-/commit/610e4f3b0fa4c97838f28c981321e8ec2068aef2.patch
   validpgpkeys:
     - E0A3EB202F8E57528E13E72FD7574483BB57B18D
     - 58743C0A93487794BC44ECE873C3D7758E7A544A
@@ -99,6 +100,7 @@ pkgbase:
   sha256sums:
     - f5aab060c861f0961b747585da631d7bd781052d5096335af2afbec535daad2b
     - SKIP
+    - 82e522e47e8eb316a6a4c75c602c32226687678d21267889bf6066900022c8f2
 pkgname:
   - name: kwin
 # generated with artixpkg 0.40.1-1-any
