@@ -3,8 +3,8 @@
 # Contributor: Martin Wimpress <code@flexion.org>
 
 pkgname=atril
-pkgver=1.28.7
-pkgrel=3
+pkgver=1.28.8
+pkgrel=1
 pkgdesc="A document viewer for MATE"
 arch=(x86_64)
 url='https://github.com/mate-desktop/atril'
@@ -55,12 +55,10 @@ groups=(mate-extra)
 source=(
   "git+https://github.com/mate-desktop/atril.git#tag=v$pkgver"
   git+https://github.com/mate-desktop/mate-submodules.git
-  atril-rotation-pixbuf-cache.patch
 )
 b2sums=(
-  2a75a37d772a8dee7e4ef2f761d1bff0542201c1e9a3901a39c698fe23cb64bd38b45ba6b0cf24413669dc58189ff43bdedb80fbe76cfc752bf75d72cd9a722b
+  493b00b3108580398eb82243f82e6694181c0d0a5d64baaeac3bfaca5f160118329f8ce83c5e56e7fda0b23f98da1396919639a87f3dcdaa1a229ba5c248dd3d
   SKIP
-  c1b6ca09db1cf4a17fcf6fca820507d0dc8222e668c749dbdaa9c6f5569e84c9b2436fa7e4d221133ec807928051e4c123fd6d86bc51e74260fc068a9fa1d47e
 )
 
 prepare() {
@@ -69,14 +67,6 @@ prepare() {
   git submodule init
   git config submodule.mate-submodules.url "$srcdir/mate-submodules"
   git -c protocol.file.allow=always submodule update
-
-  # Implement text interface for djvu
-  # https://github.com/mate-desktop/atril/pull/726
-  git cherry-pick -n a049ebfdfdeeac2ebb611c2b5db697987f02c6dd
-
-  # Check pixbuf cache before clearing selection
-  # https://github.com/mate-desktop/atril/pull/729
-  git apply -3 ../atril-rotation-pixbuf-cache.patch
 
   autoreconf -fiv
 }
