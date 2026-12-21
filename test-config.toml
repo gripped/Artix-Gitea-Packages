@@ -1,0 +1,2 @@
+rustc_channel = "default"
+allow_rust_musl_target = true

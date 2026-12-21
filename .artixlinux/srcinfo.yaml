@@ -1,0 +1,41 @@
+---
+version: 0.11.0-1
+pkgbase:
+  name: wild
+  pkgdesc: A very fast linker for Linux written in Rust
+  pkgver: 0.11.0
+  pkgrel: 1
+  url: https://github.com/wild-linker/wild
+  arch:
+    - x86_64
+  license:
+    - Apache-2.0
+    - MIT
+  checkdepends:
+    - clang
+    - lld
+    - rust-musl
+    - taplo-cli
+    - wabt
+    - wasi-libc
+    - wasm-tools
+    - wasmtime
+  makedepends:
+    - cargo
+  depends:
+    - glibc
+    - libgcc
+    - libgcc_s.so
+    - zstd
+  source:
+    - https://github.com/wild-linker/wild/archive/0.11.0/wild-0.11.0.tar.gz
+    - test-config.toml
+  sha256sums:
+    - 34d0c66c70b3c4744c548b2b821180d2d578b86eb747cb4a9ed1f4b11a95b337
+    - f6d85c23f76bd8881c7e5d0e3de385aa130472bcef2f5d372d61e78774fa0248
+  b2sums:
+    - c2328e8a8f3e60900591692236a727d659edb9cd251e53d517b4ec264f09eedb68907e0033b6994ded89ba2b0fa8d296c12893e774a877e74222d64a9f24730c
+    - feea6dac7af3ff51d160dde9850da85013c63296ac16d1fa00e2a273bd18a9d9038ba2324209c0c064087e1e57acd83094332d9e71c5d195705c0021a001b63f
+pkgname:
+  - name: wild
+# generated with artixpkg 0.40.1-1-any

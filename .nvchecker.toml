@@ -1,0 +1,3 @@
+[wild]
+source = "git"
+git = "https://github.com/wild-linker/wild.git"
