@@ -3,7 +3,7 @@
 
 pkgname=libcrypto-awslc
 _pkgname=aws-lc
-pkgver=5.18.0
+pkgver=5.19.0
 pkgrel=1
 pkgdesc='General-purpose cryptographic library maintained by the AWS Cryptography team'
 url='https://github.com/aws/aws-lc'
@@ -25,8 +25,8 @@ provides=(
   'libcrypto-awslc.so'
 )
 source=("${_pkgname}-${pkgver}.tar.gz::https://github.com/aws/aws-lc/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('f42816a0882ad20bf6d510d5fbafc5976840aa1e6127736d2907ee41b0d06f13')
-b2sums=('1410c42fa8ded1f0972ab7bbe32819ec8536e559cdbfda22f85b5f78e1c7023fef13b51e28b6f5287b0e9d1c8b553bc277b01b715015b8b9b4ee0003956f2015')
+sha256sums=('c11806b5b53c781916d31e1e966ba68ee76d5c3ec30e0b11fab25702736a2929')
+b2sums=('2cd3af545f66da514d9619c1dab564df9aa12bb09fb0b4e355e362b0590bb9d7c280dadaa4be7c08e46d1820bee8aff9b73366c7dc054babcf3e1a0accf49120')
 
 run_cmake() {
   # We need to call cmake twice due to BORINGSSL_PREFIX requirements
