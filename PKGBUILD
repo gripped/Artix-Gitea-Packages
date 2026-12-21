@@ -174,7 +174,7 @@ package_brltty() {
 
   _pick $pkgbase-udev-generic usr/lib/udev/rules.d/90-brltty-usb-generic.rules
   _pick dracut-$pkgbase usr/lib/dracut/modules.d/
-  _pick java-$pkgbase usr/share/java/brlapi.jar
+  #_pick java-$pkgbase usr/share/java/brlapi.jar
   _pick ocaml-$pkgbase usr/lib/ocaml/
   _pick python-$pkgbase usr/lib/python*/
   _pick python-$pkgbase usr/share/brltty/Contraction/latex-access.ctb
