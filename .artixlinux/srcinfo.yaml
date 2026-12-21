@@ -1,9 +1,9 @@
 ---
-version: 7.3-1
+version: 7.4-1
 pkgbase:
   name: linux-api-headers
   pkgdesc: Kernel headers sanitized for use in userspace
-  pkgver: 7.3
+  pkgver: 7.4
   pkgrel: 1
   url: https://www.gnu.org/software/libc
   arch:
@@ -13,14 +13,14 @@ pkgbase:
   makedepends:
     - rsync
   source:
-    - https://www.kernel.org/pub/linux/kernel/v7.x/linux-7.3.tar.xz
-    - https://www.kernel.org/pub/linux/kernel/v7.x/linux-7.3.tar.sign
+    - https://www.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz
+    - https://www.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.sign
   validpgpkeys:
     - ABAF11C65A2970B130ABE3C479BE3E4300411886
     - 647F28654894E3BD457199BE38DBBDC86092693E
   sha256sums:
-    - 87363c24f10e06321eb362765521094e94471f6bff8bce2d6b3e40f39f004953
+    - 59e4a4492710120c2bbbb4308a230137d40e5c3addfda656ef443153f02c5db6
     - SKIP
 pkgname:
   - name: linux-api-headers
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
