@@ -3,16 +3,16 @@
 # Contributor: hexchain <arch at hexchain.org>
 
 pkgname=libkrun
-pkgver=1.19.8
-pkgrel=3.1
+pkgver=2.0.0
+pkgrel=1
 pkgdesc="A dynamic library providing Virtualization-based process isolation capabilities"
 url='https://github.com/containers/libkrun'
 arch=('x86_64')
 license=('Apache-2.0')
-makedepends=('cargo' 'patchelf' 'clang')
+makedepends=('cargo' 'patchelf' 'clang' 'rust-musl')
 depends=('glibc' 'libgcc' 'zstd' 'bzip2' 'libkrunfw5' 'libpipewire' 'virglrenderer')
 source=("https://github.com/containers/libkrun/archive/refs/tags/v$pkgver/$pkgname-$pkgver.tar.gz")
-sha256sums=('8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2')
+sha256sums=('8c9537beca68a4877122781fc7844e48449bd23007d01a1809f1fd08270da128')
 
 prepare() {
   cd "$pkgname-$pkgver"
