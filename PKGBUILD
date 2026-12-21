@@ -5,7 +5,7 @@
 
 pkgname=hivex
 pkgver=1.3.24
-pkgrel=9
+pkgrel=10
 pkgdesc="System for extracting the contents of Windows Registry"
 arch=(x86_64)
 url="http://libguestfs.org"
@@ -68,6 +68,7 @@ check() {
 }
 
 package() {
+  find "$pkgdir" -type d -empty -delete
   cd $pkgname-$pkgver
   make INSTALLDIRS=vendor DESTDIR="$pkgdir" install
 }
