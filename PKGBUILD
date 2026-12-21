@@ -1,6 +1,6 @@
 # Maintainer: Torsten Keßler <tpkessler@archlinux.org>
 pkgname=safeint
-pkgver=3.0.28
+pkgver=3.0.29
 pkgrel=1
 pkgdesc="class library for C++ that manages integer overflows"
 arch=("any")
@@ -9,7 +9,7 @@ license=("MIT")
 depends=()
 makedepends=()
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz")
-sha256sums=('d6b164bcea92a746e4d44132e505c7ab1816d1089ba99ebc674ccd4b70262ed5')
+sha256sums=('0202f9d7563ee6d5de373fc9a542108fa3044cc080416d7bed1b922cc219f7a3')
 
 package() {
 	cd SafeInt-${pkgver}
