@@ -3,8 +3,8 @@
 # Contributor: Martin Wimpress <code@flexion.org>
 
 pkgname=mate-panel
-pkgver=1.28.7
-pkgrel=4
+pkgver=1.28.8
+pkgrel=1
 pkgdesc="The MATE Panel"
 arch=(x86_64)
 url='https://github.com/mate-desktop/mate-panel'
@@ -50,7 +50,7 @@ source=(
   mate-panel-applet-wayland-compat.patch
 )
 b2sums=(
-  9a92b0f76cfc0b48f517944863a932694b42bf0e8373e55de873115ad72ebd20c36527e6c56c9ec5ad28ad7a1f1a4968a15af00ace6adca14c132fa1bedaf83c
+  ca1b198762dfa1f4b1e248dd322bd2c443a451e280aedf6323b8daaab8b846e134f69687428652b9f45e7cd7db23973c446c394fae3e855d5c36d1812af37e1f
   SKIP
   76f65b2ea92fff59e38dfe268991d6885a1af4f7eefe1d3ddd291682cab4cbfb74512fb4a06dcc22d1f169db7f29d2e4362fa718e7f4f8a409582a36975fde27
   12ef614dbfa73f10fb8bb6798146a0e483538f439c74ebb4be76983c3e6011026e46e2d2e629356cc5f83c202e8c8a0c9d25b113fd30afa06bd7f4c6245b30d3
