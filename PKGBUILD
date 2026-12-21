@@ -2,7 +2,7 @@
 
 pkgname=ocaml-integers
 pkgver=0.8.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Various signed and unsigned integer types for OCaml'
 arch=('x86_64')
 url=https://github.com/ocamllabs/ocaml-integers

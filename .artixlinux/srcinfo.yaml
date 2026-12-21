@@ -1,10 +1,10 @@
 ---
-version: 0.8.0-1
+version: 0.8.0-2
 pkgbase:
   name: ocaml-integers
   pkgdesc: Various signed and unsigned integer types for OCaml
   pkgver: 0.8.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/ocamllabs/ocaml-integers
   arch:
     - x86_64
@@ -28,4 +28,4 @@ pkgbase:
     - 04a1a6d5cc1ecfd3f354a83caed27e59995bb26adec64d88193ccc36268929fa
 pkgname:
   - name: ocaml-integers
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
