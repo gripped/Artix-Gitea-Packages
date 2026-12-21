@@ -1,10 +1,10 @@
 ---
-version: 1.12.1-2
+version: 1.13.0-1
 pkgbase:
   name: meson
   pkgdesc: High productivity build system
-  pkgver: 1.12.1
-  pkgrel: 2
+  pkgver: 1.13.0
+  pkgrel: 1
   url: https://mesonbuild.com/
   arch:
     - any
@@ -14,6 +14,7 @@ pkgbase:
     - boost
     - boost-libs
     - byacc
+    - cbindgen
     - clang
     - cmake
     - cuda
@@ -22,6 +23,7 @@ pkgbase:
     - doxygen
     - gcc-fortran
     - gcc-objc
+    - gcovr
     - git
     - glib2-devel
     - glibc-locales
@@ -37,12 +39,16 @@ pkgbase:
     - hotdoc
     - itstool
     - java-environment=8
+    - ldc
+    - lib32-gcc-libs
     - libelf
     - libpcap
     - libwmf
+    - lld
     - llvm
     - mercurial
     - mono
+    - musl
     - nasm
     - netcdf-fortran
     - openmpi
@@ -51,6 +57,7 @@ pkgbase:
     - pypy3
     - python-gobject
     - python-importlib-metadata
+    - python-jsonschema
     - python-lxml
     - python-pip
     - python-pytest-xdist
@@ -61,6 +68,7 @@ pkgbase:
     - qt6-tools
     - rust
     - rust-bindgen
+    - rust-musl
     - sdl2
     - vala
     - valgrind
@@ -69,6 +77,7 @@ pkgbase:
     - vulkan-validation-layers
     - wayland
     - wayland-protocols
+    - wild
     - wxwidgets-gtk3
     - zlib-static
   makedepends:
@@ -85,7 +94,7 @@ pkgbase:
     - python
     - python-tqdm
   source:
-    - git+https://github.com/mesonbuild/meson?signed#tag=1.12.1
+    - git+https://github.com/mesonbuild/meson?signed#tag=1.13.0
     - artix-meson
     - artix-meson-check-wraps
     - cross-lib32
@@ -94,11 +103,11 @@ pkgbase:
     - 19E2D6D9B46D8DAA6288F877C24E631BABB1FE70
     - BD27B07A5EF45C2ADAF70E0484818A6819AF4A9B
   b2sums:
-    - 4995b1a06b106c0cda8d3cbd2d09d4069422875abbeb0e7717579d477ea36714a08c92fab938114fa53d3e348f79ecf15a87a8aff0d5f4b0e0c6f07155c68701
+    - 4173c14a67cd2e786778af991f2fe68c9a57f39027c273a1488417ecbae0a90d40993c5566a7f02c7fcc0412bbbe72b8b780aa24ae8fb0bc781b6411fc5951f8
     - ad9c206dd8ceab44e5f499e50a75736c4e8b803201e96ac07da6b088a166154f1478b10749a87c9dca2815a50f77b5c7f404b4e424d823bae5c8620c3aa05487
     - 1d810102755d6d8b712848f39ef3097cd67f1948a545a8659829cf2efb9a8e9751d7b800e678989ff972cb63a5b57b4ea84fe011b291279a967a3660240cc1f2
     - e0c54558b3cf06992a59e4df0a66e51e51ba360f8ac44ca6ad6fbd62f9f8890e575db2773dd221438b220a09560af7f60582472fda1df292a3f0697040c9bd58
     - 7d88929d5a3b49d91c5c9969f19d9b47f3151706526b889515acaeda0141257d5115875ac84832e9ea46f83a7700d673adcc5db84b331cd798c70ae6e90eac1e
 pkgname:
   - name: meson
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
