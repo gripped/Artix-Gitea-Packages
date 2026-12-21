@@ -209,7 +209,7 @@ package_java-brltty() {
     java-runtime
   )
 
-  mv -v $pkgname/* "$pkgdir"
+  #mv -v $pkgname/* "$pkgdir"
 }
 
 package_ocaml-brltty() {
