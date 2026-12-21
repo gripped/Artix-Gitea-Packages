@@ -4,7 +4,7 @@
 
 pkgbase=highlight
 pkgname=('highlight' 'highlight-perl' 'highlight-gui')
-pkgver=4.22
+pkgver=4.23
 pkgrel=1
 pkgdesc="Fast and flexible source code highlighter"
 url="http://www.andre-simon.de/doku/highlight/highlight.html"
@@ -13,7 +13,7 @@ arch=('x86_64')
 makedepends=('qt6-base' 'lua' 'boost' 'swig')
 source=("http://www.andre-simon.de/zip/${pkgbase}-${pkgver}.tar.bz2"{,.asc}
         'use_gcc.patch')
-sha256sums=('61051b0f9824ac27fc30d54377c238537962b26e06942b88be88dc63ff16f05e'
+sha256sums=('ac5581803d99ada54fe65075c3179051d0edfa72ae208213746d4092eb6704d9'
             'SKIP'
             '5aaacca96f1f4307bbe9cfb5b0f67a98edb0b5d653270990176e20840196ab50')
 validpgpkeys=('B8C55574187F49180EDC763750FE0279D805A7C7')
