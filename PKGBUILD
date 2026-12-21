@@ -6,7 +6,7 @@
 # Contributor: sh__
 
 pkgname=libtorrent
-pkgver=0.16.30
+pkgver=0.16.31
 pkgrel=1
 pkgdesc='BitTorrent library with a focus on high performance'
 url='https://rakshasa.github.io/rtorrent/'
@@ -15,7 +15,7 @@ license=('GPL-2.0-or-later')
 makedepends=('git')
 depends=('openssl')
 source=("git+https://github.com/rakshasa/libtorrent.git#tag=v${pkgver}")
-sha256sums=('e0c3c4a1d07657997259f0481d8f3ee3fb196a2c322b01ba4c8a220bc42fc063')
+sha256sums=('488eaa4449b8eccf95ae609191ba8c2a98790359f39e7e59972f54f4866904e0')
 
 prepare() {
   cd ${pkgname}
