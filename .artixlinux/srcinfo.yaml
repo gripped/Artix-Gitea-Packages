@@ -1,10 +1,10 @@
 ---
-version: 3.25.0-1
+version: 3.25.0-2
 pkgbase:
   name: dune
   pkgdesc: A composable build system for OCaml (formerly jbuilder)
   pkgver: 3.25.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/ocaml/dune
   arch:
     - x86_64
@@ -28,4 +28,4 @@ pkgbase:
     - 4af89ce483c6df5d828d09d06dec8cc8f0f9077d1825305dc476f088fcd735c3
 pkgname:
   - name: dune
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
