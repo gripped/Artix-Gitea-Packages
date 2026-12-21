@@ -50,9 +50,9 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
-    version: 0.11.2-1
+    version: 0.11.2-1.1
     packages:
-      - wayfire-plugins-extra-0.11.2-1-x86_64.pkg.tar.zst
+      - wayfire-plugins-extra-0.11.2-1.1-x86_64.pkg.tar.zst
     debug: []
   galaxy:
     version: 0.9.0-1

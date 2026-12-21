@@ -2,7 +2,7 @@
 
 pkgname=wayfire-plugins-extra
 pkgver=0.11.2
-pkgrel=1
+pkgrel=1.1
 pkgdesc='Additional plugins for Wayfire'
 url=https://wayfire.org
 arch=(x86_64)
@@ -11,7 +11,7 @@ conflicts=(wayfire-plugins-focus-request
            wayfire-plugins-windecor
            wayfire-plugins-shadows-git)
 depends=("wayfire>=${pkgver%.*}" cairo glibmm iio-sensor-proxy librsvg)
-makedepends=(boost meson ninja nlohmann-json glm git vulkan-headers wayland-protocols)
+makedepends=(boost meson ninja yyjson glm git vulkan-headers wayland-protocols)
 source=("https://github.com/WayfireWM/${pkgname}/releases/download/v${pkgver}/${pkgname}-${pkgver}.tar.xz")
 sha256sums=('2c8be09911049c36e9871c7b359d7b47c3eed608e5b0df4401ebe3bb3da89eb5')
 b2sums=('0dc481edfa788768386d0663d3064f37fdae3c4a642e77038c55fa0c57e48243bb1dad32541d6934a9617d41369c3eb0d5bb23a3da501f239e5e48d4ce2995bf')
