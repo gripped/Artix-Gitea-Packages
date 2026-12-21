@@ -7,8 +7,8 @@
 
 pkgname=darktable
 epoch=2
-pkgver=5.6.2
-pkgrel=2
+pkgver=5.8.0
+pkgrel=1
 pkgdesc='Utility to organize and develop raw images'
 arch=(x86_64)
 url='https://darktable.org'
@@ -53,7 +53,7 @@ makedepends=(clang
              python-jsonschema)
 _archive="$pkgname-$pkgver"
 source=("$_url/releases/download/release-$pkgver/$_archive.tar.xz"{,.asc})
-sha256sums=('d2da92c670401d350b576431f21e58bee40348e1f5078201a8a1b8c270585834'
+sha256sums=('9d97cf3c3adf260efd71cc79cea9ac066c6d8395e967eba64ccf20a0e32731af'
             'SKIP')
 validpgpkeys=(C4CBC150699956E2A3268EF5BB5CC8295B1779C9  # darktable releases <release@darktable.org>
               F10F9686652B0E949FCD94C318DCA123F949BD3B) # Pascal Obry <pascal@obry.net>
