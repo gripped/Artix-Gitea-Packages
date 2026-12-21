@@ -5,8 +5,8 @@
 # Contributor: Bumsik Kim <k.bumsik@gmail.com>
 
 pkgname=nushell
-pkgver=0.117.0
-pkgrel=2.1
+pkgver=0.118.0
+pkgrel=1
 pkgdesc='A new type of shell'
 arch=(x86_64)
 url='https://www.nushell.sh'
@@ -25,8 +25,8 @@ makedepends=(cargo git)
 checkdepends=(procps-ng)
 install=nushell.install
 source=("git+https://github.com/nushell/nushell.git#tag=$pkgver")
-sha512sums=('67f08d1470ec38b40def61a4c07f2a45092d7123875e55093c058f1e9c0a743f622ff3b07e62cfd0b03a50784373581de88cdac01cc6262dd5a34f31110f8847')
-b2sums=('51ebdc349f6e80bc3c9c6f53d25d92982a772d459f6c1943b34feb69396bdf0967ce10afdcb1f547a2c83b240dcfc060fb7df9d11b0097b27df109131336c4b1')
+sha512sums=('73f91a7148828d69d4f427994258ac7787fb2dfd61974dd3d6ed6eb1e1f00cb1a732125550fa22c954585bbca450f277e3d48ac89aee58f9296426c9f06f9ba6')
+b2sums=('eba2714f370a6781bb9e177b12a296a29a3b299ec4a7a5269c601c359e8f43299454c161328488b0e1c8e26dd5fd95198809e62af665903a933bcbd4ba182a38')
 
 prepare() {
   cd "$pkgname"
