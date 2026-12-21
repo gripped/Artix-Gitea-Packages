@@ -1,7 +1,7 @@
 # Maintainer: Christian Hesse <eworm@archlinux.org>
 
 pkgname=lib32-libnghttp3
-pkgver=1.19.0
+pkgver=1.20.0
 pkgrel=1
 pkgdesc='HTTP/3 library written in C (32-bit)'
 url='https://github.com/ngtcp2/nghttp3'
@@ -14,7 +14,7 @@ validpgpkeys=('F4F3B91474D1EB29889BD0EF7E8403D5D673C366') # Tatsuhiro Tsujikawa 
 source=("git+https://github.com/ngtcp2/nghttp3.git?signed#tag=v${pkgver}"
         'git+https://github.com/ngtcp2/munit.git'
         'git+https://github.com/ngtcp2/sfparse.git')
-sha256sums=('4a8781f0338bdffb5a7cc5bd078e317709ae5878c2f7b6dd4756f3dd3bc8baa3'
+sha256sums=('6b30cc734bc126e4c778309059f6a8ba3e7dc12ec62b83ae85602e96c499a7f3'
             'SKIP'
             'SKIP')
 
