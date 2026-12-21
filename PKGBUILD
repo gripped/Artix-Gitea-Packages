@@ -2,11 +2,11 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 # Contributor: Thomas Baechler <thomas@archlinux.org>
 
-# Linux: linux-7.3.9.artix1-1
+# Linux: linux-7.3.10.artix1-1
 
 pkgname=nvidia-580xx
 pkgver=580.196.11
-pkgrel=2
+pkgrel=3
 pkgdesc="NVIDIA kernel modules"
 arch=('x86_64')
 url="https://www.nvidia.com/"

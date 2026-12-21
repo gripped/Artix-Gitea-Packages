@@ -1,10 +1,10 @@
 ---
-version: 580.196.11-2
+version: 580.196.11-3
 pkgbase:
   name: nvidia-580xx
   pkgdesc: NVIDIA kernel modules
   pkgver: 580.196.11
-  pkgrel: 2
+  pkgrel: 3
   url: https://www.nvidia.com/
   arch:
     - x86_64
