@@ -4,7 +4,7 @@
 
 pkgbase=git
 pkgname=(git git-zsh-completion)
-pkgver=2.56.1
+pkgver=2.98.0
 pkgrel=1
 pkgdesc='the fast distributed version control system'
 arch=('x86_64')
@@ -18,7 +18,7 @@ install=git.install
 validpgpkeys=('96E07AF25771955980DAD10020D04E5A713660A7') # Junio C Hamano
 source=("git+https://github.com/git/git?signed#tag=v${pkgver}"
         'git-sysusers.conf')
-sha256sums=('720052e2d620e234ecd8fa185b7c364d2fee503e6e61ad1184a93efd106bf31b'
+sha256sums=('5d579baa786268cb446d9397adb7c1772e8eba4a5643fbd187ecda7bc5ed9043'
             '7630e8245526ad80f703fac9900a1328588c503ce32b37b9f8811674fcda4a45')
 
 _make() {
