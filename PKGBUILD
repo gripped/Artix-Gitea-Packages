@@ -1,7 +1,7 @@
 # Maintainer: artist for Artix Linux
 
 pkgname=wayfire-plugins-extra
-pkgver=0.9.0
+pkgver=0.11.2
 pkgrel=1
 pkgdesc='Additional plugins for Wayfire'
 url=https://wayfire.org
@@ -11,21 +11,20 @@ conflicts=(wayfire-plugins-focus-request
            wayfire-plugins-windecor
            wayfire-plugins-shadows-git)
 depends=("wayfire>=${pkgver%.*}" cairo glibmm iio-sensor-proxy librsvg)
-makedepends=(meson ninja nlohmann-json glm git wayland-protocols)
+makedepends=(boost meson ninja nlohmann-json glm git vulkan-headers wayland-protocols)
 source=("https://github.com/WayfireWM/${pkgname}/releases/download/v${pkgver}/${pkgname}-${pkgver}.tar.xz")
-sha256sums=('fa3768bde8a1203ca7becebf3554adf73e81c478516807f2e115ad0aaf903239')
-b2sums=('8dde47dd40edabb8243c6a4128229baa4d2ff3407eb9cf0ff1699ca49dfaaf16f951f4faf18138824894f94b0ca6884bbc92fab595d4e08b948b67a0a0cf054f')
+sha256sums=('2c8be09911049c36e9871c7b359d7b47c3eed608e5b0df4401ebe3bb3da89eb5')
+b2sums=('0dc481edfa788768386d0663d3064f37fdae3c4a642e77038c55fa0c57e48243bb1dad32541d6934a9617d41369c3eb0d5bb23a3da501f239e5e48d4ce2995bf')
 
 build () {
-	PKG_CONFIG_PATH=/usr/lib/wlroots0.17/pkgconfig \
-	arch-meson "${pkgname}-${pkgver}" build \
+	artix-meson "${pkgname}-${pkgver}" build \
 		-Denable_filters=true \
 		-Denable_focus_request=true \
 		-Denable_pixdecor=true \
 		-Denable_wayfire_shadows=true \
 		-Denable_windecor=true \
 		--auto-features=disabled
-	ninja -C build
+	meson compile -C build
 }
 
 check () {
@@ -33,8 +32,7 @@ check () {
 }
 
 package () {
-	DESTDIR="${pkgdir}" ninja -C build install
+	meson install -C build --destdir "$pkgdir"
 	cd "${pkgname}-${pkgver}"
 	install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
 }
-
