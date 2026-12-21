@@ -3,7 +3,7 @@
 
 pkgname=wf-config
 pkgver=0.11.0
-pkgrel=1
+pkgrel=1.1
 pkgdesc='Library for managing configuration files, written for Wayfire'
 arch=(x86_64)
 url='https://github.com/WayfireWM/wf-config'
