@@ -1,10 +1,10 @@
 ---
-version: 1.28.2-3
+version: 1.28.3-1
 pkgbase:
   name: mate-desktop
   pkgdesc: Library with common API for various MATE modules
-  pkgver: 1.28.2
-  pkgrel: 3
+  pkgver: 1.28.3
+  pkgrel: 1
   url: https://github.com/mate-desktop/mate-desktop
   arch:
     - x86_64
@@ -32,9 +32,9 @@ pkgbase:
     - libxrandr
     - startup-notification
   source:
-    - git+https://github.com/mate-desktop/mate-desktop.git#tag=v1.28.2
+    - git+https://github.com/mate-desktop/mate-desktop.git#tag=v1.28.3
   b2sums:
-    - 6a333d1a6f671c5a1cc262d04db38fc7c9b4c86529c7c6e831e7eaf41bff470b7543e3a2905080de226e76810378d0c7e0510920f3280258aa19a7f6e94f1723
+    - e2b4fb31fa246ee4279a0e8442cf906a2c5c29d5a56281daf804daa4643fec929f517df4536a22b83def8486f672c05294971fe98d54ed78bf1d25631ae9c2dd
 pkgname:
   - name: mate-desktop
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
