@@ -1,0 +1,35 @@
+---
+version: 51.0.2-1
+pkgbase:
+  name: wasmtime
+  pkgdesc: Standalone JIT-style runtime for WebAssembly, using Cranelift
+  pkgver: 51.0.2
+  pkgrel: 1
+  url: https://github.com/bytecodealliance/wasmtime
+  arch:
+    - x86_64
+  license:
+    - Apache-2.0
+  makedepends:
+    - cargo
+    - cmake
+    - git
+  depends:
+    - glibc
+    - libgcc
+    - zstd
+  options:
+    - '!lto'
+  source:
+    - git+https://github.com/bytecodealliance/wasmtime#commit=v51.0.2
+    - git+https://github.com/WebAssembly/testsuite
+    - git+https://github.com/WebAssembly/component-model
+    - git+https://github.com/WebAssembly/wasi-testsuite
+  b2sums:
+    - a1b20395185c0a3997e706ad1203a38ca7540c12c032b0f7d517bf6120e6edb89b5edaee35d35af6eebf59d88f06b797ca042799b5c641e7462231cc92a9cfa5
+    - SKIP
+    - SKIP
+    - SKIP
+pkgname:
+  - name: wasmtime
+# generated with artixpkg 0.40.1-1-any
