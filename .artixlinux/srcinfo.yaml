@@ -1,0 +1,36 @@
+---
+version: 8.9-1
+pkgbase:
+  name: gcovr
+  pkgdesc: provides a utility for managing the use of the GNU gcov utility
+  pkgver: 8.9
+  pkgrel: 1
+  url: https://gcovr.com/
+  arch:
+    - any
+  license:
+    - BSD-3-Clause
+  checkdepends:
+    - python-pytest
+  makedepends:
+    - python-hatchling
+    - python-hatch-vcs
+    - python-hatch-fancy-pypi-readme
+    - python-build
+    - python-installer
+    - python-wheel
+    - git
+  depends:
+    - python
+    - python-jinja
+    - python-lxml
+    - gcc
+    - python-colorlog
+    - python-pygments
+  source:
+    - git+https://github.com/gcovr/gcovr.git#tag=8.9
+  sha256sums:
+    - 7241fcc092db40e4fa9bf8afa043b3659574ac6b782da45416095dc5883f3469
+pkgname:
+  - name: gcovr
+# generated with artixpkg 0.40.1-1-any
