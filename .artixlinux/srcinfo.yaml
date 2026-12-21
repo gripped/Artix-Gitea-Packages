@@ -1,9 +1,9 @@
 ---
-version: 1.15.0-1
+version: 1.15.2-1
 pkgbase:
   name: protontricks
   pkgdesc: Run Winetricks commands for Steam Play/Proton games among other common Wine features
-  pkgver: 1.15.0
+  pkgver: 1.15.2
   pkgrel: 1
   url: https://github.com/Matoking/protontricks
   arch:
@@ -28,9 +28,9 @@ pkgbase:
     - 'yad: GUI for game selection'
     - 'zenity: GUI for winetricks'
   source:
-    - git+https://github.com/Matoking/protontricks.git#tag=1.15.0
+    - git+https://github.com/Matoking/protontricks.git#tag=1.15.2
   b2sums:
-    - 54dc2c41eb17f41ec04a8c6ca7b0542ee10a6502a99a90c12ac597d58e58dd70f0e60300b909d74949e3a2b23232a8acb4127d8a19724aceced2b09cf7772e3a
+    - 4a8bdb65fc6fd11ebd023b9237fc2ba4063ad100d1fd9a67b43c10f40c989fc9bae654fea0de548fa8c648945fe2023d86693bfb5905e8ec74e976668ead6f05
 pkgname:
   - name: protontricks
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -4,7 +4,7 @@
 # Contributor: Konstantin Liberty <jon9097 at gmail dot com>
 
 pkgname=protontricks
-pkgver=1.15.0
+pkgver=1.15.2
 pkgrel=1
 pkgdesc="Run Winetricks commands for Steam Play/Proton games among other common Wine features"
 arch=('any')
@@ -30,7 +30,7 @@ optdepends=(
   'zenity: GUI for winetricks'
 )
 source=("git+$url.git#tag=$pkgver")
-b2sums=('54dc2c41eb17f41ec04a8c6ca7b0542ee10a6502a99a90c12ac597d58e58dd70f0e60300b909d74949e3a2b23232a8acb4127d8a19724aceced2b09cf7772e3a')
+b2sums=('4a8bdb65fc6fd11ebd023b9237fc2ba4063ad100d1fd9a67b43c10f40c989fc9bae654fea0de548fa8c648945fe2023d86693bfb5905e8ec74e976668ead6f05')
 
 build() {
   cd $pkgname
