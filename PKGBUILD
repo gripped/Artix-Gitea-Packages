@@ -18,11 +18,10 @@ b2sums=('0dc481edfa788768386d0663d3064f37fdae3c4a642e77038c55fa0c57e48243bb1dad3
 
 build () {
 	artix-meson "${pkgname}-${pkgver}" build \
-		-Denable_filters=true \
-		-Denable_focus_request=true \
-		-Denable_pixdecor=true \
-		-Denable_wayfire_shadows=true \
-		-Denable_windecor=true \
+		-Dfilters=true \
+		-Dfocus_request=true \
+		-Dpixdecor=true \
+		-Dwayfire_shadows=true \
 		--auto-features=disabled
 	meson compile -C build
 }
