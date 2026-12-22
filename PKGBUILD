@@ -6,7 +6,7 @@
 pkgname=android-tools
 pkgver=37.0.1
 _tag="${pkgver/.p/p}"
-pkgrel=2
+pkgrel=3
 pkgdesc='Android platform tools'
 arch=(x86_64)
 url='https://developer.android.com/tools'
