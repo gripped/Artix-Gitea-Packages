@@ -1,9 +1,9 @@
 ---
-version: 12.20.1-1
+version: 12.20.2-1
 pkgbase:
   name: python-pyqt5-sip
   pkgdesc: The sip module support for PyQt5
-  pkgver: 12.20.1
+  pkgver: 12.20.2
   pkgrel: 1
   url: https://riverbankcomputing.com/software/pyqt/intro
   arch:
@@ -19,9 +19,9 @@ pkgbase:
     - glibc
     - python
   source:
-    - https://pypi.python.org/packages/source/P/PyQt5-sip/pyqt5_sip-12.20.1.tar.gz
+    - https://pypi.python.org/packages/source/P/PyQt5-sip/pyqt5_sip-12.20.2.tar.gz
   sha256sums:
-    - b94f0c7cf8f6335adb90aab1981756c94e1250854dbcc209271ba8c058c4ddbb
+    - c62db22bf7ef3a82e196f01276e103523128b3ebbd5c8240811cb4bc4d609aee
 pkgname:
   - name: python-pyqt5-sip
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
