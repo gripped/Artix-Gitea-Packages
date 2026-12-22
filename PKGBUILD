@@ -2,7 +2,7 @@
 # Contributor: Zhuoyun Wei <wzyboy@wzyboy.org>
 
 pkgname=lib32-libnghttp2
-pkgver=1.71.0
+pkgver=1.72.0
 pkgrel=1
 pkgdesc='Framing layer of HTTP/2 is implemented as a reusable C library (32-bit)'
 arch=('x86_64')
@@ -16,7 +16,7 @@ source=("git+https://github.com/nghttp2/nghttp2.git?signed#tag=v${pkgver}"
         'git+https://github.com/ngtcp2/munit.git'
         'git+https://github.com/mruby/mruby.git'
         'git+https://github.com/tatsuhiro-t/neverbleed.git')
-sha512sums=('7c8a4b995a7266f6157b5a4b26313bc8bb1b4a139b040bd378cb8a15aae0372156a9fe35f102bf85807a1ea28d2578bf1ed0e07323735525c45174e2b91dc28f'
+sha512sums=('6356ca4b1b1c22af21dd290ddddce52ccbdef8c3ff1ac3827c64cc8ad5ae03c05df886732a6c1445b90d407ea7063bc246ea00ebf5d5a0c370e36ba89e6bf1e2'
             'SKIP'
             'SKIP'
             'SKIP')
