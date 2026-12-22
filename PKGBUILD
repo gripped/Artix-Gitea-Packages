@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-filelock
-pkgver=4.2.12
+pkgver=4.3.1
 pkgrel=1
 pkgdesc="A platform-independent file lock"
 arch=('any')
@@ -28,15 +28,19 @@ checkdepends=(
   'python-virtualenv'
 )
 source=("git+$url.git#tag=$pkgver")
-b2sums=('2eb02414eaa664b26eb2d10994874af1fc44322be19d714c8cd60cdb83878e9cabd92dacab5a62411e231d0053d666aa780507987a1fa30e1e723e0907e7e913')
+b2sums=('fa5af2cf96c8af3743604c57328e918ebfebddd32aaa88d5e5a71b3c75315d4a712c5a13dd3537f99a25394c0799e00540dea8f732a5df3bfec4f64dc6d3a7bc')
 
 prepare() {
   cd ${pkgname#python-}
 
   # Skip the Windows-only cleanup test on non-Windows platforms.
-  sed -i \
-    '/^def test_soft_windows_unlink_gives_up_after_every_attempt_is_denied/i @_WINDOWS_ONLY' \
-    tests/test_soft_stale.py
+  sed -i '/^def test_soft_windows_unlink_gives_up_after_every_attempt_is_denied(/i @pytest.mark.skipif(sys.platform != "win32", reason="windows-only")' \
+    tests/soft/exclusive/test_publication_cleanup.py
+
+  # Chroot procfs can withhold boot_id, making this start-token case fall back to a /proc scan.
+  # https://github.com/tox-dev/filelock/pull/1063
+  sed -i 's/pytest.param(1 << 64, 0, id="another-boot")/pytest.param(1 << 64, int(not filelock._identity._process._BOOT_ID), id="another-boot")/' \
+    tests/identity/test_process.py
 }
 
 build() {
