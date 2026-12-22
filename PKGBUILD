@@ -1,7 +1,7 @@
 # Maintainer: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=sip
-pkgver=6.17.4
+pkgver=6.17.5
 pkgrel=1
 arch=(any)
 pkgdesc='A tool that makes it easy to create Python bindings for C and C++ libraries'
@@ -16,7 +16,7 @@ makedepends=(git
              python-setuptools-scm
              python-wheel)
 source=(git+https://github.com/Python-SIP/sip#tag=$pkgver)
-sha256sums=('471e57b317a12ebdfd02bfa3b3cb279a6bc220c2063239fe0442c50fbe730bdc')
+sha256sums=('e6ab2907aa1b6b359f3e03e6c9d0097cd57a72cce8a6735166a718486d984816')
 
 build() {
   cd $pkgname
