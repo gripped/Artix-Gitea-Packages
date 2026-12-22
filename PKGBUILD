@@ -1,7 +1,7 @@
 # Maintainer: Pierre Schmitz <pierre@archlinux.de>
 
 pkgname=run-parts
-pkgver=5.24
+pkgver=5.25
 pkgrel=1
 pkgdesc='run scripts or programs in a directory'
 arch=('x86_64')
@@ -12,7 +12,7 @@ makedepends=('git' 'po4a')
 validpgpkeys=('B3131A451DBFDF7CA05B4197054BBB9F7D806442'  # Niels Thykier <niels@thykier.net>
               'FA26CA784BE188927F22B99F6570EA01146F7354') # Ileana Dumitrescu <ileanadumi95@protonmail.com>
 source=("git+https://salsa.debian.org/debian/debianutils.git?signed#tag=debian/${pkgver}")
-sha256sums=('7f335ea46bc5ff795944cb687ca04926cb4d36313c0dcd96317ca65d799e0002')
+sha256sums=('f5bed6455670ff353071688b533ebc3a78ba5585a63d0563fc690eac742b3baa')
 
 prepare() {
   cd 'debianutils/'
