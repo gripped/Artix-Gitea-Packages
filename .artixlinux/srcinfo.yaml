@@ -1,15 +1,15 @@
 ---
-version: 1.1.4-13
+version: 1.1.4-14
 pkgbase:
   name: facile
   pkgdesc: A Functional Constraint Library
   pkgver: 1.1.4
-  pkgrel: 13
+  pkgrel: 14
   url: http://www.recherche.enac.fr/opti/facile/
   arch:
     - x86_64
   license:
-    - LGPL
+    - LGPL-2.1-or-later
   makedepends:
     - ocaml-compiler-libs
   depends:
@@ -22,4 +22,4 @@ pkgbase:
     - 57d511db86373dd7ef3732fa09c7d6f24c03105873e1c01392f98b0212993a80
 pkgname:
   - name: facile
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

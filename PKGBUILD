@@ -3,11 +3,11 @@
 
 pkgname=facile
 pkgver=1.1.4
-pkgrel=13
+pkgrel=14
 pkgdesc="A Functional Constraint Library"
 arch=(x86_64)
 url="http://www.recherche.enac.fr/opti/facile/"
-license=("LGPL")
+license=("LGPL-2.1-or-later")
 depends=('ocaml')
 makedepends=('ocaml-compiler-libs')
 source=(https://github.com/Emmanuel-PLF/facile/archive/$pkgver/$pkgname-$pkgver.tar.gz ocaml5.patch)
