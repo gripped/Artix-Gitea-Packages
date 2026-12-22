@@ -1,9 +1,9 @@
 ---
-version: 9.7.4_4-3
+version: 9.7.4_4-4
 pkgbase:
   name: percona-server
   pkgver: 9.7.4_4
-  pkgrel: 3
+  pkgrel: 4
   url: https://www.percona.com/software/mysql-database/percona-server
   arch:
     - x86_64
