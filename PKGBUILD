@@ -5,7 +5,7 @@
 pkgbase=efl
 pkgname=('efl' 'efl-docs')
 pkgver=1.29.0
-pkgrel=3
+pkgrel=4
 pkgdesc="Enlightenment Foundation Libraries"
 arch=('x86_64')
 url="https://www.enlightenment.org"
@@ -15,7 +15,7 @@ depends=('curl' 'dbus' 'fontconfig' 'freetype2' 'fribidi' 'giflib' 'glib2' 'gstr
          'libjpeg-turbo' 'libpng' 'libpulse' 'libpipewire' 'libsndfile' 'libtiff' 'libunwind' 'libwebp' 'libx11'
          'libxcb' 'libxcomposite' 'libxcursor' 'libxdamage' 'libxext' 'libxfixes' 'libxi'
          'libxinerama' 'libxkbcommon' 'libxkbcommon-x11' 'libxrandr' 'libxrender' 'libxss'
-         'libxtst' 'libxpresent' 'lua52' 'mailcap' 'mesa' 'openjpeg2' 'openssl' 'shared-mime-info' 'libelogind'
+         'libxtst' 'libxpresent' 'lua52' 'mailcap' 'mesa' 'openjpeg2' 'openssl' 'shared-mime-info' 'systemd-libs'
          'ttf-font' 'util-linux-libs' 'wayland' 'zlib' 'libjxl' 'libheif' 'libavif')
 optdepends=('gst-plugins-base: Video and thumbnail codecs'
             'gst-plugins-good: Video and thumbnail codecs'
@@ -31,8 +31,18 @@ optdepends=('gst-plugins-base: Video and thumbnail codecs'
 makedepends=('doxygen' 'libraw' 'librsvg' 'libspectre' 'meson' 'ninja' 'poppler' 'python' 'scim'
              'texlive-basic' 'texlive-fontutils' 'wayland-protocols')
 options=('!emptydirs')
-source=(https://download.enlightenment.org/rel/libs/${pkgname}/$pkgname-$pkgver.tar.xz)
-sha256sums=('248bc76141f2b8b006ccba9e0bb2cb46cbcb1be4181a1cf2728187f778853654')
+source=(
+  https://download.enlightenment.org/rel/libs/${pkgname}/$pkgname-$pkgver.tar.xz
+  'scim-1.5.patch'
+)
+sha256sums=('248bc76141f2b8b006ccba9e0bb2cb46cbcb1be4181a1cf2728187f778853654'
+            'b842ead74cfae5b83d36942359cd7efd7155a83f75bea190536581e6fd95c831')
+
+prepare() {
+  cd "${srcdir}/${pkgname}-${pkgver}"
+  # SCIM 1.5 removed PanelClient::open_connection's display argument.
+  patch -Np1 -i "${srcdir}/scim-1.5.patch"
+}
 
 
 
@@ -46,8 +56,10 @@ build() {
   fi
   mkdir -p build
 
+  # SCIM 1.5 headers require C++17.
   meson --prefix=/usr \
     -Dc_std=gnu99 \
+    -Dcpp_std=c++17 \
     -Dfb=true \
     -Ddrm=true \
     -Ddocs=true \
