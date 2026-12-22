@@ -3,7 +3,7 @@
 
 pkgname=python-xapp
 _pkgname=python3-xapp
-pkgver=3.0.6
+pkgver=3.0.7
 pkgrel=1
 pkgdesc='Python Xapp Library'
 arch=(any)
@@ -23,7 +23,7 @@ makedepends=(
   meson
 )
 source=("git+https://github.com/linuxmint/python3-xapp.git#tag=$pkgver")
-b2sums=('d4746cf088bebd2cda6f8a7fcb47c81efa6a945f707fac0b39c3bc808f589d297c1b016074ba14c1664a106911baf256eea8c4ddebd83fd277b5cfafae7d8bf5')
+b2sums=('c5b0efafab90056d0e4d1f0f4e7f1cdf648493a84b5d87e669bef23bf5766f2cd3100b616bbb43a7d2915e68e8b6556604d39cb3b0d6769a212e8644577afafb')
 
 build(){
   artix-meson $_pkgname build
