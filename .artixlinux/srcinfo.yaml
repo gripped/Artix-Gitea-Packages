@@ -1,10 +1,10 @@
 ---
-version: 4.3.1-2
+version: 4.3.2-1
 pkgbase:
   name: tellico
   pkgdesc: A collection manager for KDE
-  pkgver: 4.3.1
-  pkgrel: 2
+  pkgver: 4.3.2
+  pkgrel: 1
   url: https://tellico-project.org/
   changelog: tellico.changelog
   arch:
@@ -36,9 +36,9 @@ pkgbase:
     - qt6-charts
     - qt6-webengine
   source:
-    - https://tellico-project.org/files/tellico-4.3.1.tar.xz
+    - https://tellico-project.org/files/tellico-4.3.2.tar.xz
   sha256sums:
-    - f02cad1dbdc6d371d9e36356e43ffb088300d98cf4cbd5c5b82a9b56365ac0f6
+    - a0d5c3eb928a51c206977d48b43a9cd55619a425001651f6314f98e130f42660
 pkgname:
   - name: tellico
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
