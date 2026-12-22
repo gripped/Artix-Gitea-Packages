@@ -73,9 +73,15 @@ pkgbase:
     - 'gpsbabel: GPS Tools plugin'
   source:
     - https://qgis.org/downloads/qgis-4.4.1.tar.bz2
+    - 3aba6ac55b9aa84bfe38f792e452b19a868e034f.patch
+    - 68e0ad8fb5fa724e6699915c006c961812d946bf.patch
+    - 331064f2df3e7726765b04241ba8cb52bba3dc80.patch
     - pyqt-6.12.patch
   sha256sums:
     - 78b2b8194bfbd7f267a77d4ab6f3887ffbc767d433a5a854ac67ce706085dd03
+    - 76bb2618ad3e78f16668a98e85f256c19925f3eb6033ee3e9de1c7c1b8809487
+    - befa689c3f18cd156b67e148ff573ba499983a15cf407a601f429f53045d3f0e
+    - 478e5042691acd03dfebfdb3aba1f41f18b6e1177f3de6864acf32515c4fca49
     - 24ff5aebde9d277612d9a79fb727dfe91eb2fac2fb054c80553ccd23b8f35696
 pkgname:
   - name: qgis

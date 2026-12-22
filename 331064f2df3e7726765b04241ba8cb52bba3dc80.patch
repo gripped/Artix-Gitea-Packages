@@ -1,0 +1,22 @@
+From 331064f2df3e7726765b04241ba8cb52bba3dc80 Mon Sep 17 00:00:00 2001
+From: Nyall Dawson <nyall.dawson@gmail.com>
+Date: Sat, 19 Dec 2026 08:30:27 +1000
+Subject: [PATCH] Use compiled Qt version in PyQt6 version check
+
+---
+ python/CMakeLists.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/python/CMakeLists.txt b/python/CMakeLists.txt
+index 1faec58d51c6..98ca87e78418 100644
+--- a/python/CMakeLists.txt
++++ b/python/CMakeLists.txt
+@@ -166,7 +166,7 @@ return sipGetState(sipTransferObj);
+ endif()
+ 
+ # build fails with PyQt6 >= 6.12.0 because of the duplicated mapped type
+-if(${PYQT_VERSION_STR} VERSION_GREATER_EQUAL 6.12.0)
++if(${PYQT6_QT_VERSION_STR} VERSION_GREATER_EQUAL 6.12.0)
+   set(SIP_DISABLE_FEATURES ${SIP_DISABLE_FEATURES} SIP_NEEDS_CONVERSION_QMAP_INT_INT)
+ endif()
+ 

@@ -1,0 +1,30 @@
+From 68e0ad8fb5fa724e6699915c006c961812d946bf Mon Sep 17 00:00:00 2001
+From: Nyall Dawson <nyall.dawson@gmail.com>
+Date: Fri, 18 Dec 2026 07:50:24 +1000
+Subject: [PATCH] Store PYQT6_QT_VERSION_STR
+
+---
+ cmake/FindPyQt6.cmake | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/cmake/FindPyQt6.cmake b/cmake/FindPyQt6.cmake
+index e80c7cb6c32a..fa616589cfb3 100644
+--- a/cmake/FindPyQt6.cmake
++++ b/cmake/FindPyQt6.cmake
+@@ -12,6 +12,7 @@
+ # This file defines the following variables:
+ #
+ # PYQT6_VERSION_STR - The version of PyQt6 as a human readable string.
++# PYQT6_QT_VERSION_STR - The version of Qt6 the PyQt6 bindings were compiled against.
+ #
+ # PYQT6_SIP_DIR - The directory holding the PyQt6 .sip files.
+ #
+@@ -45,6 +46,8 @@ ELSE(EXISTS PYQT6_VERSION_STR)
+     SET(PYQT6_FOUND TRUE)
+   ENDIF(PYQT6_VERSION_STR)
+ 
++  EXECUTE_PROCESS(COMMAND ${Python_EXECUTABLE} -c "from PyQt6 import QtCore; print(QtCore.QT_VERSION_STR, end='')"  OUTPUT_VARIABLE PYQT6_QT_VERSION_STR)
++
+   IF(PYQT6_FOUND)
+     IF(NOT PyQt6_FIND_QUIETLY)
+       MESSAGE(STATUS "Found PyQt6 version: ${PYQT6_VERSION_STR}")
