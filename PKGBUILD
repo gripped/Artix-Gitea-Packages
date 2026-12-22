@@ -6,7 +6,7 @@ pkgname=(
   maturin
   python-maturin
 )
-pkgver=1.16.0
+pkgver=1.17.0
 pkgrel=1
 pkgdesc="Build and publish crates with pyo3, rust-cpython and cffi bindings"
 url="https://github.com/PyO3/maturin"
@@ -34,14 +34,11 @@ checkdepends=(
 # https://github.com/briansmith/ring/issues/1444
 options=(!lto)
 source=("git+$url.git#tag=v$pkgver")
-sha512sums=('9be8106b247d20d8dcfec92550fbf5f20220dd35fba80f88b2ad813c54c8421ef059e2665dbf67224713f919d43373b8daded5c4085fefb62a54e05e09a8e139')
-b2sums=('c2362f0bb0655fa2aa4673c39ab869a1b23098db143f75450c791b0e8b89219224b8f278398d1c62cac02725d3109dd8377717d1fbc54f0d6c7891e7b0a27000')
+sha512sums=('6881bc7fe085b8290df276e261c00694c57428b34d27f65760744920e841ac9e1dece002570e93df2d462bf5cb5f86a915b1a97d0cb9d1fa026641154eb96ecd')
+b2sums=('2228e319d9880fb55d5788b84a3abd2cfce9dbcb98347217e9f87ff5b2d91d06dcab633ff3550529054e59109bcbe5194b195d52570d1acdc6b19012988dee34')
 
 prepare() {
   cd $pkgbase
-  # Fix test failure in pep517::pep517_{default,editable}_profile
-  # https://github.com/PyO3/maturin/pull/3364
-  git cherry-pick -n 6af4a49a1ee83f6dd5e7459892b0e8aadfd21437
   cargo fetch --locked --target host-tuple
 }
 
@@ -56,6 +53,7 @@ check() {
   local cargo_skip_args=(
     # Requires wasm32-wasip1 target
     --skip=integration_wasm_hello_world
+    --skip=integration_wasm_host_only_dependency
     # Relies on downloading the internet: https://github.com/PyO3/maturin/issues/3239
     --skip=integration_cases
   )

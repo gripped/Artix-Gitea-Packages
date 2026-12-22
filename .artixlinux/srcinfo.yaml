@@ -1,9 +1,9 @@
 ---
-version: 1.16.0-1
+version: 1.17.0-1
 pkgbase:
   name: maturin
   pkgdesc: Build and publish crates with pyo3, rust-cpython and cffi bindings
-  pkgver: 1.16.0
+  pkgver: 1.17.0
   pkgrel: 1
   url: https://github.com/PyO3/maturin
   arch:
@@ -29,11 +29,11 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - git+https://github.com/PyO3/maturin.git#tag=v1.16.0
+    - git+https://github.com/PyO3/maturin.git#tag=v1.17.0
   sha512sums:
-    - 9be8106b247d20d8dcfec92550fbf5f20220dd35fba80f88b2ad813c54c8421ef059e2665dbf67224713f919d43373b8daded5c4085fefb62a54e05e09a8e139
+    - 6881bc7fe085b8290df276e261c00694c57428b34d27f65760744920e841ac9e1dece002570e93df2d462bf5cb5f86a915b1a97d0cb9d1fa026641154eb96ecd
   b2sums:
-    - c2362f0bb0655fa2aa4673c39ab869a1b23098db143f75450c791b0e8b89219224b8f278398d1c62cac02725d3109dd8377717d1fbc54f0d6c7891e7b0a27000
+    - 2228e319d9880fb55d5788b84a3abd2cfce9dbcb98347217e9f87ff5b2d91d06dcab633ff3550529054e59109bcbe5194b195d52570d1acdc6b19012988dee34
 pkgname:
   - name: maturin
     depends:
@@ -46,6 +46,6 @@ pkgname:
     groups:
       - python-build-backend
     depends:
-      - maturin=1.16.0
+      - maturin=1.17.0
       - python
 # generated with artixpkg 0.40.1-1-any
