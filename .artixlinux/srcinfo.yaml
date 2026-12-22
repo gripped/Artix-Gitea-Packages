@@ -1,10 +1,10 @@
 ---
-version: 6.12.1-2.1
+version: 6.12.2-1
 pkgbase:
   name: pyqt6
   pkgdesc: A set of Python bindings for the Qt6 toolkit
-  pkgver: 6.12.1
-  pkgrel: 2.1
+  pkgver: 6.12.2
+  pkgrel: 1
   url: https://riverbankcomputing.com/software/pyqt/intro
   arch:
     - x86_64
@@ -58,9 +58,9 @@ pkgbase:
   provides:
     - qt6-python-bindings
   source:
-    - https://pypi.python.org/packages/source/P/PyQt6/pyqt6-6.12.1.tar.gz
+    - https://pypi.python.org/packages/source/P/PyQt6/pyqt6-6.12.2.tar.gz
   sha256sums:
-    - 17bb18b3ae953ab54b23026291ecea2579b028597b56c281a752c8ed66dd1a58
+    - 204397b3bdb604f675f196701136891aad757484945b76a69d6545819d07c903
 pkgname:
   - name: python-pyqt6
 # generated with artixpkg 0.40.1-1-any
