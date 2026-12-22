@@ -1,9 +1,9 @@
 ---
-version: 2.41.0-1
+version: 2.42.0-1
 pkgbase:
   name: python-fakeredis
   pkgdesc: Fake implementation of redis API (redis-py) for testing purposes
-  pkgver: 2.41.0
+  pkgver: 2.42.0
   pkgrel: 1
   url: https://github.com/dsoftwareinc/fakeredis-py
   arch:
@@ -29,9 +29,9 @@ pkgbase:
     - 'python-packaging: for aioredis support'
     - 'python-lupa: for lua scripting support'
   source:
-    - https://files.pythonhosted.org/packages/source/f/fakeredis/fakeredis-2.41.0.tar.gz
+    - https://files.pythonhosted.org/packages/source/f/fakeredis/fakeredis-2.42.0.tar.gz
   sha256sums:
-    - a10d97197e6c6e9e98affc10abba9fb0efa9bc5671bbc425dca7f47063c2c577
+    - d61574efa23a72cd8e67c1c15a36fea793d379f33d31c7dc1c027f4b977582fa
 pkgname:
   - name: python-fakeredis
 # generated with artixpkg 0.40.1-1-any
