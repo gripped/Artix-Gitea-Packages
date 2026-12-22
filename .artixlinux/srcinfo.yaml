@@ -1,10 +1,10 @@
 ---
-version: 6.12.1-1
+version: 6.12.1-1.1
 pkgbase:
   name: qt6-translations
   pkgdesc: A cross-platform application and UI framework (Translations)
   pkgver: 6.12.1
-  pkgrel: 1
+  pkgrel: 1.1
   url: https://www.qt.io
   arch:
     - any
