@@ -1,10 +1,10 @@
 ---
-version: 4.20.1-2
+version: 4.20.2-1
 pkgbase:
   name: catfish
   pkgdesc: Versatile file searching tool
-  pkgver: 4.20.1
-  pkgrel: 2
+  pkgver: 4.20.2
+  pkgrel: 1
   url: https://docs.xfce.org/apps/catfish/start
   arch:
     - any
@@ -26,9 +26,9 @@ pkgbase:
     - 'plocate: search in locate index'
     - 'zeitgeist: search in zeitgeist index'
   source:
-    - git+https://gitlab.xfce.org/apps/catfish.git#tag=catfish-4.20.1
+    - git+https://gitlab.xfce.org/apps/catfish.git#tag=catfish-4.20.2
   sha256sums:
-    - 265ca6b2c4494b74bb41a2d642860d7f15982171e87a18978f7b2173763fc39d
+    - 940b58771283618660290dab215b21bb75582f761400677351915cffb85893ae
 pkgname:
   - name: catfish
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
