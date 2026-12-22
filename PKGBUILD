@@ -3,7 +3,7 @@
 
 _pkgname=html5-parser
 pkgname=python-html5-parser
-pkgver=0.5.0
+pkgver=0.5.1
 pkgrel=1
 pkgdesc="Fast C based HTML 5 parsing for python"
 arch=('x86_64')
@@ -14,8 +14,8 @@ makedepends=('python-setuptools' 'python-build' 'python-installer' 'python-wheel
 checkdepends=('python-beautifulsoup4')
 optdepends=('python-beautifulsoup4: to use the soup treebuilder')
 source=("git+${url}#tag=v${pkgver}?signed")
-sha256sums=('0a3b6bbfc1855554277e4a686687d7fe609043a23a6b05caf8285029da341e3a')
-b2sums=('56a6c23558e318a8a0926a8eefa7f58f0ddd4aefae376a03b5f9e42c10fa2472c6895897becb090564b215e9715ebdb710be06c445490cf00725adb28ac69aad')
+sha256sums=('3477c9eed8d217b6a5e4a5d14e4073e14ea09f86b052df51859a8be6073573df')
+b2sums=('951bb8aee49d0e90ddad78e90366262baa22aa65711d1dbcb42d49c1aadab207f01d27b3e5c5c69226dd00cec87bdb5716547c4fcb8058a3a7a1afd3b908bf58')
 validpgpkeys=('3CE1780F78DD88DF45194FD706BC317B515ACE7C') # Kovid Goyal (New longer key) <kovid@kovidgoyal.net>
 
 build() {
