@@ -1,10 +1,10 @@
 ---
-version: 2.1.22-1
+version: 2.1.22-2
 pkgbase:
   name: dnscrypt-proxy
   pkgdesc: A flexible DNS proxy, with support for encrypted DNS protocols
   pkgver: 2.1.22
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/DNSCrypt/dnscrypt-proxy
   arch:
     - x86_64

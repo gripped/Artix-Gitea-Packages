@@ -49,9 +49,9 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
-    version: 2.1.22-1
+    version: 2.1.22-2
     packages:
-      - dnscrypt-proxy-2.1.22-1-x86_64.pkg.tar.zst
+      - dnscrypt-proxy-2.1.22-2-x86_64.pkg.tar.zst
     debug: []
   galaxy:
     version: 2.1.21-1
