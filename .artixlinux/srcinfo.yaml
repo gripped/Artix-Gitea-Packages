@@ -1,0 +1,32 @@
+---
+version: 6.12.1-1
+pkgbase:
+  name: qt6-tasktree
+  pkgdesc: A generic framework for automatic management of asynchronous tasks
+  pkgver: 6.12.1
+  pkgrel: 1
+  url: https://www.qt.io
+  arch:
+    - x86_64
+  groups:
+    - qt6
+  license:
+    - GPL-3.0-only
+    - LGPL-3.0-only
+    - LicenseRef-Qt-Commercial
+    - Qt-GPL-exception-1.0
+  makedepends:
+    - cmake
+    - git
+    - ninja
+  depends:
+    - glibc
+    - libstdc++
+    - qt6-base
+  source:
+    - git+https://code.qt.io/qt/qttasktree#tag=v6.12.1
+  sha256sums:
+    - 553261d0ac9622f89d20b0855f06e5f25398d7949f0d29bf3508ee1b8679bfe2
+pkgname:
+  - name: qt6-tasktree
+# generated with artixpkg 0.40.1-1-any
