@@ -4,7 +4,7 @@
 # Contributor: Simon Legner <Simon.Legner@gmail.com>
 
 pkgname=bazel
-pkgver=9.3.3
+pkgver=9.4.0
 pkgrel=1
 pkgdesc='Correct, reproducible, and fast builds for everyone'
 arch=('x86_64')
@@ -16,7 +16,7 @@ options=('!debug' '!strip')
 source=(
   "https://github.com/bazelbuild/bazel/releases/download/${pkgver}/bazel-${pkgver}-dist.zip"{,.sig}
 )
-b2sums=('7e9b1ce5dc76475d3b397289eee611b2f6f2c0bdb0c8fdcbc61518188ec660065fe199c67eaa034f359b9244e45304c6f28187ace4fe0e6e86821428689b876b'
+b2sums=('07d1cfc4b5004d065b48080d01edcfd77c6f7dd7d924163c2aeb063233fb434f0e4ed9a8b4760d6ff4643d330cd2a00a2c3f01e3b5827439e552d8abae3a642e'
         'SKIP')
 validpgpkeys=('71A1D0EFCFEB6281FD0437C93D5919B448457EE0')
 

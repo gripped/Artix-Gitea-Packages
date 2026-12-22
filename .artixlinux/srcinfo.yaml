@@ -1,9 +1,9 @@
 ---
-version: 9.3.3-1
+version: 9.4.0-1
 pkgbase:
   name: bazel
   pkgdesc: Correct, reproducible, and fast builds for everyone
-  pkgver: 9.3.3
+  pkgver: 9.4.0
   pkgrel: 1
   url: https://bazel.build/
   arch:
@@ -24,12 +24,12 @@ pkgbase:
     - '!debug'
     - '!strip'
   source:
-    - https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-dist.zip
-    - https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-dist.zip.sig
+    - https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-dist.zip
+    - https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-dist.zip.sig
   validpgpkeys:
     - 71A1D0EFCFEB6281FD0437C93D5919B448457EE0
   b2sums:
-    - 7e9b1ce5dc76475d3b397289eee611b2f6f2c0bdb0c8fdcbc61518188ec660065fe199c67eaa034f359b9244e45304c6f28187ace4fe0e6e86821428689b876b
+    - 07d1cfc4b5004d065b48080d01edcfd77c6f7dd7d924163c2aeb063233fb434f0e4ed9a8b4760d6ff4643d330cd2a00a2c3f01e3b5827439e552d8abae3a642e
     - SKIP
 pkgname:
   - name: bazel
