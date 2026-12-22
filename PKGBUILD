@@ -1,7 +1,7 @@
 # Maintainer: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=pyqt-builder
-pkgver=1.21.0
+pkgver=1.22.0
 pkgrel=1
 pkgdesc='The PEP 517 compliant PyQt build system'
 arch=(any)
@@ -16,7 +16,7 @@ makedepends=(git
              python-setuptools-scm
              python-wheel)
 source=(git+https://github.com/Python-PyQt/PyQt-builder#tag=$pkgver)
-sha256sums=('dc7313df539136631ce7bf96394e9a75e1c1016f0ccb8d7c922d3baf8c079b07')
+sha256sums=('28800f0bda2cc21b08fac90ebc6334ae720d1311a4573ca22184822ff769b71d')
 
 build() {
   cd PyQt-builder

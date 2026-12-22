@@ -1,9 +1,9 @@
 ---
-version: 1.21.0-1
+version: 1.22.0-1
 pkgbase:
   name: pyqt-builder
   pkgdesc: The PEP 517 compliant PyQt build system
-  pkgver: 1.21.0
+  pkgver: 1.22.0
   pkgrel: 1
   url: https://pypi.org/project/PyQt-builder/
   arch:
@@ -21,9 +21,9 @@ pkgbase:
     - python-packaging
     - sip
   source:
-    - git+https://github.com/Python-PyQt/PyQt-builder#tag=1.21.0
+    - git+https://github.com/Python-PyQt/PyQt-builder#tag=1.22.0
   sha256sums:
-    - dc7313df539136631ce7bf96394e9a75e1c1016f0ccb8d7c922d3baf8c079b07
+    - 28800f0bda2cc21b08fac90ebc6334ae720d1311a4573ca22184822ff769b71d
 pkgname:
   - name: pyqt-builder
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
