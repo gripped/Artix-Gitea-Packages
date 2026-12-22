@@ -1,9 +1,9 @@
 ---
-version: 0.9.12-1
+version: 0.9.13-1
 pkgbase:
   name: python-vobject
   pkgdesc: Module for parsing and generating vCard and vCalendar files
-  pkgver: 0.9.12
+  pkgver: 0.9.13
   pkgrel: 1
   url: http://py-vobject.github.io
   arch:
@@ -22,10 +22,10 @@ pkgbase:
     - python-pytz
     - python-tzdata
   source:
-    - git+https://github.com/py-vobject/vobject.git#tag=v0.9.12
+    - git+https://github.com/py-vobject/vobject.git#tag=v0.9.13
     - 0001-remove-six.patch
   b2sums:
-    - 10902ba53a6f9dc11c38e3432d03c021a5cd55f5c810470bb974f3eaa6bfd5eaf3197548cd6d7532d6117e0c59ddb240346ede7cba1336993390a5df78448300
+    - 7decb3d12d7f5cce72bdace5cf592e7a024fc096ae8bfaf991becd28605bfb10b97024c828099a221a76e4c60cffbd305acc07259d4d4f446473fb27697a99d6
     - 9cef0f58132a790d103b141a5568d2161553c7f3a4523aec01524d2c941967f84c5c873f5defad09ff30e440a7aa0da917d4bb02ed50b5dbb2ef29703b56be82
 pkgname:
   - name: python-vobject
