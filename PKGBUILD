@@ -2,7 +2,7 @@
 # Contributor: Dario Ostuni <dario.ostuni@gmail.com>
 
 pkgname=wasmtime
-pkgver=51.0.2
+pkgver=52.0.0
 pkgrel=1
 pkgdesc='Standalone JIT-style runtime for WebAssembly, using Cranelift'
 arch=('x86_64')
@@ -17,7 +17,7 @@ source=(
   git+https://github.com/WebAssembly/component-model
   git+https://github.com/WebAssembly/wasi-testsuite
 )
-b2sums=('a1b20395185c0a3997e706ad1203a38ca7540c12c032b0f7d517bf6120e6edb89b5edaee35d35af6eebf59d88f06b797ca042799b5c641e7462231cc92a9cfa5'
+b2sums=('49fef7a43d42de20fcb8d006f02b265196e1b71120f5702ca43dedef0290c576084300e79d3ff92b9d509b919a819c3727e394916f3262352b1b5f6d666e9a34'
         'SKIP'
         'SKIP'
         'SKIP')
