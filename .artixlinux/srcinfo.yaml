@@ -1,9 +1,9 @@
 ---
-version: 1.8.7-1
+version: 1.8.8-1
 pkgbase:
   name: ruby-msgpack
   pkgdesc: MessagePack implementation for Ruby
-  pkgver: 1.8.7
+  pkgver: 1.8.8
   pkgrel: 1
   url: https://github.com/msgpack/msgpack-ruby
   arch:
@@ -24,11 +24,11 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - https://github.com/msgpack/msgpack-ruby/archive/v1.8.7/ruby-msgpack-v1.8.7.tar.gz
+    - https://github.com/msgpack/msgpack-ruby/archive/v1.8.8/ruby-msgpack-v1.8.8.tar.gz
   sha512sums:
-    - c9152b06536e202f608d5986317f536ff690890f82a098295e9e7acddea01aaf09bc9bf50338641251eed9e3f7264b2e760ddfa963f1569177a09f6bb7f14cb9
+    - 41af774002e73594766beb72d1e40158d5d20a5fbb93c67e0f4214146c9cc4eece51f518901bb9c777a7eb258b6f498fe2bda550b34ce33736b148a2c20bbc8f
   b2sums:
-    - 42e62287ad54239601407248f2bb2307ae1727977ba2bd740a9d4913dfa29658f145296b3baa825469e19719c6f955364892791955196a408ed3dd42a5bb706e
+    - fc453224d6408eeedfa99bfbe1ac7434166950854d6395cab4422a7c00cb3085e16dd43c52803b07ebd8df59e103f37f747ac453e8688d355c20e4180e0c6c91
 pkgname:
   - name: ruby-msgpack
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
