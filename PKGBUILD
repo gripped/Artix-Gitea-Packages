@@ -10,8 +10,8 @@
 # Contributor: Eric Forgeot < http://esclinux.tk >
 
 pkgname=qgis
-pkgver=4.4.0
-pkgrel=5
+pkgver=4.4.1
+pkgrel=1
 pkgdesc='Geographic Information System (GIS) that supports vector, raster & database formats'
 arch=(x86_64)
 url='https://qgis.org/'
@@ -82,7 +82,7 @@ optdepends=(
 )
 source=("https://qgis.org/downloads/$pkgname-$pkgver.tar.bz2"
          pyqt-6.12.patch)
-sha256sums=('1080c2c27e90c77d149ed3fee4f7098847ce4ecb37aec599ed296cd549bda454'
+sha256sums=('78b2b8194bfbd7f267a77d4ab6f3887ffbc767d433a5a854ac67ce706085dd03'
             '24ff5aebde9d277612d9a79fb727dfe91eb2fac2fb054c80553ccd23b8f35696')
 
 prepare() {
