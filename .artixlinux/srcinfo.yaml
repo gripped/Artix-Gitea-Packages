@@ -1,0 +1,31 @@
+---
+version: 1.5.0-1
+pkgbase:
+  name: scim
+  pkgdesc: Input method user interface and development platform
+  pkgver: 1.5.0
+  pkgrel: 1
+  url: https://github.com/scim-im/scim
+  arch:
+    - x86_64
+  license:
+    - LGPL
+  makedepends:
+    - git
+  depends:
+    - gtk3
+    - gtk4
+    - libdbusmenu-glib
+    - libelf
+  backup:
+    - etc/scim/config
+    - etc/scim/global
+  source:
+    - git+https://github.com/scim-im/scim.git#tag=1.5.0
+    - fix-checkaddr-prototype.patch
+  sha512sums:
+    - 6635c34f5c9597f35d287825632de9b208183578288a128393ae4a4ac5f9873c5ca261b03cacd7264bb7ce5285969d99e26ebf51839cee32894979f479d0eed9
+    - 072b3f3e20602ba64608791a491acac4bd149f1451f8c931aab0269e6bb8d38907ecd2b4e2a1891ddd665480e232d259b680a2eefda4feb33706d3b1cfda82f3
+pkgname:
+  - name: scim
+# generated with artixpkg 0.40.1-1-any
