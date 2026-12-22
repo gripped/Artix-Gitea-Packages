@@ -3,13 +3,13 @@
 # Maintainer: Torsten Keßler <tpkessler@archlinux.org>
 
 pkgname=intel-graphics-compiler
-pkgver=2.43.9
+pkgver=2.44.5
 _llvmver=22.1.8
-_vciver=0.26.0
-_spirv_tools_commit=f80351511e9c4672e284842c7b124315c511078a
-_spirv_headers_commit=575b6512579ebde466ed3dfc04e413439d14d95d
-_spirv_llvm_commit=67b3fc338a3ce0ebce5d249cbc437e8b36ffdeaa
-_opencl_clang_commit=b953eceebb0abc6ea954a14545420e3f97540a77
+_vciver=0.27.0
+_spirv_tools_commit=ef96ed763b43b59b33b31b362f09a02b729fa1c9
+_spirv_headers_commit=5c6004e758e0c80185ef2cee93ae5c10fa342a5b
+_spirv_llvm_commit=f177d35c3acb035ed3a824e63a3ef423cebb12ea
+_opencl_clang_commit=8337eee7e82a930e729bd4d4c8948d0e78a75e3e
 pkgrel=1
 epoch=1
 pkgdesc='Intel Graphics Compiler for OpenCL'
@@ -42,12 +42,12 @@ source=("https://github.com/intel/intel-graphics-compiler/archive/v${pkgver}/${p
         "git+https://github.com/intel/opencl-clang.git#commit=${_opencl_clang_commit}"
         "git+https://github.com/llvm/llvm-project.git#tag=llvmorg-${_llvmver}"
         '010-intel-graphics-compiler-disable-werror.patch')
-sha256sums=('3fd7bd7f9d922637268c95ce449866f5bc6d1ae15c1853db9693da8c6e58e44d'
-            'b1e79824076f10dae0b02fe748bf2cae31ae991273d3ca881cd5665f8285fcbb'
-            '2032ae6248bc65994256faa36f5ed22750621ffe0d39b81c0d66bc0d0e0c7efc'
-            '104e1e45413cb4e4a0f513a067c33ea15cdac3e553634be346096c11111bd614'
-            '496b5e84549096e19cc33e99d13978a493b4bf7a3c3bfa19cf4a7ec17be70df5'
-            'cab1c3d13c417fd78017e4d5388a87c0f54c137aedf30861119a7f2a397f445c'
+sha256sums=('4f58cda9f0ad7ac7f2c91d4d19f063c87ec344da22ce38c4a6bc1fa8d2b1cb00'
+            'd09b9322b8e5e8e03721eefaf76d437785f977dd292ba5405e60e4da7e4b3a36'
+            'd69e5755b1b8e6b50bde7d13313f1ab308c11c3ee40f982ee16f1e69c6aebc08'
+            'a3e5d1f5dbefc057022d1c9c29315e887cb4c491dffb3ee850cbfaa3725ac9c1'
+            '7d47738f33a6ab6c68ab4cc02ce4a706178975dd5e01decc9307c1ec274a0c0c'
+            '5a24636d2ce6e4f7ed4aa9619e396107dee3a5b82c263b86959d21c520685d2a'
             '22acb48afcad5f242c5d3fb4da5686d6e0db60b9ac600eb23bb32dc4135ac596'
             '95a64ab12dd710643a6db0b801510e00f36e66e49658486a85f55004fd0b5b55')
 
@@ -101,8 +101,11 @@ package() {
     mv "${pkgdir}/usr/include"/opencl-c{,-base}.h "${pkgdir}/usr/include/igc"
     mv "${pkgdir}/usr/lib/igc${pkgver%%.*}/NOTICES.txt" "${pkgdir}/usr/share/licenses/${pkgname}"
     
-    # additional files for opencl-clang
-    install -D -m644 opencl-clang/opencl_clang.h -t "${pkgdir}/usr/include/cclang"
+    # additional files for opencl-clang (upstream installs the C++ interface
+    # header as include/opencl-clang/OpenCLClang.h and, for backward
+    # compatibility, as the cclang forwarding header opencl_clang.h)
+    install -D -m644 opencl-clang/interface/opencl-clang/OpenCLClang.h "${pkgdir}/usr/include/opencl-clang/OpenCLClang.h"
+    install -D -m644 opencl-clang/interface/opencl-clang/OpenCLClang.h "${pkgdir}/usr/include/cclang/opencl_clang.h"
     install -D -m644 opencl-clang/LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE-opencl-clang"
     ln -s "libopencl-clang.so.${_llvmver%.*}" "${pkgdir}/usr/lib/libopencl-clang.so"
 }
