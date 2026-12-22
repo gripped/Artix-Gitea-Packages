@@ -1,10 +1,10 @@
 ---
-version: 1.5.2-17
+version: 1.5.2-18
 pkgbase:
   name: protobuf-c
   pkgdesc: Protocol Buffers implementation in C
   pkgver: 1.5.2
-  pkgrel: 17
+  pkgrel: 18
   url: https://github.com/protobuf-c/protobuf-c
   arch:
     - x86_64
