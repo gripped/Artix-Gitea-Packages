@@ -6,12 +6,13 @@
 
 pkgname=python-fido2
 pkgver=2.3.0
-pkgrel=1
-pkgdesc='Library for FIDO 2.0, including communication with a device over USBA'
+pkgrel=2
+pkgdesc='Library for FIDO 2.0, including communication with a device over USB'
 url='https://github.com/Yubico/python-fido2'
 license=('custom:BSD-2-clause')
 arch=('any')
 depends=(
+    'publicsuffix-list'
     'python'
 )
 makedepends=(
@@ -47,4 +48,7 @@ package() {
   python -m installer --destdir="$pkgdir" dist/*.whl
 
   install -D -m0644 'COPYING' "${pkgdir}/usr/share/licenses/${pkgname}/COPYING"
+
+  local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
+  ln -vsf /usr/share/publicsuffix/public_suffix_list.dat "${pkgdir}${site_packages}/fido2/public_suffix_list.dat"
 }
