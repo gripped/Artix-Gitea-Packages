@@ -3,9 +3,9 @@
 # Contributor:  Joakim Hernberg <jbh@alchemy.lu>
 
 pkgbase=linux-rt
-pkgver=7.3.9.rt2.artix1
-archpkgver=7.3.9.rt2.arch1
-pkgrel=2
+pkgver=7.3.10.rt2.artix1
+archpkgver=7.3.10.rt2.arch1
+pkgrel=1
 pkgdesc='Linux RT'
 arch=(x86_64)
 url='https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt'
@@ -61,19 +61,19 @@ source=(
   $url/-/releases/v${_distro_patch_ver}/downloads/$pkgbase-v${_distro_patch_ver}.patch.{sig,zst}
 )
 source_x86_64=(config.x86_64)
-sha512sums=('69b2e991c5343886a690e254f6621514cac09b8d9be33941105cf9d094c21eec184529937c0cbaac2ab36008694d915daa99a30ba91a1d15b9112e7e20b7118d'
+sha512sums=('abf9988822e7d719363b27f25a002a59fd236eeec856c94d91ec146657772aa82a8e3ab1ebabfffe300e0307c22b16c209830f29fe702082c2725bc3075fde50'
             'SKIP'
             'SKIP'
-            'cd30b7be3119a71f749605f1c09db2d94a4a4bf556e3a5cda753f1cd4f99f99a86c76bb9fc6b6ae4045b58518962ff9d9eefef77a3d878fc697a1099773b212a'
+            'ebc6189a46944f51a0031bf480cf926dd840b47681f6a410d57481f8249c6117121eb30b881ba0fbc406c9605c7ab56f9892079834f4a88929a316d8b41230a4'
             'SKIP'
-            'b9494b2da14a9e86b5241d7dffe7d6b22305ad807b05143f8d6e4933978ac3a820fc5f7340074229ad2d1f2095a1abdb0cb74c70268e0fc4fc86f305ef8897a4')
+            'bd7c5121a68ebcab45d59af2234625350e9f56c81bd1bfc1d7bec76ae665cb8cfef8636c156fe7dad912266be3b6666bfbc9be6bbf73118fb153cba5e26c490d')
 sha512sums_x86_64=('eb2b9e394918a32789a18ca8fe173df201a018083ef85c3ee5c14f34f0dc0ff15cf655693e29db8f43287a204232c29638cc6d4dad8bd8e7154440cca394acbf')
-b2sums=('bbf6ef24a9c9b334dc8d2c8cbc58c804ba03a1dd925de5d8c23e9e7cc40d48496269da3b668b8e2be6d9ea92100d55e14c5feaa5ef81b4da6ff2cf6c9630a324'
+b2sums=('85a6e43a858680c26554ec38459a12e7d87baa6c0c2a8e91e3ea596ec0b5f763ef54812702cb25b5f46284c5060f5e3c927068c974d8fdf0c2ccac9b55033b68'
         'SKIP'
         'SKIP'
-        '85f8e1f58d1cdacd3c51badcaa54dc6ee901d38d30a683a009f9ccdc3df7cc6173ea32b10ce7fa423e11ba757c67977db154886678a8bd28383647b0f90dc094'
+        '4460b2d18f96b7f421abeb3a944e9a9cdef34e2390798cfd2ad1a7dbc0c543b3e16bc166cceb06ea431dd9f30f87c9f02ae770ba84c0191003da8d36c05b0543'
         'SKIP'
-        '9fb65f92fbe3c9619f25510ce7e57e00308debff4ce2d1310e9dce4d3a602eb60abb8ecd2e02002a6bfd2ed7d04360c27ee424630438670247a0e8f9d8f8023d')
+        'a3589f9af78eed24b3aabdb1d78b49853ebdcd1d5bf4b9c0597f6424cde52c342b1b9a0b4db06374d15a9995a7e407f4f2218f098479a548a596b1cc1d856c57')
 b2sums_x86_64=('a3a4ccaaa8018ecb1096db794a7b2c17a9f057dc1ce6b9bf9c234def5df99dbdac967b77ddcf80e8867ff41cc0cc9823b6645a279aa01efe60c66d693bb228c2')
 validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman <gregkh@kernel.org>
