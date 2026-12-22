@@ -1,9 +1,10 @@
-# Maintainer: Bruno Pagani <archange@archlinux.org>
-# Maintainer: Jakub Klinkovský <lahwaacz at archlinux dot org>
+# Maintainer: Cory Sanin <corysanin@artixlinux.org>
+# Contributor: Bruno Pagani <archange@archlinux.org>
+# Contributor: Jakub Klinkovský <lahwaacz at archlinux dot org>
 
 pkgname=mgard
-pkgver=1.6.0
-pkgrel=14
+pkgver=1.7.0
+pkgrel=2
 pkgdesc="MultiGrid Adaptive Reduction of Data"
 arch=(x86_64)
 url="https://github.com/CODARcode/MGARD"
@@ -27,8 +28,8 @@ makedepends=(
 )
 source=(${url}/archive/${pkgver}/${pkgname}-${pkgver}.tar.gz
         fix-test-tolerance.patch)
-b2sums=('ca88641cfe2f1b1f72c8bbb35078925a96c426ff2918f7b564c0ad5c7bb49e68a145cec74cf269b3ee208ef5bd41f0c4ab7ce1376c5ff4a1f8ce7b2a268a1ca2'
-        '63c942a7fb2071986586ce35b616f17d283e344ba1bb9dc8d899c9e958156a1e9979b787257a9bc1d4066c83fad9095af0caebb90ac71093ea1691f1df7054aa')
+b2sums=('226074ceb48682da9bc9d1fbdca1cc7a5094d07bd7562a9286d46399201cd3824a41e5908bfa363dbe7b57c563ea03f412b8857293637170ace00be300dbab1b'
+        '38eb6c7f232e3374e3c3ded30632230b5c7afdf9e0b075d7cfc8977c9379d0b9d9f1325e5b4be9e4c36a467df2da5e99ba2207ab3c27ea0048d89d698d490e61')
 
 prepare() {
   cd ${pkgname^^}-${pkgver}
