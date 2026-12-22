@@ -4,7 +4,7 @@
 # Contributor: Daniel Micay <danielmicay@gmail.com>
 
 pkgname=python-pygit2
-pkgver=1.21.0
+pkgver=1.21.1
 pkgrel=1
 pkgdesc='Python bindings for libgit2'
 arch=('x86_64')
@@ -13,19 +13,14 @@ license=('LicenseRef-GPL-2.0-only-with-linking-exception')
 depends=('glibc' 'libgit2' 'python' 'python-cffi')
 makedepends=('cython' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 checkdepends=('python-pytest')
-source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz"
-        "$url"/commit/1c788f345ef4e525d6a6a1a7d0d4da7dbbe8ec6f.patch)
-sha256sums=('d2e82fc3dfd50ade667728bac34618e70e7d66b49d573b32a67f50a15f05b44f'
-            '0678e49b37e891e2511fd35ed5622b62c554df09d51cfc6d81345c864bbe0f83')
+source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
+sha256sums=('4128b2e3c98f822b5783c82f21922fd70c207847b7c3c8de5bc7a4869630b5a2')
 
 prepare() {
 	cd "pygit2-$pkgver"
 
 	# Disable tests that do stuff online
 	sed -e '/has_network/s/True/False/' -i test/utils.py
-
-	# Fix build with setuptools 84.2.1
-	patch -p1 -i ../1c788f345ef4e525d6a6a1a7d0d4da7dbbe8ec6f.patch
 }
 
 build() {

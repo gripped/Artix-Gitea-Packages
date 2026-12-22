@@ -1,9 +1,9 @@
 ---
-version: 1.21.0-1
+version: 1.21.1-1
 pkgbase:
   name: python-pygit2
   pkgdesc: Python bindings for libgit2
-  pkgver: 1.21.0
+  pkgver: 1.21.1
   pkgrel: 1
   url: https://github.com/libgit2/pygit2
   arch:
@@ -24,11 +24,9 @@ pkgbase:
     - python
     - python-cffi
   source:
-    - https://github.com/libgit2/pygit2/archive/v1.21.0/python-pygit2-1.21.0.tar.gz
-    - https://github.com/libgit2/pygit2/commit/1c788f345ef4e525d6a6a1a7d0d4da7dbbe8ec6f.patch
+    - https://github.com/libgit2/pygit2/archive/v1.21.1/python-pygit2-1.21.1.tar.gz
   sha256sums:
-    - d2e82fc3dfd50ade667728bac34618e70e7d66b49d573b32a67f50a15f05b44f
-    - 0678e49b37e891e2511fd35ed5622b62c554df09d51cfc6d81345c864bbe0f83
+    - 4128b2e3c98f822b5783c82f21922fd70c207847b7c3c8de5bc7a4869630b5a2
 pkgname:
   - name: python-pygit2
     depends:
@@ -37,4 +35,4 @@ pkgname:
       - python
       - python-cffi
       - libgit2.so
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
