@@ -4,7 +4,7 @@
 # Contributor: Juan Miguel Cejuela <juanmi@jmcejuela.net>
 
 pkgname=python-apsw
-pkgver=3.54.1.0
+pkgver=3.55.0.0
 pkgrel=1
 pkgdesc="Python wrapper for SQLite"
 arch=('x86_64')
@@ -13,8 +13,8 @@ license=('MIT')
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools' 'git')
 depends=('python' 'sqlite')
 source=("git+https://github.com/rogerbinns/apsw.git#tag=${pkgver}")
-sha512sums=('6ed6e1f8715dfb41ff1f28afad5efe47288a119cec0c64f93e3b6a208679ba9176b3869b7ed00925768fa6bc2c2cdb392142735f8e12dcee40ca66399faecba9')
-b2sums=('edced0c0b21bcffe1822ba74e4409d3c90da8b00283e34568bc801d63bc0e15f310de69d4510ee7db013833f0ca86c82bcc47c84e38be424c5963c4fefa7bcf4')
+sha512sums=('400d4845494f1934fc459f217311f9613ec9842a7066f6e6ce63a4e4579bae35005bfc093030b321e24f9a809e38eeb09aac5606ec98cfc8b988f46ab749b94c')
+b2sums=('e059c935121369190f7bba08403d042daae1ac9a75ee369791b25d1a942a37b62627958d38d12b6176350dc7bf6248c65ac6bcf3acbd29fd0428de1d3a324800')
 
 build() {
   cd apsw
