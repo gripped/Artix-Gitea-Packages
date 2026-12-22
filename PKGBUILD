@@ -2,7 +2,7 @@
 
 _pyname=python-sbom
 pkgname=python-python-sbom-backend
-pkgver=0.1.1
+pkgver=0.1.2
 pkgrel=1
 pkgdesc='Add a PEP 770 software bill of materials (SBOM) to each wheel.'
 arch=(any)
@@ -25,8 +25,8 @@ checkdepends=(
 source=(
   git+https://github.com/tox-dev/python-sbom#tag=python-sbom-backend/$pkgver
 )
-sha512sums=('f643059bf50b281c4135dc58b3915cca687061ec010a046b46ea319713ac976b4ccb5c35f16f4ea93854bd018d82d0935b59446cf9054240e18dc87f27e348d1')
-b2sums=('62c83342ab626088f37bbaa912ff52dbbe66867c221aeb05128a305f5817e90d37ed2524f5a01750e8d51847e7bcc01157130a5102167e05589ca50c28feda9f')
+sha512sums=('e3f4f7623d29e51354c3595795957ef3fc6be0ba65c24c2dac64c65806b97c1082556e3a108e77cd081f57e021f416e28710ffe31d68e08ef5aea5dc35be85b0')
+b2sums=('a0177be600da6a03815670a5e0903ca28ccc3f94d9336b6ee533e9539b7b0d07e162324b5fa93666e00225da6427e298ccd707edff676c909c7973657e3be232')
 
 build() {
   cd $_pyname/python-sbom-backend
