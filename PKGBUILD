@@ -5,8 +5,8 @@
 
 _pkgbase=systemd
 
-_alpm=2.4.5
-_tag='262.2'
+_alpm=3.0
+_tag='263'
 
 _boot=true
 
@@ -26,7 +26,7 @@ fi
 
 pkgdesc='System utils extracted from systemd'
 pkgver="${_tag/[-~]/}"
-pkgrel=4
+pkgrel=1
 arch=('x86_64')
 url='https://www.github.com/systemd/systemd'
 license=(
@@ -53,6 +53,7 @@ makedepends=(
     'python-pyelftools'
     'python-pefile'
 )
+makedepends_x86_64=('lib32-gcc-libs')
 validpgpkeys=('63CDA1E5D3FC22B998D20DD6327F26951A015CC4'  # Lennart Poettering <lennart@poettering.net>
               'A9EA9081724FFAE0484C35A1A81CEA22BC8C7E2E'  # Luca Boccassi <luca.boccassi@gmail.com>
               '9A774DB5DB996C154EBBFBFDA0099A18E29326E1'  # Yu Watanabe <watanabe.yu+github@gmail.com>
@@ -66,14 +67,14 @@ source=("git+https://github.com/systemd/systemd#tag=v${_tag}?signed"
         splash-artix.bmp
         0001-esys-utils-standalone-install-boot.patch
 )
-sha512sums=('b4d5c9847ce5f724b826ac4226f1f509e88e3f1a5862283177f46f20b00bc91e06681641245dd5b7d049417db93a84f3f16771b293665077da18ff88ec2316ae'
-            'e374ba9bb7c9d6427c88215686c44b3a01ffa46d09a87f9a6bda420af663768a237def856e5a771ead4b72a143bdcfe29cc67e8f687ef7c06d34e439dfcb8b79'
+sha512sums=('37a59de78dc0b27b5a21e5ff0c747f30b11887ca07ce119cea3b2c80faf44e6b579d4ea05344757286654a826c2528784d92cfef7216ca74327e58b9113f2b23'
+            'e5fec179ae4753b7ed844906d140d3efe525cfdf6675435e80e13a548dd087b0973e262011da5a41b3278edd967aadc5c800fcfddf41987c00fa02c4fdcc91c0'
             'ddb9401e47d0bf01874f255803a4b2167ec631484189d29d03694101fd9c77724e735f16d99c5f4ffd8061ae78839b2826ff0e0a925a6f0dbca25f2cfb271a82'
-            'df75ca4f3c59bce6c6920d2aa72bf016497e745f7863f7b8c8fa0d8d07aa7109e832e934c55c4cd47d8e8ee32803d5b941a6536a3af2154cee346a3cb989a690'
+            'd79921f60df1299d67b6416d1db9bc4d84a73515a18b4e34da5e87d096f1a5638c77670e32d91599ef18d28a55a76b5b8237c570da97745e3a4fda70eebe1e50'
             '982341dc60bcd15c956eddd683e0b42b63c93d9521acc204bd1ad38a7d1183ae91e8e3074a53294b29e5058a17a8b6d257156dd0bfc21facdba1c035fa64f2c5'
             'ff87b29ecb95d88c9048a74aadb84f8971fd1162e18097f74d7d2cfd40e8de0a42580f5a7fd9e393cfec402990b7390908ccaf24bba8bb8fb61653111a80ae58'
             'a023a7e151f1fe497ff53811e52e41f25ade1dda6f01a3bae37773f87180132bb87ffd60939d24cac09e8de6b9a0d42399c0504f56871e62eb54aedc131e653b'
-            'f858cd22de64edc6774f4b1fc1cb1d7fb6a970c620bc3f34ef49a1c9ba87746114f506cf3e45a30863a87054e1aba040ed9128cf9ff6fbb6a98fa60769f6b293')
+            '4c9684a3918021d675413f48a9603651917ce78e39f6daee906e04761b61c7b4e959cf1bf3e2e7638a4408879ab3fd972d1f231352d43edb1f7d4da73cabef40')
 
 _backports=(
 )
@@ -236,6 +237,10 @@ build() {
         -Dnspawn=disabled
         -Dnsresourced=false
         -Dsysinstall=false
+        -Drust=disabled
+        -Dmeasure=disabled
+        -Dintegritysetup=disabled
+        -Dveritysetup=disabled
     )
 
     if $_boot; then
@@ -246,6 +251,7 @@ build() {
             -Dukify=enabled
             -Dlink-boot-shared=false
             -Dlink-kernel-install-shared=false
+            -Defi-secondary-arch=enabled
         )
     else
         _meson_options+=(
@@ -272,20 +278,13 @@ build() {
 
 
     if $_boot; then
-        # local _efi_arch
-        #
-        # case $CARCH in
-        #     x86_64*) _efi_arch=x64 ;;
-        #     i686) _efi_arch=ia32 ;;
-        # esac
-
          _targets+=(
 
             bootctl
             man/bootctl.1
-            src/boot/ebootx64.efi
-            src/boot/linuxx64.efi.stub
-            src/boot/addonx64.efi.stub
+            src/boot/eboot{x64,ia32}.efi
+            src/boot/linux{x64,ia32}.efi.stub
+            src/boot/addon{x64,ia32}.efi.stub
 
             ebless-boot{,-generator}
             eboot-check-no-failures

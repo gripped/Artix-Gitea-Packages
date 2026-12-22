@@ -1,12 +1,11 @@
-From 080174ede3ae0ef20fed7cc1e71b51d50c266201 Mon Sep 17 00:00:00 2001
+From 007725a83f7950cf8483fade5279641e36f754a5 Mon Sep 17 00:00:00 2001
 From: artoo <artoo@artixlinux.org>
-Date: Wed, 28 Oct 2026 21:04:52 +0100
+Date: Sat, 19 Dec 2026 20:53:30 +0100
 Subject: [PATCH] esys-utils standalone install
 
 ---
  factory/templates/meson.build |  2 ++
  meson.build                   | 12 +++++++++++-
- src/core/meson.build          |  8 ++++----
  src/shutdown/meson.build      |  4 +++-
  src/sysusers/meson.build      |  4 +++-
  src/tmpfiles/meson.build      |  4 +++-
@@ -14,7 +13,7 @@ Subject: [PATCH] esys-utils standalone install
  test/meson.build              | 12 ++++++------
  tmpfiles.d/legacy.conf.in     |  3 ---
  tmpfiles.d/meson.build        | 10 +++-------
- 10 files changed, 37 insertions(+), 26 deletions(-)
+ 9 files changed, 33 insertions(+), 22 deletions(-)
 
 diff --git a/factory/templates/meson.build b/factory/templates/meson.build
 index 0f53217a48..071cfc9547 100644
@@ -37,10 +36,10 @@ index 0f53217a48..071cfc9547 100644
  
  if conf.get('ENABLE_NSS') == 1
 diff --git a/meson.build b/meson.build
-index 25276e494e..01cdf56ded 100644
+index f58220743b..3e08a4957b 100644
 --- a/meson.build
 +++ b/meson.build
-@@ -2054,7 +2054,7 @@ generator_template = executable_template + {
+@@ -2274,7 +2274,7 @@ generator_template = executable_template + {
  }
  
  libexec_template = executable_template + {
@@ -49,7 +48,7 @@ index 25276e494e..01cdf56ded 100644
  }
  
  executable_additional_kwargs = {
-@@ -2744,6 +2744,16 @@ install_data('LICENSE.GPL2',
+@@ -3116,6 +3116,16 @@ install_data('LICENSE.GPL2',
  install_subdir('LICENSES',
                 install_dir : docdir)
  
@@ -66,27 +65,8 @@ index 25276e494e..01cdf56ded 100644
  #####################################################################
  
  # Ensure that changes to the docs/ directory do not break the
-diff --git a/src/core/meson.build b/src/core/meson.build
-index 80418bfe57..4c0ea3aebd 100644
---- a/src/core/meson.build
-+++ b/src/core/meson.build
-@@ -345,10 +345,10 @@ if install_sysconfdir
-                         install_dir : sysconfdir / 'xdg/systemd')
- endif
- 
--assert(fs.parent(sbindir) / 'lib/systemd' == libexecdir)
--install_symlink('init',
--                pointing_to : '../lib/systemd/systemd',
--                install_dir : sbindir)
-+# assert(fs.parent(sbindir) / 'lib/systemd' == libexecdir)
-+# install_symlink('init',
-+#                 pointing_to : '../lib/systemd/systemd',
-+#                 install_dir : sbindir)
- 
- ############################################################
- 
 diff --git a/src/shutdown/meson.build b/src/shutdown/meson.build
-index 397c67098f..9823bb4ecf 100644
+index 1545db92e5..3fc3dc0d97 100644
 --- a/src/shutdown/meson.build
 +++ b/src/shutdown/meson.build
 @@ -11,7 +11,7 @@ shutdown_detach_sources = files(
@@ -95,10 +75,10 @@ index 397c67098f..9823bb4ecf 100644
          libexec_template + {
 -                'name' : 'systemd-shutdown',
 +                'name' : 'eshutdown',
-                 'public' : true,
                  'export' : files(
                          'detach-dm.c',
-@@ -20,6 +20,8 @@ executables += [
+                         'detach-loopback.c',
+@@ -19,6 +19,8 @@ executables += [
                          'shutdown.c',
                  ) + shutdown_detach_sources,
                  'dependencies' : libmount_cflags,
@@ -108,16 +88,15 @@ index 397c67098f..9823bb4ecf 100644
          test_template + {
                  'sources' : files('test-umount.c') +
 diff --git a/src/sysusers/meson.build b/src/sysusers/meson.build
-index a8eff21bdc..02883aab05 100644
+index 61ec73708a..e61c0e10d1 100644
 --- a/src/sysusers/meson.build
 +++ b/src/sysusers/meson.build
-@@ -6,9 +6,11 @@ endif
+@@ -6,8 +6,10 @@ endif
  
  executables += [
          executable_template + {
 -                'name' : 'systemd-sysusers',
 +                'name' : 'esysusers',
-                 'public' : true,
                  'export' : files('sysusers.c'),
                  'dependencies' : libaudit_cflags,
 +                'install' : 'static',
@@ -125,19 +104,18 @@ index a8eff21bdc..02883aab05 100644
          },
  ]
 diff --git a/src/tmpfiles/meson.build b/src/tmpfiles/meson.build
-index c6f22f56ff..e48a0eb222 100644
+index 88bf763824..75bbeda679 100644
 --- a/src/tmpfiles/meson.build
 +++ b/src/tmpfiles/meson.build
-@@ -8,7 +8,7 @@ offline_passwd_c = files('offline-passwd.c')
+@@ -8,13 +8,15 @@ offline_passwd_c = files('offline-passwd.c')
  
  executables += [
          executable_template + {
 -                'name' : 'systemd-tmpfiles',
 +                'name' : 'etmpfiles',
-                 'public' : true,
                  'export' : files('tmpfiles.c') +
                              offline_passwd_c,
-@@ -16,6 +16,8 @@ executables += [
+                 'dependencies' : [
                          libacl_cflags,
                          libselinux_cflags,
                  ],
@@ -172,7 +150,7 @@ index 3c2e450a18..bc97bfd6d1 100644
                  install_dir : sysusersdir)
  endforeach
 diff --git a/test/meson.build b/test/meson.build
-index d58ff3a637..6614fe1981 100644
+index 3be7e95850..7abdc7e844 100644
 --- a/test/meson.build
 +++ b/test/meson.build
 @@ -7,7 +7,7 @@ if conf.get('ENABLE_SYSUSERS') == 1
@@ -195,7 +173,7 @@ index d58ff3a637..6614fe1981 100644
                          test('test-sysusers.standalone',
                               test_sysusers_sh,
                               # https://github.com/mesonbuild/meson/issues/2681
-@@ -78,15 +78,15 @@ endif
+@@ -85,15 +85,15 @@ endif
  
  if want_tests != 'false' and conf.get('ENABLE_TMPFILES') == 1
          test_systemd_tmpfiles_py = files('test-systemd-tmpfiles.py')
