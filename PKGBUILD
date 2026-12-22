@@ -6,29 +6,29 @@
 # Contributor: Jeremy Sands <cto@jeremysands.com>
 
 pkgname=python-parsedatetime
-pkgver=2.6
-pkgrel=11
+pkgver=2.6.1
+pkgrel=1
 pkgdesc="Parse human-readable date/time strings."
 arch=('any')
 license=('Apache-2.0')
 url='https://github.com/bear/parsedatetime'
 depends=('python')
-makedepends=('python-setuptools' 'python-build' 'python-installer' 'python-wheel')
+makedepends=('git' 'python-setuptools' 'python-build' 'python-installer' 'python-wheel')
 checkdepends=('python-pytest')
-source=("$pkgname-$pkgver.tar.gz::https://github.com/bear/parsedatetime/archive/v$pkgver.tar.gz")
-sha512sums=('ed7649feb8773fdb33d609ef0abe4d20f555744bd70e9766aba6b9a79d8415c7e2efea1d7ef5c6b5906f3bc90bff124ef92992ce17d83fe70575da2db918e543')
+source=("git+https://github.com/bear/parsedatetime.git#tag=v$pkgver")
+sha512sums=('ca9621aabd3a77159224e9e111daafd2d502303fe037d015733d9fdfa4e230fe3730d877e1da9a1da31df16b9e65e7b93ff80cd49a21abb6396b6066f0f736c9')
 
 build() {
-  cd parsedatetime-$pkgver
+  cd parsedatetime
   python -m build --wheel --no-isolation
 }
 
 check() {
-  cd parsedatetime-$pkgver
+  cd parsedatetime
   pytest
 }
 
 package() {
-  cd parsedatetime-$pkgver
+  cd parsedatetime
   python -m installer --destdir="$pkgdir" dist/*.whl
 }
