@@ -1,9 +1,9 @@
 ---
-version: 0.9.0-1
+version: 0.9.1-1
 pkgbase:
   name: xfce4-xkb-plugin
   pkgdesc: Plugin to switch keyboard layouts for the Xfce4 panel
-  pkgver: 0.9.0
+  pkgver: 0.9.1
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-xkb-plugin/start
   install: xfce4-xkb-plugin.install
@@ -26,9 +26,9 @@ pkgbase:
   optdepends:
     - 'xfce4-notifyd: show notifications on layout change'
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-xkb-plugin.git#tag=xfce4-xkb-plugin-0.9.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-xkb-plugin.git#tag=xfce4-xkb-plugin-0.9.1
   sha256sums:
-    - 381ef5b60f0759aa784e7b2920756e08e9be7376ce5495b53758ea6eea1e4026
+    - 248528e5b0ffa1ea227e8f1fa6725efa7a7d57c86d6c92874282635b5b2782b3
 pkgname:
   - name: xfce4-xkb-plugin
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -5,7 +5,7 @@
 # Contributor: Tobias Kieslich <tobias (at) archlinux.org>
 
 pkgname=xfce4-xkb-plugin
-pkgver=0.9.0
+pkgver=0.9.1
 pkgrel=1
 pkgdesc="Plugin to switch keyboard layouts for the Xfce4 panel"
 arch=('x86_64')
@@ -17,7 +17,7 @@ makedepends=('git' 'meson' 'xfce4-dev-tools')
 optdepends=('xfce4-notifyd: show notifications on layout change')
 install=$pkgname.install
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-xkb-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('381ef5b60f0759aa784e7b2920756e08e9be7376ce5495b53758ea6eea1e4026')
+sha256sums=('248528e5b0ffa1ea227e8f1fa6725efa7a7d57c86d6c92874282635b5b2782b3')
 
 build() {
   artix-meson $pkgname build \
