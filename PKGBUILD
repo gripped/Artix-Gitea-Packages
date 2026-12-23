@@ -5,7 +5,7 @@
 # Contributor: Alois Nespor alois.nespor@gmail.com
 
 pkgname=xfburn
-pkgver=0.8.0
+pkgver=0.8.1
 pkgrel=1
 pkgdesc="A simple CD/DVD burning tool based on libburnia libraries"
 arch=('x86_64')
@@ -16,7 +16,7 @@ depends=('libburn' 'libisofs' 'gtk3' 'libxfce4ui' 'exo' 'gst-plugins-base-libs'
          'libgudev' 'desktop-file-utils')
 makedepends=('git' 'glib2-devel' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/apps/xfburn.git#tag=$pkgname-$pkgver")
-sha256sums=('f928ca59342c586c9138a686f8a6861281794fceda1b459abf00621308fca7c3')
+sha256sums=('7d43ba658eea0fab0ec3ede61bf78fb17bd08265b9d777cde4aa04d6001dc193')
 
 build() {
   artix-meson $pkgname build

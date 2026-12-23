@@ -1,9 +1,9 @@
 ---
-version: 0.8.0-1
+version: 0.8.1-1
 pkgbase:
   name: xfburn
   pkgdesc: A simple CD/DVD burning tool based on libburnia libraries
-  pkgver: 0.8.0
+  pkgver: 0.8.1
   pkgrel: 1
   url: https://docs.xfce.org/apps/xfburn/start
   arch:
@@ -27,9 +27,9 @@ pkgbase:
     - libgudev
     - desktop-file-utils
   source:
-    - git+https://gitlab.xfce.org/apps/xfburn.git#tag=xfburn-0.8.0
+    - git+https://gitlab.xfce.org/apps/xfburn.git#tag=xfburn-0.8.1
   sha256sums:
-    - f928ca59342c586c9138a686f8a6861281794fceda1b459abf00621308fca7c3
+    - 7d43ba658eea0fab0ec3ede61bf78fb17bd08265b9d777cde4aa04d6001dc193
 pkgname:
   - name: xfburn
-# generated with artixpkg 0.36.4-1-any
+# generated with artixpkg 0.40.1-1-any
