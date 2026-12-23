@@ -6,7 +6,7 @@
 # Contributor: Iwan Timmer <irtimmer@gmail.com>
 
 pkgname=containerd
-pkgver=2.4.3
+pkgver=2.4.4
 pkgrel=1
 pkgdesc='An open and reliable container runtime'
 url='https://containerd.io/'
@@ -21,7 +21,7 @@ validpgpkeys=("8C7A111C21105794B0E8A27BF58C5D0A4405ACDB"  # Derek McGowan
               "910C28608D33DDE689C03290997C5A3CD3167CB5"  # Samuel Karp
               "E11730FCC99E82014347C431F32F8A0F649BC9D4"  # Fu Wei
               "C020EA876CE4E06C7AB95AEF49524C6F9F638F1A") # Akihiro Suda
-sha256sums=('2b8fa4164ade43ec92afa7721a48c17d620e3db358f313efaf39fa867c2e00de')
+sha256sums=('81fe50861fb8eb43d3b7258778951f3d632156cb174e08f195597ac155abce78')
 
 
 build() {
