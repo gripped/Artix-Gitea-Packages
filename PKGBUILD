@@ -5,12 +5,15 @@
 
 pkgname=libspatialindex
 pkgver=2.1.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Extensible framework that supports robust spatial indexing methods and sophisticated spatial queries'
 arch=(x86_64)
 url="https://libspatialindex.github.io/"
 license=(MIT)
-depends=(gcc-libs)
+depends=(
+  libgcc
+  libstdc++
+)
 makedepends=(git cmake ninja)
 conflicts=(spatialindex)
 replaces=(spatialindex)
