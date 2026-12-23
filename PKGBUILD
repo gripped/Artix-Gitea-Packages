@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-protocol-rack
-pkgver=0.23.1
+pkgver=0.24.0
 pkgrel=1
 pkgdesc='An implementation of the Rack protocol/specification'
 arch=(any)
@@ -30,8 +30,8 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(https://github.com/socketry/protocol-rack/archive/v$pkgver/$pkgname-$pkgver.tar.gz)
-sha512sums=('67a803e30f9d67f9ac4d636dcc9833d5383d58ee9b64acdc943772f61f7e7929110ebeef7786d43767a7e08c5e4efd86c90ede46626e7e7f556820ccbcb7b445')
-b2sums=('db1e38b6a7260e7a94f62b7f12e62a91c4fc28c7318abcb603360d856f2938237d1be125e8eb8b6a14e60b8f7f6c1122271b0c13e5dd775052c126bf41992034')
+sha512sums=('154a14e7db6a8d044d6eae323d6f487dfd2a829c46b1850f29479139da4c15cc87e31d5dc08c8d649339296ddd060c2095532542df21d3aac6f58449f68e62ed')
+b2sums=('1f5af9341f3257f4f70c580dcf4ad62c987a40d150d812a0ae49c788c39e5f137557df0717aa317638709cdf4688717368ba86626ce11d4e668e8b004afea8d7')
 
 prepare() {
   cd protocol-rack-$pkgver
