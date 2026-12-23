@@ -5,8 +5,8 @@
 # Contributor: Merk Matthias <macem@chello.at>
 
 pkgname=xfce4-sensors-plugin
-pkgver=1.5.0
-pkgrel=2
+pkgver=1.5.1
+pkgrel=1
 pkgdesc="Sensors plugin for the Xfce panel"
 arch=('x86_64')
 url="https://docs.xfce.org/panel-plugins/xfce4-sensors-plugin/start"
@@ -16,7 +16,7 @@ depends=('xfce4-panel' 'lm_sensors' 'libnotify' 'libxnvctrl' 'hicolor-icon-theme
 makedepends=('git' 'hddtemp' 'meson' 'netcat' 'xfce4-dev-tools')
 optdepends=('hddtemp: for monitoring the temperature of hard drives')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-sensors-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('11185e845b5a52813b9a7610505384813eb4ad3cfe3c3e7aee5ce10d75b91468')
+sha256sums=('3ec1313a9a78bfdbf38c4869f4622f6afbd49ecf52476d41a1afac5c50543adb')
 
 build() {
   artix-meson $pkgname build \

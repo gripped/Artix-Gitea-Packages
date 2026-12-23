@@ -1,10 +1,10 @@
 ---
-version: 1.5.0-2
+version: 1.5.1-1
 pkgbase:
   name: xfce4-sensors-plugin
   pkgdesc: Sensors plugin for the Xfce panel
-  pkgver: 1.5.0
-  pkgrel: 2
+  pkgver: 1.5.1
+  pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-sensors-plugin/start
   arch:
     - x86_64
@@ -27,9 +27,9 @@ pkgbase:
   optdepends:
     - 'hddtemp: for monitoring the temperature of hard drives'
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-sensors-plugin.git#tag=xfce4-sensors-plugin-1.5.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-sensors-plugin.git#tag=xfce4-sensors-plugin-1.5.1
   sha256sums:
-    - 11185e845b5a52813b9a7610505384813eb4ad3cfe3c3e7aee5ce10d75b91468
+    - 3ec1313a9a78bfdbf38c4869f4622f6afbd49ecf52476d41a1afac5c50543adb
 pkgname:
   - name: xfce4-sensors-plugin
-# generated with artixpkg 0.36.3-2-any
+# generated with artixpkg 0.40.1-1-any
