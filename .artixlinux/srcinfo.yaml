@@ -1,9 +1,9 @@
 ---
-version: 0.6.0-1
+version: 0.6.1-1
 pkgbase:
   name: gigolo
   pkgdesc: Remote filesystem management frontend
-  pkgver: 0.6.0
+  pkgver: 0.6.1
   pkgrel: 1
   url: https://docs.xfce.org/apps/gigolo/start
   arch:
@@ -18,9 +18,9 @@ pkgbase:
     - gtk3
     - gvfs
   source:
-    - git+https://gitlab.xfce.org/apps/gigolo.git#tag=gigolo-0.6.0
+    - git+https://gitlab.xfce.org/apps/gigolo.git#tag=gigolo-0.6.1
   sha256sums:
-    - 47e7aa9e55f6d6825e6300b6fe01387ae61793f1217926cd93dcee683db620b8
+    - fb9a06474fbe8f6fd45a4ba5d05407af1b47260f94b88dcf347417d6c55c48fe
 pkgname:
   - name: gigolo
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any

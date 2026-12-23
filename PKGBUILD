@@ -3,7 +3,7 @@
 # Contributor: Jaroslav Lichtblau <dragonlord@aur.archlinux.org>
 
 pkgname=gigolo
-pkgver=0.6.0
+pkgver=0.6.1
 pkgrel=1
 pkgdesc="Remote filesystem management frontend"
 arch=('x86_64')
@@ -12,7 +12,7 @@ license=('GPL-2.0-or-later')
 depends=('gtk3' 'gvfs')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/apps/gigolo.git#tag=$pkgname-$pkgver")
-sha256sums=('47e7aa9e55f6d6825e6300b6fe01387ae61793f1217926cd93dcee683db620b8')
+sha256sums=('fb9a06474fbe8f6fd45a4ba5d05407af1b47260f94b88dcf347417d6c55c48fe')
 
 build() {
   artix-meson $pkgname build
