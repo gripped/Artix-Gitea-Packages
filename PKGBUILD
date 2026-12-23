@@ -3,12 +3,17 @@
 
 pkgname=zfp
 pkgver=1.0.1
-pkgrel=5
+pkgrel=6
 pkgdesc="Compressed numerical arrays that support high-speed random access"
 arch=(x86_64)
 url="https://computing.llnl.gov/projects/floating-point-compression"
 license=(BSD)
-depends=(glibc gcc-libs)
+depends=(
+  glibc
+  libgcc
+  libgomp
+  libstdc++
+)
 makedepends=(cmake gcc-fortran cython python python-numpy python-setuptools)
 source=(https://github.com/LLNL/zfp/archive/${pkgver}/${pkgname}-${pkgver}.tar.gz)
 sha256sums=('4984db6a55bc919831966dd17ba5e47ca7ac58668f4fd278ebd98cd2200da66f')
