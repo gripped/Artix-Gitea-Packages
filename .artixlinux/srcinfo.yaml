@@ -1,9 +1,9 @@
 ---
-version: 1.2.0-1
+version: 1.2.1-1
 pkgbase:
   name: xfce4-fsguard-plugin
   pkgdesc: File system usage monitor plugin for the Xfce4 panel
-  pkgver: 1.2.0
+  pkgver: 1.2.1
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-fsguard-plugin/start
   arch:
@@ -19,9 +19,9 @@ pkgbase:
   depends:
     - xfce4-panel
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-fsguard-plugin.git#tag=xfce4-fsguard-plugin-1.2.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-fsguard-plugin.git#tag=xfce4-fsguard-plugin-1.2.1
   sha256sums:
-    - d44618a302ae94cd0e79870b7f789d74cbc7c1a5be42317b40fe10aed5ceeb8d
+    - 4631a96d05c62016e99b79159f1ff278fffd3942ec305233e4629fdabd6ec5e6
 pkgname:
   - name: xfce4-fsguard-plugin
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any
