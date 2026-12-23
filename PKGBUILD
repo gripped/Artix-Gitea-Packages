@@ -5,7 +5,7 @@
 # Contributor: Tobias Kieslich <tobias (at) archlinux.org>
 
 pkgname=xfce4-mount-plugin
-pkgver=1.2.0
+pkgver=1.2.1
 pkgrel=1
 pkgdesc="Mount/umount utility for the Xfce4 panel"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-mount-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('09fd88566d515770440a519d49298e37be412c142701cc73a3a5acd91e45cba9')
+sha256sums=('5206ca2cea3d69b67b5726368911f6b3bfb46976771a016d5983ba2417da0f0e')
 
 build() {
   artix-meson $pkgname build \

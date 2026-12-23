@@ -1,9 +1,9 @@
 ---
-version: 1.2.0-1
+version: 1.2.1-1
 pkgbase:
   name: xfce4-mount-plugin
   pkgdesc: Mount/umount utility for the Xfce4 panel
-  pkgver: 1.2.0
+  pkgver: 1.2.1
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-mount-plugin/start
   arch:
@@ -19,9 +19,9 @@ pkgbase:
   depends:
     - xfce4-panel
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-mount-plugin.git#tag=xfce4-mount-plugin-1.2.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-mount-plugin.git#tag=xfce4-mount-plugin-1.2.1
   sha256sums:
-    - 09fd88566d515770440a519d49298e37be412c142701cc73a3a5acd91e45cba9
+    - 5206ca2cea3d69b67b5726368911f6b3bfb46976771a016d5983ba2417da0f0e
 pkgname:
   - name: xfce4-mount-plugin
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any
