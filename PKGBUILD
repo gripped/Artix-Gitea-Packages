@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-async-http
-pkgver=0.105.0
+pkgver=0.106.0
 pkgrel=1
 pkgdesc='A HTTP client and server library'
 arch=(any)
@@ -43,15 +43,15 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/socketry/async-http.git#tag=v$pkgver)
-sha512sums=('1f957e96008f03bb135ad503bc37a104dc38075884de3f343e650f26f27d4b06cc0757fee5efd344211698fc01ae2f2dd154b38ed51825c52cd35933319014b5')
-b2sums=('315c16875a58555c177f1e1ebee00590814e62f3ea7cc870f365ddba7d681713e0454bb67168f996e060089fd8f7bd4a658b0dc28fc7b9f7ef68cb2e77f23292')
+sha512sums=('c737542923e5ca3627c2a31f8c4a6af8740a4df823a6d324647114b1c347880d92e12a358fa96ad72fbcc7f593699b095b6c50904a22bac416f9a591826bd343')
+b2sums=('b0d5dc140bee31942bee9d127a52d625c8c3c7aa041901717cb53767ff1af14fd7faf9e86db8266fedb5d2dcda397c899796e62eb316c36b60d6651ba0adc251')
 
 prepare() {
   cd async-http
 
+  # Allow the system gem versions to satisfy runtime dependencies.
   sed -r \
     -e 's|~>|>=|g' \
-    -e '/signing_key/d' \
     -i async-http.gemspec
 
   sed --in-place \
