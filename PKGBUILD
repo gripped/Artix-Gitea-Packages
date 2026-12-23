@@ -2,7 +2,7 @@
 # Contributor: Robin Candau <antiz@archlinux.org>
 
 pkgname=xfce4-generic-slider
-pkgver=1.1.0
+pkgver=1.1.1
 pkgrel=1
 pkgdesc="Xfce panel plugin for adjusting the value passed to a command"
 arch=('x86_64')
@@ -11,7 +11,7 @@ license=('GPL-3.0-only')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-generic-slider.git#tag=$pkgname-$pkgver")
-sha256sums=('909b51c03c892a6c74389e426022ae3063adc3d59f374e8e0ff2b721571eb5c9')
+sha256sums=('2dc955e3cd234315f3e232f9a2a439b72bb283f108c1dc737392dabae04e0318')
 
 build() {
   artix-meson $pkgname build

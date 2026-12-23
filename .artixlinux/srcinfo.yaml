@@ -1,9 +1,9 @@
 ---
-version: 1.1.0-1
+version: 1.1.1-1
 pkgbase:
   name: xfce4-generic-slider
   pkgdesc: Xfce panel plugin for adjusting the value passed to a command
-  pkgver: 1.1.0
+  pkgver: 1.1.1
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-generic-slider/start
   arch:
@@ -17,9 +17,9 @@ pkgbase:
   depends:
     - xfce4-panel
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-generic-slider.git#tag=xfce4-generic-slider-1.1.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-generic-slider.git#tag=xfce4-generic-slider-1.1.1
   sha256sums:
-    - 909b51c03c892a6c74389e426022ae3063adc3d59f374e8e0ff2b721571eb5c9
+    - 2dc955e3cd234315f3e232f9a2a439b72bb283f108c1dc737392dabae04e0318
 pkgname:
   - name: xfce4-generic-slider
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
