@@ -5,7 +5,7 @@
 # Contributor: Tobias Kieslich <tobias (at) archlinux.org>
 
 pkgname=xfce4-verve-plugin
-pkgver=2.1.0
+pkgver=2.1.1
 pkgrel=1
 pkgdesc="Command line plugin for the Xfce panel"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-verve-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('bd0d119d3722ed9f10fb6944ac29dd9b443a7e6e00eedab2c0cab353883fff76')
+sha256sums=('c5b885f4be45341310d737677b19c339d2d1e6173c323cbe5355e522ae079d3d')
 
 build() {
   artix-meson $pkgname build
