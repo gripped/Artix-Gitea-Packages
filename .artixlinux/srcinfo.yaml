@@ -1,10 +1,10 @@
 ---
-version: 2.6.2-13
+version: 2.6.2-14
 pkgbase:
   name: tinyxml
   pkgdesc: Simple, small XML parser
   pkgver: 2.6.2
-  pkgrel: 13
+  pkgrel: 14
   url: https://sourceforge.net/projects/tinyxml
   arch:
     - x86_64
@@ -13,7 +13,8 @@ pkgbase:
   makedepends:
     - setconf
   depends:
-    - gcc-libs
+    - libgcc
+    - libstdc++
     - glibc
   source:
     - https://downloads.sourceforge.net/tinyxml/tinyxml_2_6_2.tar.gz
@@ -27,4 +28,4 @@ pkgbase:
     - 8d7658c143ccc3ebe226f3dfdf96ec96de94bca4168e77c560ec4bea41c5d78245c4a3cdf1f4126361f9214176bfb362a6c8377404ccf2a4c999c3f0d491930c
 pkgname:
   - name: tinyxml
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
