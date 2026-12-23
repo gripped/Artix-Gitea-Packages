@@ -3,7 +3,7 @@
 
 _gemname='falcon'
 pkgname="ruby-${_gemname}"
-pkgver=0.57.0
+pkgver=0.58.0
 pkgrel=1
 pkgdesc='A fast, asynchronous, rack-compatible web server'
 arch=(any)
@@ -46,15 +46,14 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=("git+https://github.com/socketry/falcon.git#tag=v$pkgver")
-sha512sums=('d338f2ffeb1330e73877a2317c731f32788115b3076710287994315fc2a467c899e0d192bb2b02b72a7ca90a42fb229b2535f4a63b401e94a7654789398d9eb4')
-b2sums=('1a766e4db8877b0276d21038b30f11a800184d79b2cdecf8fe8d354ab2b2e2b0ca751ac806870091b771e781660bae0719b45da5e51597d421b4e353ea542a4b')
+sha512sums=('75c955f62bc8fba1843ae30049e63976bd34590eb35ecaeb85028c4cb48879a70502aea87d9a98993d70f6f35f6543152f4f856e0c05da747d5a5eb57d72f8de')
+b2sums=('f82f21b32c8814b878f77d78bb94e45d6b7c97d55aba7efd5416d76f4ff32d88f14c860d6fe8c17109454e357fa604d5eff27a6317039fa529435e504f67e679')
 
 prepare() {
   cd "${_gemname}"
 
   sed --in-place --regexp-extended \
     --expression 's|~>|>=|g' \
-    --expression '/signing_key/d' \
     falcon.gemspec
 
   sed --in-place \
