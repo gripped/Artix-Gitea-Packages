@@ -3,7 +3,7 @@
 # Contributor: Bert Peters <bertptrs@archlinux.org>
 
 pkgname=ruby-cucumber-core
-pkgver=20.1.0
+pkgver=21.0.0
 pkgrel=1
 pkgdesc="Core library for the Cucumber BDD app"
 arch=(any)
@@ -28,8 +28,8 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=("git+https://github.com/cucumber/cucumber-ruby-core.git#tag=v$pkgver")
-sha512sums=('0f5cb94a8d1abe4c723be266674d043e5dcd2a342a58badd942568422ee85825cab3eda29d815a6b96e9fa4aba3e8113d402cd0eefa640fbc4a87d26830d08ac')
-b2sums=('920bbe997659b0b4d4869f0ab801b3e44a82bcacb9b00f2d515653e09d3d843d19f0c613177f02f288c3aa20ea6ec1209cad4963b88bdf26996b83d1455db4a5')
+sha512sums=('f1cca4f5dde49e8a6a69151dea9551ff63db8a0346a02c6e2572e924ba2bf41eee9767d0092fd46fab666ad0ade8db10513246b817eacec6f19f1758997b7454')
+b2sums=('39c652a7e0f3a681f8d9bb2d8ac3caa2f971200e28c62df8ed5fd2d8125b851349198d5f431fd0bb6babf3b80f5acdb0a5da61403f70a3bdc43e0b2dfca3d579')
 
 prepare() {
   cd cucumber-ruby-core
