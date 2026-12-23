@@ -1,10 +1,10 @@
 ---
-version: 2.5.0-5
+version: 2.5.0-6
 pkgbase:
   name: collada-dom
   pkgdesc: COLLADA Document Object Model (DOM) C++ Library
   pkgver: 2.5.0
-  pkgrel: 5
+  pkgrel: 6
   url: https://github.com/rdiankov/collada-dom/
   arch:
     - x86_64
@@ -32,4 +32,4 @@ pkgbase:
     - 8f81440ec43b029aac66ffdb2a0462cc41dbe9e099bae16319d1ab0944d6be8aa51730b91515f557c951fa4c73a8de447f83c9dc4329cae0b0f6fa60f65e6b6e
 pkgname:
   - name: collada-dom
-# generated with artixpkg 0.39.1-1-any
+# generated with artixpkg 0.40.1-1-any
