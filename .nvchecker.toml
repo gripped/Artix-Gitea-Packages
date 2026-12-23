@@ -1,0 +1,5 @@
+[compiler-rt21]
+source = "git"
+git = "https://github.com/llvm/llvm-project.git"
+include_regex = 'llvmorg-21\.\d+\.\d+'
+prefix = "llvmorg-"
