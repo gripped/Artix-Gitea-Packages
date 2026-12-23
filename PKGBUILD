@@ -4,32 +4,38 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=jxrlib
-pkgver=1.4.10
+pkgver=1.5.0
 pkgrel=1
 pkgdesc="Open source implementation of jpegxr"
 arch=('x86_64')
 url='https://github.com/mircomir/jxrlib'
 license=(BSD-2-Clause)
-depends=(glibc)
-makedepends=(cmake
-             git)
-source=(git+https://github.com/mircomir/jxrlib#tag=$pkgver)
-sha256sums=('11c365d6820e812e801404f677d07f1d851d4a25b9787e74af8edcc961f3d7a3')
+depends=(
+  glibc
+)
+makedepends=(
+  cmake
+  git
+)
+source=(
+  git+https://github.com/mircomir/jxrlib#tag=$pkgver
+)
+sha256sums=('39b597bc9e80830dcfc7ccb5a35690e2d9a2cbac82752a22557cae1b650333cb')
 
 prepare() {
   cd $pkgname
-  sed -e "s|^CC=cc|CC=cc $CFLAGS $LDFLAGS|" -i Makefile # Use system build flags
+#  sed -e "s|^CC=cc|CC=cc $CFLAGS $LDFLAGS|" -i Makefile # Use system build flags
 }
 
 build() {
-  cd $pkgname
-  make SHARED=1 DIR_INSTALL=/usr
+  cmake -B build -S $pkgname \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DCMAKE_BUILD_TYPE=None \
+    -DBUILD_SHARED_LIBS=ON
+  cmake --build build
 }
 
 package() {
-  cd $pkgname
-  make SHARED=1 DIR_INSTALL="$pkgdir/usr" install
-  install -Dm644 LICENSE -t "$pkgdir"/usr/share/licenses/$pkgname
-# Fix install dir in pc file
-  sed -e 's|/build/jxrlib/pkg/jxrlib||' -i "$pkgdir"/usr/lib/pkgconfig/libjxr.pc
+  DESTDIR="$pkgdir" cmake --install build
+  install -Dm644 $pkgname/LICENSE -t "$pkgdir"/usr/share/licenses/$pkgname
 }
