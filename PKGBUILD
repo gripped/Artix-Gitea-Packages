@@ -6,7 +6,7 @@
 # Contributor: Tobias Kieslich <tobias (at) archlinux.org>
 
 pkgname=xfce4-mpc-plugin
-pkgver=0.6.0
+pkgver=0.6.1
 pkgrel=1
 pkgdesc="Control the Music Player Daemon from the Xfce4 panel"
 arch=('x86_64')
@@ -16,7 +16,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel' 'libmpd')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-mpc-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('1a12867dc5683ef28a8343ad5a11f87eff040eeee89aa0896b339da5922f9feb')
+sha256sums=('89b82a596624705ca7e7820b43a7c9eca97f9c1b0591ed6b8b0051cc639ab902')
 
 build() {
   artix-meson $pkgname build \
