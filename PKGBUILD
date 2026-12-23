@@ -3,7 +3,7 @@
 
 pkgname=gnome-user-share
 pkgver=48.3
-pkgrel=1
+pkgrel=2
 pkgdesc="Easy to use user-level file sharing for GNOME"
 url="https://gitlab.gnome.org/GNOME/gnome-user-share"
 arch=(x86_64)
@@ -11,7 +11,6 @@ license=(GPL-2.0-or-later)
 depends=(
   apache
   dconf
-  gcc-libs
   glib2
   glibc
   libgcc
