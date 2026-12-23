@@ -5,7 +5,7 @@
 # Contributor: Aurelien Foret <orelien@chez.com>
 
 pkgname=xfce4-cpugraph-plugin
-pkgver=1.3.0
+pkgver=1.3.1
 pkgrel=1
 pkgdesc="Graphical representation of the CPU load"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel' 'xfconf')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-cpugraph-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('3fc84010c1d43f011f2a06ba545a71c93365c911f99faf0fc02d7256e07adcdb')
+sha256sums=('ff4e0ea0ff7f738401226129483578250db2a92a9ded68704c45413404ccb232')
 
 build() {
   artix-meson $pkgname build \

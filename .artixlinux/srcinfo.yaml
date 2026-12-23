@@ -1,9 +1,9 @@
 ---
-version: 1.3.0-1
+version: 1.3.1-1
 pkgbase:
   name: xfce4-cpugraph-plugin
   pkgdesc: Graphical representation of the CPU load
-  pkgver: 1.3.0
+  pkgver: 1.3.1
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-cpugraph-plugin/start
   arch:
@@ -20,9 +20,9 @@ pkgbase:
     - xfce4-panel
     - xfconf
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-cpugraph-plugin.git#tag=xfce4-cpugraph-plugin-1.3.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-cpugraph-plugin.git#tag=xfce4-cpugraph-plugin-1.3.1
   sha256sums:
-    - 3fc84010c1d43f011f2a06ba545a71c93365c911f99faf0fc02d7256e07adcdb
+    - ff4e0ea0ff7f738401226129483578250db2a92a9ded68704c45413404ccb232
 pkgname:
   - name: xfce4-cpugraph-plugin
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any
