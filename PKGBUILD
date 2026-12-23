@@ -7,7 +7,7 @@
 # Contributor: Ronald van Haren <ronald.archlinux.org>
 
 pkgname=ristretto
-pkgver=0.14.0
+pkgver=0.14.1
 pkgrel=1
 pkgdesc="A fast and lightweight picture viewer for Xfce"
 arch=('x86_64')
@@ -17,7 +17,7 @@ groups=('xfce4-goodies')
 depends=('exo' 'libxfce4ui' 'xfconf' 'tumbler' 'libexif' 'file')
 makedepends=('git' 'glib2-devel' 'meson' 'python' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/apps/ristretto.git#tag=$pkgname-$pkgver")
-sha256sums=('ea0a0a409db1bc4671cf9b3d14a81817c58204a3338b1e15cdd75ab1641b001b')
+sha256sums=('8af91e10143d28e58a8dda313f0a6571817aa2124150e7e21a003d838052ce06')
 
 build() {
   artix-meson $pkgname build \
