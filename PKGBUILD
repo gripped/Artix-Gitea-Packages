@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-patron
-pkgver=1.2.0
+pkgver=1.3.0
 pkgrel=1
 pkgdesc='Ruby HTTP client library based on libcurl'
 arch=(x86_64)
@@ -27,7 +27,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/toland/patron#tag=v$pkgver)
-sha256sums=('5d7e501435e17ef9a1a0249043b9eb66587183cd28b3719e65a2aa78f64aeecd')
+sha256sums=('bffe89d674f9cc36afd9cfaf3f9274c5bb7bb2dae3c2cd347d1c25a4cdff0063')
 
 prepare() {
   cd patron
