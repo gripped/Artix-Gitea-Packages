@@ -1,10 +1,10 @@
 ---
-version: 5.0.1-4
+version: 5.0.1-5
 pkgbase:
   name: stk
   pkgdesc: The Synthesis ToolKit in C++
   pkgver: 5.0.1
-  pkgrel: 4
+  pkgrel: 5
   url: https://ccrma.stanford.edu/software/stk/
   arch:
     - x86_64
@@ -27,7 +27,8 @@ pkgname:
     depends:
       - alsa-lib
       - libasound.so
-      - gcc-libs
+      - libgcc
+      - libstdc++
       - glibc
       - jack
       - libjack.so
@@ -38,4 +39,4 @@ pkgname:
       - libstk-5.0.0.so
   - name: stk-docs
     pkgdesc: The Synthesis ToolKit in C++ - documentation
-# generated with artixpkg 0.38.4-1-any
+# generated with artixpkg 0.40.1-1-any

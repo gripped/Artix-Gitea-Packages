@@ -10,7 +10,7 @@ pkgbase=stk
 pkgname=(stk stk-docs)
 pkgver=5.0.1
 _libver=5.0.0
-pkgrel=4
+pkgrel=5
 pkgdesc='The Synthesis ToolKit in C++'
 arch=(x86_64)
 url="https://ccrma.stanford.edu/software/stk/"
@@ -45,7 +45,8 @@ build() {
 package_stk() {
   depends=(
     alsa-lib libasound.so
-    gcc-libs
+    libgcc
+    libstdc++
     glibc
     jack libjack.so
   )
