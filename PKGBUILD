@@ -4,7 +4,7 @@
 # Contributor: Andrew Rabert <ar@nullsum.net>
 
 pkgname=scrcpy
-pkgver=5.1
+pkgver=5.2
 pkgrel=1
 pkgdesc='Display and control your Android device'
 arch=(x86_64)
@@ -14,8 +14,8 @@ depends=(android-tools ffmpeg glibc libusb sdl3)
 makedepends=(git meson)
 source=("git+$url#tag=v$pkgver"
         "$pkgname-server-$pkgver.apk::$url/releases/download/v$pkgver/$pkgname-server-v$pkgver")
-b2sums=('a1570f0e711951365175fa7eb2c426e4a8c4057aa2ee3c93a513bad26db36b0431c527f3064e8219cde87dd2907d997f9169fa9c5ecd10e63d4fb22b86164fa6'
-        '0a35bf78740c05f8f29e836dfd5e7914f5d3d0c0b327cc8748ef132d5ea6f08cb8eaf266d944f86ad24204642efb796d457056bfc9ff2c3a0de5ead5b592ad15')
+b2sums=('26e729551548829d9ad608ccfb3975bc45da34bde1a6b35774525d4961579f4e38f000b2d974685e64d6c6b48d28cf42ec1bb6ed7b146483e352de1b2e94ceec'
+        'ba839d55f526d431e1be3fc0066a172c998ac385499696f71ff47b2d1400e16fe54f430cd5807e83b394dfb154f6d6aec1315f77712af63bfd68c81b82e58fdf')
 
 build() {
   mkdir -p build
