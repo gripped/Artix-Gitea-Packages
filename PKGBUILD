@@ -5,7 +5,7 @@
 # Contributor: Ben Mazer <contrasutra@myrealbox.com>
 
 pkgname=xfce4-notes-plugin
-pkgver=1.12.0
+pkgver=1.12.1
 pkgrel=1
 pkgdesc="Notes plugin for the Xfce panel"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel' 'gtksourceview4' 'hicolor-icon-theme')
 makedepends=('git' 'meson' 'vala' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-notes-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('e08b95b29a859fa399b27b54960cb6bb0142486e3f1641929642a7bf7e8e3f77')
+sha256sums=('8958fd2160000e82bfa49e38c8cf92eb9ae6ec313f38a9eaa9646e05c488761b')
 
 build() {
   artix-meson $pkgname build \

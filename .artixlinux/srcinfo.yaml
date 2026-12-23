@@ -1,9 +1,9 @@
 ---
-version: 1.12.0-1
+version: 1.12.1-1
 pkgbase:
   name: xfce4-notes-plugin
   pkgdesc: Notes plugin for the Xfce panel
-  pkgver: 1.12.0
+  pkgver: 1.12.1
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-notes-plugin/start
   arch:
@@ -22,9 +22,9 @@ pkgbase:
     - gtksourceview4
     - hicolor-icon-theme
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-notes-plugin.git#tag=xfce4-notes-plugin-1.12.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-notes-plugin.git#tag=xfce4-notes-plugin-1.12.1
   sha256sums:
-    - e08b95b29a859fa399b27b54960cb6bb0142486e3f1641929642a7bf7e8e3f77
+    - 8958fd2160000e82bfa49e38c8cf92eb9ae6ec313f38a9eaa9646e05c488761b
 pkgname:
   - name: xfce4-notes-plugin
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any
