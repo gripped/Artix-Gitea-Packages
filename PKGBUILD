@@ -5,7 +5,7 @@
 # Contributor: Tobias Powalowski <t.powa@gmx.de>
 
 pkgname=pstoedit
-pkgver=4.4
+pkgver=4.5
 pkgrel=1
 pkgdesc='Translates PostScript and PDF graphics into other vector formats'
 arch=(x86_64)
@@ -23,7 +23,7 @@ makedepends=(autoconf-archive
              texlive-{basic,bin,latex{,recommended}}) # all that for a man page
 _archive="$pkgname-$pkgver"
 source=("$_url/archive/refs/tags/v$pkgver/$_archive.tar.gz")
-sha256sums=('da1ba1f1ef9c96f2b8845fafb430f0492314eafb7570976f4c5b44a97bb20fd3')
+sha256sums=('bf61af497b22d0e81247277c85f7e2d0d36e9542439aeee3245e26a18cc809e6')
 
 prepare() {
 	cd "$_archive"
