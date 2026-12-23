@@ -2,8 +2,8 @@
 
 pkgbase=vis
 pkgname=(vis vis-lexers)
-_commit='bfef30aa995b3c8b8c9953da9d29f437ae255d1e'
-pkgver=0.9.r538.gbfef30aa
+_commit='4f482fe5052d3b6b05480bd4ada19b2773e8a90b'
+pkgver=0.9.r551.g4f482fe5
 pkgrel=1
 pkgdesc='modern, legacy free, simple yet efficient vim-like editor'
 arch=('x86_64')
@@ -24,7 +24,7 @@ license=('custom:ISC')
 validpgpkeys=('54A47F12462D26A7D078A932C83A52CD1962562C') # Marc André Tanner <mat@brain-dump.org>
 # TODO: can we have signed tag back?
 source=("git+https://github.com/martanne/vis.git#commit=${_commit}")
-sha256sums=('cff44b38a9bf416417d39710c479f34687263def25bca751a25bbb70e5fe7758')
+sha256sums=('ed3c4bfcf83641d92750a9502794d83231cbfc4a51819f745e1379db91c54bba')
 
 _backports=(
 )

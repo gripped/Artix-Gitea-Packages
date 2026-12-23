@@ -1,9 +1,9 @@
 ---
-version: 0.9.r538.gbfef30aa-1
+version: 0.9.r551.g4f482fe5-1
 pkgbase:
   name: vis
   pkgdesc: modern, legacy free, simple yet efficient vim-like editor
-  pkgver: 0.9.r538.gbfef30aa
+  pkgver: 0.9.r551.g4f482fe5
   pkgrel: 1
   url: https://github.com/martanne/vis#vis-a-vim-like-text-editor
   arch:
@@ -26,11 +26,11 @@ pkgbase:
     - tre
     - lua-lpeg
   source:
-    - git+https://github.com/martanne/vis.git#commit=bfef30aa995b3c8b8c9953da9d29f437ae255d1e
+    - git+https://github.com/martanne/vis.git#commit=4f482fe5052d3b6b05480bd4ada19b2773e8a90b
   validpgpkeys:
     - 54A47F12462D26A7D078A932C83A52CD1962562C
   sha256sums:
-    - cff44b38a9bf416417d39710c479f34687263def25bca751a25bbb70e5fe7758
+    - ed3c4bfcf83641d92750a9502794d83231cbfc4a51819f745e1379db91c54bba
 pkgname:
   - name: vis
     optdepends:
@@ -51,4 +51,4 @@ pkgname:
       - vis-syntax-highlighting
     replaces:
       - vis-syntax-highlighting
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
