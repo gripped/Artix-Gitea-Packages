@@ -19,7 +19,7 @@ source=("git+https://gitlab.xfce.org/apps/xfce4-screensaver.git#tag=$pkgname-$pk
 sha256sums=('12e365131a83aea7698117697d0aa3db4517ca76e3a02791fce4c43af633b531')
 
 build() {
-  artix-meson -Dsystemd=disabled "${pkgname}" build
+  artix-meson -Dsession-manager=elogind "${pkgname}" build
   meson compile -C build
 }
 
