@@ -39,7 +39,7 @@ install=$pkgname.install
 source=("https://znc.in/releases/archive/$pkgname-$pkgver.tar.gz"{,.sig}
         "$pkgname.tmpfiles"
         "$pkgname.sysusers"
-        "openssl-4.patch::https://github.com/znc/znc/commit/94bcf919e1163564e637df8d437585bc7b55e7aa.patch")
+        "openssl-4.patch")
 validpgpkeys=('D5823CACB477191CAC0075555AE420CC0209989E')  # Alexey Sokolov <alexey@asokolov.org>
 sha256sums=('68f3f6641b480c041010c5596e1234043e05c9137eda06233845017603095f5b'
             'SKIP'

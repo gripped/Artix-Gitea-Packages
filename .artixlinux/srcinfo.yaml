@@ -35,7 +35,7 @@ pkgbase:
     - https://znc.in/releases/archive/znc-1.10.3.tar.gz.sig
     - znc.tmpfiles
     - znc.sysusers
-    - openssl-4.patch::https://github.com/znc/znc/commit/94bcf919e1163564e637df8d437585bc7b55e7aa.patch
+    - openssl-4.patch
   validpgpkeys:
     - D5823CACB477191CAC0075555AE420CC0209989E
   sha256sums:
