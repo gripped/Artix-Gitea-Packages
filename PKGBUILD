@@ -5,7 +5,7 @@
 # Contributor: Tobias Kieslich <tobias (at) archlinux.org>
 
 pkgname=xfce4-timer-plugin
-pkgver=1.8.0
+pkgver=1.8.1
 pkgrel=1
 pkgdesc="Plugin to track time for the Xfce4 panel"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-timer-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('5c82b321f9484bcffea66b8bd4e21c52aed9fe4d583bbb054c2acfb6be660935')
+sha256sums=('96aee74911d1dc3072313288a9d696c0b5a02c1a3bfc0e20ea739093a04ec5f0')
 
 build() {
   artix-meson $pkgname build \
