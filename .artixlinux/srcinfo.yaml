@@ -1,9 +1,9 @@
 ---
-version: 1.6.0-1
+version: 1.6.1-1
 pkgbase:
   name: xfce4-taskmanager
   pkgdesc: Easy to use task manager
-  pkgver: 1.6.0
+  pkgver: 1.6.1
   pkgrel: 1
   url: https://docs.xfce.org/apps/xfce4-taskmanager/start
   arch:
@@ -22,9 +22,9 @@ pkgbase:
     - libxmu
     - libwnck3
   source:
-    - git+https://gitlab.xfce.org/apps/xfce4-taskmanager.git#tag=xfce4-taskmanager-1.6.0
+    - git+https://gitlab.xfce.org/apps/xfce4-taskmanager.git#tag=xfce4-taskmanager-1.6.1
   sha256sums:
-    - 2304041ba75c7153f96cbccf238769aaf3e4145874e7d8bef70511185460a68a
+    - 629574d1867b71f2dbef7e7f4ad6156b2778e4b3aa9c65c742d846f06b0d6fb5
 pkgname:
   - name: xfce4-taskmanager
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any

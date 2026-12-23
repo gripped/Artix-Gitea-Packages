@@ -3,7 +3,7 @@
 # Contributor: Robin Candau <antiz@archlinux.org>
 
 pkgname=xfce4-taskmanager
-pkgver=1.6.0
+pkgver=1.6.1
 pkgrel=1
 pkgdesc="Easy to use task manager"
 arch=('x86_64')
@@ -13,7 +13,7 @@ depends=('libxfce4ui' 'xfconf' 'libxmu' 'libwnck3')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 groups=('xfce4-goodies')
 source=("git+https://gitlab.xfce.org/apps/xfce4-taskmanager.git#tag=$pkgname-$pkgver")
-sha256sums=('2304041ba75c7153f96cbccf238769aaf3e4145874e7d8bef70511185460a68a')
+sha256sums=('629574d1867b71f2dbef7e7f4ad6156b2778e4b3aa9c65c742d846f06b0d6fb5')
 
 build() {
   artix-meson $pkgname build \
