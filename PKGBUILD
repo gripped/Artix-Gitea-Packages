@@ -5,7 +5,7 @@
 # Contributor: Alessio Sergi <asergi at archlinux dot us>
 
 pkgname=xfce4-places-plugin
-pkgver=1.9.0
+pkgver=1.9.1
 pkgrel=1
 pkgdesc="A menu with quick access to folders, documents, and removable media"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('libnotify' 'xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-places-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('4d17dedc900a642cc5f53917140464abda7d362046e06415557b0b6f3a803f8e')
+sha256sums=('a0c1b48ed674088c1b930f49a8815df886ddcbe616887b20290520b4f3a12b93')
 
 build() {
   artix-meson $pkgname build \
