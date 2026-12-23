@@ -3,8 +3,8 @@
 
 _gemname=protocol-hpack
 pkgname="ruby-${_gemname}"
-pkgver=1.5.1
-pkgrel=3
+pkgver=1.6.0
+pkgrel=1
 pkgdesc='A compresssor and decompressor for HTTP 2.0 HPACK'
 arch=(any)
 url='https://github.com/socketry/protocol-hpack'
@@ -21,22 +21,16 @@ checkdepends=(
   ruby-bake-test-external
   ruby-bundler
   ruby-covered
-  ruby-decode
   ruby-sus
 )
 options=(!emptydirs)
 source=(git+https://github.com/socketry/protocol-hpack.git#tag=v$pkgver)
-sha256sums=('1c06886ee57ddc13b9bb69cb0bd4de109499b9b6c650589ae3cda29c81b24331')
+sha256sums=('03410754fd3fd617fa79ae8a8a1bd9806e5b6cb4d2dde0691aa3bfc42d5a1d93')
 
 prepare() {
   cd protocol-hpack
 
-  # update gemspec/Gemfile to allow newer version of the dependencies
-  sed --in-place --regexp-extended \
-    --expression 's|~>|>=|g' \
-    --expression '/signing_key/d' \
-    "${_gemname}.gemspec"
-
+  # Exclude optional maintenance and lint dependencies from the test bundle.
   sed --in-place \
     --expression '/group :maintenance/,/end/d' \
     --expression '/rubocop/d' \

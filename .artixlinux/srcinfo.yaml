@@ -1,0 +1,32 @@
+---
+version: 1.6.0-1
+pkgbase:
+  name: ruby-protocol-hpack
+  pkgdesc: A compresssor and decompressor for HTTP 2.0 HPACK
+  pkgver: 1.6.0
+  pkgrel: 1
+  url: https://github.com/socketry/protocol-hpack
+  arch:
+    - any
+  license:
+    - MIT
+  checkdepends:
+    - ruby-bake
+    - ruby-bake-test
+    - ruby-bake-test-external
+    - ruby-bundler
+    - ruby-covered
+    - ruby-sus
+  makedepends:
+    - git
+  depends:
+    - ruby
+  options:
+    - '!emptydirs'
+  source:
+    - git+https://github.com/socketry/protocol-hpack.git#tag=v1.6.0
+  sha256sums:
+    - 03410754fd3fd617fa79ae8a8a1bd9806e5b6cb4d2dde0691aa3bfc42d5a1d93
+pkgname:
+  - name: ruby-protocol-hpack
+# generated with artixpkg 0.40.1-1-any
