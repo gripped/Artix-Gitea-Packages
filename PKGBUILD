@@ -3,7 +3,7 @@
 # Contributor: Thayne McCombs <astrothayne@gmail.com>
 
 pkgname=dart-sass
-pkgver=2.2.0
+pkgver=2.3.0
 pkgrel=1
 pkgdesc='Sass makes CSS fun again'
 arch=(x86_64)
@@ -19,9 +19,9 @@ source=(
   "$pkgname::git+https://github.com/sass/dart-sass.git#tag=$pkgver"
   "github.com-sass-sass::git+https://github.com/sass/sass.git#tag=embedded-protocol-$_sass_version"
 )
-sha512sums=('8e56200a003004a19d35c3f1527b9b86f7ef58dc54ad6ed44d491a720e8635aaa75d59b6de711dc2993f03083aefdda7f9575713dabd91fc4639a01a30140585'
+sha512sums=('0204f667ab5818bc44712b0e923553c964da137f324c113edc90f11c0add719f358f196dfebd23b367e826deff4e791e1a7b03a70f0e43300fd524925f541c2b'
             '26989a56b4c8b6f9bbe4e26fe017a6223f7f205dc3837da96d35c6918964cf5b12e83e4a02c309293ca4d30750f6a2524632c056989f0a0574b7680947fa8144')
-b2sums=('1e7732d9acb5e194cd415d512b0cf05aaf68543f7620460e4de40eca0afa76958b39b7597ac70075db2acd64b952e5ff44267f038646c4a9acb16d7fa5a7df8f'
+b2sums=('317bdd172aaa9acabf03a8e93be77a82687a2d65768f6cff8ce0eed282463b6ad272348f8683a037a78ab42437c4fbfd83fa7e7c711694b25a5af94671c2711f'
         '381a420a60e43dc40b03f52efa2d15b01143e997bbe9283ea84ab1d15403a5c43dcc1f3ea9415fcb678b88ea17557f49256ea7454abea393ae467e658fd9ba0c')
 
 prepare() {
