@@ -1,9 +1,9 @@
 ---
-version: 0.7.0-1
+version: 0.7.1-1
 pkgbase:
   name: mousepad
   pkgdesc: Simple text editor for Xfce
-  pkgver: 0.7.0
+  pkgver: 0.7.1
   pkgrel: 1
   url: https://docs.xfce.org/apps/mousepad/start
   arch:
@@ -28,9 +28,9 @@ pkgbase:
     - 'gspell: spell checking plugin'
     - 'libxfce4ui: shortcuts editor plugin'
   source:
-    - git+https://gitlab.xfce.org/apps/mousepad.git#tag=mousepad-0.7.0
+    - git+https://gitlab.xfce.org/apps/mousepad.git#tag=mousepad-0.7.1
   sha256sums:
-    - 2dd1e562bce47f6480994e234aff4dcfcf2c1ce22c9eea8dcc2cf06a2787fc11
+    - fb175eca903600a08d06614936351082b19dab514159eecd7d342b900a7701e7
 pkgname:
   - name: mousepad
-# generated with artixpkg 0.38.2-1-any
+# generated with artixpkg 0.40.1-1-any

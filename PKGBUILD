@@ -1,11 +1,11 @@
 # Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: Evangelos Foutras <foutrelis@archlinux.org>
 # Contributor: T.J. Townsend <blakkheim@archlinux.org>
 # Contributor: Robin Candau <antiz@archlinux.org>
+# Contributor: Evangelos Foutras <foutrelis@archlinux.org>
 # Contributor: tobias [tobias at archlinux.org]
 
 pkgname=mousepad
-pkgver=0.7.0
+pkgver=0.7.1
 pkgrel=1
 pkgdesc="Simple text editor for Xfce"
 arch=('x86_64')
@@ -17,7 +17,7 @@ makedepends=('git' 'glib2-devel' 'gspell' 'libxfce4ui' 'meson' 'polkit' 'xfce4-d
 optdepends=('gspell: spell checking plugin'
             'libxfce4ui: shortcuts editor plugin')
 source=("git+https://gitlab.xfce.org/apps/mousepad.git#tag=$pkgname-$pkgver")
-sha256sums=('2dd1e562bce47f6480994e234aff4dcfcf2c1ce22c9eea8dcc2cf06a2787fc11')
+sha256sums=('fb175eca903600a08d06614936351082b19dab514159eecd7d342b900a7701e7')
 
 build() {
   artix-meson $pkgname build \
