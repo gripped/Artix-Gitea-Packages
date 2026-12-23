@@ -3,7 +3,7 @@
 
 pkgname=maeparser
 pkgver=1.3.3
-pkgrel=7
+pkgrel=8
 pkgdesc='Maestro file parser'
 arch=(x86_64)
 url='https://github.com/schrodinger/maeparser'
