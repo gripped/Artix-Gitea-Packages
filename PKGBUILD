@@ -9,7 +9,7 @@
 pkgname=povray
 epoch=2
 pkgver=3.7.0.10
-pkgrel=24
+pkgrel=25
 _v=${pkgver%.*.*} # 3.7
 pkgdesc='Script based raytracer for creating 3D graphics'
 arch=(x86_64)
