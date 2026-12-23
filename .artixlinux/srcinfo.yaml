@@ -1,10 +1,10 @@
 ---
-version: 6.9.1-4
+version: 6.9.1-5
 pkgbase:
   name: brltty
   pkgdesc: Braille display driver for Linux/Unix
   pkgver: 6.9.1
-  pkgrel: 4
+  pkgrel: 5
   url: https://brltty.app
   arch:
     - x86_64

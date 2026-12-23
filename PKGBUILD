@@ -15,7 +15,7 @@ pkgname=(
   tcl-brltty
 )
 pkgver=6.9.1
-pkgrel=4
+pkgrel=5
 pkgdesc="Braille display driver for Linux/Unix"
 arch=(x86_64)
 url="https://brltty.app"
@@ -98,7 +98,7 @@ build() {
   CFLAGS+=" -ffat-lto-objects"
 
   cd $pkgbase-${pkgbase^^}-$pkgver
-  ./configure "${configure_options[@]}"
+  JAVA_JAR_DIR=/usr/share/java ./configure "${configure_options[@]}"
   make
   # make brlapi.jar deterministic
   find . -type f -iname "*.jar" -exec strip-nondeterminism {} \;
@@ -174,7 +174,7 @@ package_brltty() {
 
   _pick $pkgbase-udev-generic usr/lib/udev/rules.d/90-brltty-usb-generic.rules
   _pick dracut-$pkgbase usr/lib/dracut/modules.d/
-  #_pick java-$pkgbase usr/share/java/brlapi.jar
+  _pick java-$pkgbase usr/share/java/brlapi.jar
   _pick ocaml-$pkgbase usr/lib/ocaml/
   _pick python-$pkgbase usr/lib/python*/
   _pick python-$pkgbase usr/share/brltty/Contraction/latex-access.ctb
@@ -209,7 +209,7 @@ package_java-brltty() {
     java-runtime
   )
 
-  #mv -v $pkgname/* "$pkgdir"
+  mv -v $pkgname/* "$pkgdir"
 }
 
 package_ocaml-brltty() {
