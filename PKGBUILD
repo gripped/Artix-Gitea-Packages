@@ -5,8 +5,8 @@
 # Contributor: Tobias Kieslich <tobias (at) archlinux.org>
 
 pkgname=xfce4-wavelan-plugin
-pkgver=0.7.0
-pkgrel=2
+pkgver=0.7.1
+pkgrel=1
 pkgdesc="Plugin to monitor wifi connectivity for the Xfce4 panel"
 arch=('x86_64')
 url="https://docs.xfce.org/panel-plugins/xfce4-wavelan-plugin/start"
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-wavelan-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('ff9a131458759cbc45f1792b91eb24cc9c03a79797912e9011d0f9a9b3d24701')
+sha256sums=('777d1916c58ab5e25480448d3198ddb96d241f1dde8f6fb06d5e7ab49f322fc5')
 
 build() {
   artix-meson $pkgname build \
