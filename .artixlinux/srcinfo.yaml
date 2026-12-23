@@ -1,0 +1,31 @@
+---
+version: 234-4
+pkgbase:
+  name: portsmf
+  pkgdesc: Portable library for reading/writing Standard MIDI Files
+  pkgver: 234
+  pkgrel: 4
+  url: https://sourceforge.net/p/portmedia/wiki/portsmf/
+  arch:
+    - x86_64
+  license:
+    - MIT
+  makedepends:
+    - subversion
+  depends:
+    - libgcc
+    - libstdc++
+    - glibc
+  provides:
+    - libportSMF.so
+  options:
+    - '!staticlibs'
+  source:
+    - portsmf::svn+https://svn.code.sf.net/p/portmedia/code/portsmf/trunk#revision=234
+    - portsmf-shared.patch
+  sha512sums:
+    - SKIP
+    - f2961c2da2e5b08e60cbbf7c3d47687ce75ad4f6d7ee1c4f4a5ef1212ef928fe1c61212dc11081155117e2adf51c9ac280e21f791f1da87f69a0dec00605426a
+pkgname:
+  - name: portsmf
+# generated with artixpkg 0.40.1-1-any

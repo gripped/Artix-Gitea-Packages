@@ -4,12 +4,16 @@
 
 pkgname=portsmf
 pkgver=234
-pkgrel=3
+pkgrel=4
 pkgdesc="Portable library for reading/writing Standard MIDI Files"
 arch=('x86_64')
 url="https://sourceforge.net/p/portmedia/wiki/portsmf/"
 license=('MIT')
-depends=('gcc-libs' 'glibc')
+depends=(
+  'libgcc'
+  'libstdc++'
+  'glibc'
+)
 makedepends=('subversion')
 provides=('libportSMF.so')
 options=('!staticlibs')
