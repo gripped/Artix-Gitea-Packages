@@ -3,8 +3,8 @@
 # Contributor: yokirinjin <aur.country952@passmail.com>
 
 pkgname=xfce4-mixer
-pkgver=4.20.0
-pkgrel=2
+pkgver=4.20.1
+pkgrel=1
 pkgdesc="A volume control application based on GStreamer"
 arch=('x86_64')
 url="https://docs.xfce.org/apps/xfce4-mixer/start"
@@ -12,7 +12,7 @@ license=('GPL-2.0-or-later')
 depends=('xfce4-panel' 'alsa-utils' 'gstreamer' 'libkeybinder3' 'libpulse' 'sndio')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/apps/xfce4-mixer.git#tag=$pkgname-$pkgver")
-sha256sums=('1ac11b9e7ecc3e0994599b669e47fb0de71a541c422fd83dc79446a2633e4076')
+sha256sums=('52cd5dc80d1040c0f9d4e1f621fc011353ae0813519c7730ee49995a98675e49')
 
 build() {
   artix-meson $pkgname build \
