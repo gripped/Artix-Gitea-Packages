@@ -5,7 +5,7 @@
 # Contributor: Marc St-Laurent <mstlaurent@canada.com>
 
 pkgname=xfmpc
-pkgver=0.4.0
+pkgver=0.4.1
 pkgrel=1
 pkgdesc='A graphical GTK+ MPD client focusing on low footprint'
 arch=('x86_64')
@@ -14,7 +14,7 @@ license=('GPL-2.0-or-later')
 depends=('libxfce4ui' 'libmpd')
 makedepends=('git' 'meson' 'vala' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/apps/xfmpc.git#tag=$pkgname-$pkgver")
-sha256sums=('f05024c95f639c337e37eac76127fe597d47215cb526d4d31536d33cc480fcfd')
+sha256sums=('55f211fb9e6309cbe3a9a4cc7a790b58885ba6ef06f92b266920e0e025f3e6ee')
 
 build() {
   artix-meson $pkgname build
