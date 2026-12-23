@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-protocol-http1
-pkgver=0.43.0
+pkgver=0.43.1
 pkgrel=1
 pkgdesc='A low level implementation of the HTTP/1 protocol'
 arch=(any)
@@ -28,7 +28,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/socketry/protocol-http1.git#tag=v$pkgver)
-sha512sums=('ace4cdbe1919e423c4351710927c29c749a643aa9efc5aaddc601516df6533c5ded79cb192a0941bae6fc8401667b6495f340163917a8d1b89cf14ba3e4ba644')
+sha512sums=('6146a0c35e903e44080a83164ecabc5fd7bfb341f5f16d8792a6c833f18b8e2b854cd34507c7db5b4f181337c5cd73526343f9f6408a485535b5afd2455d4c6c')
 
 prepare() {
   cd protocol-http1
