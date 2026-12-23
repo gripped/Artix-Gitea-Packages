@@ -1,9 +1,9 @@
 ---
-version: 1.4.0-1
+version: 1.4.1-1
 pkgbase:
   name: xfce4-systemload-plugin
   pkgdesc: System load plugin for the Xfce panel
-  pkgver: 1.4.0
+  pkgver: 1.4.1
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-systemload-plugin/start
   arch:
@@ -21,9 +21,9 @@ pkgbase:
     - libgtop
     - upower
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-systemload-plugin.git#tag=xfce4-systemload-plugin-1.4.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-systemload-plugin.git#tag=xfce4-systemload-plugin-1.4.1
   sha256sums:
-    - 4399797f50c907fc297838ef7b8da69654c0ab2bff0cab281a7b9fe925239d67
+    - 74adbdbaae0735d51f6d975e8e65397caa11f4baf0e5ce3e399697604889108a
 pkgname:
   - name: xfce4-systemload-plugin
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any
