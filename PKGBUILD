@@ -5,7 +5,7 @@
 # Contributor: Aurelien Foret <orelien@chez.com>
 
 pkgname=xfce4-terminal
-pkgver=1.2.0
+pkgver=1.2.1
 pkgrel=1
 pkgdesc="A modern terminal emulator primarily for the Xfce desktop environment"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4')
 depends=('libutempter' 'libxfce4ui' 'vte3' 'gtk-layer-shell' 'hicolor-icon-theme')
 makedepends=('git' 'glib2-devel' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/apps/xfce4-terminal.git#tag=$pkgname-$pkgver")
-sha256sums=('6a6fe2a7925ed20d1c2b2dff6421bfd8e9cdee38e99b2a9a8da7f0834641c313')
+sha256sums=('0e9e25e5fc51c83a6c8a82caac8d03e4efc9c7f01196335ad98e06c68ccfb726')
 
 build() {
   artix-meson $pkgname build \

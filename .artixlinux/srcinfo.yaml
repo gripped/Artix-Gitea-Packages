@@ -1,9 +1,9 @@
 ---
-version: 1.2.0-1
+version: 1.2.1-1
 pkgbase:
   name: xfce4-terminal
   pkgdesc: A modern terminal emulator primarily for the Xfce desktop environment
-  pkgver: 1.2.0
+  pkgver: 1.2.1
   pkgrel: 1
   url: https://docs.xfce.org/apps/terminal/start
   arch:
@@ -24,9 +24,9 @@ pkgbase:
     - gtk-layer-shell
     - hicolor-icon-theme
   source:
-    - git+https://gitlab.xfce.org/apps/xfce4-terminal.git#tag=xfce4-terminal-1.2.0
+    - git+https://gitlab.xfce.org/apps/xfce4-terminal.git#tag=xfce4-terminal-1.2.1
   sha256sums:
-    - 6a6fe2a7925ed20d1c2b2dff6421bfd8e9cdee38e99b2a9a8da7f0834641c313
+    - 0e9e25e5fc51c83a6c8a82caac8d03e4efc9c7f01196335ad98e06c68ccfb726
 pkgname:
   - name: xfce4-terminal
-# generated with artixpkg 0.38.2-1-any
+# generated with artixpkg 0.40.1-1-any
