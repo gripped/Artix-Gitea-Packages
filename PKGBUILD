@@ -4,8 +4,8 @@
 # Contributor: Aurelien Foret <orelien@chez.com>
 
 pkgname=xfce4-diskperf-plugin
-pkgver=2.8.0
-pkgrel=2
+pkgver=2.8.1
+pkgrel=1
 pkgdesc="Displays instant disk/partition performance in the Xfce4 panel"
 arch=('x86_64')
 license=('BSD-2-Clause')
@@ -14,7 +14,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-diskperf-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('0f654c23de66d71ee764d732a98cd4b0e0ea89c3ccadfdf19fdddd4efe86d449')
+sha256sums=('4edfb76db449d05f3403d1f0a8a8fbf76f3003a55c7b812576e18b3b1cdb77ee')
 
 build() {
   artix-meson $pkgname build \
