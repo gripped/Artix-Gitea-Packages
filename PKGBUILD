@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux,org>
 
 pkgname=dragon-media-backend
-pkgver=0.90.1
+pkgver=0.91.0
 pkgrel=1
 pkgdesc='Qt C++ library intended for desktop music players'
 arch=(x86_64)
@@ -30,7 +30,7 @@ makedepends=(
 source=(
   git+https://invent.kde.org/libraries/dragon-media-backend#tag=v$pkgver
 )
-sha256sums=('3d9c48150879d7b8be986783066998c57914df5d999fadb48494a770fc632aa9')
+sha256sums=('bbcaa60a28c4fa787f4f1911e2cfc8a2eb79c98a7ac9e5be93a61576365beb45')
 
 build() {
   cmake -B build -S $pkgname \
