@@ -5,7 +5,7 @@
 # Contributor: Tobias Kieslich <tobias (at) archlinux.org>
 
 pkgname=xfce4-genmon-plugin
-pkgver=4.3.0
+pkgver=4.3.1
 pkgrel=1
 pkgdesc="plugin that monitors customizable programs stdout for the Xfce4 panel"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel' 'hicolor-icon-theme')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-genmon-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('f4b2bd32cd4385c65b3a432191be467ed0e1fbad424cac5a7484a438e6062811')
+sha256sums=('40f11066ca477edeb6c1532f89ca777e3edee3df81fe845ee078b533b75980d6')
 
 build() {
   artix-meson $pkgname build \
