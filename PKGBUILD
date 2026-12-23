@@ -3,7 +3,7 @@
 # Contributor: Robin Candau <antiz@archlinux.org>
 
 pkgname=xfce4-screensaver
-pkgver=4.20.2
+pkgver=4.20.3
 pkgrel=1
 pkgdesc='Xfce Screensaver'
 arch=('x86_64')
@@ -16,10 +16,10 @@ optdepends=('onboard: on screen keyboard for unlocking'
 makedepends=('git' 'glib2-devel' 'meson' 'ninja' 'xfce4-dev-tools' 'xmlto' 'xscreensaver')
 backup=('etc/pam.d/xfce4-screensaver')
 source=("git+https://gitlab.xfce.org/apps/xfce4-screensaver.git#tag=$pkgname-$pkgver")
-sha256sums=('bc84a11d51fbc4222ca43831671de2935e759229d21ee7136443e7250c78498f')
+sha256sums=('12e365131a83aea7698117697d0aa3db4517ca76e3a02791fce4c43af633b531')
 
 build() {
-  artix-meson -Dsession-manager=elogind "${pkgname}" build
+  artix-meson -Dsystemd=disabled "${pkgname}" build
   meson compile -C build
 }
 

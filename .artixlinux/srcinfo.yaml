@@ -1,9 +1,9 @@
 ---
-version: 4.20.2-1
+version: 4.20.3-1
 pkgbase:
   name: xfce4-screensaver
   pkgdesc: Xfce Screensaver
-  pkgver: 4.20.2
+  pkgver: 4.20.3
   pkgrel: 1
   url: https://docs.xfce.org/apps/screensaver/start
   arch:
@@ -34,9 +34,9 @@ pkgbase:
   backup:
     - etc/pam.d/xfce4-screensaver
   source:
-    - git+https://gitlab.xfce.org/apps/xfce4-screensaver.git#tag=xfce4-screensaver-4.20.2
+    - git+https://gitlab.xfce.org/apps/xfce4-screensaver.git#tag=xfce4-screensaver-4.20.3
   sha256sums:
-    - bc84a11d51fbc4222ca43831671de2935e759229d21ee7136443e7250c78498f
+    - 12e365131a83aea7698117697d0aa3db4517ca76e3a02791fce4c43af633b531
 pkgname:
   - name: xfce4-screensaver
-# generated with artixpkg 0.38.2-1-any
+# generated with artixpkg 0.40.1-1-any
