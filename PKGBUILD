@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-protocol-http2
-pkgver=0.29.2
+pkgver=0.29.3
 pkgrel=1
 pkgdesc='A low level implementation of the HTTP/2 protocol'
 arch=(any)
@@ -29,7 +29,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=("git+${url}.git#tag=v${pkgver}")
-sha256sums=('990e725dc77b443a7c37438ad87b1c318b97780f68e1e132aaa558be3771f520')
+sha256sums=('d688c3797cee3c34fe87c778b260087865b9248355df1d9b3d7d68dc7388a015')
 
 prepare() {
   cd protocol-http2
