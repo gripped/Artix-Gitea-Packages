@@ -5,7 +5,7 @@
 # Contributor: tobias <tobias funnychar archlinux.org>
 
 pkgname=xfce4-cpufreq-plugin
-pkgver=1.3.0
+pkgver=1.3.1
 pkgrel=1
 pkgdesc="CPU frequency and governor plugin for the Xfce4 panel"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-cpufreq-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('250037af285533e6cef705116ea6d8bc002af1c64ae6d5a1ab6dccbffa6e99da')
+sha256sums=('61ff9ff765a3357c926bda9c04fefd8d5cff9123903d5daa0ac3945d5b4ce04f')
 
 build() {
   artix-meson $pkgname build \
