@@ -5,7 +5,7 @@
 # Contributor: Aurelien Foret <orelien@chez.com>
 
 pkgname=xfce4-eyes-plugin
-pkgver=4.7.0
+pkgver=4.7.1
 pkgrel=1
 pkgdesc="A rolling eyes (following mouse pointer) plugin for the Xfce panel"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel' 'hicolor-icon-theme')
 makedepends=('git' 'meson' 'perl-xml-parser' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-eyes-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('1ff925dfc81d9da545eb164f76158e18323fa2afccfdde381e678f9bb14c8327')
+sha256sums=('659703a24c3d556fd5f1cdd845c72f3e0346f4dac0150f7c5e60421d578710d7')
 
 build() {
   artix-meson $pkgname build \
