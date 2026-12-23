@@ -5,7 +5,7 @@
 # Contributor: Aurelien Foret <orelien@chez.com>
 
 pkgname=xfce4-clipman-plugin
-pkgver=1.7.0
+pkgver=1.7.1
 pkgrel=1
 pkgdesc="A clipboard plugin for the Xfce4 panel"
 arch=('x86_64')
@@ -16,7 +16,7 @@ depends=('xfce4-panel' 'libxtst' 'qrencode')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-clipman-plugin.git#tag=$pkgname-$pkgver"
         git+https://gitlab.freedesktop.org/wlroots/wlr-protocols.git)
-sha256sums=('ab9e5ffa5f6922af60c4fb9ad4a08b0bf507f0e34f2ad1120a46eaefca8f73b3'
+sha256sums=('d6c40f61cba34318de27b0a03db76fd7f9bae23539aa935e418ce6362b34edb7'
             'SKIP')
 
 prepare() {
