@@ -1,10 +1,10 @@
 ---
-version: 1.12.4-3
+version: 1.12.4-4
 pkgbase:
   name: vigra
   pkgdesc: Computer vision library
   pkgver: 1.12.4
-  pkgrel: 3
+  pkgrel: 4
   url: https://ukoethe.github.io/vigra
   arch:
     - x86_64
@@ -65,4 +65,4 @@ pkgname:
       - python-numpy
       - python-scipy
       - vigra
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-2.1-any
