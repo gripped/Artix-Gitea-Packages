@@ -16,3 +16,4 @@ src/
 *.service
 *.timer
 *.socket
+xfce4-smartbookmark-plugin/
