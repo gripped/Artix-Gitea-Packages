@@ -1,10 +1,10 @@
 ---
-version: 1.10.3-3
+version: 1.10.3-4
 pkgbase:
   name: znc
   pkgdesc: An IRC bouncer with modules & scripts support
   pkgver: 1.10.3
-  pkgrel: 3
+  pkgrel: 4
   url: https://wiki.znc.in/
   install: znc.install
   arch:
@@ -46,4 +46,4 @@ pkgbase:
     - 3b161ed359e77437cb6b60f5825bdd256487d77b24aaede10a91d8627f0d92cd
 pkgname:
   - name: znc
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
