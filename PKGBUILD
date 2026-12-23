@@ -5,7 +5,7 @@
 # Contributor: Aurelien Foret <orelien@chez.com>
 
 pkgname=xfce4-battery-plugin
-pkgver=1.2.0
+pkgver=1.2.1
 pkgrel=1
 pkgdesc="A battery monitor plugin for the Xfce panel"
 arch=('x86_64')
@@ -15,7 +15,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-battery-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('c78914ba1ddef189f45c5f9feee94fc5b8d4eda63e6f0e2b5026cbc4e23d5b53')
+sha256sums=('55916ae59d3d48412b7ed60d978c3c26caac8b1c0b3d6912af7236b26ea276b0')
 
 build() {
   artix-meson $pkgname build \
