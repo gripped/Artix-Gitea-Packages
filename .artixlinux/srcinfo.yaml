@@ -1,9 +1,9 @@
 ---
-version: 1.1.1-1
+version: 1.1.2-1
 pkgbase:
   name: xfce4-panel-profiles
   pkgdesc: Simple application to manage Xfce panel layouts
-  pkgver: 1.1.1
+  pkgver: 1.1.2
   pkgrel: 1
   url: https://docs.xfce.org/apps/xfce4-panel-profiles/start
   arch:
@@ -20,9 +20,9 @@ pkgbase:
     - python-gobject
     - python-psutil
   source:
-    - git+https://gitlab.xfce.org/apps/xfce4-panel-profiles.git#tag=xfce4-panel-profiles-1.1.1
+    - git+https://gitlab.xfce.org/apps/xfce4-panel-profiles.git#tag=xfce4-panel-profiles-1.1.2
   sha256sums:
-    - 4bc7a0a07c1600173a497efe8ebda26431089f3cf9458941409a10f396621f47
+    - 71db2a33847580196c09615baa8d537357fded60a15a95528f98cb79f5ff0d5f
 pkgname:
   - name: xfce4-panel-profiles
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any
