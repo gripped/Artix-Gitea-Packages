@@ -4,7 +4,7 @@
 # Contributor: Aurelien Foret <orelien@chez.com>
 
 pkgname=xfce4-netload-plugin
-pkgver=1.5.0
+pkgver=1.5.1
 pkgrel=1
 pkgdesc="A netload plugin for the Xfce panel"
 arch=('x86_64')
@@ -14,7 +14,7 @@ groups=('xfce4-goodies')
 depends=('xfce4-panel')
 makedepends=('git' 'meson' 'xfce4-dev-tools')
 source=("git+https://gitlab.xfce.org/panel-plugins/xfce4-netload-plugin.git#tag=$pkgname-$pkgver")
-sha256sums=('fe8ffbbd3eeee8f97cbf783079bb6d799f6ebc06904eee90273ac4a7c5201efe')
+sha256sums=('74d8a7e08cbd6263ee12809194ffefe733d04722b5347f116df64906a3dcb11e')
 
 build() {
   artix-meson $pkgname build \

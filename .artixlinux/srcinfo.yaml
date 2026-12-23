@@ -1,9 +1,9 @@
 ---
-version: 1.5.0-1
+version: 1.5.1-1
 pkgbase:
   name: xfce4-netload-plugin
   pkgdesc: A netload plugin for the Xfce panel
-  pkgver: 1.5.0
+  pkgver: 1.5.1
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-netload-plugin/start
   arch:
@@ -19,9 +19,9 @@ pkgbase:
   depends:
     - xfce4-panel
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-netload-plugin.git#tag=xfce4-netload-plugin-1.5.0
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-netload-plugin.git#tag=xfce4-netload-plugin-1.5.1
   sha256sums:
-    - fe8ffbbd3eeee8f97cbf783079bb6d799f6ebc06904eee90273ac4a7c5201efe
+    - 74d8a7e08cbd6263ee12809194ffefe733d04722b5347f116df64906a3dcb11e
 pkgname:
   - name: xfce4-netload-plugin
-# generated with artixpkg 0.36.2-1-any
+# generated with artixpkg 0.40.1-1-any
