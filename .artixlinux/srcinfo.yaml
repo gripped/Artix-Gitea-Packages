@@ -1,9 +1,9 @@
 ---
-version: 0.5.1-1
+version: 0.5.2-1
 pkgbase:
   name: xfce4-docklike-plugin
   pkgdesc: A modern, docklike, minimalist taskbar for XFCE
-  pkgver: 0.5.1
+  pkgver: 0.5.2
   pkgrel: 1
   url: https://docs.xfce.org/panel-plugins/xfce4-docklike-plugin/start
   arch:
@@ -23,9 +23,9 @@ pkgbase:
     - glib2
     - exo
   source:
-    - git+https://gitlab.xfce.org/panel-plugins/xfce4-docklike-plugin.git#tag=xfce4-docklike-plugin-0.5.1
+    - git+https://gitlab.xfce.org/panel-plugins/xfce4-docklike-plugin.git#tag=xfce4-docklike-plugin-0.5.2
   sha256sums:
-    - 8d3475d1ff497190c34792f2a994becfbde3580d3137e64c6b44518e790794c0
+    - 7e2cf7aa41625855d20bfbafab61ade9cb34537b2595a54a88a24b277abf506c
 pkgname:
   - name: xfce4-docklike-plugin
-# generated with artixpkg 0.38.2-1-any
+# generated with artixpkg 0.40.1-1-any
