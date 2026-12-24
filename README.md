@@ -1,0 +1,2 @@
+# firefox-pgo-data
+
