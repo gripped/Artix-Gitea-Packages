@@ -1,0 +1,37 @@
+---
+version: 0.0.6-1
+pkgbase:
+  name: xwayland-run
+  pkgdesc: Small utilities for running Xwayland or Wayland compositors headless
+  pkgver: 0.0.6
+  pkgrel: 1
+  url: https://gitlab.freedesktop.org/ofourdan/xwayland-run
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - git
+    - meson
+  depends:
+    - python
+    - weston
+    - xorg-xauth
+    - xorg-xwayland
+  optdepends:
+    - 'cage: Alternative wayland compositor'
+    - 'kwin: Alternative wayland compositor'
+    - 'mutter: Alternative wayland compositor'
+  provides:
+    - wlheadless-run
+    - xwfb-run
+  conflicts:
+    - wlheadless-run
+    - xwfb-run
+  source:
+    - git+https://gitlab.freedesktop.org/ofourdan/xwayland-run.git#tag=0.0.6
+  b2sums:
+    - 02d493339ed99fa11aafc68a9d19ea7231b588609b2a0fc925fd605d4ea13b81e6631d85fc6527addc9492e88471cd996cc3976140d80b3db38f201d759bc50a
+pkgname:
+  - name: xwayland-run
+# generated with artixpkg 0.40.1-1-any

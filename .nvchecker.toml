@@ -1,0 +1,3 @@
+[xwayland-run]
+source = "git"
+git = "https://gitlab.freedesktop.org/ofourdan/xwayland-run.git"
