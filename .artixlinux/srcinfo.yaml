@@ -1,9 +1,9 @@
 ---
-version: 20261220-1
+version: 20261224-1
 pkgbase:
   name: artixlinux-appstream-data
   pkgdesc: Artix Linux application database for AppStream-based software centers
-  pkgver: 20261220
+  pkgver: 20261224
   pkgrel: 1
   url: https://www.artixlinux.org
   arch:
@@ -11,56 +11,56 @@ pkgbase:
   license:
     - GPL
   noextract:
-    - system.xml.gz-20261220
-    - system-icons-48x48-20261220.tar.gz
-    - system-icons-64x64-20261220.tar.gz
-    - system-icons-128x128-20261220.tar.gz
-    - world.xml.gz-20261220
-    - world-icons-48x48-20261220.tar.gz
-    - world-icons-64x64-20261220.tar.gz
-    - world-icons-128x128-20261220.tar.gz
-    - galaxy.xml.gz-20261220
-    - galaxy-icons-48x48-20261220.tar.gz
-    - galaxy-icons-64x64-20261220.tar.gz
-    - galaxy-icons-128x128-20261220.tar.gz
-    - lib32.xml.gz-20261220
-    - lib32-icons-48x48-20261220.tar.gz
-    - lib32-icons-64x64-20261220.tar.gz
-    - lib32-icons-128x128-20261220.tar.gz
+    - system.xml.gz-20261224
+    - system-icons-48x48-20261224.tar.gz
+    - system-icons-64x64-20261224.tar.gz
+    - system-icons-128x128-20261224.tar.gz
+    - world.xml.gz-20261224
+    - world-icons-48x48-20261224.tar.gz
+    - world-icons-64x64-20261224.tar.gz
+    - world-icons-128x128-20261224.tar.gz
+    - galaxy.xml.gz-20261224
+    - galaxy-icons-48x48-20261224.tar.gz
+    - galaxy-icons-64x64-20261224.tar.gz
+    - galaxy-icons-128x128-20261224.tar.gz
+    - lib32.xml.gz-20261224
+    - lib32-icons-48x48-20261224.tar.gz
+    - lib32-icons-64x64-20261224.tar.gz
+    - lib32-icons-128x128-20261224.tar.gz
   source:
-    - system-20261220.xml.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/system-Components-x86_64.xml.gz
-    - system-icons-48x48-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/system-icons-48x48.tar.gz
-    - system-icons-64x64-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/system-icons-64x64.tar.gz
-    - system-icons-128x128-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/system-icons-128x128.tar.gz
-    - world-20261220.xml.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/world-Components-x86_64.xml.gz
-    - world-icons-48x48-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/world-icons-48x48.tar.gz
-    - world-icons-64x64-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/world-icons-64x64.tar.gz
-    - world-icons-128x128-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/world-icons-128x128.tar.gz
-    - galaxy-20261220.xml.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/galaxy-Components-x86_64.xml.gz
-    - galaxy-icons-48x48-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/galaxy-icons-48x48.tar.gz
-    - galaxy-icons-64x64-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/galaxy-icons-64x64.tar.gz
-    - galaxy-icons-128x128-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/galaxy-icons-128x128.tar.gz
-    - lib32-20261220.xml.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/lib32-Components-x86_64.xml.gz
-    - lib32-icons-48x48-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/lib32-icons-48x48.tar.gz
-    - lib32-icons-64x64-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/lib32-icons-64x64.tar.gz
-    - lib32-icons-128x128-20261220.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261220/lib32-icons-128x128.tar.gz
+    - system-20261224.xml.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/system-Components-x86_64.xml.gz
+    - system-icons-48x48-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/system-icons-48x48.tar.gz
+    - system-icons-64x64-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/system-icons-64x64.tar.gz
+    - system-icons-128x128-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/system-icons-128x128.tar.gz
+    - world-20261224.xml.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/world-Components-x86_64.xml.gz
+    - world-icons-48x48-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/world-icons-48x48.tar.gz
+    - world-icons-64x64-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/world-icons-64x64.tar.gz
+    - world-icons-128x128-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/world-icons-128x128.tar.gz
+    - galaxy-20261224.xml.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/galaxy-Components-x86_64.xml.gz
+    - galaxy-icons-48x48-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/galaxy-icons-48x48.tar.gz
+    - galaxy-icons-64x64-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/galaxy-icons-64x64.tar.gz
+    - galaxy-icons-128x128-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/galaxy-icons-128x128.tar.gz
+    - lib32-20261224.xml.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/lib32-Components-x86_64.xml.gz
+    - lib32-icons-48x48-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/lib32-icons-48x48.tar.gz
+    - lib32-icons-64x64-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/lib32-icons-64x64.tar.gz
+    - lib32-icons-128x128-20261224.tar.gz::https://gitea.artixlinux.org/corysanin/appstream-data-pkgbuild/releases/download/v20261224/lib32-icons-128x128.tar.gz
   sha256sums:
-    - 565c4a928ce141ad632e2f72d899afcdb389384a8a5fe0b823697eec5665629e
+    - 4ee7982fc2d6afc20aa0713b1a88c1711f6e7b9b8b1e1344e469e132ce22e754
     - 7989bb311baa38ef545250282aa065d23281c46dfb8faabe4c653487bdbded5c
     - 7989bb311baa38ef545250282aa065d23281c46dfb8faabe4c653487bdbded5c
     - 7989bb311baa38ef545250282aa065d23281c46dfb8faabe4c653487bdbded5c
-    - 00cc4d761b9521031e9959da0b0b639c18d864db6a6a3b85c8fd302c17bb397c
-    - 3373a5664ea473a03abde59f82f65e795b289066cec20cfc0d2fc571ef422b20
-    - cfe532102dfb0b84bb766ecd16c2c9fa06159cb07fb25509ad4b9e62eff888be
-    - 681b1bc223e6325124e3f2a89ea20052da1703e66b8519d082ef2dae8fca3d70
-    - 9f752e7b3d0eb49dd25b44cf8e911b91c7674b2ee7d2937190ef7b25de4fe68c
-    - 3fa2bc20c2f8a2d7e5fd6ac05d954fc80fa0a65ad1f9524951dfb98ce4a32f29
-    - 646ec724835941353b84c71d8912a8db90aa223405ee1239b90b771b631fe15a
-    - 031a37a6e6fa8c0b259f7971c4cfb3e766b6b26492ffe087867b571a5d8b19cf
-    - 344a8a12c75144ab9ea0780234879b9565bdcef86b976d297720b4540f5068e7
-    - 22cf187dac72fd2ec4422c8b48245d095464ad2d6cc3df365ede324560320633
-    - bf0aca002e9b1a1c5684322dd811db1e063408252b37405aedc9d79f60f4d1c6
-    - d83e726ca87709ca94144c9cf4a3022319d138818d2ff314ca4cdecf0698cc15
+    - 22cfe995bbafdd2ec65d27364835874a34d18a82d488f8b197311aa4514b5dc4
+    - 040101b1f6de33410cac49138c6f0940d626abb4ee93e852ca340b4d1bfa7e2b
+    - 334082dc97d4b41f78ecbdc23bce5c5bf8a40b8d8456aab11b8c78fa5b6b8576
+    - 7881f656f0a46f90ededaff7b2c1b3e84f4da6d7410b75fef54cd8fe2c786630
+    - 9586099323a0b960ee498ae6a785048017e990d25ccb8b6f2169d8d84631d402
+    - 007214495f5303fa17032f05d35cf93820b0e3f6f5c0ac13d961d33cab3dde0e
+    - 78cd7a875d592f410971adb80c0444d091325af1f007be8a4f893fcd8e1a87b9
+    - 3e55cc29d39d1834ffe9fe91a3d23ef88d80b617713ddfebec31e387789fee91
+    - 852edfb6158f09cf156cda35284a28f7a882d9a5c358fe0291e21e1b51ac55f4
+    - af72b3cd7cb1e547ec32851a88b271c14559cdbc984b45a92cc463cb0056f821
+    - eab8112729e838e47a0d79b8378d09eb2ac47fe8cb27d681c91b5bcc9877a867
+    - c34e1a011952adafa7b17c9524f4bef0762434a13c9954fd5862734f61e2d506
 pkgname:
   - name: artixlinux-appstream-data
 # generated with artixpkg 0.40.1-1-any
