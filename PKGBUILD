@@ -40,11 +40,10 @@ makedepends=(
   qt6-shadertools
 )
 source=(
-  https://download.kde.org/stable/$pkgname/$pkgver/$pkgname-$pkgver.tar.xz{,.sig}
+  https://download.kde.org/stable/$pkgname/$pkgver/$pkgname-$pkgver.tar.xz
 )
 sha256sums=('76f8d44265704a1a62c8ec6b75763753dbc466344d5597cdf4ce823566f6d141'
-            'SKIP')
-validpgpkeys=(B3DDDB9F432544A89CF89C573E7B50C5FC57EE47) # Eike Hein <hein@kde.org>
+            )
 
 build() {
   cmake -B build -S $pkgname-$pkgver \
