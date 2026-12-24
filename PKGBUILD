@@ -10,8 +10,8 @@
 
 pkgname=vtk
 # May need bootstrapping on upgrades due to circular vtk <-> opencascade dependency
-pkgver=9.7.2
-pkgrel=4
+pkgver=9.7.3
+pkgrel=1
 # Remote modules pinned by VTK's Remote/*.remote.cmake files
 # See https://gitlab.kitware.com/vtk/vtk/-/tree/master/Remote
 _vtk_module_MomentInvariants_commit=ccb44911b7e1ccf99a36fe4ca6b7755ac4c87743
@@ -167,7 +167,7 @@ source=(
   anari-pre-1.1-sdk-detection.patch
   openvdb-13.patch
 )
-sha256sums=('fecef55df5caec6298ce190024060a90ce3bb515033c0f18968b9ab5c12bf796'
+sha256sums=('2077156a0464382b36e88cf105e8ac82117ac65ea7dc317c05e70480a28df27d'
             'c8d1d88b802db3d4b9cea9e0f1601448b1a7572cf3514c5d25a235cb1de4903a'
             '2ae8f72be112973460b402e75b2e05c01a5b950c7303431bcd02ab8c7a93f99a'
             'd0812d560e44cd73ad742fddce5589a340f83eecabc09ccdd284cd516114a3ec'
@@ -175,7 +175,7 @@ sha256sums=('fecef55df5caec6298ce190024060a90ce3bb515033c0f18968b9ab5c12bf796'
             '7504559c00ae9d5cd2cc5cefde8960eb4cd9b307617b072758f68767f6842c55'
             '73997f77f94fb0c76094aeffaff4d3fa61105a7c08c80cdf5cc16584e53db329'
             'ad13bcfc0f104ef27c8bb6e59939353d1efc4c06ad675243c9cf136f8bdd9259')
-b2sums=('55e3ec4ac64029e8e89acb737bbaae47b170b1872a1b6feeb023d717e97b66b9df88eb201b1ea22f7a3c6c6bc2f76a5f182c16e6d934852ecc34a681bb951694'
+b2sums=('4c44e2da4123cd6ef33efbc93a222c36bcb9dccb9d7e803c429d2b81bfe88f8ac519b1676865f79590cd14922144d2f2836d2293a07f7f9d02de040629c97812'
         '58abd3c54c8313f7e25da5a6064ea0f61c44e788d0c251958a7c1d3a89e8d5e429e2fb5c795d6b6377df55c1824d0910065ed6733b52717477b58c9227e91223'
         '33de2b697708b87f7a4adbe4d7370cdd3eb990fe80b874fb86d1d37546323d76c19ad9c1ff2cd9169f5093f390732457988dc83f916f9bdc2fefafb93353ff0d'
         '1e93c576f1d0d72497b18a62a4676c83cb28dd70299c8ad3a02653f95b87c23270056e6826c2f2a5fe9a1edbda920431d4cadb1feb41c33e3490a94d27046372'
@@ -194,7 +194,8 @@ prepare() {
   ln -snfv "$srcdir"/vtkDICOM Remote/DICOM
 
   _fast_float_version=$(pacman -Q fast_float | sed -e 's/.* //; s/-.*//g')
-  sed -i "s|7.0.0|${_fast_float_version}|" ThirdParty/fast_float/CMakeLists.txt
+  sed -i "s|8.0.0|${_fast_float_version}|" ThirdParty/fast_float/CMakeLists.txt
+
   # Use cmake's FindHDF5
   rm CMake/patches/99/FindHDF5.cmake
   sed -e '/FindHDF5/d' -i CMake/vtkInstallCMakePackage.cmake
@@ -212,9 +213,6 @@ prepare() {
   # Fix vtkNanoVDBWriter with OpenVDB 12+: nanovdb::tools::build namespace
   # https://gitlab.kitware.com/vtk/vtk/-/issues/20171
   patch -p1 -i ../openvdb-13.patch
-
-  # support fast_float 9
-  sed -e 's|8.0.0|9.0.0|' -i ThirdParty/fast_float/CMakeLists.txt
 }
 
 build() {
