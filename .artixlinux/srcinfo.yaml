@@ -1,0 +1,87 @@
+---
+version: 162.0.2-1
+pkgbase:
+  name: firefox-pgo-data
+  pkgdesc: PGO profile used to build Firefox
+  pkgver: 162.0.2
+  pkgrel: 1
+  url: https://www.firefox.com/
+  arch:
+    - x86_64
+  license:
+    - MPL-2.0
+  makedepends:
+    - alsa-lib
+    - at-spi2-core
+    - bash
+    - cairo
+    - cbindgen
+    - clang
+    - dbus
+    - diffutils
+    - ffmpeg
+    - fontconfig
+    - freetype2
+    - gdk-pixbuf2
+    - glib2
+    - glibc
+    - gtk3
+    - hicolor-icon-theme
+    - imake
+    - jack
+    - libgcc
+    - libpulse
+    - libstdc++
+    - libx11
+    - libxcb
+    - libxcomposite
+    - libxdamage
+    - libxext
+    - libxfixes
+    - libxrandr
+    - libxss
+    - libxt
+    - lld
+    - llvm
+    - mesa
+    - mime-types
+    - mutter
+    - nasm
+    - nodejs
+    - nspr
+    - nss
+    - pango
+    - python
+    - rust
+    - ttf-font
+    - unzip
+    - wasi-compiler-rt
+    - wasi-libc
+    - wasi-libc++
+    - wasi-libc++abi
+    - xwayland-run
+    - yasm
+    - zip
+  options:
+    - '!lto'
+    - '!makeflags'
+  source:
+    - https://archive.mozilla.org/pub/firefox/releases/162.0.2/source/firefox-162.0.2.source.tar.xz
+    - https://archive.mozilla.org/pub/firefox/releases/162.0.2/source/firefox-162.0.2.source.tar.xz.asc
+    - 0001-Install-under-remoting-name.patch
+    - 0002-Update-aho-corasick-to-1.1.5.patch
+  validpgpkeys:
+    - 14F26682D0916CDD81E37B6D61B7B526D98F0353
+  sha256sums:
+    - 179f6e2001555ac363f766f7cd1d846799e134b45f27edf870491ad776fd33e9
+    - SKIP
+    - a5e7f4f7636bddf797d607e561e4e1fa5427ed9810e2b226009d299d739b5081
+    - e0be7edaca0a3595b6cdfab7299960f529531c09e52dd434bc3c4fd8d7eeb593
+  b2sums:
+    - 42ebbeb315adeb25752ff77dbb4b42e3d90a6005f239b07617eff0d67ed8b9652471c38da36697abda23d1d5bb41e00fb3ba97836dba2eae51ed43ef68778aef
+    - SKIP
+    - 0328c5b03023ba3b8263aac601c92d817db98e89f81b3984e9fd90cfffcdf12611d2595acaa7232298971e6240135e8eabe0fe09da7562d1b7f5c7d3c222ff38
+    - de6a1a09974ada8513b3e0567803c09c02fa02ba2c22cba06f1df724e7a316c8c23ca9cb96b54e55721e129751bb53e6d4d57cc79c517d8fd6636090069d45ca
+pkgname:
+  - name: firefox-pgo-data
+# generated with artixpkg 0.40.1-1-any
