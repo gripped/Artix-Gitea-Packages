@@ -1,10 +1,10 @@
 ---
-version: 7.3.9.hardened1-2
+version: 7.3.10.hardened1-1
 pkgbase:
   name: linux-hardened
   pkgdesc: Security-Hardened Linux
-  pkgver: 7.3.9.hardened1
-  pkgrel: 2
+  pkgver: 7.3.10.hardened1
+  pkgrel: 1
   url: https://github.com/anthraxx/linux-hardened
   arch:
     - x86_64
@@ -39,30 +39,30 @@ pkgbase:
     - '!debug'
     - '!strip'
   source:
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign
-    - https://github.com/anthraxx/linux-hardened/releases/download/v7.3.9-hardened1/linux-hardened-v7.3.9-hardened1.patch
-    - https://github.com/anthraxx/linux-hardened/releases/download/v7.3.9-hardened1/linux-hardened-v7.3.9-hardened1.patch.sig
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.sign
+    - https://github.com/anthraxx/linux-hardened/releases/download/v7.3.10-hardened1/linux-hardened-v7.3.10-hardened1.patch
+    - https://github.com/anthraxx/linux-hardened/releases/download/v7.3.10-hardened1/linux-hardened-v7.3.10-hardened1.patch.sig
   validpgpkeys:
     - ABAF11C65A2970B130ABE3C479BE3E4300411886
     - 647F28654894E3BD457199BE38DBBDC86092693E
     - E240B57E2C4630BA768E2F26FC1B547C8D8172C8
   sha256sums:
-    - 0b4e36affa68dcfe85fee4575e1760060fbf5d47b1794d63f9509c1a5dcc34ae
+    - 42d0e97a7573f377b98f372b69a71c4e7551c9694937917134f076d4961030a1
     - SKIP
-    - 3c1a1c7af4b5f8256866f4dad71a989588530138174cea34d14ee8c9738d3968
+    - d396664845bc9c86782d410f27a3105ca006f96990b757474538c23c4ac96c37
     - SKIP
   b2sums:
-    - bbf6ef24a9c9b334dc8d2c8cbc58c804ba03a1dd925de5d8c23e9e7cc40d48496269da3b668b8e2be6d9ea92100d55e14c5feaa5ef81b4da6ff2cf6c9630a324
+    - 85a6e43a858680c26554ec38459a12e7d87baa6c0c2a8e91e3ea596ec0b5f763ef54812702cb25b5f46284c5060f5e3c927068c974d8fdf0c2ccac9b55033b68
     - SKIP
-    - 450afdb72b02291a15c5046d96bb0a2f0fecff1bd234e0ce32ec755c8c680f668bd1ac581cc64d75ef47a83fa3a3a42adef7cb90ad883e2957475afe652e9f97
+    - 2ac4a955a78608fa1553faad2aa67b2c2ace2129386e195c16eb95bb96143f514a5f6e076441b59308d66768559aee89614d0a9cd86c7e94d34c26702fd7a1dd
     - SKIP
   source_x86_64:
     - config.x86_64
   sha256sums_x86_64:
-    - f67e5f11c547c156f1ba2326e2e7ae8680e286f34e5f33072cfb9744d5b1a903
+    - ee362698075caff4927b379b2252a3f9c2d6ab6ce76f8b3d043c15b9a55ee373
   b2sums_x86_64:
-    - 75f7d8ee4b8f25576dbd53b816424537b012bd08b9d7c4481c52588cf47b374768cce91fb612673afac3811850660e2b301b0327d1993e13b9814855c3289239
+    - a11ee850990dcf21a017ce8bf03169dca2c5b52ac478a2b481163970998d34860fb18e3fbaf8b9aeced318a6b48a396c3aa79f3e55905ebedc58dd15bed28dea
 pkgname:
   - name: linux-hardened
     pkgdesc: The Security-Hardened Linux kernel and modules

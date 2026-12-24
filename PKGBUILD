@@ -5,8 +5,8 @@
 # Contributor: Thomas Baechler <thomas@archlinux.org>
 
 pkgbase=linux-hardened
-pkgver=7.3.9.hardened1
-pkgrel=2
+pkgver=7.3.10.hardened1
+pkgrel=1
 pkgdesc='Security-Hardened Linux'
 url='https://github.com/anthraxx/linux-hardened'
 arch=(
@@ -57,16 +57,16 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
   E240B57E2C4630BA768E2F26FC1B547C8D8172C8  # Levente Polyak
 )
-sha256sums=('0b4e36affa68dcfe85fee4575e1760060fbf5d47b1794d63f9509c1a5dcc34ae'
+sha256sums=('42d0e97a7573f377b98f372b69a71c4e7551c9694937917134f076d4961030a1'
             'SKIP'
-            '3c1a1c7af4b5f8256866f4dad71a989588530138174cea34d14ee8c9738d3968'
+            'd396664845bc9c86782d410f27a3105ca006f96990b757474538c23c4ac96c37'
             'SKIP')
-sha256sums_x86_64=('f67e5f11c547c156f1ba2326e2e7ae8680e286f34e5f33072cfb9744d5b1a903')
-b2sums=('bbf6ef24a9c9b334dc8d2c8cbc58c804ba03a1dd925de5d8c23e9e7cc40d48496269da3b668b8e2be6d9ea92100d55e14c5feaa5ef81b4da6ff2cf6c9630a324'
+sha256sums_x86_64=('ee362698075caff4927b379b2252a3f9c2d6ab6ce76f8b3d043c15b9a55ee373')
+b2sums=('85a6e43a858680c26554ec38459a12e7d87baa6c0c2a8e91e3ea596ec0b5f763ef54812702cb25b5f46284c5060f5e3c927068c974d8fdf0c2ccac9b55033b68'
         'SKIP'
-        '450afdb72b02291a15c5046d96bb0a2f0fecff1bd234e0ce32ec755c8c680f668bd1ac581cc64d75ef47a83fa3a3a42adef7cb90ad883e2957475afe652e9f97'
+        '2ac4a955a78608fa1553faad2aa67b2c2ace2129386e195c16eb95bb96143f514a5f6e076441b59308d66768559aee89614d0a9cd86c7e94d34c26702fd7a1dd'
         'SKIP')
-b2sums_x86_64=('75f7d8ee4b8f25576dbd53b816424537b012bd08b9d7c4481c52588cf47b374768cce91fb612673afac3811850660e2b301b0327d1993e13b9814855c3289239')
+b2sums_x86_64=('a11ee850990dcf21a017ce8bf03169dca2c5b52ac478a2b481163970998d34860fb18e3fbaf8b9aeced318a6b48a396c3aa79f3e55905ebedc58dd15bed28dea')
 
 # https://www.kernel.org/pub/linux/kernel/v6.x/sha256sums.asc
 
