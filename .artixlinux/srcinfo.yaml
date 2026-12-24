@@ -1,8 +1,8 @@
 ---
-version: 20.1.8.5-1
+version: 20.1.8.6-1
 pkgbase:
   name: llvm-julia
-  pkgver: 20.1.8.5
+  pkgver: 20.1.8.6
   pkgrel: 1
   url: https://julialang.org/
   arch:
@@ -26,9 +26,9 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - llvm-julia::git+https://github.com/JuliaLang/llvm-project#tag=julia-20.1.8-5
+    - llvm-julia::git+https://github.com/JuliaLang/llvm-project#tag=julia-20.1.8-6
   sha256sums:
-    - 988356b51f9ee21a409db7fae9890813a637eb53ce9d6e4d45e37d386f8a0b8c
+    - 7a404073d7a82dde3298c34934beee5534ec2cd50ef4f8e2136d58f8cb13774f
 pkgname:
   - name: llvm-julia
     pkgdesc: Compiler infrastructure - Julia fork
