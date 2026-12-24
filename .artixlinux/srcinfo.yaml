@@ -1,9 +1,9 @@
 ---
-version: 7.3.10.rt2.artix1-1
+version: 7.3.11.rt2.artix1-1
 pkgbase:
   name: linux-rt
   pkgdesc: Linux RT
-  pkgver: 7.3.10.rt2.artix1
+  pkgver: 7.3.11.rt2.artix1
   pkgrel: 1
   url: https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt
   arch:
@@ -37,31 +37,31 @@ pkgbase:
     - '!debug'
     - '!strip'
   source:
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz
-    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.sign
-    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.10-rt2-arch1/downloads/linux-rt-v7.3.10-rt2.patch.sig
-    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.10-rt2-arch1/downloads/linux-rt-v7.3.10-rt2.patch.zst
-    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.10-rt2-arch1/downloads/linux-rt-v7.3.10-rt2-arch1.patch.sig
-    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.10-rt2-arch1/downloads/linux-rt-v7.3.10-rt2-arch1.patch.zst
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz
+    - https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.sign
+    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.11-rt2-arch1/downloads/linux-rt-v7.3.11-rt2.patch.sig
+    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.11-rt2-arch1/downloads/linux-rt-v7.3.11-rt2.patch.zst
+    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.11-rt2-arch1/downloads/linux-rt-v7.3.11-rt2-arch1.patch.sig
+    - https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt/-/releases/v7.3.11-rt2-arch1/downloads/linux-rt-v7.3.11-rt2-arch1.patch.zst
   validpgpkeys:
     - 647F28654894E3BD457199BE38DBBDC86092693E
     - 64254695FFF0AA4466CC19E67B96E8162A8CF5D1
     - 991F6E3F0765CF6295888586139B09DA5BF0D338
     - 05C7775A9E8B977407FE08E69D4C5AA15426DA0A
   sha512sums:
-    - abf9988822e7d719363b27f25a002a59fd236eeec856c94d91ec146657772aa82a8e3ab1ebabfffe300e0307c22b16c209830f29fe702082c2725bc3075fde50
+    - 81399888aa696b1010dbd496b0cf661354e56a70798529b4c7e83da28970c4f01703880fef7ae3d41d14154c2a9aded5bb2efaa6be0064b7a330a90ddcd6efd4
     - SKIP
     - SKIP
-    - ebc6189a46944f51a0031bf480cf926dd840b47681f6a410d57481f8249c6117121eb30b881ba0fbc406c9605c7ab56f9892079834f4a88929a316d8b41230a4
+    - c7c68b07fb5826dd041ee53888fa2a965f1a5c1b6cbf06bd3e896a07b4a57a8153f404b511b6fb76262b5b809379ba9c135d7530d8699fdeaa8401467db52c46
     - SKIP
-    - bd7c5121a68ebcab45d59af2234625350e9f56c81bd1bfc1d7bec76ae665cb8cfef8636c156fe7dad912266be3b6666bfbc9be6bbf73118fb153cba5e26c490d
+    - ab36829a3da4462738237de71ca0695a6f1bd797991caf19a3c331d0a4860a390a4e701b1b10df05b93d176c3d0d528ed43f407ab9a25516de0a8ec0d76c9956
   b2sums:
-    - 85a6e43a858680c26554ec38459a12e7d87baa6c0c2a8e91e3ea596ec0b5f763ef54812702cb25b5f46284c5060f5e3c927068c974d8fdf0c2ccac9b55033b68
+    - 6fa6e6d31484c33c51e5c3f3952231c9255efacf1e7bbc13dce380eb58f149b1be93a106b5aef7a98c1e7c9393f0b70631028a0118cf4c57d9636d0f22d26e7a
     - SKIP
     - SKIP
-    - 4460b2d18f96b7f421abeb3a944e9a9cdef34e2390798cfd2ad1a7dbc0c543b3e16bc166cceb06ea431dd9f30f87c9f02ae770ba84c0191003da8d36c05b0543
+    - e3cd66eb3021e6aa23cb00abe399f1e26fd2fc082dd6b2c9c8d565acf688d7a4ee59bc2cd9ae37fb1c26600a77e871afb9fdba5726279bf798e8cfdd00338d4b
     - SKIP
-    - a3589f9af78eed24b3aabdb1d78b49853ebdcd1d5bf4b9c0597f6424cde52c342b1b9a0b4db06374d15a9995a7e407f4f2218f098479a548a596b1cc1d856c57
+    - 4a934c835922d491ee6088bcb55ed42479bcf9feb08d4e57ae6092a574cfe70a1d0a84fffee97a9a948a1e4181d51f4409eb927edd8c812a9544a48eb0af1b7f
   source_x86_64:
     - config.x86_64
   sha512sums_x86_64:
