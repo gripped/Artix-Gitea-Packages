@@ -2,8 +2,8 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-redcloth
-pkgver=4.3.4
-pkgrel=6
+pkgver=4.4.0
+pkgrel=1
 pkgdesc='Textile parser for Ruby'
 arch=(x86_64)
 url='https://github.com/jgarber/redcloth'
@@ -21,22 +21,17 @@ makedepends=(
 )
 options=(!emptydirs)
 source=(https://github.com/jgarber/redcloth/archive/v$pkgver/$pkgname-$pkgver.tar.gz)
-sha256sums=('e7243fe50625390eb9667527c0ca540cea28070c172631f337e492f05aa7884d')
+sha256sums=('9cb2b840dfd51a696bc7001fd45d7ae3dc610330291f9cc2bc34530ef0dd3edc')
 
 prepare() {
   cd redcloth-$pkgver
   sed -r -e 's|~>|>=|' -i redcloth.gemspec Gemfile
-  sed -i '/rvm/d' Gemfile
-  rm tasks/rvm.rake
 }
 
 build() {
   local _gemdir="$(gem env gemdir)"
   cd redcloth-$pkgver
-  # Avoid building twice by faking a "make".
-  # This situation is unfortunate, because RagelExtensionTask extends ExtensionTask and generates
-  # the needed source files, but it could only be triggered by the compile task.
-  MAKE=true rake compile || :
+  rake ragel
   gem build redcloth.gemspec
   gem install \
     --local \
@@ -83,5 +78,5 @@ check() {
 package() {
   cd redcloth-$pkgver
   cp -a tmp_install/* "$pkgdir"/
-  install -Dm644 COPYING -t "$pkgdir"/usr/share/licenses/$pkgname/
+  install -Dm644 LICENSE.txt -t "$pkgdir"/usr/share/licenses/$pkgname/
 }
