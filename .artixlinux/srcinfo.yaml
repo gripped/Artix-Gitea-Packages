@@ -1,9 +1,9 @@
 ---
-version: 0.29.3-1
+version: 0.30.0-1
 pkgbase:
   name: ruby-protocol-http2
   pkgdesc: A low level implementation of the HTTP/2 protocol
-  pkgver: 0.29.3
+  pkgver: 0.30.0
   pkgrel: 1
   url: https://github.com/socketry/protocol-http2
   arch:
@@ -29,9 +29,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/socketry/protocol-http2.git#tag=v0.29.3
+    - git+https://github.com/socketry/protocol-http2.git#tag=v0.30.0
   sha256sums:
-    - d688c3797cee3c34fe87c778b260087865b9248355df1d9b3d7d68dc7388a015
+    - 07df19c35dc302c09a8379cf43d874f6b99b2b696a1b45bfc8d3b5bb6da5bacb
 pkgname:
   - name: ruby-protocol-http2
 # generated with artixpkg 0.40.1-1-any
