@@ -1,10 +1,10 @@
 ---
-version: 0.10.5-5
+version: 0.11.0-1
 pkgbase:
   name: mgba
   pkgdesc: A Nintendo Gameboy Advance Emulator focusing on speed and accuracy
-  pkgver: 0.10.5
-  pkgrel: 5
+  pkgver: 0.11.0
+  pkgrel: 1
   url: http://mgba.io
   arch:
     - x86_64
@@ -18,16 +18,16 @@ pkgbase:
     - libpng
     - libzip
     - lua
-    - qt5-multimedia
-    - qt5-tools
-    - sdl2
+    - qt6-multimedia
+    - qt6-tools
+    - sdl3
     - zlib
   optdepends:
     - 'lua: scripting support'
   source:
-    - mgba-0.10.5.tar.gz::https://github.com/mgba-emu/mgba/archive/0.10.5.tar.gz
+    - mgba-0.11.0.tar.gz::https://github.com/mgba-emu/mgba/archive/0.11.0.tar.gz
   sha256sums:
-    - 91d6fbd32abcbdf030d58d3f562de25ebbc9d56040d513ff8e5c19bee9dacf14
+    - 0aa766c19087ae34ad23d85889e540c80a459f9de49ea1b76efee160bbb7aadf
 pkgname:
   - name: libmgba
     pkgdesc: A Nintendo Gameboy Advance Emulator focusing on speed and accuracy (shared library)
@@ -45,7 +45,7 @@ pkgname:
     depends:
       - glibc
       - libmgba
-      - sdl2
+      - sdl3
   - name: mgba-qt
     pkgdesc: A Nintendo Gameboy Advance Emulator focusing on speed and accuracy (Qt5 UI)
     depends:
@@ -55,7 +55,7 @@ pkgname:
       - libglvnd
       - libmgba
       - libstdc++
-      - qt5-base
-      - qt5-multimedia
-      - sdl2
-# generated with artixpkg 0.39.1-1-any
+      - qt6-base
+      - qt6-multimedia
+      - sdl3
+# generated with artixpkg 0.40.1-1-any
