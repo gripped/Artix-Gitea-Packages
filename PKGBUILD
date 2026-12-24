@@ -3,7 +3,7 @@
 
 _gemname=protocol-hpack
 pkgname="ruby-${_gemname}"
-pkgver=1.6.0
+pkgver=1.7.0
 pkgrel=1
 pkgdesc='A compresssor and decompressor for HTTP 2.0 HPACK'
 arch=(any)
@@ -25,7 +25,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/socketry/protocol-hpack.git#tag=v$pkgver)
-sha256sums=('03410754fd3fd617fa79ae8a8a1bd9806e5b6cb4d2dde0691aa3bfc42d5a1d93')
+sha256sums=('d977a05171fb111a28c01e700b97e58df3f06ae8172ea22874394a84711130b8')
 
 prepare() {
   cd protocol-hpack
