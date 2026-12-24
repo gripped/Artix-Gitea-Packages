@@ -7,7 +7,7 @@ pkgname=(
   libgsf
   libgsf-docs
 )
-pkgver=1.14.61
+pkgver=1.14.62
 pkgrel=1
 pkgdesc="Extensible I/O abstraction library for dealing with structured file formats"
 url="https://gitlab.gnome.org/GNOME/libgsf"
@@ -36,7 +36,7 @@ source=(
   "git+$url.git#tag=LIBGSF_${pkgver//./_}"
   0001-tests-Allow-debuginfod.patch
 )
-b2sums=('e3c61b0533ffe6f690140b4050d6c0d0a193bbeba3ece054336eceb89f86c7dba44a9152ca9eea27ddf29d5ccc1f7e0f95a0c40d9c191e667795694c60c5fab6'
+b2sums=('84bb15d13ca13ab88ef6b5f8757f20de3323d611eadfe07a983f28ff90b5661d8a49c3d241fc2a349bd22069ba16f8a1ef5f0933723ffa3811de95ee32a73348'
         '8e0a73f7ff2f8f29c1f8e34280b034d9ba42ab7487d332c501a01be904cc3fcd4d2767cd52062d1864b806ba6640ee297b4a8e919b319671c8a1f23890587e26')
 
 prepare() {
