@@ -1,9 +1,9 @@
 ---
-version: 0.7.0.56-1
+version: 0.8.0.56-1
 pkgbase:
   name: sl-artixinstall
   pkgdesc: Multi-init Artix edition of Arch Linux Installer TUI
-  pkgver: 0.7.0.56
+  pkgver: 0.8.0.56
   pkgrel: 1
   url: https://github.com/slsrepo/t2archinstall-variants
   arch:
