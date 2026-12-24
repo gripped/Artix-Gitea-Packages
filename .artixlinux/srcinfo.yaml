@@ -1,9 +1,9 @@
 ---
-version: 0.106.0-1
+version: 0.107.0-1
 pkgbase:
   name: ruby-async-http
   pkgdesc: A HTTP client and server library
-  pkgver: 0.106.0
+  pkgver: 0.107.0
   pkgrel: 1
   url: https://github.com/socketry/async-http
   arch:
@@ -43,11 +43,11 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/socketry/async-http.git#tag=v0.106.0
+    - git+https://github.com/socketry/async-http.git#tag=v0.107.0
   sha512sums:
-    - c737542923e5ca3627c2a31f8c4a6af8740a4df823a6d324647114b1c347880d92e12a358fa96ad72fbcc7f593699b095b6c50904a22bac416f9a591826bd343
+    - b386614e4658909b7c60a46dca0fd3625518170e0f632d38300b14f76ef10e938366bb287366f1567c6509ea27955dca87fe547220160e29189bfae4118c9949
   b2sums:
-    - b0d5dc140bee31942bee9d127a52d625c8c3c7aa041901717cb53767ff1af14fd7faf9e86db8266fedb5d2dcda397c899796e62eb316c36b60d6651ba0adc251
+    - 6874eb375fd605a498288834bf6b8c4116c1d244ce806a7de7fd04f1224e1a255de7f0275ef6dc4c0ae88cb2256e07856f6985e760f87302aa1ead8157c1ce9f
 pkgname:
   - name: ruby-async-http
 # generated with artixpkg 0.40.1-1-any

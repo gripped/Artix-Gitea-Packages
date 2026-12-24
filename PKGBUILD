@@ -2,7 +2,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-async-http
-pkgver=0.106.0
+pkgver=0.107.0
 pkgrel=1
 pkgdesc='A HTTP client and server library'
 arch=(any)
@@ -43,16 +43,16 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/socketry/async-http.git#tag=v$pkgver)
-sha512sums=('c737542923e5ca3627c2a31f8c4a6af8740a4df823a6d324647114b1c347880d92e12a358fa96ad72fbcc7f593699b095b6c50904a22bac416f9a591826bd343')
-b2sums=('b0d5dc140bee31942bee9d127a52d625c8c3c7aa041901717cb53767ff1af14fd7faf9e86db8266fedb5d2dcda397c899796e62eb316c36b60d6651ba0adc251')
+sha512sums=('b386614e4658909b7c60a46dca0fd3625518170e0f632d38300b14f76ef10e938366bb287366f1567c6509ea27955dca87fe547220160e29189bfae4118c9949')
+b2sums=('6874eb375fd605a498288834bf6b8c4116c1d244ce806a7de7fd04f1224e1a255de7f0275ef6dc4c0ae88cb2256e07856f6985e760f87302aa1ead8157c1ce9f')
 
 prepare() {
   cd async-http
 
-  # Allow the system gem versions to satisfy runtime dependencies.
-  sed -r \
-    -e 's|~>|>=|g' \
-    -i async-http.gemspec
+  # Google's 302 response leaves the proxy pool empty after finish, invalidating the lifetime assertion.
+  sed --in-place \
+    '/it "can get insecure website"/a\        skip "Google leaves the proxy pool empty after the response"' \
+    test/async/http/proxy.rb
 
   sed --in-place \
     --expression '/group :maintenance/,/end/d' \
