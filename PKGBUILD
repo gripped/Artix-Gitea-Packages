@@ -2,7 +2,7 @@
 # Contributor: Jan de Groot <jgc@archlinux.org>
 
 pkgname=gnome-nibbles
-pkgver=4.6.2
+pkgver=4.6.3
 pkgrel=1
 pkgdesc="Guide a worm around a maze"
 url="https://wiki.gnome.org/Apps/Nibbles"
@@ -34,7 +34,7 @@ groups=(gnome-extra)
 source=(
   "git+https://gitlab.gnome.org/GNOME/gnome-nibbles.git?signed#tag=$pkgver"
 )
-b2sums=('d651de872229f6504906c99880e82875854b2dd933c68041eb8a16792a25d47461bcaadc851944a85bab9a3e4ec53463b41ebd66563286789c5a8bd3ab188a3d')
+b2sums=('835e884be05bbcf2167def5099212f89f47a77e768d5bd71089117c4db36ba487f025e5691f48bbdb8f2ae4f235d11af3d31132472643bfeedfadba22102d534')
 validpgpkeys=(
   31F449AE968CBE194119A3AD1F1DC770CE79E68B # Ben Corby <bcorby@new-ms.com> (old)
   9CE6D700965C6A1D6F7B4A1C18B04BB8340E3EC5 # Ben Corby <bcorby@new-ms.com>
