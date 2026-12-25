@@ -2,7 +2,7 @@
 # Contributor: Caleb Maclennan <caleb@alerque.com>
 # Contributor: Bruno Pagani <archange@archlinux.org>
 
-pkgver=42
+pkgver=43
 pkgrel=1
 epoch=1
 pkgname=electron
