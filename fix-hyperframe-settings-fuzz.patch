@@ -1,0 +1,52 @@
+diff --git a/test/mitmproxy/proxy/layers/http/test_http_fuzz.py b/test/mitmproxy/proxy/layers/http/test_http_fuzz.py
+index 04c891f..f40f1f5 100644
+--- a/test/mitmproxy/proxy/layers/http/test_http_fuzz.py
++++ b/test/mitmproxy/proxy/layers/http/test_http_fuzz.py
+@@ -1,7 +1,9 @@
++import struct
+ from typing import Any
+ 
+ import pytest
+ from h2.settings import SettingCodes
++from hyperframe.frame import SettingsFrame
+ from hypothesis import example
+ from hypothesis import given
+ from hypothesis.strategies import binary
+@@ -199,6 +201,28 @@ def h2_headers(draw):
+     return headers
+ 
+ 
++def _serialize_frame(frame):
++    if not isinstance(frame, SettingsFrame):
++        return frame.serialize()
++
++    # Hyperframe validates settings on serialization, but fuzzing needs invalid wire data.
++    body = b"".join(
++        struct.pack(
++            "!HL",
++            setting_identifier & 0xFFFF,
++            setting_value & 0xFFFFFFFF,
++        )
++        for setting_identifier, setting_value in frame.settings.items()
++    )
++    flags = 0x1 if "ACK" in frame.flags else 0
++    return (
++        len(body).to_bytes(3, "big")
++        + bytes([frame.type, flags])
++        + frame.stream_id.to_bytes(4, "big")
++        + body
++    )
++
++
+ @composite
+ def h2_frames(draw):
+     ff = FrameFactory()
+@@ -268,7 +292,7 @@ def h2_frames(draw):
+             max_size=11,
+         )
+     )
+-    return b"".join(x.serialize() for x in frames)
++    return b"".join(_serialize_frame(x) for x in frames)
+ 
+ 
+ def h2_layer(opts):

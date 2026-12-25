@@ -5,8 +5,8 @@
 # Contributor: Dobroslaw Kijowski
 
 pkgname=mitmproxy
-pkgver=12.3.1
-pkgrel=3
+pkgver=12.3.2
+pkgrel=2
 pkgdesc='SSL-capable man-in-the-middle HTTP proxy'
 arch=(any)
 url='https://mitmproxy.org'
@@ -61,49 +61,34 @@ replaces=(pathod)
 source=(
   "$pkgname::git+https://github.com/mitmproxy/mitmproxy#tag=v$pkgver"
   fix-pytest-opts.patch
+  fix-hyperframe-settings-fuzz.patch
 )
-sha512sums=('b3943837e3766413de4caf66de5aebc3f639992720f9fcc2c1bbe7a785ef799b235013f93b70a13d1398a805ba2fcdaa83d97895436a1bc26057c80bf72dcc89'
-            'ededd8c815f2d69089111c86436f2b2a3607feb2aa82694b2a772fb952ddd77d52a6cb37af914ac38d628ff4dda5e2c50b9672edb2b52560ff5446fde348d842')
-b2sums=('17f9292c370161b011bf06786c3fb326ed264fb55f9444f12f8d795697ad1cc6cbd847cc6adcd618286ce959486100c6293af8d5b0487adad7e76048590db259'
-        'b225be51896f8b42ce88ee19e09bbe8cd56bd6455c1ecbb6c914f35ed8c47e5242bfe6af665e3ca783e5a6362be3610929a2baff7e6f0c0a3cf804adf0e50660')
+sha512sums=('530213c44dd41cf41734b1c2b1e0ab507da6b7380656c795d68457554030ed20951044578a253b8dd3b73f9c113a24b1cf3c883a5fe9053e3e605a9e4c498a4a'
+            'ededd8c815f2d69089111c86436f2b2a3607feb2aa82694b2a772fb952ddd77d52a6cb37af914ac38d628ff4dda5e2c50b9672edb2b52560ff5446fde348d842'
+            '83faa96addb98d97e6f6bfabf582549c8bc3accc3f6d15195b0f0ad497a2405bc7f3137d3ff0934e4413588f10c5d846f80163fe2ed364f2b74e11db0a6ea111')
+b2sums=('d4899055265079b5250ddf387ee218a3635a4d28c695751cd481af7b1965e6da14199c8217bc3de3881177229137233d99a219182f53c27dd4659cd7be954602'
+        'b225be51896f8b42ce88ee19e09bbe8cd56bd6455c1ecbb6c914f35ed8c47e5242bfe6af665e3ca783e5a6362be3610929a2baff7e6f0c0a3cf804adf0e50660'
+        '649922e79db71eec4220f619de872362d6eb1974622778dab398df57171707238f17387272d403f969b5bc8e4a3a5823023533cc3715914fe243eca0b12ebd7b')
 
 prepare() {
   cd "$pkgname"
-
-  # Allow asgiref 3.13.0 in the Python package metadata.
-  # https://github.com/mitmproxy/mitmproxy/pull/8554
-  git cherry-pick -n 2f682f3acf22f35907a7f8956adcda22aa8e8fb4
-
-  # Use the upstream TLS fixture with an isolated verification context.
-  # https://github.com/mitmproxy/mitmproxy/pull/8568
-  git cherry-pick -n 992052ee92d7ff4d240eafbe1afdf87c94b3f080
-
-  # Adapt QUIC and HTTP/3 to the aioquic 1.8 API.
-  # https://github.com/mitmproxy/mitmproxy/pull/8593
-  git diff 18fdbb1288e854d90bab4efc3fa7757fe3903aa9^ 18fdbb1288e854d90bab4efc3fa7757fe3903aa9 \
-    -- mitmproxy test | git apply
-
-  # Backport the QPACK error handling that the aioquic 1.9 update builds on.
-  # https://github.com/mitmproxy/mitmproxy/pull/8596
-  git diff d05d6645e42fcc7688f174c8e64687f8a8cce72c^ d05d6645e42fcc7688f174c8e64687f8a8cce72c \
-    -- mitmproxy test | git apply
-
-  # Adapt HTTP/3 to the aioquic 1.9 API.
-  # https://github.com/mitmproxy/mitmproxy/pull/8642
-  git diff 046618526875cad96d23043bef78b3ffd422b033^ 046618526875cad96d23043bef78b3ffd422b033 \
-    -- mitmproxy test | git apply
-  # Allow Arch's aioquic 1.9.2 in the Python package metadata.
-  sed -i 's/aioquic>=1\.2\.0,<=1\.2\.0/aioquic>=1.9.0,<=1.9.2/' pyproject.toml
 
   # ERROR: pyproject.toml: Cannot use both [tool.pytest] (native TOML types)
   # and [tool.pytest.ini_options] (string-based INI format) simultaneously.
   patch -p1 -i "$srcdir/fix-pytest-opts.patch"
 
-  # Allow Tornado 6.6.0 in the Python package metadata.
-  sed -i 's/tornado>=6\.5\.0,<=6\.5\.10/tornado>=6.5.0,<=6.6.0/' pyproject.toml
+  # Hyperframe 6.2 validates SETTINGS values, which breaks invalid fuzz inputs.
+  # https://github.com/python-hyper/hyperframe/pull/182
+  patch -p1 -i "$srcdir/fix-hyperframe-settings-fuzz.patch"
 
-  # Allow Arch's cryptography 51.0.0 in the Python package metadata.
-  sed -i 's/cryptography>=42\.0,<=50\.0\.2/cryptography>=42.0,<=51.0.1/' pyproject.toml
+  # Allow Arch's dependency versions in the Python package metadata.
+  sed -i \
+    -e 's/aioquic>=1\.9\.3/aioquic>=1.9.2/' \
+    -e 's/bcrypt>=5\.0\.0,<=5\.0\.0/bcrypt>=5.0.0,<=5.1.0/' \
+    -e 's/cryptography>=43\.0,<=50\.0\.2/cryptography>=43.0,<=51.0.1/' \
+    -e 's/hyperframe>=6\.0,<=6\.1\.0/hyperframe>=6.0,<=6.2.0/' \
+    -e 's/tornado>=6\.5\.0,<=6\.6\.1/tornado>=6.5.0,<=6.6.2/' \
+    pyproject.toml
 }
 
 build() {
@@ -122,11 +107,10 @@ check() {
   export PYTHONPATH="test_dir/$_site_packages:$PYTHONPATH"
 
   local pytest_opts=(
-      --iverride-ini="addopts="
-      --deselect test/mitmproxy/addons/test_dns_resolver.py
-  )
-  
-  pytest -vv "${pyetst_opts[@]}"
+       --override-ini="addopts="
+       --deselect test/mitmproxy/addons/test_dns_resolver.py
+   )
+   pytest -vv "${pyetst_opts[@]}"
 }
 
 package() {
