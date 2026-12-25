@@ -5,8 +5,8 @@
 # Contributor: Ner0
 
 pkgname=muffin
-pkgver=6.8.7
-pkgrel=2
+pkgver=6.8.9
+pkgrel=1
 pkgdesc='Cinnamon window manager based on Mutter'
 arch=(x86_64)
 url='https://github.com/linuxmint/muffin'
@@ -72,10 +72,8 @@ source=(
   "git+https://github.com/linuxmint/muffin.git#tag=$pkgver"
   muffin-menu-icon.patch
 )
-b2sums=(
-  cd2a42ea40d3b73c8f6d3ee843eb76150c00457ecc02d22ae973236be0c074058f5c67191f9cc8a2988513f9b8e0a2f2ebaec9ac1e9f48b9c293b606330005c3
-  2c9cdbbcf01d81cc0b6aaf5d819512fec18fb53f70622ef2cb0ff404480a4af46b57bd9fc7ad26b897d0600e9ada32f685344b96c172fbdf88a952a842732e21
-)
+b2sums=('a8c9addcbddca8bbfdc5993f39dc6af64d9b46fc10a74e92fc9a839dea0038cc2246fca1a2f801950d09597a4993fd29d05ac6bb4488603cd62bc5cf3ad172ba'
+        '2c9cdbbcf01d81cc0b6aaf5d819512fec18fb53f70622ef2cb0ff404480a4af46b57bd9fc7ad26b897d0600e9ada32f685344b96c172fbdf88a952a842732e21')
 
 prepare() {
   cd $pkgname
