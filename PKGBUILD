@@ -3,7 +3,7 @@
 # Contributor: Nate Simon <aurpkg (at natesimon.net)>
 
 pkgname=xed
-pkgver=3.9.4
+pkgver=3.9.5
 pkgrel=1
 pkgdesc='A small and lightweight text editor'
 arch=(x86_64)
@@ -37,7 +37,7 @@ makedepends=(
   meson
 )
 source=("git+https://github.com/linuxmint/xed.git#tag=$pkgver")
-b2sums=('05de8d1c02eeea47e5e36fe8e6e89cb833310cbd13f579869359932546142706d0d451cdb14aa4836e471623580b0e32a9a567107191a4823267c0d531cae88b')
+b2sums=('26802beee395e303ac6c72a4c760590c7713c506c9d03621de98465021a6be105dfcc1e22e8498b45156e06d981cbdbc7b8d21b87ea59dc070b73de3d4ab734f')
 
 prepare() {
   cd $pkgname
