@@ -1,8 +1,8 @@
 ---
-version: 5.3.1-1
+version: 5.3.2-1
 pkgbase:
   name: qbittorrent
-  pkgver: 5.3.1
+  pkgver: 5.3.2
   pkgrel: 1
   url: https://www.qbittorrent.org
   arch:
@@ -27,11 +27,11 @@ pkgbase:
   optdepends:
     - 'python: needed for torrent search tab'
   source:
-    - git+https://github.com/qbittorrent/qBittorrent/#tag=release-5.3.1
+    - git+https://github.com/qbittorrent/qBittorrent/#tag=release-5.3.2
   validpgpkeys:
     - D8F3DA77AAC6741053599C136E4A2D025B7CC9A2
   sha256sums:
-    - e9f5c00108dab6ffb25146986364f789566838eb12f005607613ca0b82aa9a7b
+    - 266dc264660a1a1aed8c4a9779a119aefa3bb377b93dc11ae25fb41d249693d7
 pkgname:
   - name: qbittorrent
     pkgdesc: An advanced BitTorrent client programmed in C++, based on Qt toolkit and libtorrent-rasterbar

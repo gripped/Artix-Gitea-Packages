@@ -11,27 +11,30 @@
 pkgbase=qbittorrent
 pkgname=(qbittorrent
          qbittorrent-nox)
-pkgver=5.3.1
+pkgver=5.3.2
 pkgrel=1
 arch=(x86_64)
 url='https://www.qbittorrent.org'
-license=(GPL-2.0-or-later
-         GPL-3.0-or-later)
-depends=(glibc
-         libgcc
-         libstdc++
-         libtorrent-rasterbar
-         openssl
-         qt6-base
-         zlib)
-makedepends=(boost
-             cmake
-             git
-             qt6-svg
-             qt6-tools)
-optdepends=('python: needed for torrent search tab')
-source=(git+https://github.com/qbittorrent/qBittorrent/#tag=release-$pkgver)
-sha256sums=('e9f5c00108dab6ffb25146986364f789566838eb12f005607613ca0b82aa9a7b')
+license=(GPL-2.0-or-later GPL-3.0-or-later)
+depends=(
+  glibc
+  libgcc
+  libstdc++
+  libtorrent-rasterbar
+  openssl
+  qt6-base
+  zlib)
+makedepends=(
+  boost
+  cmake
+  git
+  qt6-svg
+  qt6-tools)
+optdepends=(
+  'python: needed for torrent search tab')
+source=(
+  git+https://github.com/qbittorrent/qBittorrent/#tag=release-$pkgver)
+sha256sums=('266dc264660a1a1aed8c4a9779a119aefa3bb377b93dc11ae25fb41d249693d7')
 validpgpkeys=('D8F3DA77AAC6741053599C136E4A2D025B7CC9A2') # sledgehammer999 <sledgehammer999@qbittorrent.org>
 
 prepare() {
