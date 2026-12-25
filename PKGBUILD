@@ -3,7 +3,7 @@
 # Contributor: Alexandre Filgueira <alexfilgueira@antergos.com>
 
 pkgname=cinnamon-translations
-pkgver=6.8.2
+pkgver=6.8.3
 pkgrel=1
 pkgdesc='Translations for Cinnamon and Nemo'
 arch=(any)
@@ -11,7 +11,7 @@ url='https://github.com/linuxmint/cinnamon-translations'
 license=(GPL-2.0-or-later)
 makedepends=(git)
 source=("git+https://github.com/linuxmint/cinnamon-translations.git#tag=$pkgver")
-b2sums=('f5141c0a737f48b0ef899a1d4f45d8ac4f49e0a934b1f9ea347b102769b8441ecf08cf990ab94752db0875967cd93abf034cc85037a2818169669f7e907e1083')
+b2sums=('d09a4288a8c28daf91fc897d07839a7acdea01a68c7540bca9f5504b2c3168f49f63a92a38c9552def326b77281e6019ce70cf11eaedb5c84abc00907a8dbfbd')
 
 build() {
   cd $pkgname
