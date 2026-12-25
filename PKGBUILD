@@ -8,7 +8,7 @@
 pkgname=amule
 epoch=1
 pkgver=3.2.0
-pkgrel=1
+pkgrel=2
 pkgdesc='An eMule-like client for ed2k p2p network'
 arch=(x86_64)
 url='https://amule-org.github.io/'
