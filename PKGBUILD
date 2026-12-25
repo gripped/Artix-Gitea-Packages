@@ -3,7 +3,7 @@
 # Contributor: Nate Simon <aurpkg (at natesimon.net)>
 
 pkgname=xreader
-pkgver=4.6.12
+pkgver=4.8.1
 pkgrel=1
 pkgdesc='Document viewer for files like PDF and Postscript'
 arch=(x86_64)
@@ -49,7 +49,7 @@ optdepends=(
   'texlive-bin: support for dvi files'
 )
 source=("git+https://github.com/linuxmint/xreader.git#tag=${pkgver}")
-b2sums=('3dd1d83672cdfabe6884b4303bb6bfec7e0231162c473a8b671545e543c123aa07abe8358dc5f2e4fea69b20798b2857e8dc0e7d82df5d31b47359c61388a361')
+b2sums=('faa9b1bff4477618eb53fdbdbf8000940e69b4618d14522f06bcd9945c9fc9d194e73b44297b110d5708404d8bd116ee115f73d1ee7ef5fc13a03f00d6704978')
 
 build() {
   artix-meson $pkgname build \
