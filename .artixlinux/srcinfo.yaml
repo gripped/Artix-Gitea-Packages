@@ -1,0 +1,29 @@
+---
+version: 1.13.1-1
+pkgbase:
+  name: goaccess
+  pkgdesc: An open source real-time web log analyzer and interactive viewer
+  pkgver: 1.13.1
+  pkgrel: 1
+  url: https://goaccess.io
+  arch:
+    - x86_64
+  license:
+    - MIT
+  makedepends:
+    - git
+  depends:
+    - ncurses
+    - libmaxminddb
+    - openssl
+  optdepends:
+    - 'geoip2-database: for geoip support'
+  backup:
+    - etc/goaccess/goaccess.conf
+  source:
+    - git+https://github.com/allinurl/goaccess.git#tag=v1.13.1
+  sha512sums:
+    - c1d8b35c80dc46b61b7beb5db56b57848ee906633e6ed269ead986beaf0397a64e2d5d98e6087a1cb97707f54d14126ab88049ca4808f92ae6e5f2e52d60326f
+pkgname:
+  - name: goaccess
+# generated with artixpkg 0.40.1-1-any
