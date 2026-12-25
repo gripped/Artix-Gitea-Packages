@@ -3,7 +3,7 @@
 # Contributor: Jan Alexander Steffens (heftig) <jan.steffens@gmail.com>
 
 pkgname=cinnamon-session
-pkgver=6.8.0
+pkgver=6.8.1
 pkgrel=1
 pkgdesc='The Cinnamon session handler'
 arch=(x86_64)
@@ -38,7 +38,7 @@ makedepends=(
   xtrans
 )
 source=("git+https://github.com/linuxmint/cinnamon-session.git#tag=$pkgver")
-b2sums=('1c17db0de89aece9a0cf316bb3c15415cbab9db9570529b95a4927b4c3fb494013f95fd44b46ee9916c4a6c741e8d249a0adcf95af05eb4ee7010029ca4f4892')
+b2sums=('3f969df1b26655802f55f3c450866e95103b28cc41e3e92346b78148d4766d9e3f7060b3da9ed6c7b9ff9f4a3047c485fef8894682527139a7f004d8e4e133bd')
 
 build() {
   artix-meson $pkgname build \
