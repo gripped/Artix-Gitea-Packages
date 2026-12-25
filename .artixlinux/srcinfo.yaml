@@ -1,10 +1,10 @@
 ---
-version: 3.4.2-5
+version: 3.4.2-6
 pkgbase:
   name: calamares
   pkgdesc: Distribution-independent installer framework
   pkgver: 3.4.2
-  pkgrel: 5
+  pkgrel: 6
   url: https://codeberg.org/Calamares/calamares
   arch:
     - x86_64
