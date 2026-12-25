@@ -1,9 +1,9 @@
 ---
-version: 6.8.5-1
+version: 6.8.7-1
 pkgbase:
   name: cinnamon
   pkgdesc: Desktop environment which provides advanced innovative features and a traditional user experience
-  pkgver: 6.8.5
+  pkgver: 6.8.7
   pkgrel: 1
   url: https://github.com/linuxmint/cinnamon
   arch:
@@ -91,11 +91,11 @@ pkgbase:
     - 'touchegg: touch gestures'
     - 'wget: cover download support in audio applet'
   source:
-    - git+https://github.com/linuxmint/cinnamon.git#tag=6.8.5
+    - git+https://github.com/linuxmint/cinnamon.git#tag=6.8.7
     - cinnamon-set-wheel.patch
     - 30_org.archlinux.cinnamon.gschema.override
   b2sums:
-    - cd32ec5de9dc1e1e1cf306dd62f1747a3f6ac58ab1efe957680c99f9c2c8fc6407f252f9328982664d56bc99b01926fa33a28b6cbbec1d46a24558e82ce06a2b
+    - e8ee4b8bdf05cac74eba3e7f77b162ad070e4a1576a5a6c83fc6cff861c2c3f021d631cdbc95529bb221ed6d37db90de797a89f8f1f72b156da8f2d5176b7616
     - 3becf1f40068fc629109e6e7d464c3c484296afacc9ab6328b2ccbb3c9735bcbfa9550f9f73b430ede178ae668e37c660ce322b5b4d1873526de3d3d41185160
     - c071ce664c5189883c409d65b1d054ef4526c0283484e936b10500cec13efdaf3e3792459e648817e1c48e0505bc1154950ce3080cd9aafe0f5de8da5b16bafd
 pkgname:
