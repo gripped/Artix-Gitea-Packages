@@ -3,7 +3,7 @@
 
 pkgname=hashcat
 pkgver=8.1.0
-pkgrel=1
+pkgrel=2
 epoch=1
 pkgdesc='Multithreaded advanced password recovery utility'
 url='https://hashcat.net/hashcat'
@@ -44,7 +44,8 @@ build() {
     MAINTAINER_MODE=1 \
     USE_SYSTEM_XXHASH=1 \
     USE_SYSTEM_OPENCL=1 \
-    USE_SYSTEM_ZLIB=1
+    USE_SYSTEM_ZLIB=1 \
+    IS_AARCH64=$([[ $CARCH == aarch64 ]] && echo 1 || echo 0)
 }
 
 package() {
@@ -57,6 +58,7 @@ package() {
     USE_SYSTEM_XXHASH=1 \
     USE_SYSTEM_OPENCL=1 \
     USE_SYSTEM_ZLIB=1 \
+    IS_AARCH64=$([[ $CARCH == aarch64 ]] && echo 1 || echo 0) \
     install
   install -Dm 644 extra/tab_completion/${pkgname}.sh "${pkgdir}/usr/share/bash-completion/completions/${pkgname}"
   install -Dm 644 docs/license.txt -t "${pkgdir}/usr/share/licenses/${pkgname}"
