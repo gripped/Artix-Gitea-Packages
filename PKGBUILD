@@ -3,7 +3,7 @@
 
 pkgname=libgpod
 pkgver=0.8.3
-pkgrel=20
+pkgrel=21
 pkgdesc='A shared library to access the contents of an iPod'
 arch=(x86_64)
 url='https://sourceforge.net/projects/gtkpod/'

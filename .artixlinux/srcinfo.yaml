@@ -1,10 +1,10 @@
 ---
-version: 0.8.3-20
+version: 0.8.3-21
 pkgbase:
   name: libgpod
   pkgdesc: A shared library to access the contents of an iPod
   pkgver: 0.8.3
-  pkgrel: 20
+  pkgrel: 21
   url: https://sourceforge.net/projects/gtkpod/
   arch:
     - x86_64
@@ -62,4 +62,4 @@ pkgbase:
     - 0d86c14195e55459f681c79f0bf660d00d55213d732d999f0cc75dedad2c3fd109014f4480e89f74ab190bbea6a3dce30309c04cd493893a97e53b689a3af5c9
 pkgname:
   - name: libgpod
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
