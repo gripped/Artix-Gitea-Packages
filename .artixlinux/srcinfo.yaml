@@ -1,9 +1,9 @@
 ---
-version: 20261124-1
+version: 20261224-1
 pkgbase:
   name: linux-firmware
   pkgdesc: Firmware files for Linux
-  pkgver: 20261124
+  pkgver: 20261224
   pkgrel: 1
   url: https://gitlab.com/kernel-firmware/linux-firmware
   arch:
@@ -19,11 +19,11 @@ pkgbase:
     - '!debug'
     - '!strip'
   source:
-    - git+https://gitlab.com/kernel-firmware/linux-firmware.git?signed#tag=20261124
+    - git+https://gitlab.com/kernel-firmware/linux-firmware.git?signed#tag=20261224
   validpgpkeys:
     - 4CDE8575E547BF835FE15807A31B6BD72486CFD6
   b2sums:
-    - f85a8fa3de8a5a8bca018c64d833804e9177cf7144eb3dbb1e122b9fcc47c8d1e627e6428f49b1045f0b36a9bd80f8eac2801d3853b4f42aee6f86d27fffb343
+    - ac86a1ba5eb6414b0ff7b1d52e1ec61c840a7f7a4c457597e874675df4c0d7ed5b3b22927a85ccbb64642c8dd46f2eb264eb976b0b75e651b2b2fab13882e7b1
 pkgname:
   - name: linux-firmware
     pkgdesc: Firmware files for Linux - Default set
@@ -61,7 +61,10 @@ pkgname:
     pkgdesc: Firmware files for Linux - Firmware for non-GPU AMD devices
     license:
       - LicenseRef-WHENCE
-      - LicenseRef-amd
+      - LicenseRef-amdnpu
+      - LicenseRef-amd-pmf
+      - LicenseRef-amd-sev
+      - LicenseRef-amdsof
     depends:
       - linux-firmware-whence
   - name: linux-firmware-amdgpu
@@ -69,6 +72,7 @@ pkgname:
     license:
       - LicenseRef-WHENCE
       - LicenseRef-amdgpu
+      - LicenseRef-amdisp
       - MIT
     depends:
       - linux-firmware-whence
@@ -77,14 +81,21 @@ pkgname:
     license:
       - LicenseRef-WHENCE
       - GPL-2.0-only
-      - LicenseRef-atheros
+      - LicenseRef-qca
+      - LicenseRef-qcom
+      - LicenseRef-atheros-firmware
+      - LicenseRef-open-ath9k-htc-firmware
+      - LicenseRef-QualcommAtheros
     depends:
       - linux-firmware-whence
   - name: linux-firmware-broadcom
     pkgdesc: Firmware files for Linux - Firmware for Broadcom and Cypress network adapters
     license:
       - LicenseRef-WHENCE
+      - LicenseRef-bnx2
       - LicenseRef-broadcom
+      - LicenseRef-cypress
+      - LicenseRef-tigon
     depends:
       - linux-firmware-whence
     provides:
@@ -106,21 +117,39 @@ pkgname:
       - LicenseRef-WHENCE
       - Apache-2.0
       - GPL-2.0-only
+      - LicenseRef-HP
+      - LicenseRef-IntcSST2
+      - LicenseRef-adsp-sst
+      - LicenseRef-e100
+      - LicenseRef-fw-sst-0f28
+      - LicenseRef-lenovo
+      - LicenseRef-ibt-firmware
+      - LicenseRef-iwlwifi-firmware
+      - LicenseRef-qat-firmware
+      - LicenseRef-hfi1-firmware
+      - LicenseRef-ipu3-firmware
+      - LicenseRef-dell
+      - LicenseRef-i915
+      - LicenseRef-ice
       - LicenseRef-intel
+      - LicenseRef-ivsc
+      - LicenseRef-ixp4xx
+      - LicenseRef-xe
     depends:
       - linux-firmware-whence
   - name: linux-firmware-liquidio
     pkgdesc: Firmware files for Linux - Firmware for Cavium LiquidIO server adapters
     license:
       - LicenseRef-WHENCE
-      - LicenseRef-liquidio
+      - LicenseRef-cavium-liquidio
     depends:
       - linux-firmware-whence
   - name: linux-firmware-marvell
     pkgdesc: Firmware files for Linux - Firmware for Marvell devices
     license:
       - LicenseRef-WHENCE
-      - LicenseRef-marvell
+      - LicenseRef-Marvell
+      - LicenseRef-NXP
     depends:
       - linux-firmware-whence
   - name: linux-firmware-mediatek
@@ -128,17 +157,21 @@ pkgname:
     license:
       - LicenseRef-WHENCE
       - LicenseRef-mediatek
+      - LicenseRef-ralink
     depends:
       - linux-firmware-whence
   - name: linux-firmware-mellanox
     pkgdesc: Firmware files for Linux - Firmware for Mellanox Spectrum switches
+    license:
+      - LicenseRef-WHENCE
+      - LicenseRef-mellanox
     depends:
       - linux-firmware-whence
   - name: linux-firmware-nfp
     pkgdesc: Firmware files for Linux - Firmware for Netronome Flow Processors
     license:
       - LicenseRef-WHENCE
-      - LicenseRef-netronome
+      - LicenseRef-Netronome
     depends:
       - linux-firmware-whence
   - name: linux-firmware-nvidia
@@ -154,6 +187,7 @@ pkgname:
       - LicenseRef-WHENCE
       - BSD-3-Clause
       - LicenseRef-qcom
+      - LicenseRef-dell
     depends:
       - linux-firmware-atheros
       - linux-firmware-whence
@@ -175,7 +209,7 @@ pkgname:
     pkgdesc: Firmware files for Linux - Firmware for Realtek devices
     license:
       - LicenseRef-WHENCE
-      - LicenseRef-realtek
+      - LicenseRef-rtlwifi-firmware
     depends:
       - linux-firmware-whence
   - name: linux-firmware-ti
@@ -183,7 +217,9 @@ pkgname:
     license:
       - LicenseRef-WHENCE
       - GPL-2.0-or-later
-      - LicenseRef-ti
+      - LicenseRef-ti-connectivity
+      - LicenseRef-ti-tspa
+      - LicenseRef-wl1251
     depends:
       - linux-firmware-whence
-# generated with artixpkg 0.40.1-2.1-any
+# generated with artixpkg 0.40.1-1-any
