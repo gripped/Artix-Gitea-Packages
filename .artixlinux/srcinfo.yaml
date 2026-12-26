@@ -1,9 +1,9 @@
 ---
-version: 26.2.7-5
+version: 26.2.7-6
 pkgbase:
   name: libreoffice-still
   pkgver: 26.2.7
-  pkgrel: 5
+  pkgrel: 6
   url: https://www.libreoffice.org/
   arch:
     - x86_64
