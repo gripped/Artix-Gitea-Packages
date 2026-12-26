@@ -2,12 +2,20 @@
 
 pkgname=openvkl
 pkgver=2.0.2
-pkgrel=1
+pkgrel=2
 pkgdesc="Intel® Open Volume Kernel Library"
 arch=(x86_64)
 url="https://www.openvkl.org/"
 license=(Apache-2.0)
-depends=(embree gcc-libs glibc onetbb openvdb rkcommon)
+depends=(
+  embree
+  libgcc
+  libstdc++
+  glibc
+  onetbb
+  openvdb
+  rkcommon
+)
 makedepends=(boost cmake ispc)
 source=(
   https://github.com/openvkl/openvkl/archive/v${pkgver}/${pkgname}-${pkgver}.tar.gz
