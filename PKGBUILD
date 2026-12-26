@@ -1,7 +1,7 @@
 # Maintainer: Nebulosa <nebulosa2007-at-yandex-dot-ru>
 
 pkgname=chawan
-pkgver=0.5.4
+pkgver=0.5.5
 pkgrel=1
 pkgdesc='A text-mode web browser and pager for Unix-like systems'
 arch=(x86_64)
@@ -16,8 +16,8 @@ depends=(
 )
 makedepends=(git 'nim>=2.0.0')
 source=("$pkgname::git+https://git.sr.ht/~bptato/chawan#tag=v$pkgver")
-sha512sums=('2d8d75c14a1084dc8e032f171b9f23fe95726858a00797a081a951b72a0bf3ef72b57f282b94171a68a4779967cfaabad3ce3b158e311b92f7a657e676d22b40')
-b2sums=('7a3647f1c5d5196f185bb3e8479242d0d3bd8ff6a885343338428b712047b276ceb9357e86af9d2db28723747f0b9700e354339690419856b1b7501f6f3ebff6')
+sha512sums=('626e28146c74c43fb67567e60d157c543dcdb13cc621801e94954081bae7d763d1e81861b315fd0002112cacef53587f027e88deb735920acf7e5f1fb3699e31')
+b2sums=('d08f335af00906f3e45f174c5cece31e985d1e8675c902d9f3b4f0e6c4e328d73bc26b3712f7589d1f4d773e5c1b68bbae4c4b2882d7a37ac106be8b299eb847')
 
 build() {
   cd "$pkgname"
