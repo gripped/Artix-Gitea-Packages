@@ -4,13 +4,13 @@
 
 pkgname=libkrun
 pkgver=2.0.0
-pkgrel=1
+pkgrel=2
 pkgdesc="A dynamic library providing Virtualization-based process isolation capabilities"
 url='https://github.com/containers/libkrun'
 arch=('x86_64')
 license=('Apache-2.0')
 makedepends=('cargo' 'patchelf' 'clang' 'rust-musl')
-depends=('glibc' 'libgcc' 'zstd' 'bzip2' 'libkrunfw5' 'libpipewire' 'virglrenderer')
+depends=('glibc' 'libgcc' 'zstd' 'bzip2' 'libkrunfw' 'libpipewire' 'virglrenderer')
 source=("https://github.com/containers/libkrun/archive/refs/tags/v$pkgver/$pkgname-$pkgver.tar.gz")
 sha256sums=('8c9537beca68a4877122781fc7844e48449bd23007d01a1809f1fd08270da128')
 
