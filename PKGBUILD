@@ -2,7 +2,7 @@
 
 pkgname=monero-gui
 pkgver=0.18.5.4
-pkgrel=3
+pkgrel=3.1
 pkgdesc="Qt GUI wallet for Monero: the secure, private, untraceable peer-to-peer currency"
 license=('BSD-3-Clause')
 arch=('x86_64')
