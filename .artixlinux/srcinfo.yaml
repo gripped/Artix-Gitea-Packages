@@ -1,9 +1,9 @@
 ---
-version: 1.17.8-1
+version: 1.18.3-1
 pkgbase:
   name: gopass
   pkgdesc: The slightly more awesome standard unix password manager for teams.
-  pkgver: 1.17.8
+  pkgver: 1.18.3
   pkgrel: 1
   url: https://github.com/gopasspw/gopass
   arch:
@@ -23,11 +23,11 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - git+https://github.com/gopasspw/gopass.git#tag=v1.17.8?signed
+    - git+https://github.com/gopasspw/gopass.git#tag=v1.18.3?signed
   validpgpkeys:
     - 7BCE61F400F3CD911EF86EF1D31FA054C85AEFAC
   sha512sums:
-    - 80b207b2757da5f7f799ccbc6cd8e47780c1edf64570bbf24a12882e41778f120e06f30d27d53c050a8b2cab947da91a0b2cb828a646cca5028a8921eef851a1
+    - bd44bf69b61a4f4e5b55b843511acd9b7a0781477536edcdb0aa143f3cf6ee960e69a6bf415f02ea43165928fde5ccb359904bcde9110fe7e1a2a79c2fa6f566
 pkgname:
   - name: gopass
 # generated with artixpkg 0.40.1-1-any
