@@ -1,20 +1,26 @@
 ---
-version: 1.0.10-2
+version: 1.0.10-3
 pkgbase:
   name: gptfdisk
   pkgdesc: A text-mode partitioning tool that works on GUID Partition Table (GPT) disks
   pkgver: 1.0.10
-  pkgrel: 2
+  pkgrel: 3
   url: https://www.rodsbooks.com/gdisk/
   arch:
     - x86_64
   license:
     - GPL2
   depends:
-    - gcc-libs
-    - popt
-    - libuuid.so
+    - glibc
+    - libgcc
+    - libgcc_s.so
+    - libstdc++
+    - libstdc++.so
+    - ncurses
     - libncursesw.so
+    - popt
+    - util-linux-libs
+    - libuuid.so
   provides:
     - gdisk=1.0.10
   conflicts:
@@ -27,4 +33,4 @@ pkgbase:
     - 2abed61bc6d2b9ec498973c0440b8b804b7a72d7144069b5a9209b2ad693a282
 pkgname:
   - name: gptfdisk
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any

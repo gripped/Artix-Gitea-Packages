@@ -4,12 +4,17 @@
 
 pkgname=gptfdisk
 pkgver=1.0.10
-pkgrel=2
+pkgrel=3
 pkgdesc='A text-mode partitioning tool that works on GUID Partition Table (GPT) disks'
 arch=('x86_64')
 url='https://www.rodsbooks.com/gdisk/'
 license=('GPL2')
-depends=('gcc-libs' 'popt' 'libuuid.so' 'libncursesw.so')
+depends=('glibc'
+         'libgcc' 'libgcc_s.so'
+         'libstdc++' 'libstdc++.so'
+         'ncurses' 'libncursesw.so'
+         'popt' #'libpopt.so'
+         'util-linux-libs' 'libuuid.so')
 provides=("gdisk=$pkgver")
 conflicts=('gdisk')
 replaces=('gdisk')
