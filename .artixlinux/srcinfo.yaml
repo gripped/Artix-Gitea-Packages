@@ -1,10 +1,10 @@
 ---
-version: 103.0-1
+version: 103.0-2
 pkgbase:
   name: mkvtoolnix
   pkgdesc: Set of tools to create, edit and inspect Matroska files
   pkgver: 103.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://mkvtoolnix.download/
   arch:
     - x86_64
@@ -81,4 +81,4 @@ pkgname:
       - mkvtoolnix-cli
       - qt6-multimedia
       - qt6-svg
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
