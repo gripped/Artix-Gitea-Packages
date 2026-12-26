@@ -1,10 +1,10 @@
 ---
-version: 162.0.1_1-2
+version: 162.0.1_1-3
 pkgbase:
   name: librewolf
   pkgdesc: Community-maintained fork of Firefox, focused on privacy, security and freedom
   pkgver: 162.0.1_1
-  pkgrel: 2
+  pkgrel: 3
   url: https://librewolf.net/
   arch:
     - x86_64

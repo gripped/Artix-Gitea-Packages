@@ -18,7 +18,7 @@ _realfirefoxver="${_firefoxver%.0}"
 _librewolfver="${pkgver#*_}"
 # Combine the "re-computed" pkgver (which actually matches the upstream version scheme) into a custom _pkgver variable
 _pkgver="${_realfirefoxver}-${_librewolfver}"
-pkgrel=2
+pkgrel=3
 pkgdesc="Community-maintained fork of Firefox, focused on privacy, security and freedom"
 url="https://librewolf.net/"
 arch=(x86_64 aarch64)
@@ -120,6 +120,11 @@ prepare() {
     patch -Np1 < "../$src"
   done
 
+  # Fix up PGO profile paths
+  llvm-profdata merge --text -o merged.proftext /usr/lib/pgo-data/firefox/merged.profdata
+  sed -i "s|^/build/firefox/src/firefox/|/build/librewolf/src/librewolf-$_pkgver/|" merged.proftext
+  llvm-profdata merge -o merged.profdata merged.proftext
+
   cat >>./mozconfig <<END
 mk_add_options MOZ_OBJDIR=${PWD@Q}/obj
 
@@ -138,7 +143,7 @@ ac_add_options --with-app-name=${pkgname}
 export MOZ_APP_REMOTINGNAME=${pkgname}
 
 # Language packs
-ac_add_options --with-l10n-base=$PWD/lw/l10n
+ac_add_options --with-l10n-base=${PWD@Q}/lw/l10n
 
 # System libraries
 ac_add_options --with-system-nspr
@@ -154,7 +159,7 @@ ac_add_options --disable-updater
 # PGO
 ac_add_options --enable-lto=cross
 ac_add_options --enable-profile-use=cross
-ac_add_options --with-pgo-profile-path=/usr/lib/pgo-data/firefox/merged.profdata
+ac_add_options --with-pgo-profile-path=${PWD@Q}/merged.profdata
 ac_add_options --with-pgo-jarlog=/usr/lib/pgo-data/firefox/jarlog
 END
 
