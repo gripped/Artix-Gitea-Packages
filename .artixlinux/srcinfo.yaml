@@ -1,10 +1,10 @@
 ---
-version: 50.0-4
+version: 50.0-5
 pkgbase:
   name: gnome-builder
   pkgdesc: An IDE for writing GNOME-based software
   pkgver: 50.0
-  pkgrel: 4
+  pkgrel: 5
   url: https://apps.gnome.org/Builder/
   arch:
     - x86_64
@@ -29,12 +29,14 @@ pkgbase:
     - autoconf-archive
     - cairo
     - clang
+    - clang-libs
     - cmark
     - ctags
     - dconf
     - desktop-file-utils
     - editorconfig-core-c
     - flatpak
+    - flatpak-builder
     - gdk-pixbuf2
     - gjs
     - glib2
@@ -88,12 +90,14 @@ pkgname:
       - autoconf-archive
       - cairo
       - clang
+      - clang-libs
       - cmark
       - ctags
       - dconf
       - desktop-file-utils
       - editorconfig-core-c
       - flatpak
+      - flatpak-builder
       - gdk-pixbuf2
       - gjs
       - glib2

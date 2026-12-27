@@ -3,7 +3,7 @@
 
 pkgname=gnome-builder
 pkgver=50.0
-pkgrel=4
+pkgrel=5
 pkgdesc="An IDE for writing GNOME-based software"
 url="https://apps.gnome.org/Builder/"
 arch=(x86_64)
@@ -12,12 +12,14 @@ depends=(
   autoconf-archive
   cairo
   clang
+  clang-libs
   cmark
   ctags
   dconf
   desktop-file-utils
   editorconfig-core-c
   flatpak
+  flatpak-builder
   gdk-pixbuf2
   gjs
   glib2
