@@ -2,7 +2,7 @@
 # Contributor: François Charette <firmicus ατ gmx δοτ net>
 
 pkgname=perl-datetime-timezone
-pkgver=2.72
+pkgver=2.73
 pkgrel=1
 pkgdesc="Time zone object base class and factory "
 arch=(any)
@@ -12,7 +12,7 @@ depends=('perl-class-singleton>=1.03' 'perl-params-validate>=0.72' 'perl-class-l
 	 'perl-list-allutils')
 options=('!emptydirs')
 source=(https://www.cpan.org/CPAN/authors/id/D/DR/DROLSKY/DateTime-TimeZone-$pkgver.tar.gz)
-sha256sums=('23b4b5d7e49905d2dc9c3f8a78ce668311d1e4411038695158e99c8c0f375492')
+sha256sums=('1ff634dc8feab5e3f6628bffbece8fd58e9ac4d00bb50a3c0701e94603dc1599')
 
 build() {
   cd  "$srcdir"/DateTime-TimeZone-$pkgver
