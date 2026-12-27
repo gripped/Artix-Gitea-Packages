@@ -1,10 +1,9 @@
-# Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: George Rawlinson <grawlinson@archlinux.org>
+# Maintainer: George Rawlinson <grawlinson@archlinux.org>
 # Contributor: Vincent Bernardoff <vb AT luminar.eu.org>
 
 pkgname=nng
 pkgver=1.12.4
-pkgrel=2
+pkgrel=3
 pkgdesc='A lightweight, broker-less messaging library'
 arch=(x86_64)
 url='https://nng.nanomsg.org/'
