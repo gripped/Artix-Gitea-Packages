@@ -1,10 +1,10 @@
 ---
-version: 3.12.0-1
+version: 3.12.0-2
 pkgbase:
   name: libnl
   pkgdesc: Library for applications dealing with netlink sockets
   pkgver: 3.12.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/thom311/libnl/
   arch:
     - x86_64
@@ -14,7 +14,8 @@ pkgbase:
     - git
   depends:
     - glibc
-    - gcc-libs
+    - libgcc
+    - libgcc_s.so
   provides:
     - libnl-3.so
     - libnl-cli-3.so
@@ -27,7 +28,7 @@ pkgbase:
     - etc/libnl/classid
     - etc/libnl/pktloc
   source:
-    - git+https://github.com/thom311/libnl.git#tag=libnl3_12_0?signed
+    - git+https://github.com/thom311/libnl.git?signed#tag=libnl3_12_0
   validpgpkeys:
     - 49EA7C670E0850E7419514F629C2366E4DFC5728
     - 67DA3FAEBAE276BA58FC6CE314F18A98993AECD5
@@ -35,4 +36,4 @@ pkgbase:
     - d741b8f94ef4a64b953603efce660a2eec4eb0cb6cd7faeabf75c8af99f0bcab
 pkgname:
   - name: libnl
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
