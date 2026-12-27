@@ -1,10 +1,10 @@
 ---
-version: 0.2.21-1
+version: 0.2.21-2
 pkgbase:
   name: librist
   pkgdesc: A library that can be used to add the RIST protocol to applications
   pkgver: 0.2.21
-  pkgrel: 1
+  pkgrel: 2
   url: https://code.videolan.org/rist/librist/
   arch:
     - x86_64
@@ -15,7 +15,6 @@ pkgbase:
     - cmocka
     - meson
   depends:
-    - cjson
     - glibc
     - libmicrohttpd
     - lz4
@@ -23,9 +22,11 @@ pkgbase:
   source:
     - https://code.videolan.org/rist/librist/-/archive/v0.2.21/librist-v0.2.21.tar.bz2
     - 010-librist-disable-multicast-tests.patch
+    - 020-librist-use-trimmed-and-hardneded-private-cjson.patch::https://code.videolan.org/rist/librist/-/commit/64c151a8005b52a524585efa2b7d2d01c7cc23b6.patch
   sha256sums:
     - 3a177d3b1cf4bf9ed74229c97e1e7571552682a0d441268cf75a6a066b4a813d
     - 2bffea6139facec80450d3959b106d1bec184f8a7c1595c3a5db90d3993e5814
+    - b86c38bbf8a23a1a363b247c6396033ddf0bdace3fdd9fd0182d99410f0e63fd
 pkgname:
   - name: librist
 # generated with artixpkg 0.40.1-1-any
