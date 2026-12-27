@@ -1,9 +1,9 @@
 ---
-version: 2.39-1
+version: 2.40-1
 pkgbase:
   name: perl-timedate
   pkgdesc: Date formating subroutines
-  pkgver: 2.39
+  pkgver: 2.40
   pkgrel: 1
   url: https://search.cpan.org/dist/TimeDate/
   arch:
@@ -22,9 +22,9 @@ pkgbase:
   options:
     - '!emptydirs'
   source:
-    - git+https://github.com/cpan-authors/TimeDate.git#tag=v2.39
+    - git+https://github.com/cpan-authors/TimeDate.git#tag=v2.40
   sha512sums:
-    - 135a0255f18e2b82310bc9f942a05a6cf36de483b1ab3ee7cc27f16277abd6a991466e4bc986a9a935e9186b423aaff3c9f494b45e741b06c121a5021eef222f
+    - cd024a09706851fe7f79221a42b45f6ac3dddf9c4a93faa513a95f8dc8f3141b0de26207bbaa3643f37a160fa955fd525439cb327bf04b583052662fe756ef7c
 pkgname:
   - name: perl-timedate
 # generated with artixpkg 0.40.1-1-any
