@@ -1,7 +1,7 @@
 # Maintainer: kpcyrd <kpcyrd[at]archlinux[dot]org>
 
 pkgname=libngtcp2
-pkgver=1.27.0
+pkgver=1.27.1
 pkgrel=1
 pkgdesc='Implementation of IETF QUIC protocol'
 url='https://github.com/ngtcp2/ngtcp2'
@@ -25,10 +25,10 @@ validpgpkeys=('F4F3B91474D1EB29889BD0EF7E8403D5D673C366') # Tatsuhiro Tsujikawa 
 source=("git+https://github.com/ngtcp2/ngtcp2.git?signed#tag=v${pkgver}"
         'git+https://github.com/ngtcp2/munit.git'
         'git+https://github.com/ngtcp2/urlparse.git')
-sha256sums=('aba06f1c45521105adb9f89d9af3a456d9a133bf53dd7a884dc7f418ec33b3fb'
+sha256sums=('c93d430105dde3f21ed242d56c90e173ac85a10ccf1b74547f067b5a89486fc4'
             'SKIP'
             'SKIP')
-b2sums=('523201846722ac082da0ddeeba1433da536be0e7e5cc3624ccafd38a3a9cfd73aed210b43ccc32192165ac5e36e1889a393fe5965c7a4edaf1dd8a32d3d888a9'
+b2sums=('18b70efc098d20bb0be8460e3b258f44dfacfdb3296bc8a12bd2408cc13e27c565b5fa9a81a305d96aaaad58d8b9f4e10dd0893e3e3579ffd9bb5f1642e1817d'
         'SKIP'
         'SKIP')
 
