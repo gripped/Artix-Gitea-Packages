@@ -2,8 +2,8 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=mongo-c-driver
-pkgver=2.5.5
-pkgrel=2
+pkgver=2.6.1
+pkgrel=1
 pkgdesc="A client library written in C for MongoDB"
 arch=(x86_64)
 url="https://github.com/mongodb/mongo-c-driver"
@@ -31,7 +31,7 @@ replaces=(
   libmongoc
 )
 source=("$url/archive/$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('e920052002463c3a3f9ab858ad82e9355768764d6874d13f13aa7bfacfe24d2fd1d18ecbd5d98e54935d7819c4c5356f0f29f7910bdba9f303c3d78dc2b17807')
+b2sums=('45a44fa66459f7543b041d427a35c252bc2d1c792df5d618f7a9caefeea048a22e5ab1058b8512783034cb1e65612db25836ed7aac3b2597343587b37597428f')
 
 build() {
   cd $pkgname-$pkgver
