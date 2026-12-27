@@ -44,7 +44,7 @@ pkgname=(
   erlang-wx
   erlang-xmerl
 )
-pkgver=29.2
+pkgver=29.2.1
 pkgrel=2
 pkgdesc='General-purpose concurrent functional programming language developed by Ericsson'
 arch=(x86_64)
@@ -74,9 +74,11 @@ options=(staticlibs)
 source=(
   "git+https://github.com/erlang/otp#tag=OTP-$pkgver"
   epmd.conf
+  wxwidgets-3.4.patch
 )
-b2sums=('249046aa2b7c66fc38fe504072d72fe702cbe5136528391f8534466e04f4773848a33ac30c5864961230cf64b55275e44383d99783d0de12832a5e5cfd29a73e'
-        '1675ac9bf948ab19e8b63077d870ccf356fcdbce14de2777f00b3488aa1ce34a5e0a5cdc0428707f744dee5940b12653a44e0ded0554de95ebb31bce4676ff87')
+b2sums=('f78c74d3b2eae04703804f040b1c716ac0ffa65cd0f46427b09f944907c6ceaacbf394556a169507682919cb2c940f87fd507aba5a9ea98f7fa4e09ede8a3c61'
+        '1675ac9bf948ab19e8b63077d870ccf356fcdbce14de2777f00b3488aa1ce34a5e0a5cdc0428707f744dee5940b12653a44e0ded0554de95ebb31bce4676ff87'
+        'b90dc7adef8849c981e2ba6cbacc41f79119056b8a8decd3ef13ecd61c4be1829967e65cbbb8f1b226f3666d3747bb2790cfef1c40c0e9dcca125ac5df4be4cb')
 
 prepare() {
   cd otp
@@ -87,6 +89,10 @@ prepare() {
   # https://gitlab.archlinux.org/archlinux/packaging/packages/erlang/-/issues/1
   sed -i 's/^JAVA_OPTIONS =/JAVA_OPTIONS = --release 11/g' \
     lib/jinterface/java_src/com/ericsson/otp/erlang/Makefile
+
+  patch -p1 -i ../wxwidgets-3.4.patch # wxWidgets 3.4 compatibility
+  sed -e 's|2.72|2.73|' -i otp_build
+  ./otp_build update_configure
 }
 
 build() {
