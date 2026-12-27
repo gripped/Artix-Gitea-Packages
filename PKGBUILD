@@ -1,9 +1,8 @@
-# Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: Antonio Rojas <arojas@archlinux,org>
+# Maintainer: Antonio Rojas <arojas@archlinux,org>
 
 pkgname=dragon-media-backend
 pkgver=0.91.0
-pkgrel=1
+pkgrel=3
 pkgdesc='Qt C++ library intended for desktop music players'
 arch=(x86_64)
 url='https://invent.kde.org/libraries/dragon-media-backend'
@@ -14,7 +13,9 @@ depends=(
   kcoreaddons
   ki18n
   kio
+  libcdio
   libgcc
+  libpipewire
   libpulse
   libstdc++
   qt6-base
@@ -23,19 +24,19 @@ depends=(
 )
 makedepends=(
   extra-cmake-modules
-  git
   kissfft
   qcoro
 )
 source=(
-  git+https://invent.kde.org/libraries/dragon-media-backend#tag=v$pkgver
+  https://download.kde.org/unstable/dragon-media-backend/$pkgname-$pkgver.tar.xz{,.sig}
 )
-sha256sums=('bbcaa60a28c4fa787f4f1911e2cfc8a2eb79c98a7ac9e5be93a61576365beb45')
+sha256sums=('383b7c04d222b8c15eacc19efb1a968298ed6e5a1f62fd4ceb74050f1ea2afae'
+            'SKIP')
+validpgpkeys=(C0408180825AB4C023B865A2E50DF1C6976AF656) # Ian Monroe <imonroe@kde.org>
 
 build() {
-  cmake -B build -S $pkgname \
-    -DBUILD_TESTING=OFF \
-    -DCMAKE_BUILD_TYPE=None
+  cmake -B build -S $pkgname-$pkgver \
+    -DBUILD_TESTING=OFF
   cmake --build build
 }
 
