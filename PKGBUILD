@@ -2,7 +2,7 @@
 # Contributor: Dan McGee <dan@archlinux.org>
 
 pkgname=dash
-pkgver=0.5.13.5
+pkgver=0.5.13.6
 pkgrel=1
 pkgdesc='POSIX compliant shell that aims to be as small as possible'
 url='http://gondor.apana.org.au/~herbert/dash/'
@@ -20,8 +20,8 @@ install=dash.install
 source=(
   https://git.kernel.org/pub/scm/utils/dash/dash.git/snapshot/${pkgname}-${pkgver}.tar.gz
 )
-sha512sums=('238b639dc919c786737a8e578ebe7004d0a157512abea2c8e85553ae5fdae7927ff1a3a2b2718197481064229ea2ac914e6fd3b23a632e7d8e66f4c7b6a2e5bc')
-b2sums=('0bcb1d0cc6a6eb1e15e90e33396eb9018b4427e304cf608ada73909b7080f1dfad7b328253e927792532f0410d4dd91ee002385071b37298db1f703b6d9d3ffd')
+sha512sums=('71ffe0b8cce03278dc2a4a0d94a3e0b6497eae49b36f42914b392f22bcb304a31ace97ee57253d44f1f439bffc6f1ef42086131919a4790c824d898a4a9d9d5e')
+b2sums=('59f35dd10de50bb3f4be93cea232c3b98c5c7af69c7ba8664ec716030a253ff731e7f4c4a59c56edaa1ea7b2ccd84842b87dc70ba53a78dcd5f134c6eb536f3f')
 
 prepare() {
   cd ${pkgname}-${pkgver}
