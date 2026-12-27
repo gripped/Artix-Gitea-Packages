@@ -2,9 +2,13 @@
 # Contributor: rilian-la-te <ria.freelander@gmail.com>
 # Contributor: Kaizhao Zhang <zhangkaizhao@gmail.com>
 
-pkgname=appmenu-gtk-module
+pkgbase=appmenu-gtk-module
+pkgname=(
+  appmenu-glib-translator
+  appmenu-gtk-module
+)
 pkgver=26.11.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Application Menu GTK Module"
 depends=(
   at-spi2-core
@@ -42,14 +46,26 @@ build() {
   PKG_CONFIG_PATH="$srcdir"/build-translator/meson-private/ \
   CFLAGS+=" -I\"$srcdir\"/vala-panel-appmenu/subprojects/appmenu-glib-translator/exporter/" \
   LDFLAGS+=" -L\"$srcdir\"/build-translator" \
-  meson build vala-panel-appmenu/subprojects/$pkgname \
+  meson build vala-panel-appmenu/subprojects/$pkgbase \
     --prefix=/usr \
     -D gtk=3
   meson compile -C build
 }
 
-package() {
+package_appmenu-glib-translator() {
+  depends=(
+    gdk-pixbuf2
+    glib2
+    glibc
+    libgcc
+  )
   meson install --destdir="$pkgdir" -C build-translator
+}
+
+package_appmenu-gtk-module() {
+  depends+=(
+    appmenu-glib-translator
+  )
   meson install --destdir="$pkgdir" -C build
   install -Dm755 80-appmenu-gtk-module.sh -t "$pkgdir"/usr/lib/systemd/user-environment-generators/
 }

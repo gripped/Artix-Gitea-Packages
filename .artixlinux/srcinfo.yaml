@@ -1,10 +1,10 @@
 ---
-version: 26.11.1-1
+version: 26.11.1-2
 pkgbase:
   name: appmenu-gtk-module
   pkgdesc: Application Menu GTK Module
   pkgver: 26.11.1
-  pkgrel: 1
+  pkgrel: 2
   url: https://gitlab.com/vala-panel-project/vala-panel-appmenu/
   arch:
     - x86_64
@@ -35,5 +35,23 @@ pkgbase:
     - bc9ec628dc738cfc3a4be714aa0bcd4cc992d757f5064e006335cb295703eadc
     - 37a4e3c124368a30d4ef5ad65e0066af65be7f535bb15b2001ee83d08fdc992e
 pkgname:
+  - name: appmenu-glib-translator
+    depends:
+      - gdk-pixbuf2
+      - glib2
+      - glibc
+      - libgcc
   - name: appmenu-gtk-module
+    depends:
+      - at-spi2-core
+      - bash
+      - cairo
+      - dconf
+      - gdk-pixbuf2
+      - glib2
+      - glibc
+      - gtk3
+      - libgcc
+      - wayland
+      - appmenu-glib-translator
 # generated with artixpkg 0.40.1-1-any
