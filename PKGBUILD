@@ -2,8 +2,8 @@
 # Contributor: Adrian Perez de Castro <aperez@igalia.com>
 
 pkgname=mold
-pkgver=3.0.0
-pkgrel=4
+pkgver=3.1.0
+pkgrel=1
 pkgdesc='A Modern Linker'
 arch=(x86_64)
 url='https://github.com/rui314/mold'
@@ -24,10 +24,10 @@ source=(
   "${pkgname}::git+${url}.git#tag=v${pkgver}"
   no-libexec.patch
 )
-sha512sums=('70c1bd175355665242abbfedba14ac85ffe8f9d03ae77bff488cfb73175f75d3458e3dae0ce4f6f25ec7618f8ef8599b598138c606802adedd7b02ce953c0b3f'
-            'e064ff28a7c42fa04482e213f49f077b99da6114384722e644e1774c3fc3c23921bb74da328584bd0d5135d72fd0306d58be93da91edb5ef93b3a82b31094577')
-b2sums=('ef8d5860d6175085492b4af3edc5058cf23ae3ffe6634fd0232876e838333e09a8e0c47746950d8ecf555e838f987263e291b9825c6eca2a64f9df0e2a56c76a'
-        '3342df17eeec665b1ed802134d7e6d179722c9ec2c03f16da6f2b1f23c97141c48392ab6d4b5910e8342c1a7a3827006fba85b7dd1167292762f3e7132d4b7aa')
+sha512sums=('283bc02e348b9524cdc6338147cea27f9ffce1c55305c16d4e146dfd3f0eb32ebe3378fa92a1053b2e15e17cb45fc64de308ca957592533866e2512f8bac10fb'
+            'f3436038929dfdf5ac38b3119e3f57b0ff0f0ded66da6237de066ceaa530450dedbf2dc14fef621481d8bac9a40ca449764d721b722955ea183f640f20a6c85b')
+b2sums=('4859735a5ffc515edd9b37e3636496181e86c1a5f2f366341712c2a6590d910c847b2d7c18b4074e018af6009025267167c4b70a2b5c50e5e58c40d64ed3eeb0'
+        '92029eda741ea3fc3f7c671db421e53f923c0c29443829dbd5ceb4642b24981340cbc35c1d301f5490b705617d651c4806333438a657371765fd6e8ea243945e')
 
 prepare() {
   cd "$pkgname"
@@ -45,7 +45,7 @@ build() {
   # prefer system zstd
   export ZSTD_SYS_USE_PKG_CONFIG=1
 
-  cargo build --frozen --release --package mold-cli
+  cargo build --frozen --release --package mold
 }
 
 check() {
