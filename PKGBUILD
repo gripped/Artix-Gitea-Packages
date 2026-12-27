@@ -2,8 +2,8 @@
 
 pkgname=perl-class-xsaccessor
 _pkgname=Class-XSAccessor
-pkgver=1.19
-pkgrel=2
+pkgver=1.27
+pkgrel=1
 pkgdesc='Fast access generation module for Perl'
 arch=(x86_64)
 url='https://github.com/tsee/Class-XSAccessor'
@@ -12,8 +12,8 @@ depends=(glibc perl)
 makedepends=(git)
 options=(!emptydirs)
 source=("$pkgname::git+$url#tag=${_pkgname}-${pkgver}")
-sha512sums=('80e1e68d1fbf89c0c5cae2e86e13b18443b0005834277b94135a60c6d8bec3e3e41c6e3730205d2c83dd8e05b620860054bf182a8f713a8335359eba71c5d6e4')
-b2sums=('624d980931232f61080aeccf5ecbc077044ba0157b80c21701366c9d06148c9e6ddbaa43dc28f9b10c343b16d5033f094adefd3e4b07bb74ce32bd1338c27a39')
+sha512sums=('e3558a4152cccee527040a3697e42a1d05bd94e7acbaa56bfe354937c8ae234d605a1afd6c4fa5cd866cae81b890e4d3fade712cef41ea36846593e1676a1d1b')
+b2sums=('41fd59e7bc3cdc326ca8609f66c81fee4753214cacf8240515d35ebe4fe942084fed74623f41f88a97951a61c0cba8468cd8dda808f5bb5122f887a675a77152')
 
 build() {
   cd "$pkgname"
