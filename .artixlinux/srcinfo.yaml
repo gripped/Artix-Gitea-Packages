@@ -1,10 +1,10 @@
 ---
-version: 18.1-4
+version: 18.1-5
 pkgbase:
   name: gdb
   pkgdesc: The GNU Debugger
   pkgver: 18.1
-  pkgrel: 4
+  pkgrel: 5
   url: https://www.gnu.org/software/gdb/
   arch:
     - x86_64
@@ -13,7 +13,6 @@ pkgbase:
     - LGPL-3.0-or-later
   makedepends:
     - bash
-    - boost
     - expat
     - glibc
     - gmp
@@ -48,7 +47,6 @@ pkgname:
   - name: gdb
     depends:
       - bash
-      - boost-libs
       - expat
       - libgcc
       - libstdc++
@@ -70,9 +68,34 @@ pkgname:
       - xxhash
       - xz
       - zstd
+    provides:
+      - gdb-minimal
     backup:
       - etc/gdb/gdbinit
   - name: gdb-common
     depends:
       - python
+  - name: gdb-minimal
+    pkgdesc: The GNU Debugger - minimal version primarily for gdb-add-index usage
+    depends:
+      - bash
+      - libgcc
+      - libstdc++
+      - glibc
+      - gmp
+      - libelf
+      - liblzma.so
+      - libmpfr.so
+      - libncursesw.so
+      - libreadline.so
+      - libxxhash.so
+      - libzstd.so
+      - mpfr
+      - ncurses
+      - readline
+      - xxhash
+      - xz
+      - zstd
+    conflicts:
+      - gdb
 # generated with artixpkg 0.40.1-1-any

@@ -7,16 +7,15 @@
 pkgbase=gdb
 # gdb-common is a package that contains files common for all cross compiled versions
 # of gdb (for arm/avr/...)
-pkgname=(gdb gdb-common)
+pkgname=(gdb gdb-common gdb-minimal)
 pkgver=18.1
-pkgrel=4
+pkgrel=5
 pkgdesc='The GNU Debugger'
 arch=(x86_64)
 url='https://www.gnu.org/software/gdb/'
 license=(GPL-3.0-or-later LGPL-3.0-or-later)
 makedepends=(
   bash
-  boost
   expat
   glibc
   gmp
@@ -55,21 +54,38 @@ prepare() {
 build() {
   cd gdb-$pkgver
 
+  local _confflags=(
+    --prefix=/usr
+    --disable-nls
+    --enable-source-highlight
+    --enable-tui
+    --enable-targets=all
+    --without-guile
+    --with-system-readline
+    --with-python=/usr/bin/python
+    --with-system-gdbinit=/etc/gdb/gdbinit
+  )
+
+  local _minimal_confflags=(
+    --without-expat
+    --disable-tui
+    --without-python
+    --disable-inprocess-agent
+    --disable-source-highlight
+  )
+
+  (
+    mkdir -p build-minimal && cd "$_"
+    ../configure \
+      "${_confflags[@]}" \
+      "${_minimal_confflags[@]}"
+    make -O
+  )
+
   mkdir -p build && cd build
   ../configure \
-    --prefix=/usr \
-    --disable-nls \
-    --enable-source-highlight \
-    --enable-tui \
-    --enable-targets=all \
-    --enable-languages=all \
-    --enable-multilib \
-    --enable-interwork \
-    --without-guile \
-    --with-system-readline \
-    --with-python=/usr/bin/python \
-    --with-system-gdbinit=/etc/gdb/gdbinit
-  make
+    "${_confflags[@]}"
+  make -O
 }
 
 package_gdb-common() {
@@ -82,7 +98,6 @@ package_gdb-common() {
 package_gdb() {
   depends=(
     bash
-    boost-libs
     expat
     libgcc
     libstdc++
@@ -105,6 +120,7 @@ package_gdb() {
     xz
     zstd
   )
+  provides=(gdb-minimal)
   backup=(etc/gdb/gdbinit)
 
   cd gdb-$pkgver/build
@@ -117,6 +133,42 @@ package_gdb() {
 
   # comes from gdb-common
   rm -r "$pkgdir/usr/share/gdb/"
+}
+
+package_gdb-minimal() {
+  pkgdesc+=" - minimal version primarily for gdb-add-index usage"
+  depends=(
+    bash
+    libgcc
+    libstdc++
+    glibc
+    gmp
+    libelf
+    liblzma.so
+    libmpfr.so
+    libncursesw.so
+    libreadline.so
+    libxxhash.so
+    libzstd.so
+    mpfr
+    ncurses
+    readline
+    xxhash
+    xz
+    zstd
+  )
+  conflicts=(gdb)
+
+  cd gdb-$pkgver/build-minimal
+  make -C gdb DESTDIR="$pkgdir" install
+
+  # workaround to ensure proper debuginfo
+  # https://gitlab.archlinux.org/pacman/pacman/-/work_items/228
+  mv -v "$pkgdir"/usr/bin/gdb{,-minimal}
+  ln -sv gdb-minimal "$pkgdir"/usr/bin/gdb
+
+  rm -rv "$pkgdir"/usr/{include,share}
+  rm -v "$pkgdir"/usr/bin/{gcore,gstack}
 }
 
 # vim: ts=2 sw=2 et:
