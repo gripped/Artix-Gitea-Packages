@@ -1,7 +1,7 @@
 # Maintainer: Daniel Bermond <dbermond@archlinux.org>
 
 pkgname=libvpl
-pkgver=2.17.0
+pkgver=2.18.0
 pkgrel=1
 pkgdesc='Intel Video Processing Library'
 arch=('x86_64')
@@ -21,7 +21,7 @@ conflicts=('onevpl')
 replaces=('onevpl')
 options=('!emptydirs')
 source=("https://github.com/intel/libvpl/archive/v${pkgver}/${pkgname}-${pkgver}.tar.gz")
-sha256sums=('4de3e2faf1e8307fb282e4a43f443191810f6a6b0a484fffa7995ba1c814c6ec')
+sha256sums=('94c7cec85c81564f5d3c2f0226dfd74c72cdcc35ab881a4b143d27ec6c2028be')
 
 build() {
     # fix warning: "_FORTIFY_SOURCE" redefined
@@ -40,7 +40,7 @@ build() {
         -DBUILD_TESTS:BOOL='ON' \
         -DINSTALL_EXAMPLES:BOOL='OFF' \
         -DVPL_INSTALL_LICENSEDIR:PATH="share/licenses/${pkgname}" \
-        -Wno-dev
+        -Wno-author
     cmake --build build
 }
 
