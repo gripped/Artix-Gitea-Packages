@@ -1,13 +1,12 @@
-# Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: Caleb Maclennan <caleb@alerque.com>
+# Maintainer: Caleb Maclennan <caleb@alerque.com>
 # Contributor: schuay <jakob.gruber@gmail.com>
 # Contributor: sezanzeb for the 4.0.0 PKGBUILD.
 # Contributor: Stefan Husmann <stefan-husmann@t-online.de>
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=soundconverter
-pkgver=4.1.3
-pkgrel=3
+pkgver=4.2.2
+pkgrel=1
 pkgdesc='A simple sound converter application for GNOME'
 arch=(any)
 license=(GPL-3.0-only)
@@ -18,24 +17,21 @@ depends=(gst-plugins-base
          gst-python
          gtk3
          python-gobject)
-makedepends=(python-{build,installer,wheel}
-             python-distutils-extra)
+makedepends=(meson)
 optdepends=('gst-plugins-bad: Convert to AAC format'
             'gst-plugins-ugly: Add Xing header to MP3 format'
             'gst-libav: Convert to WMA format')
 _archive="$pkgname-$pkgver"
 source=("$_url/archive/refs/tags/$pkgver/$_archive.tar.gz")
-sha256sums=('2ab5c870909cf1306ebe0a35786c1261680a27dc997862399f759bca9bd32743')
+sha256sums=('e33c2244d5810552ff78b2b6627e22d905078c2872448dbd1e294cd831c7d315')
 
 build() {
-  cd "$_archive"
-  python -m build -wn
+	cd "$_archive"
+	artix-meson . build
+	meson compile -C build
 }
 
 package() {
-  cd "$_archive"
-  python -m installer -d "$pkgdir" dist/*.whl
-  # pacman will compile schemas via a hook once placed into /usr,
-  # don't let the setup.py script do it.
-  rm "$pkgdir/usr/share/glib-2.0/schemas/gschemas.compiled"
+	cd "$_archive"
+	meson install -C build --destdir "$pkgdir"
 }
