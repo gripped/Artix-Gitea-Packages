@@ -1,10 +1,10 @@
 ---
-version: 8.2.12-1
+version: 8.2.12-2
 pkgbase:
   name: gc
   pkgdesc: A garbage collector for C and C++
   pkgver: 8.2.12
-  pkgrel: 1
+  pkgrel: 2
   url: https://www.hboehm.info/gc/
   arch:
     - x86_64
@@ -14,7 +14,7 @@ pkgbase:
   makedepends:
     - git
   depends:
-    - gcc-libs
+    - libstdc++
   source:
     - git+https://github.com/ivmai/bdwgc.git#tag=v8.2.12
     - https://www.hboehm.info/gc/license.txt
@@ -23,4 +23,4 @@ pkgbase:
     - 73b381858db41cb757be67fa00778cb177fa147c892ae1e83d7d31b489c576ffe6c7339b688c41550c896aef1b8af5bfa3e58d1bb9902cc9640a8b837498a9b2
 pkgname:
   - name: gc
-# generated with artixpkg 0.37.6-1-any
+# generated with artixpkg 0.40.1-1-any
