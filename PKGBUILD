@@ -3,7 +3,7 @@
 # Contributor: Ivan Shapovalov <intelfx@intelfx.name>
 
 pkgname=clinfo
-pkgver=3.0.25.02.14
+pkgver=3.1.26.09.26
 pkgrel=1
 pkgdesc="Simple OpenCL application that enumerates all available platform and device properties"
 arch=(x86_64)
@@ -12,7 +12,7 @@ license=('custom:Public Domain')
 depends=(opencl-icd-loader)
 makedepends=(opencl-headers)
 source=(${url}/archive/${pkgver}/${pkgname}-${pkgver}.tar.gz)
-sha256sums=('48b77dc33315e6f760791a2984f98ea4bff28504ff37d460d8291585f49fcd3a')
+sha256sums=('e944132329c6613b686ba0fcd373b15ebb553c367a01a734af8519ddb095c01f')
 
 build() {
   cd ${pkgname}-${pkgver}
