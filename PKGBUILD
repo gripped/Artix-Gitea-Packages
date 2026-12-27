@@ -3,14 +3,14 @@
 
 pkgname=power-profiles-daemon
 pkgver=0.30
-pkgrel=1
+pkgrel=2
 pkgdesc='Makes power profiles handling available over D-Bus'
 url='https://gitlab.freedesktop.org/upower/power-profiles-daemon'
 license=(GPL-3.0-only)
 arch=(x86_64)
-depends=(gcc-libs
-         glib2
+depends=(glib2
          glibc
+         libgcc
          libgudev
          polkit
          upower)
@@ -34,7 +34,8 @@ build() {
   meson $pkgname build \
     --prefix /usr \
     --libexec lib \
-    -Dsystemdsystemunitdir="" --sysconfdir /usr/share \
+    --sysconfdir /usr/share \
+    -Dsystemdsystemunitdir="" \
     -Dzshcomp=/usr/share/zsh/site-functions \
     -Dbashcomp=enabled \
     -Dmanpage=enabled
