@@ -2,7 +2,7 @@
 
 pkgname=lz4
 epoch=1
-pkgver=1.11.1
+pkgver=1.12.0
 pkgrel=1
 pkgdesc='Extremely fast compression algorithm'
 arch=('x86_64')
@@ -13,7 +13,7 @@ checkdepends=('diffutils')
 depends=('glibc')
 provides=('liblz4.so')
 source=("git+https://github.com/lz4/lz4.git#tag=v$pkgver")
-sha256sums=('aa0cfb1377f46ae4697892f16ac6b5ebda4f3ad66cc6db13b45682b20a4a65cf')
+sha256sums=('e7b97f3efde6637b13443240dc657d5778c5fdecb803425ed6a1c7a15bd4bf93')
 
 build() {
   meson setup --prefix=/usr --buildtype=plain lz4/build/meson build
