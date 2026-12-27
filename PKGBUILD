@@ -2,7 +2,7 @@
 # Contributor: Sergej Pupykin <pupykin.s+arch@gmail.com>
 
 pkgname=frei0r-plugins
-pkgver=3.9.1
+pkgver=3.9.2
 pkgrel=1
 pkgdesc='Collection of video effect plugins'
 arch=(x86_64)
@@ -24,7 +24,7 @@ makedepends=(
 source=(
   git+https://github.com/dyne/frei0r#tag=v$pkgver
 )
-sha256sums=('0cb88aad22171a1b348f268826d075ff0912447a001420593b19236c1c950579')
+sha256sums=('47b7b3ec42fde067784c85befb41e66b0547d1442848f71b5b3df07b9cf7594e')
 validpgpkeys=(6113D89CA825C5CEDD02C87273B35DA54ACB7D10) # Denis Roio (Jaromil)
 
 build() {
