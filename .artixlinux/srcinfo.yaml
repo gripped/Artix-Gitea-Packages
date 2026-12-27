@@ -1,10 +1,10 @@
 ---
-version: 7.8.1-5
+version: 7.9.0-1
 pkgbase:
   name: granite7
   pkgdesc: Library that extends GTK
-  pkgver: 7.8.1
-  pkgrel: 5
+  pkgver: 7.9.0
+  pkgrel: 1
   url: https://github.com/elementary/granite
   arch:
     - x86_64
@@ -32,11 +32,9 @@ pkgbase:
   provides:
     - libgranite-7.so
   source:
-    - git+https://github.com/elementary/granite.git#tag=7.8.1
-    - granite7-gtk4.20.patch
+    - git+https://github.com/elementary/granite.git#tag=7.9.0
   b2sums:
-    - 6b766bece163418c92a7155fefdc09a216040b208ab476cd583312ea149c73f039f182018fa661b4806492ca0ae5a3d45dc7958006452c345cde21d42cfb2ec8
-    - 96bc5ee3ffe276318b427ac8e66c62385e009f7cac2a7000c2aaaba8983a0734babacd4380383673836183c264e9c736d055f887952de9d81ce4b2be83bd9675
+    - 326606357519681925645dc82e70533931ffdee64f8ef1b8bb98d6676816d6bb6fb6f3555bcd7dcae130242cb80985d6c23ae29cb68cb7d10bef9b5f01ef1010
 pkgname:
   - name: granite7
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
