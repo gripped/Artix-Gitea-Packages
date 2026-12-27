@@ -54,7 +54,7 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 1.8.2.6-1
+    version: 2.0.0-2
     packages:
-      - distrobox-1.8.2.6-1-any.pkg.tar.zst
+      - distrobox-2.0.0-2-x86_64.pkg.tar.zst
     debug: []
