@@ -3,7 +3,7 @@
 
 pkgname=('llvm20' 'llvm20-libs')
 pkgver=20.1.8
-pkgrel=1.1
+pkgrel=2
 arch=('x86_64')
 url="https://llvm.org/"
 license=('Apache-2.0 WITH LLVM-exception')
@@ -135,7 +135,7 @@ package_llvm20() {
 
 package_llvm20-libs() {
   pkgdesc="LLVM 20 runtime libraries"
-  depends=('gcc-libs' 'zlib' 'zstd' 'libffi' 'libedit' 'libxml2')
+  depends=('libgcc' 'libstdc++' 'zlib' 'zstd' 'libffi' 'libedit' 'libxml2')
 
   install -d "$pkgdir/usr/lib/llvm20/lib"
   local _llvm_lib
