@@ -1,8 +1,7 @@
-# Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: Felix Yan <felixonmars@archlinux.org>
+# Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=ruby-regexp_parser
-pkgver=2.13.4
+pkgver=2.14.0
 pkgrel=1
 pkgdesc='A library for tokenizing, lexing, and parsing Ruby regular expressions'
 arch=(any)
@@ -27,7 +26,7 @@ checkdepends=(
 )
 options=(!emptydirs)
 source=(git+https://github.com/ammar/regexp_parser.git#tag=v$pkgver)
-sha256sums=('253895105f7f64ec8ec9cb03201e3bee5e7278e2a952c30fb83e6e99fca7af2c')
+sha256sums=('98680d57e23f23154e11ce4e60f2670de80af6af41a5c6e42871d7dcd8c6456f')
 
 prepare() {
   cd regexp_parser
