@@ -4,13 +4,14 @@
 
 pkgname=libb2
 pkgver=0.98.1
-pkgrel=3
+pkgrel=4
 arch=(x86_64)
 pkgdesc='C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp hash functions'
 url='https://blake2.net/'
 license=(CC0-1.0)
-depends=(gcc-libs
-         glibc)
+depends=(glibc
+         libgcc
+         libgomp)
 makedepends=(git)
 source=(git+https://github.com/BLAKE2/libb2#tag=v$pkgver)
 sha256sums=('eb6b596bc30918427d1e792914f454c1d3e61fef3d4499f6605ede78f835cc1b')
@@ -26,12 +27,20 @@ prepare() {
 
 build() {
   cd $pkgname
+
+  # Pulls in SSE2, x86_64 only
+  if [ "$CARCH" = "x86_64" ]; then 
+    _fat_option=--enable-fat
+  else
+    _fat_option=--disable-fat
+  fi
+
   ./configure \
     --prefix=/usr \
     --disable-static \
     --enable-shared \
     --disable-native \
-    --enable-fat
+    "$_fat_option"
   make
 }
 
