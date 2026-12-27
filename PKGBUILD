@@ -7,8 +7,8 @@ pkgname=(
   appmenu-glib-translator
   appmenu-gtk-module
 )
-pkgver=26.11.1
-pkgrel=2
+pkgver=26.12
+pkgrel=1
 pkgdesc="Application Menu GTK Module"
 depends=(
   at-spi2-core
@@ -35,7 +35,7 @@ arch=(x86_64)
 license=(LGPL-3.0-only)
 source=(git+https://gitlab.com/vala-panel-project/vala-panel-appmenu#tag=$pkgver
         80-appmenu-gtk-module.sh)
-sha256sums=('bc9ec628dc738cfc3a4be714aa0bcd4cc992d757f5064e006335cb295703eadc'
+sha256sums=('d43e49136a364fdbd31a982cf7b20f11fec7c0098f9e3514ac9a09a3301d00af'
             '37a4e3c124368a30d4ef5ad65e0066af65be7f535bb15b2001ee83d08fdc992e')
 
 build() {
