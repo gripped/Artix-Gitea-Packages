@@ -5,8 +5,8 @@
 # Contributor: userwithuid <userwithuid@gmail.com>
 
 pkgname=rust-pgo-data
-pkgver=1.100.1
-pkgrel=2
+pkgver=1.101.0
+pkgrel=1
 epoch=1
 pkgdesc="PGO profile used to build Rust"
 url=https://www.rust-lang.org/
@@ -79,21 +79,19 @@ source=(
 )
 source_aarch64=(bootstrap.aarch64.toml)
 source_x86_64=(bootstrap.x86_64.toml)
-b2sums=('3e0e6e84d1f7b0ff36b505811c598e34c42d25029ed6b488a41060cb4eea0cceb29271cf1146753270d13e7f27fcff0bc66ffd9083cc9fb68df3e1541be21876'
+b2sums=('f2eeaff4d11596af2f131a45ed88b7f4ef049cb493f6fdf0c967090ceca69b6891b0627bf56caa9dfce424944f6c72078a6e7ce0e33599b5d383b7875f679225'
         'SKIP'
         'ff329786781e35a1aec4ecb25ad2a9b755280c39aa9677ece17bc85a36d25a8482a2e4e58597528b87eb0b50ce35792c4dbdad4a12c04e083879d636e9daf513'
-        'f4fe82dd8cf52896b3a9c594c14286d23cb5a86c2a41196549671933ed54822ff4edcecf9937227d6856e4fa5d19986fbb9cf459632e7d5982c2ed9a12cb7789'
-        'a5683252408e6063dee096af076aecd74d926245311bb0b5396631184c3dd8895d3ef4b1c2f06eaf0db3b40fcb18fa2fa1b4f0fbf35388abb6c6bc545e944c84'
-        '3b7a1f621e231f1e4b378b783a515188da7b16d925584a5bc42cd9327394b72c8305cb1365fa37ef411384a2719f895ecfed71e0c01dc37a450a477ed01be0bd'
-        'b5a7180c7d4a380e2aaa056951f0d800bbf8b97748ed963bbbf234bdd82b2cae0f80a3f03476f8c23dddce4179c7f0804762746075a8bac95f6ab7b726a0c98f'
-        '5c92e308451a30f0d5e46a742766f5893b8d4e95fdcf72ef1bd71fa98bab1866e72a76943e8d9a570c225388dda61bd9aad6ad5f69a470289f8861ed0d3f5bc4'
-        '859806770bed41dca2c48e7ac01f0fe31b9c4811e76eab173a9cac254a8cdfda0c85ae4a01dd7238fa0018d06721bf3bda5d74348e5c296a19ec534c1b8763c9'
+        '400a24844cdd3b21994a3c24795e1af66a8ab6f8aa233c4c1bf93c6607f599e547ad56cf7086dc468a21709eaad08a8c9020419bf5c59ee39cb57f4e64cc36a6'
+        '2f77abfd797d697d68d58849a3d63705acfa48a46b8f36f9110cdd68aeb4c443f14ae4851a611e2ba238cf4993cd6cb8204ae4c749f8acbfcf8731f68ef70f0a'
+        '9d3df3f9225871f19b7d971ab10fa9cdbe60c95d86d71988dadfdfa1b99c59689b212ccf33ace6acea8fa9252ea4548a6e6a741e2f7c5d450d7aeedf550ae447'
+        'c9189ed5a736649f92902a1c4bc8e475832a3877237a3362f3e9ba09e90b77c8141d239c65cc7b31b6afd6f4399eac5eb394a74efe975280f15095d8f5d4222d'
+        'aff7080f825e203d00ea1486e081d1b050ef1cac8e7746845b6d528e859ab3e8d8c917aac3a67871b575cbcb2333fabccfa10ca47840243fbcfdbb5b99f2f871'
+        'c1c56695ddfaeedb6046cdecc2bd7d9ee96d56226e76bfa7d8d0895f7f54dd30bb4a47f594bb0973fe8dc52a71c2b8a8245836a2eb8865a7394061bec26169de'
         '9e51e3442da85211165afce6c6eef3a89e5ce8d2b026d373a19c533b3ad99efdb7cc60668580536c2e52e8dc58c1a96cd8d2733ffa6f1b438db5df8d495042b6'
         'd5fcda00c46e1e1ea9ed1d269d3ef549d4ad96148d7d0744acd673de802b3bf3747ceec1fa506d3e7c128cdff742410b1e69218d59ef20a5f246755c1bd02694')
-b2sums_aarch64=('1fca6ea3e82f520bdbdcea338ad140b8d3a897775ecb28ad59f6a2db8bff3b00950617a7c12c5f930a3b613ecaa0bfd3e8b84c5455b125c23986a9ed161f4eef')
-b2sums_loong64=('836768f9f8139a2725746d282bdd66034ba42757f093e602485eeafd614d2ff5ecc5f8691c56ebc9ff6b9b2e125c6e351d56d59cb322e785214e2d0ae37ce584')
-b2sums_riscv64=('9680f59ebac22c2918d276b6eed6edace14699dcb1c0fc53149ae87653ffa9409b58c6dbb3713b9faf5ea8e2de1ead562446b955fac8a89b6b89706e30d49931')
-b2sums_x86_64=('dbd7b47fb51b75db109f6816a53e9016bfd0a24dcf2d3f30ea5cd4ebfa2c30134d133a3fd70bd8eae4864dc54d02c9c1fcdbaa76ce2fa34b92eaa94e3ef1e55f')
+b2sums_aarch64=('79ee1597003b9a3bba3860a06e75014c08f74f75a8f5abd0f7e579677afbbca3f25f86315dde88ad078fab4f44402b5a2c9466ca86a26b8dd3fcb79c06ebef65')
+b2sums_x86_64=('9bf8ca31bb35ff90a0e74c73ece790946adfca77b466f1ba9ae813c725c52d9a67676496faadbd57cf303c04aed2321b2422fe3eddefba6d9188dc7763dec815')
 validpgpkeys=(
   108F66205EAEB0AAA8DD5E1C85AB96E6FA1BE5FE  # Rust Language (Tag and Release Signing Key) <rust-key@rust-lang.org>
 )
@@ -144,8 +142,9 @@ build() {
   local profraw=$PWD/build/profraw stage2=$PWD/build/$host_tuple/stage2
   LLVM_PROFILE_FILE="$profraw/default_%m_%p.profraw" \
     LD_LIBRARY_PATH="$stage2/lib" RUSTC="$stage2/bin/rustc" \
-    cargo build --manifest-path=src/tools/cargo/Cargo.toml
+    setarch -R cargo build --manifest-path=src/tools/cargo/Cargo.toml
 
+  # Profile does not reference $srcdir, no path fixup needed
   llvm-profdata merge -o "$srcdir/rustc.profdata" "$profraw"
 }
 
