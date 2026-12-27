@@ -1,9 +1,9 @@
 ---
-version: 3.8.11-2
+version: 3.8.12-2
 pkgbase:
   name: libarchive
   pkgdesc: Multi-format archive and compression library
-  pkgver: 3.8.11
+  pkgver: 3.8.12
   pkgrel: 2
   url: https://libarchive.org/
   arch:
@@ -27,12 +27,12 @@ pkgbase:
   provides:
     - libarchive.so
   source:
-    - git+https://github.com/libarchive/libarchive.git?signed#tag=v3.8.11
+    - git+https://github.com/libarchive/libarchive.git?signed#tag=v3.8.12
   validpgpkeys:
     - DB2C7CF1B4C265FAEF56E3FC5848A18B8F14184B
     - 659C84C0E23EA1FA97E0B58CC040B508D63D2B36
   sha256sums:
-    - 2524d71aa2913c159efa025e41774229dce42ac3a4ed297a514282103e29784a
+    - 6b15d48dac9de14bf9e25538996cc7f804358c55feb6e401866f6b47f2077af6
 pkgname:
   - name: libarchive
     depends:
@@ -52,4 +52,4 @@ pkgname:
       - liblzma.so
       - libz.so
       - libzstd.so
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

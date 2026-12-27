@@ -2,7 +2,7 @@
 # Maintainer: Dan McGee <dan@archlinux.org>
 
 pkgname=libarchive
-pkgver=3.8.11
+pkgver=3.8.12
 pkgrel=2
 pkgdesc='Multi-format archive and compression library'
 arch=('x86_64')
@@ -26,7 +26,7 @@ provides=('libarchive.so')
 validpgpkeys=('DB2C7CF1B4C265FAEF56E3FC5848A18B8F14184B'  # Martin Matuska <martin@matuska.org>
               '659C84C0E23EA1FA97E0B58CC040B508D63D2B36') # Martin Matuska <mm@FreeBSD.org>
 source=("git+https://github.com/${pkgname}/${pkgname}.git?signed#tag=v${pkgver}")
-sha256sums=('2524d71aa2913c159efa025e41774229dce42ac3a4ed297a514282103e29784a')
+sha256sums=('6b15d48dac9de14bf9e25538996cc7f804358c55feb6e401866f6b47f2077af6')
 
 _backports=(
 )
