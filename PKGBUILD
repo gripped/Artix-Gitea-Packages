@@ -5,7 +5,7 @@
 # Contributor: Tom Newsom <Jeepster@gmx.co.uk>
 
 pkgname=strace
-pkgver=7.3
+pkgver=7.4
 pkgrel=1
 pkgdesc='A diagnostic, debugging and instructional userspace tracer'
 arch=(x86_64)
@@ -16,7 +16,7 @@ depends=(
   libunwind
 )
 source=("https://github.com/strace/strace/releases/download/v$pkgver/strace-$pkgver.tar.xz"{,.asc})
-sha256sums=('529634c40910895a9a1f3c5c1e65da2ca9ed72fb158dfc4bcc89efdf05e39b72'
+sha256sums=('0f25f761009ddf1da342570ee30ebcda48306a30a88c3689aa99f7ee8f4ec2b4'
             'SKIP')
 validpgpkeys=(
   '7BECFE3AF7B280BB52FF77F104BA4521C996DDE1' # Dmitry V. Levin <ldv@strace.io>
