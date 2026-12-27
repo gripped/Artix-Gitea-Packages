@@ -3,9 +3,9 @@
 # Contributor: Stijn Segers <francesco dot borromini at gmail dot com>
 
 pkgname=freerdp
-pkgver=3.33.1
+pkgver=3.35.0
 _libver=${pkgver/.*/}
-pkgrel=2
+pkgrel=1
 epoch=2
 pkgdesc="Free implementation of the Remote Desktop Protocol (RDP)"
 arch=(x86_64)
@@ -70,8 +70,8 @@ provides=(
 source=(
   "git+https://github.com/$pkgname/$pkgname#tag=$pkgver"
 )
-sha512sums=('6b871f9ed565042a8b9b20ac658ae3131ab55618170d3f55e4bd5d25ad7f6fadc01b27aec6ee780eabcd5ae83a83a1b63f67b2176bc37c91610b6573fa32d5d3')
-b2sums=('4c4f77311824dc5f913544e7367b06918de49b4fcf5164216d3e665c716382b21b0e0ddec81a0442ad5e9cc88dbe8a5e2d1b4a0688d9062f58272100d18bf1cc')
+sha512sums=('327f9c57a53d9c99a8c7bacdd9a40f60b31efd4540431a36e8548ce97fad9ca9e89e9ed65e5451ea462fb9459ffe6dff03f930df9bbe902d6fe2a77a4ca7c7cd')
+b2sums=('36da3b93eb7fef4d2c4bf2917ceb5338849b14a31bd054907bac899f4598c461bc5043a2918003dfc4bc0a546147f276554259a1af89c9ff00acac9c238b8b8c')
 
 build() {
   # gcc14 buildfix
