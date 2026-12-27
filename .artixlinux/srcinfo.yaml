@@ -1,0 +1,75 @@
+---
+version: 3.12.1-3
+pkgbase:
+  name: lapack
+  pkgdesc: Linear Algebra PACKage
+  pkgver: 3.12.1
+  pkgrel: 3
+  url: https://www.netlib.org/lapack
+  arch:
+    - x86_64
+  license:
+    - custom
+  makedepends:
+    - cmake
+    - git
+    - doxygen
+    - gcc-fortran
+    - python
+  source:
+    - git+https://github.com/Reference-LAPACK/lapack#tag=v3.12.1
+  sha256sums:
+    - becc909c9de915016625746eead3024ac77d462d8fde26d0c18db2ca57146067
+pkgname:
+  - name: blas
+    pkgdesc: Basic Linear Algebra Subprograms
+    depends:
+      - glibc
+      - libgcc
+      - libgfortran
+  - name: cblas
+    pkgdesc: C interface to BLAS
+    depends:
+      - blas
+      - glibc
+  - name: lapack
+    depends:
+      - blas
+      - glibc
+      - libgcc
+      - libgfortran
+  - name: lapacke
+    pkgdesc: C interface to LAPACK
+    depends:
+      - glibc
+      - lapack
+  - name: blas64
+    pkgdesc: Basic Linear Algebra Subprograms (64-bit integers)
+    depends:
+      - glibc
+      - libgcc
+      - libgfortran
+  - name: cblas64
+    pkgdesc: C interface to BLAS (64-bit integers)
+    depends:
+      - blas64
+      - glibc
+    optdepends:
+      - 'cblas: development headers'
+  - name: lapack64
+    pkgdesc: Linear Algebra PACKage (64-bit integers)
+    depends:
+      - blas64
+      - glibc
+      - libgcc
+      - libgfortran
+  - name: lapacke64
+    pkgdesc: C interface to LAPACK (64-bit integers)
+    depends:
+      - glibc
+      - lapack64
+    optdepends:
+      - 'lapacke: development headers'
+  - name: lapack-doc
+    pkgdesc: Man pages for BLAS/LAPACK
+# generated with artixpkg 0.40.1-1-any
