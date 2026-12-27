@@ -2,8 +2,8 @@
 # Contributor: Florian Pritz <bluewind@xinu.at>
 
 pkgname=perl-path-tiny
-pkgver=0.150
-pkgrel=2
+pkgver=0.152
+pkgrel=1
 pkgdesc='File path utility'
 arch=(any)
 url='https://github.com/dagolden/Path-Tiny'
@@ -11,8 +11,8 @@ license=(Apache-2.0)
 depends=(perl)
 makedepends=(git)
 source=("$pkgname::git+$url#tag=release-$pkgver")
-sha512sums=('82b0e0266547f4ec2eeeb0648ebb6f9371dc2540b662511cadd70e66fc2285b9736acbe106df4c45ff4df8b15d5d1ff41f690e6e9e80d8e0a1603eb9d99928b7')
-b2sums=('0f2febb51efea18e7c624cda04f45a2687e4a0caa1d7aa914599518603b2144f597adf7bf6a34b9d2cefa5322f160551d5366036790454d16f0028dcd025bd84')
+sha512sums=('fe3328798ffc101e25a06d24bd5013774473b5c1c1b351ec70b547f8480e11932926f11792cb6744fc0ceda06436211b4383a880b622754f1da51c5bffcf86e2')
+b2sums=('9a92e2b304e31fb9d47fd7a1626162b087ea6787f0cab567bb72b51891798caa65fbfdb03fce99db7f14c1bf245e458d1b9cf580ae1272a91f793e4d999e97dd')
 options=(!emptydirs)
 
 build() {
