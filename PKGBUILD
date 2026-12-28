@@ -1,7 +1,7 @@
 # Maintainer: Sl (Shahaf Levi) <arch@slsrepo.com>
 
 pkgname=sl-artixinstall
-pkgver=0.8.0.56
+pkgver=0.9.0.57
 pkgrel=1
 pkgdesc="Multi-init Artix edition of Arch Linux Installer TUI"
 arch=('any')
