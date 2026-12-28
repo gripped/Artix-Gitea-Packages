@@ -3,7 +3,7 @@
 # Maintainer: Tom Gundersen <teg@jklm.no>
 
 _pkgbase=systemd
-_tag='262.2'
+_tag='263'
 
 pkgname=lib32-udev
 pkgver="${_tag/[-~]/}"
@@ -45,8 +45,8 @@ validpgpkeys=('63CDA1E5D3FC22B998D20DD6327F26951A015CC4'  # Lennart Poettering <
               '5C251B5FC54EB2F80F407AAAC54CA336CFEB557E') # Zbigniew Jędrzejewski-Szmek <zbyszek@in.waw.pl>
 source=("git+https://github.com/systemd/systemd#tag=v${_tag}?signed"
         0001-udev-standalone-install.patch)
-sha512sums=('b4d5c9847ce5f724b826ac4226f1f509e88e3f1a5862283177f46f20b00bc91e06681641245dd5b7d049417db93a84f3f16771b293665077da18ff88ec2316ae'
-            'afaaca390ff73524e4ccf592549bdca7afbf5ce9ec6e9f9a8ebae1b600016aaec1148f2229721578320504d92e3622e9c15628c33dd6ee93f173217c074cb8ec')
+sha512sums=('37a59de78dc0b27b5a21e5ff0c747f30b11887ca07ce119cea3b2c80faf44e6b579d4ea05344757286654a826c2528784d92cfef7216ca74327e58b9113f2b23'
+            'ec249fd1997934b744f1d7459c70a726e3beef0645a820ebe7a4089d854e623b610b77ad7143233efff7fb98dbf5a7b03ec499e5d5e352aa872d29c26faa12b8')
 
 _backports=(
 )
@@ -201,6 +201,21 @@ build() {
         -Dukify=false
         -Dtpm2=false
         -Dimds=disabled
+        -Dsysinstall=false
+        -Dmeasure=disabled
+        -Dintegritysetup=disabled
+        -Dveritysetup=disabled
+        -Drust=disabled
+
+        -Dptybroker=disabled
+        -Dgrowfs=disabled
+        -Dptybroker=disabled
+        -Dreport=disabled
+        -Dvalidatefs=disabled
+        -Dstorage=disabled
+        -Dclonesetup=disabled
+        -Dbattery-check=disabled
+        -Dsleep=disabled
     )
 
     artix-meson "$_pkgbase" build "${_meson_options[@]}"
