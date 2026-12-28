@@ -15,7 +15,7 @@ pkgname=(
 )
 pkgdesc='Userspace device file manager'
 pkgver="${_tag/[-~]/}"
-pkgrel=1
+pkgrel=2
 arch=('x86_64')
 url='https://www.github.com/systemd/systemd'
 license=(
@@ -44,8 +44,6 @@ makedepends=(
     'bash-completion'
     'python-pyelftools'
     'python-pefile'
-    'rust'
-    'rust-bindgen'
 )
 validpgpkeys=('63CDA1E5D3FC22B998D20DD6327F26951A015CC4'  # Lennart Poettering <lennart@poettering.net>
               'A9EA9081724FFAE0484C35A1A81CEA22BC8C7E2E'  # Luca Boccassi <luca.boccassi@gmail.com>
@@ -229,6 +227,17 @@ build() {
         -Dmeasure=disabled
         -Dintegritysetup=disabled
         -Dveritysetup=disabled
+        -Drust=disabled
+
+        -Dptybroker=disabled
+        -Dgrowfs=disabled
+        -Dptybroker=disabled
+        -Dreport=disabled
+        -Dvalidatefs=disabled
+        -Dstorage=disabled
+        -Dclonesetup=disabled
+        -Dbattery-check=disabled
+        -Dsleep=disabled
     )
 
     artix-meson "$_pkgbase" build "${_meson_options[@]}"
