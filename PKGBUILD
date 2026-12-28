@@ -5,8 +5,8 @@
 # Contributor: Severen Redwood <severen@shrike.me>
 
 pkgname=capnproto
-pkgver=1.5.0
-pkgrel=2
+pkgver=1.6.1
+pkgrel=1
 pkgdesc="Cap'n Proto serialization/RPC system"
 arch=(x86_64)
 url="https://capnproto.org/"
@@ -32,8 +32,8 @@ provides=(
   libkj.so
 )
 source=($pkgname-$pkgver.tar.gz::https://github.com/$pkgname/$pkgname/archive/v$pkgver.tar.gz)
-sha512sums=('d3072f590212d40010fa7946e000ac9fe927c9058fcda518c14275c7a217207db644d44a124398873d3875bb5f1f8e52dbeccfbc4b4c003e8e35fd83486fc343')
-b2sums=('2e2170f7610069c5044cb00bf047784b2c8da8b32ee189c2e3f46606c3f11e7318bf1c833a3627f78a186238aa9f36cc5240cf991f97fb4c675ee472f877288b')
+sha512sums=('8d5b1996bcd454ee4bb71da432eb6fdabe4c63e4542e6852cef25dca4d692865cfa1186e79ec9d13b87b4d910a6332fa8639df10b5f8eda1b5394f53e427f645')
+b2sums=('9f80763d6991a8c5e6cd6240a6fae6cc247d6589126cee8c588b2254bbf38821dae73dadbbcb0fd9ec10da511939980c363ac01d1f08f967b1104acd5f8ec09e')
 
 build() {
   # Coroutine support requires C++20
