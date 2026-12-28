@@ -1,9 +1,9 @@
 ---
-version: 3.13.1-1
+version: 3.14-1
 pkgbase:
   name: feh
   pkgdesc: Fast and light imlib2-based image viewer
-  pkgver: 3.13.1
+  pkgver: 3.14
   pkgrel: 1
   url: https://feh.finalrewind.org/
   arch:
@@ -30,13 +30,14 @@ pkgbase:
   optdepends:
     - 'imagemagick: support more file formats'
   source:
-    - git+https://git.finalrewind.org/feh.git?signed#tag=3.13.1
+    - git+https://git.finalrewind.org/feh.git?signed#tag=3.14
   validpgpkeys:
     - 429AF7B8E9EC9C0709D32F7F5333FB7712E24FE8
-    - 781BB7071C6BF648EAEB08A1100D5BFB5166E005
     - 64FE6EC055560F9EF13A304419E6E524EBB177BA
+    - 781BB7071C6BF648EAEB08A1100D5BFB5166E005
+    - D819F2614AEA4C0395527BFF6115BC4AAABF8CB5
   sha256sums:
-    - 0afdd8c517f67981444b4b4615b752524048ce6a5180d70175f5b7d7bc53b191
+    - 054d3ba848f6ee8ab5025c0038d3a2c4000074e17b6e73c0920899d4ffe483f9
 pkgname:
   - name: feh
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
