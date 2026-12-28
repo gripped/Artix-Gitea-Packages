@@ -2,17 +2,24 @@
 # Contributor: Manuel Stoeckl <com dоt mstoeckl аt wppkgb>
 # SPDX-License-Identifier: 0BSD
 pkgname=waypipe
-pkgver=0.11.3
+pkgver=0.11.4
 pkgrel=1
 pkgdesc='A proxy for Wayland protocol applications; like ssh -X'
 arch=('x86_64')
 url='https://gitlab.freedesktop.org/mstoeckl/waypipe'
 license=('MIT')
 makedepends=('meson' 'ninja' 'scdoc' 'shaderc' 'pkgconf' 'cargo' 'rust-bindgen' 'clang' 'vulkan-headers')
-depends=('lz4' 'zstd' 'vulkan-icd-loader' 'mesa' 'ffmpeg')
+depends=('lz4' 'zstd' 'vulkan-icd-loader' 'mesa' 'ffmpeg' 'libgcc' 'glibc')
 optdepends=('openssh: recommended transport')
 source=("https://gitlab.freedesktop.org/mstoeckl/$pkgname/-/archive/v$pkgver/$pkgname-v$pkgver.tar.gz")
-sha256sums=('92482a459eb86bef2dae025ea2eb37f5560aea3d3744a097bed9d284b863a5a6')
+sha256sums=('a81edc336975a111ebfeb1a8871043d76c4a9e87b4a31326a129f1712e8ed835')
+
+prepare() {
+	cd "$srcdir" || return
+
+	# GitLab archives may use a commit-based top-level directory.
+	[[ -d "$pkgname-v$pkgver" ]] || mv "$pkgname"-*/ "$pkgname-v$pkgver"
+}
 
 build() {
 	cargo fetch --locked --manifest-path "$pkgname-v$pkgver/Cargo.toml"
