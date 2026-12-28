@@ -1,6 +1,6 @@
 # Maintainer: Jan Alexander Steffens (heftig) <heftig@archlinux.org>
 
-_ver=7.3.10
+_ver=7.3.11
 _rel=1
 _arch=arch${_rel}
 _artix=${_arch/arch/artix}
@@ -58,16 +58,16 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
   83BC8889351B5DEBBB68416EB8AC08600F108CDF  # Jan Alexander Steffens (heftig)
 )
-sha256sums=('42d0e97a7573f377b98f372b69a71c4e7551c9694937917134f076d4961030a1'
+sha256sums=('8113b22d40f3b971283e134e5c666b3ad7f3874d9c1e9bbc0356ca3ff6cfc65e'
             'SKIP'
-            '5ef4ab6dbfb48dcf58a43f61c560d94b2c6ad3358aa200bcadd90f9388141305'
+            '14785d889ab2fca72ad3ecb28ea4b6ffb8bce42f9b7bc58a4d6b27c245c98887'
             'SKIP')
-sha256sums_x86_64=('ea096a85df625f3cec9e0a441f9dd3d807d2a6582e22b8a6492ae9415794e635')
-b2sums=('85a6e43a858680c26554ec38459a12e7d87baa6c0c2a8e91e3ea596ec0b5f763ef54812702cb25b5f46284c5060f5e3c927068c974d8fdf0c2ccac9b55033b68'
+sha256sums_x86_64=('2b4e074ad06edd2a784942b129a312d360420a3e4e3968917ab03e0ca3d61a0c')
+b2sums=('6fa6e6d31484c33c51e5c3f3952231c9255efacf1e7bbc13dce380eb58f149b1be93a106b5aef7a98c1e7c9393f0b70631028a0118cf4c57d9636d0f22d26e7a'
         'SKIP'
-        'a3380946d2ac58f5c272a4599522505c74bdf5c0e5040bd485bf4d0affe111a5d31ff9dc19e35b7becda12e6b680e37b8d5f49b1642b358de8749c1c89b38aae'
+        '35da2aadc36735e5895efeaecd5c34ae43c22e27a102613217f4ca323c0c00f2d5eb8b45ea27456596a43bfa9ef6611eefb4c54c8c5eb5004b81d6359df517ee'
         'SKIP')
-b2sums_x86_64=('890d80f8f4f33b0d47f95f3ca48c35f808e19a4dd6410e85059b9e334c3768ae1366b9075320566316c87d0fedb0e120d715dd1e9e6b427143b4ef68df67da12')
+b2sums_x86_64=('f3db225dc4b98ab2e07eb26d9fec78970d64a207f0deb25596eae47ccc2e6be88f6ae89944ea1340727bf8351fc79fbc7ee2bd72d423a07c2f95f355f28b0bf1')
 
 # https://www.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
 
