@@ -1,11 +1,11 @@
 ---
-version: 0.18.5.4-3
+version: 0.18.5.5-1
 pkgbase:
   name: monero
   pkgdesc:
     Monero: the secure, private, untraceable peer-to-peer currency
-  pkgver: 0.18.5.4
-  pkgrel: 3
+  pkgver: 0.18.5.5
+  pkgrel: 1
   url: https://getmonero.org/
   arch:
     - x86_64
@@ -33,7 +33,7 @@ pkgbase:
     - pcsclite
     - protobuf
   source:
-    - monero::git+https://github.com/monero-project/monero?signed#tag=v0.18.5.4
+    - monero::git+https://github.com/monero-project/monero?signed#tag=v0.18.5.5
     - git+https://github.com/miniupnp/miniupnp.git
     - git+https://github.com/Tencent/rapidjson.git
     - git+https://github.com/trezor/trezor-common.git
@@ -48,7 +48,7 @@ pkgbase:
     - 487277A8BD0A209C16B700F3C64552D877C32479
     - E87BD921CDD885C9D78A38C5E45B10DD027D2472
   sha512sums:
-    - ae6d10759b4bd33eea5b4dd8324166656c0a49d66922d563461632ebc72b733ba84522302b4b6e3553584b1a78fb0215d92b8eb2fbe8b67e2c9434330603d0ee
+    - cfdcfa51dd56facea9ffb5f8ef01e3df98782d9d537d8b890523a6827931d3ea6842a582cd3c14de5a3cbfca24bc189d56611bd28ca35fd1efc319e54b6fa3b5
     - SKIP
     - SKIP
     - SKIP

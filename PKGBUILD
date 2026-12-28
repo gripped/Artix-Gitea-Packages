@@ -1,8 +1,8 @@
 # Maintainer: kpcyrd <kpcyrd[at]archlinux[dot]org>
 
 pkgname=monero
-pkgver=0.18.5.4
-pkgrel=3
+pkgver=0.18.5.5
+pkgrel=1
 pkgdesc="Monero: the secure, private, untraceable peer-to-peer currency"
 license=('BSD-3-Clause')
 arch=('x86_64')
@@ -40,7 +40,7 @@ source=(
   "monero.sysusers"
   "monero.tmpfiles"
 )
-sha512sums=('ae6d10759b4bd33eea5b4dd8324166656c0a49d66922d563461632ebc72b733ba84522302b4b6e3553584b1a78fb0215d92b8eb2fbe8b67e2c9434330603d0ee'
+sha512sums=('cfdcfa51dd56facea9ffb5f8ef01e3df98782d9d537d8b890523a6827931d3ea6842a582cd3c14de5a3cbfca24bc189d56611bd28ca35fd1efc319e54b6fa3b5'
             'SKIP'
             'SKIP'
             'SKIP'
@@ -65,8 +65,6 @@ prepare() {
   git config submodule.external/randomx.url "$srcdir/RandomX"
   git config submodule.external/supercop.url "$srcdir/supercop"
   git -c protocol.file.allow=always submodule update
-
-  git cherry-pick -n 4f73cfea6d37bc1eccab1e395fc526c94cbb99ba # Fix build with OpenSSL 4
 
   patch -Np1 -i ../fortify-source.patch
   sed -e 's|std=c++11|std=c++17|g' -i contrib/depends/protobuf.mk
