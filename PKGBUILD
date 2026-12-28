@@ -1,8 +1,8 @@
 # Maintainer: kpcyrd <kpcyrd[at]archlinux[dot]org>
 
 pkgname=monero-gui
-pkgver=0.18.5.4
-pkgrel=3.1
+pkgver=0.18.5.5
+pkgrel=1
 pkgdesc="Qt GUI wallet for Monero: the secure, private, untraceable peer-to-peer currency"
 license=('BSD-3-Clause')
 arch=('x86_64')
@@ -48,7 +48,7 @@ source=(
   "git+https://github.com/tevador/RandomX.git"
   "git+https://github.com/monero-project/supercop.git"
 )
-sha512sums=('936895f6276f47a1ab669dd96f018a178430776228badf83d62d1f6f73c7eda746b796970216462c65f212007f149420fc0444a9eba06f3bb403f0736cadfa3b'
+sha512sums=('14529d0008d43a92d71811250929f9114880c0186529b9c984210867855c61b21ea4412d17504cb7a5aed8e88166d4740a65de3004ed703162ace24014327c20'
             'SKIP'
             'SKIP'
             'SKIP'
@@ -82,8 +82,6 @@ prepare() {
   git config submodule.external/randomx.url "$srcdir/RandomX"
   git config submodule.external/supercop.url "$srcdir/supercop"
   git -c protocol.file.allow=always submodule update
-
-  git cherry-pick -n 4f73cfea6d37bc1eccab1e395fc526c94cbb99ba # Fix build with OpenSSL 4
 }
 
 build() {
