@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: 0BSD
 pkgname=waypipe
 pkgver=0.11.4
-pkgrel=1
+pkgrel=1.1
 pkgdesc='A proxy for Wayland protocol applications; like ssh -X'
 arch=('x86_64')
 url='https://gitlab.freedesktop.org/mstoeckl/waypipe'
@@ -12,7 +12,7 @@ makedepends=('meson' 'ninja' 'scdoc' 'shaderc' 'pkgconf' 'cargo' 'rust-bindgen' 
 depends=('lz4' 'zstd' 'vulkan-icd-loader' 'mesa' 'ffmpeg' 'libgcc' 'glibc')
 optdepends=('openssh: recommended transport')
 source=("https://gitlab.freedesktop.org/mstoeckl/$pkgname/-/archive/v$pkgver/$pkgname-v$pkgver.tar.gz")
-sha256sums=('a81edc336975a111ebfeb1a8871043d76c4a9e87b4a31326a129f1712e8ed835')
+sha256sums=('6f6507a8bc73588bfc3168bdeaebe499eeede6c5136f4d05269e86c1775cad98')
 
 prepare() {
 	cd "$srcdir" || return
