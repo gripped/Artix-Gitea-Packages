@@ -37,4 +37,4 @@ pkgbase:
     - 362c03165a099294f87a5b360f0148c5a0339e687a6e2107e8e95707d90e3cdb57e7ee1ea2b3236269c2fb6d110d6f89faf8c4459a4fcd65602948ffb4fd7b16
 pkgname:
   - name: python-pivy
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
