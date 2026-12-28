@@ -1,10 +1,11 @@
-# Maintainer: Morten Linderud <foxboron@archlinux.org>
+# Maintainer: Robin Candau <antiz@archlinux.org>
+# Contributor: Morten Linderud <foxboron@archlinux.org>
 # Contributor: hexchian <i at hexchain dot org>
 
 pkgbase=crun
 pkgname=(crun krun)
-pkgver=1.31
-pkgrel=1
+pkgver=1.32
+pkgrel=3
 pkgdesc="A fast and lightweight fully featured OCI runtime and C library for running containers"
 url="https://github.com/containers/crun"
 license=('LGPL-2.1-or-later')
@@ -17,7 +18,7 @@ makedepends=(
   'json-c'
   'libblake3'
   'libcap'
-  'libkrun'
+  'libkrun1'
   'libseccomp'
   'libtool'
   'python'
@@ -30,7 +31,7 @@ validpgpkeys=(
   'AC404C1C0BF735C63FF4D562263D6DF2E163E1EA' # Giuseppe Scrivano <gscrivano@gnu.org>
   'C2428CD75720FACDCF76B6EA17DE5ECB75A1100E' # Kir Kolyshkin <kolyshkin@gmail.com>
 )
-sha256sums=('67465095f19ef9a368ec11b6e4f24b99bfefd55e74f602395f90ed069188dd46')
+sha256sums=('7bf012302273e77541037bd99c34022b9ca3c9601a961c34b698e7eec03fdc26')
 
 build() {
     cd "$pkgname"
@@ -65,7 +66,7 @@ package_krun() {
     pkgdesc="crun based OCI runtime using libkrun to run containerized programs in isolated KVM environments"
     depends=(
       'crun'
-      'libkrun'
+      'libkrun1'
     )
 
     mkdir -pv "$pkgdir/usr/bin"
