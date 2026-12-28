@@ -1,10 +1,10 @@
 # Maintainer: Sven-Hendrik Haase <svenstaro@archlinux.org>
 # Contributor: hexchain <arch at hexchain.org>
 pkgname=libkrunfw
-# Check https://github.com/containers/libkrunfw/blob/main/Makefile#L5 for kernel version
-_kver=7.3.6
-pkgver=6.1.0
-pkgrel=1.2
+pkgver=6.1.1
+# Check https://github.com/containers/libkrunfw/blob/v$pkgver/Makefile for kernel version
+_kver=7.3.8
+pkgrel=1.3
 pkgdesc="A dynamic library bundling the guest payload consumed by libkrun"
 url="https://github.com/containers/libkrunfw"
 arch=('x86_64')
@@ -12,18 +12,17 @@ license=('GPL-2.0-only' 'LGPL-2.1-only')
 depends=('glibc')
 makedepends=('bc' 'python-pyelftools' 'cpio')
 source=("https://github.com/containers/libkrunfw/archive/refs/tags/v$pkgver/$pkgname-$pkgver.tar.gz"
-        # See https://github.com/libkrun/libkrunfw/blob/v6.0.0/Makefile#L6
-        "https://github.com/libkrun/linux/archive/refs/heads/libkrunfw-linux-7.3.x.tar.gz")
-noextract=("libkrunfw-linux-7.3.x.tar.gz")
+        "https://github.com/libkrun/linux/archive/refs/tags/v$pkgver-$_kver.tar.gz")
 options=(!debug)  # suppress empty debug package
-sha256sums=('995afb59f13e62bfe35aed0c37d23a6e80ab87650cc29f7f8a72e91806bfd1f6'
-            '3d57abeff2c026363af73c532258fc12ef09a3dc800a8f424159147f40dc8eba')
+sha256sums=('69a3364835934b321156aaaedb198a9c1607fcd28785368c43f3789b8613be44'
+            '33fc5bf8c5d37862abc8c0df43c297df25b368fb4b872dad0f4853113a3a04df')
 
 build() {
   cd "$pkgname-$pkgver"
 
-  mkdir tarballs
-  cp -s "$srcdir/libkrunfw-linux-7.3.x.tar.gz" tarballs/
+  mv "$srcdir/linux-$pkgver-$_kver" "linux-v$pkgver-$_kver"
+  cp config-libkrunfw_$CARCH "linux-v$pkgver-$_kver/.config"
+  make -C "linux-v$pkgver-$_kver" olddefconfig
 
   make
 }
