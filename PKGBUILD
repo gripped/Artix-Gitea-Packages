@@ -1,7 +1,7 @@
 # Maintainer: Caleb Maclennan <caleb@alerque.com>
 
 pkgname=hyprtoolkit
-pkgver=0.8.0
+pkgver=0.9.0
 pkgrel=1
 pkgdesc='A modern C++ Wayland-native GUI toolkit'
 arch=(x86_64)
@@ -32,7 +32,7 @@ makedepends=(cmake
 provides=(libhyprtoolkit.so)
 _archive="$pkgname-$pkgver"
 source=("$url/archive/v$pkgver/$_archive.tar.gz")
-sha256sums=('9dc546ec22210bd0a3a3b4b0dff9418fd322ab63b9a8f6205e81fef302e1b8f3')
+sha256sums=('130da93d136266e3c09fb682883bb401028e8a9482d08adcaaae3ad0ca51d13b')
 
 build() {
 	cd "$_archive"
