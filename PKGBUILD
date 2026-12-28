@@ -3,8 +3,8 @@
 # Contributor: Grey Christoforo
 
 pkgname=python-pivy
-pkgver=0.6.11
-pkgrel=2.1
+pkgver=0.6.12
+pkgrel=1
 epoch=1
 pkgdesc='Python bindings to Coin3D'
 arch=(x86_64)
@@ -27,18 +27,12 @@ makedepends=(
   glu
   swig
 )
-source=("$pkgname::git+$url#tag=$pkgver"
-	"pivy-swig-4.5-compat.patch")
-sha512sums=('870157cb85fbac12ba9a2563ca37527047869662e6f3673e63ae653139886991c90cf4181d815713978d67202a33930a1d867076f6289563551c813e5ee3068e'
-            '15fce70fef2f5a00e1940ca7554ddf399de46f2636b1c59344b69b55ae4d340645b051b19bfd926af30eae8f6a034dd9b93475c2e59e3655d3b088a1dc31ac70')
-b2sums=('e6de880fd52a9ba6795bd3949b8fc89baf4391ba0317e9ec8178121a3eb562c4126ed9eea8a159d351141b332cb17b745c0b0f3092564e6c27f9294de88b61f0'
-        '362c03165a099294f87a5b360f0148c5a0339e687a6e2107e8e95707d90e3cdb57e7ee1ea2b3236269c2fb6d110d6f89faf8c4459a4fcd65602948ffb4fd7b16')
+source=("$pkgname::git+$url#tag=$pkgver")
+sha512sums=('e2227c37f99072f301d0b8c03e03dc7ac2ad33adec79601bf17b225d4ffac2a94a67924a3b8f23c85e87c87ba47116ed24f66bac7aaf28fff3d7de16c001b647')
+b2sums=('4ec329022da82ae89fb36e10fbdeb7ecd0c810ca9fa7e7b661addaa9d367fa02c880b0eb3c72674bb2843a21b1d167cb2b4a7c1f555dc9080084933d6febe44b')
 
 build() {
   cd "$pkgname"
-
-  # python2 api support dropped
-  patch -Np1 < "$srcdir/pivy-swig-4.5-compat.patch"
 
   # NOTE: out-of-tree build broken: https://github.com/coin3d/pivy/issues/72
   local cmake_options=(
