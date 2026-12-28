@@ -4,8 +4,8 @@
 _artix_url=https://gitea.artixlinux.org/artix/calamares
 
 pkgname=calamares
-pkgver=3.4.2
-pkgrel=6
+pkgver=3.4.3
+pkgrel=1
 pkgdesc='Distribution-independent installer framework'
 arch=('x86_64')
 url="https://codeberg.org/Calamares/calamares"
@@ -69,7 +69,7 @@ source=(
     0002-if-license.patch
     0003-packagechooser-add-if-png.patch
 )
-sha256sums=('c1748d8eda8c11bbe586cd1d22a133e63354c9995a5755c9a9ea9fae94788af7'
+sha256sums=('f18c5bb80cb14c458d20fc61a3c517f30c9df97364679a4eec37103f65820ad2'
             '893e55d56557bc422cab095f9d303863240d883797e3920ff5a165b3618bb29d'
             'f95255cd446a8887d41698c6da7d3d5147afa98ba775930f1cce64c21300b7ba'
             '9cc8e5172171681eec810ce7d259995a9e3bcabe9ef46772c8f1c35040f8f5fd')
