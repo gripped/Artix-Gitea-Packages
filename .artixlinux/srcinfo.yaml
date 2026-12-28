@@ -1,0 +1,36 @@
+---
+version: 1.19.8-2
+pkgbase:
+  name: libkrun1
+  pkgdesc: A dynamic library providing Virtualization-based process isolation capabilities
+  pkgver: 1.19.8
+  pkgrel: 2
+  url: https://github.com/containers/libkrun
+  arch:
+    - x86_64
+  license:
+    - Apache-2.0
+  makedepends:
+    - cargo
+    - patchelf
+    - clang
+    - rust-musl
+  depends:
+    - glibc
+    - libgcc
+    - zstd
+    - bzip2
+    - libkrunfw5
+    - libpipewire
+    - virglrenderer
+  provides:
+    - libkrun
+  conflicts:
+    - libkrun
+  source:
+    - https://github.com/containers/libkrun/archive/refs/tags/v1.19.8/libkrun1-1.19.8.tar.gz
+  sha256sums:
+    - 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+pkgname:
+  - name: libkrun1
+# generated with artixpkg 0.40.1-1-any

@@ -1,0 +1,5 @@
+[libkrun1]
+source = "git"
+git = "https://github.com/containers/libkrun.git"
+prefix = "v"
+include_regex = "v1.*"
