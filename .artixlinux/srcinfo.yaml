@@ -1,9 +1,9 @@
 ---
-version: 0.18.0-1
+version: 0.21.0-1
 pkgbase:
   name: python-jiter
   pkgdesc: Fast iterable JSON parser
-  pkgver: 0.18.0
+  pkgver: 0.21.0
   pkgrel: 1
   url: https://github.com/pydantic/jiter
   arch:
@@ -23,9 +23,9 @@ pkgbase:
     - libgcc
     - python
   source:
-    - https://github.com/pydantic/jiter/archive/v0.18.0/python-jiter-0.18.0.tar.gz
+    - https://github.com/pydantic/jiter/archive/v0.21.0/python-jiter-0.21.0.tar.gz
   b2sums:
-    - 5a9ffe1231398a9b5e51115006023b7dcec9df9b1f04a828648eb59a6ad590fd7b1a5f12d10ab57f44abd61fd9dad8dba3ce5a74bb60ccd8b33889e62b043be9
+    - a78baa4626a4545eae73cb1bd72a82031470029533d362a40843b2ea2c83ba7f2369e24e05638289188085e09490e17f27371988a53bb526bb866ef6d0264e13
 pkgname:
   - name: python-jiter
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

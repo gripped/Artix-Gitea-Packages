@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-jiter
-pkgver=0.18.0
+pkgver=0.21.0
 pkgrel=1
 pkgdesc="Fast iterable JSON parser"
 arch=(x86_64)
@@ -24,7 +24,7 @@ checkdepends=(
   python-pytest
 )
 source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('5a9ffe1231398a9b5e51115006023b7dcec9df9b1f04a828648eb59a6ad590fd7b1a5f12d10ab57f44abd61fd9dad8dba3ce5a74bb60ccd8b33889e62b043be9')
+b2sums=('a78baa4626a4545eae73cb1bd72a82031470029533d362a40843b2ea2c83ba7f2369e24e05638289188085e09490e17f27371988a53bb526bb866ef6d0264e13')
 
 build() {
   cd "${pkgname#python-}-$pkgver/crates/jiter-python"
