@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-eventlet
-pkgver=0.41.3
+pkgver=0.41.4
 pkgrel=1
 pkgdesc='Highly concurrent networking library'
 url='https://eventlet.net'
@@ -34,9 +34,18 @@ optdepends=(
   'python-pyopenssl: non-blocking SSL support'
   'python-pyzmq: non-blocking ZeroMQ support'
 )
-source=("https://github.com/eventlet/eventlet/archive/$pkgver/${pkgname#python-}-$pkgver.tar.gz")
-sha512sums=('92ae27056109dd5a195244a4607cd390b0072e9e06ebaeef29782d40a2b8df3ac53c62e4ffd5f0c0e1113c3c98831e51e61d5e42eed7e53f91ae92f476363e32')
-b2sums=('9c4f285760b3817b2421272e801db70f9b048e831bc950b30d48c0120d2aada1604d22bcb1f1a0dcb57cc2bf4e9007c007bb9b250b3b5968608ce90fae1c9c8f')
+source=("https://github.com/eventlet/eventlet/archive/$pkgver/${pkgname#python-}-$pkgver.tar.gz"
+        "0001-greendns-hide-cryptography-dsa-deprecation-warning.patch")
+sha512sums=('b688d42840ceb0195ca2f3d5e2db31e03e57b2155bec90b97a8288ea563912d6a0dbd4a2a1316d5efad9faf38969853a7661f1208d297b74ddf0507397595a0a'
+            'a58df8c388b1c07dd865346e98f09a7be03b7be598c25fe9cf0c3db96fd169d1203ce617d27f1c1eade198a85801221789d229a6cdb23f66e0e4f6fe9706ab8a')
+b2sums=('21850aef93183303fe6e4025ea203347b1f30d4f188bfc06fea1f81da621efd751f8f2d3f8e6ec8cd3a0f67f5192fedfcbcbb7bdaf0f9440bbcf3a5a06abdeec'
+        'cc16c8cd9f53fdff23e7711fc1428fbaa4784509ed919a400a42da35ee0e921f3232191b1acd15ba8433d651753ee3b4a8ccff8176413a72911192b393514177')
+
+prepare() {
+  cd ${pkgname#python-}-$pkgver
+  # Hide dnspython's DSA deprecation warning during import (upstream #1121)
+  patch -Np1 -i ../0001-greendns-hide-cryptography-dsa-deprecation-warning.patch
+}
 
 build() {
   cd ${pkgname#python-}-$pkgver
