@@ -1,9 +1,9 @@
 ---
-version: 0.36.1-1
+version: 0.38.0-1
 pkgbase:
   name: python-inline-snapshot
   pkgdesc: Create and update inline snapshots in your python tests
-  pkgver: 0.36.1
+  pkgver: 0.38.0
   pkgrel: 1
   url: https://github.com/15r10nk/inline-snapshot
   arch:
@@ -18,7 +18,6 @@ pkgbase:
     - python-pydantic
     - python-pytest-freezer
     - python-pytest-mock
-    - python-pytest-subtests
     - python-pytest-xdist
     - python-time-machine
   makedepends:
@@ -36,9 +35,9 @@ pkgbase:
     - 'python-black: retains black formatting'
     - 'python-dirty-equals: snapshot comparison using dirty-equals'
   source:
-    - https://github.com/15r10nk/inline-snapshot/archive/v0.36.1/python-inline-snapshot-0.36.1.tar.gz
+    - https://github.com/15r10nk/inline-snapshot/archive/v0.38.0/python-inline-snapshot-0.38.0.tar.gz
   sha256sums:
-    - b7e50fa60774d961fab51057595b8b93a17ad1e016895d19dea061483c22d2c3
+    - ae53c4858aff701d687a4a3b0a04a333ddd02dbeaff9a2c028b7b8ee9c25a4fb
 pkgname:
   - name: python-inline-snapshot
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

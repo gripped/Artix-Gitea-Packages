@@ -1,7 +1,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-inline-snapshot
-pkgver=0.36.1
+pkgver=0.38.0
 pkgrel=1
 pkgdesc="Create and update inline snapshots in your python tests"
 arch=(any)
@@ -28,7 +28,6 @@ checkdepends=(
   python-pydantic
   python-pytest-freezer
   python-pytest-mock
-  python-pytest-subtests
   python-pytest-xdist
   python-time-machine
 )
@@ -37,7 +36,7 @@ optdepends=(
   'python-dirty-equals: snapshot comparison using dirty-equals'
 )
 source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
-sha256sums=('b7e50fa60774d961fab51057595b8b93a17ad1e016895d19dea061483c22d2c3')
+sha256sums=('ae53c4858aff701d687a4a3b0a04a333ddd02dbeaff9a2c028b7b8ee9c25a4fb')
 
 build() {
   cd ${pkgname#python-}-$pkgver
@@ -51,7 +50,8 @@ check() {
   export PYTHONPATH="$PWD/tmp_install/$site_packages"
   pytest \
     --deselect tests/test_formating.py::test_format_command_fail \
-    --deselect tests/test_typing.py
+    --deselect tests/test_typing.py \
+    --deselect tests/test_pytest_diff_fix.py::test_pytest_diff_fix # fails with pytest 9.2
 }
 
 package() {
