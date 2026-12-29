@@ -1,9 +1,9 @@
 ---
-version: 3.2.5-1
+version: 3.2.6-1
 pkgbase:
   name: python-wheezy-template
   pkgdesc: A lightweight template library
-  pkgver: 3.2.5
+  pkgver: 3.2.6
   pkgrel: 1
   url: https://github.com/akornatskyy/wheezy.template
   arch:
@@ -22,9 +22,9 @@ pkgbase:
     - glibc
     - python
   source:
-    - https://github.com/akornatskyy/wheezy.template/archive/3.2.5/python-wheezy-template-3.2.5.tar.gz
+    - https://github.com/akornatskyy/wheezy.template/archive/3.2.6/python-wheezy-template-3.2.6.tar.gz
   b2sums:
-    - ab64eccc6747449ec9ef2634d146ebf2fb02ba855d46b0b449b709fc524141a218d550b7d7e4a5ed50abdd80f359847e944fa03c332502ff5e7da0dbec739e15
+    - c0832a6249d6cc32132360f85a98d9c1901b1f240762ad66c8783db0f4c32cb88ed3bddb1552e504685246f136c84305e334ab27f6cc993e7913bc5a921c5146
 pkgname:
   - name: python-wheezy-template
-# generated with artixpkg 0.38.2-1-any
+# generated with artixpkg 0.40.1-1-any
