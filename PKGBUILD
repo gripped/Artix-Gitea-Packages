@@ -1,7 +1,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-backrefs
-pkgver=8.1
+pkgver=8.2
 pkgrel=1
 pkgdesc="Wrapper around re or regex that adds additional back references"
 arch=('any')
@@ -20,7 +20,7 @@ checkdepends=(
 )
 optdepends=('python-regex: use regex instead of re')
 source=("$url/archive/$pkgver/${pkgname#python-}-$pkgver.tar.gz")
-b2sums=('db7ad742e2d14a574e0ae15b9594c730fbe69738a0dd684b63071bd2637aa360ee9a66b2f21863427131972626d3985aad4d8d8ae3845164ac82369767fc3031')
+b2sums=('1215cb76350f5d143661947bee330f725ae06f9cb5f98f5dafd54c7fde45b443a5d723126cf8983524321f134e8ce7be782132dda9d7ae7d01fa7f9cf6fa3289')
 
 build() {
   cd ${pkgname#python-}-$pkgver
