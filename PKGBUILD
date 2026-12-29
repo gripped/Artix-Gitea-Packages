@@ -3,7 +3,7 @@
 
 pkgname=python-txaio
 # https://github.com/crossbario/txaio/blob/master/docs/releases.rst
-pkgver=26.11.1
+pkgver=26.12.1
 pkgrel=1
 pkgdesc='Compatibility API between asyncio/Twisted/Trollius'
 arch=('any')
@@ -18,7 +18,7 @@ optdepends=(
   'python-zope-interface: Twisted support'
 )
 source=("git+https://github.com/crossbario/txaio.git#tag=v$pkgver")
-sha512sums=('7b426c8a3ae6e28baa2d87ad7638ac6483a11298ec24d2aa580700f81aeaca06c05e3fbea45f99c21d5e9876707a0d88c0ab562b9e45793d31bd281b59cebad0')
+sha512sums=('4e26afe383d896f38a2bc22e922dd63a40aab7a47b35e57d227d1503d28561d795fda182dbdd02443dd0235fc0d82b6c5f2443d38ec8429f23a9016fc1e60b34')
 
 build() {
   cd "$srcdir"/txaio
