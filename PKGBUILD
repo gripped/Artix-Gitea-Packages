@@ -2,7 +2,7 @@
 
 _pyname=pytest-remaster
 pkgname=python-$_pyname
-pkgver=0.2.1
+pkgver=0.3.2
 pkgrel=1
 pkgdesc='plugin for golden master (characterization) testing with automatic expected file regeneration'
 arch=(any)
@@ -16,7 +16,7 @@ makedepends=(python-{build,installer,wheel}
 checkdepends=(python-pytest)
 _archive="$_pyname-$pkgver"
 source=("$url/archive/v$pkgver/$_archive.tar.gz")
-sha256sums=('10b4c6e42f4f395ed3bd26960c13c244fbf8aee8d4c839fbd0a0765dbbd4eb16')
+sha256sums=('07e31d0cab8d3009c7292dd69a0289ea11f6a55eca646b361df5defc42cb2f1b')
 
 prepare() {
 	cd "$_archive"
