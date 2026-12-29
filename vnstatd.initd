@@ -1,4 +1,5 @@
 #!/usr/bin/openrc-run
+# Copyright 2026 Artix Linux
 # Copyright 1999-2017 Gentoo Foundation
 # Distributed under the terms of the GNU General Public License v2
 
@@ -17,11 +18,12 @@ command_args="-n ${VNSTATD_OPTS} --config ${VNSTATD_CONFIGFILE}"
 required_files="${VNSTATD_CONFIGFILE}"
 
 start_pre() {
-	checkpath --directory --mode 0775 --owner vnstat:vnstat $(dirname "${pidfile}")
+    checkpath --directory --mode 0775 --owner root:root /var/lib/vnstat
+    checkpath --directory --mode 0775 --owner vnstat:vnstat $(dirname "${pidfile}")
 }
 
 reload() {
-	ebegin "Reloading ${name} configuration"
-	supervisor-daemon vnstatd --signal HUP
-	eend $?
+    ebegin "Reloading ${name} configuration"
+    supervisor-daemon vnstatd --signal HUP
+    eend $?
 }
