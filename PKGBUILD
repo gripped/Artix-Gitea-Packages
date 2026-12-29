@@ -5,7 +5,7 @@
 
 pkgname=python-hypothesis
 _name=${pkgname#python-}
-pkgver=6.170.27
+pkgver=6.170.29
 pkgrel=1
 pkgdesc="Advanced Quickcheck style testing library for Python"
 arch=(x86_64)
@@ -64,8 +64,8 @@ optdepends=(
   'python-watchdog: for tracking file system events'
 )
 source=("$pkgname::git+$_url#tag=v$pkgver")
-sha512sums=('364ac1c5c103acd5776e10615e182db871f5492bcb060b929a9b8c15ee192264ef747904bdd72b28c98159cf8a16ba61fa250ff53f0d6a386cc4c2855a189aa0')
-b2sums=('a32a18ba955eb2df58e2e839ae756b6a075352a631599358e4614a032c46ad269112b7f9867588702627e3d5720fe1da039a0283b198de0503a4d210db7927ee')
+sha512sums=('0a950f256bbc5705f5a84b02eaefc358f6abf46afece98b8f20ac89cec8fb611a28a0a9fb2bc1aefaa2bb7d2819530a376818aa2b298bfe670483c76e8ad98e1')
+b2sums=('eb3d07ed69152b4393bd923636c3d65e0e38ec4ca48f2c952a366e3cdced41725f3cbc688622372a834dc1b2f882af701232ace675ca8b51c42b74d865844ce1')
 
 prepare() {
   cd $pkgname/$_name/rust/
