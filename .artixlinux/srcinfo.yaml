@@ -1,9 +1,9 @@
 ---
-version: 1.57.1-1
+version: 1.57.2-1
 pkgbase:
   name: python-cfn-lint
   pkgdesc: CloudFormation Linter
-  pkgver: 1.57.1
+  pkgver: 1.57.2
   pkgrel: 1
   url: https://github.com/aws-cloudformation/cfn-lint
   arch:
@@ -39,9 +39,9 @@ pkgbase:
     - 'python-jschema-to-python: for sarif formatter'
     - 'python-sarif-om: for sarif formatter'
   source:
-    - git+https://github.com/aws-cloudformation/cfn-lint.git#tag=v1.57.1
+    - git+https://github.com/aws-cloudformation/cfn-lint.git#tag=v1.57.2
   b2sums:
-    - 9ad468027413800ec8b4b8dc861664336a617b03399cbf7ea52c0c8c84d6ec540b3d2ee133deaff681eea3d7460384bff8a6590d5fccec8fbb44d0f151a83f0d
+    - b1b966a648dab0fcb19ebc5af55bead2d4b51a32de157bc1dabf965223aec64382810977bf98008f14d1bd4c51fe8bf0d436dd4c5a5cc0acd81e5dae4c9a0660
 pkgname:
   - name: python-cfn-lint
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

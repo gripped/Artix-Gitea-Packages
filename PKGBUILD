@@ -2,7 +2,7 @@
 # Contributor: Chih-Hsuan Yen <yan12125@archlinux.org>
 
 pkgname=python-cfn-lint
-pkgver=1.57.1
+pkgver=1.57.2
 pkgrel=1
 pkgdesc='CloudFormation Linter'
 arch=(any)
@@ -41,7 +41,7 @@ optdepends=(
   'python-sarif-om: for sarif formatter'
 )
 source=("git+$url.git#tag=v$pkgver")
-b2sums=('9ad468027413800ec8b4b8dc861664336a617b03399cbf7ea52c0c8c84d6ec540b3d2ee133deaff681eea3d7460384bff8a6590d5fccec8fbb44d0f151a83f0d')
+b2sums=('b1b966a648dab0fcb19ebc5af55bead2d4b51a32de157bc1dabf965223aec64382810977bf98008f14d1bd4c51fe8bf0d436dd4c5a5cc0acd81e5dae4c9a0660')
 
 build() {
   cd ${pkgname#python-}
