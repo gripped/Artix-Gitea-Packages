@@ -3,7 +3,7 @@
 # Contributor: renek <aur@spaceshore.net>
 
 pkgname=python-multidict
-pkgver=7.1.0
+pkgver=7.3.0
 pkgrel=1
 pkgdesc='Asyncio-based multidict implementation for Python'
 arch=('x86_64')
@@ -29,8 +29,8 @@ checkdepends=(
   'python-pytest-codspeed'
 )
 source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
-sha512sums=('d2ee0fae5965a8a92f421aaa54ff81007d836731415b4ec22bb12ab90e3b1369b017de454c46837a3c63c5ff6258b77a9e0ba457d9991fca6e3e38d3e390e8b1')
-b2sums=('bf6115bb30868357d29f51ccb3686850967dd86b149f828adb5756410e399752b17eb4e021814402d7bb19444837d608450824c2ad99df7b4c5e2fa5e0824cb8')
+sha512sums=('6880590d1cb91e7144ce2adedb30446c0f0e3e28af3430e40bbd9f25467726816e674ed7e11c9233c73d296d7dfef531ca2584b01c6a61efc4b6f4adb8e9210c')
+b2sums=('cf06b46ad49ee596bf31623f99df5ba9ac3336d37ebf3a86b77a00c23b055b85e11e592c6e28bc6442f2ca83832128a7abdaa87b847db364f5964803aa1f020a')
 
 build() {
   cd ${pkgname#python-}-$pkgver

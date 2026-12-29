@@ -1,9 +1,9 @@
 ---
-version: 7.1.0-1
+version: 7.3.0-1
 pkgbase:
   name: python-multidict
   pkgdesc: Asyncio-based multidict implementation for Python
-  pkgver: 7.1.0
+  pkgver: 7.3.0
   pkgrel: 1
   url: https://github.com/aio-libs/multidict
   arch:
@@ -27,11 +27,11 @@ pkgbase:
     - glibc
     - python
   source:
-    - https://github.com/aio-libs/multidict/archive/v7.1.0/python-multidict-7.1.0.tar.gz
+    - https://github.com/aio-libs/multidict/archive/v7.3.0/python-multidict-7.3.0.tar.gz
   sha512sums:
-    - d2ee0fae5965a8a92f421aaa54ff81007d836731415b4ec22bb12ab90e3b1369b017de454c46837a3c63c5ff6258b77a9e0ba457d9991fca6e3e38d3e390e8b1
+    - 6880590d1cb91e7144ce2adedb30446c0f0e3e28af3430e40bbd9f25467726816e674ed7e11c9233c73d296d7dfef531ca2584b01c6a61efc4b6f4adb8e9210c
   b2sums:
-    - bf6115bb30868357d29f51ccb3686850967dd86b149f828adb5756410e399752b17eb4e021814402d7bb19444837d608450824c2ad99df7b4c5e2fa5e0824cb8
+    - cf06b46ad49ee596bf31623f99df5ba9ac3336d37ebf3a86b77a00c23b055b85e11e592c6e28bc6442f2ca83832128a7abdaa87b847db364f5964803aa1f020a
 pkgname:
   - name: python-multidict
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
