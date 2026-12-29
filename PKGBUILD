@@ -8,8 +8,7 @@
 
 pkgname=task
 pkgver=3.6.0
-_commit=3419d5ba1e6a780fbbb0a8d68d8fd31e675c1bf8
-pkgrel=1
+pkgrel=2
 pkgdesc="Taskwarrior, a command-line todo list manager"
 arch=('x86_64')
 url="https://taskwarrior.org/"
@@ -18,10 +17,10 @@ depends=('util-linux' 'gnutls')
 makedepends=('cmake' 'git' 'cargo')
 optdepends=('bash-completion: for bash completion' 'python: for python export addon' 'ruby: for ruby export addon' 'perl: for perl export addon' 'perl-json: for perl export addon')
 source=(
-  "$pkgname::git+https://github.com/GothenburgBitFactory/taskwarrior.git#commit=$_commit"
+  "$pkgname::git+https://github.com/GothenburgBitFactory/taskwarrior.git#tag=v$pkgver"
   "$pkgname-libshared::git+https://github.com/GothenburgBitFactory/libshared.git"
 )
-sha256sums=('f857266a2be231365090fbc44e87536e93f79c33634ffb06182a679dc47fcc49'
+sha256sums=('59dd67061a84e81c7a1028d65bc4c6ed99284ce01d22d3f78334db4bbabd0fac'
             'SKIP')
 options=('!lto')
 
@@ -42,9 +41,6 @@ build() {
 package() {
   cd "$srcdir/$pkgname"
   make DESTDIR="$pkgdir" install
-
-  # Note that we rename the bash completion script for bash-completion > 1.99, until upstream does so.
-  install -Dm644 "$pkgdir/usr/share/doc/task/scripts/bash/task.sh" "$pkgdir/usr/share/bash-completion/completions/task"
 
   install -Dm644 "$pkgdir/usr/share/doc/task/scripts/vim/ftdetect/task.vim" "$pkgdir/usr/share/vim/vimfiles/ftdetect/task.vim"
   install -Dm644 "$pkgdir/usr/share/doc/task/scripts/vim/syntax/taskdata.vim" "$pkgdir/usr/share/vim/vimfiles/syntax/taskdata.vim"
