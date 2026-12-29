@@ -1,8 +1,8 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-electrum-aionostr
-pkgver=0.1.0
-pkgrel=2
+pkgver=0.2.0
+pkgrel=1
 pkgdesc="Asyncio nostr client for Python"
 arch=('any')
 url="https://github.com/spesmilo/electrum-aionostr"
@@ -11,8 +11,6 @@ depends=(
   'python'
   'python-aiohttp'
   'python-aiohttp-socks'
-  'python-aiorpcx'
-  'python-cryptography'
   'python-electrum-ecc'
 )
 makedepends=(
@@ -24,11 +22,16 @@ makedepends=(
 )
 checkdepends=(
   'python-click'
+  'python-cryptography'
   'python-pytest'
 )
-optdepends=('python-click: for command line interface')
+optdepends=(
+  'python-click: for command line interface'
+  'python-cryptography: for NIP-04 encryption'
+  'python-orjson: for faster JSON parsing'
+)
 source=("git+$url.git#tag=$pkgver?signed")
-sha512sums=('4ad43fcb8766062d889f477697a9bc9c50e3aed6dbdac63a0eab49b6c545c7d66fa05e6576ab09b708f0b5e9279a833a01a272c5fa8e84fce8dce63831c0f433')
+sha512sums=('4ef71303a4a06f2705e781e9d3c95bcca191996568c05bc68c458a26904e9ea72c1429a0ddece62f65a2962ef2997193216fcb6cf8b12c9976ca0de84e491f94')
 validpgpkeys=('4AD64339DFA05E20B3F6AD51E7B748CDAF5E5ED9') # SomberNight <somber.night@protonmail.com>
 
 build() {
@@ -48,4 +51,3 @@ package() {
   python -m installer --destdir="$pkgdir" dist/*.whl
   install -vDm644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE
 }
- 

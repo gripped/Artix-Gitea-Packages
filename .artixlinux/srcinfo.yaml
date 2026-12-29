@@ -1,10 +1,10 @@
 ---
-version: 0.1.0-2
+version: 0.2.0-1
 pkgbase:
   name: python-electrum-aionostr
   pkgdesc: Asyncio nostr client for Python
-  pkgver: 0.1.0
-  pkgrel: 2
+  pkgver: 0.2.0
+  pkgrel: 1
   url: https://github.com/spesmilo/electrum-aionostr
   arch:
     - any
@@ -12,6 +12,7 @@ pkgbase:
     - BSD-3-Clause
   checkdepends:
     - python-click
+    - python-cryptography
     - python-pytest
   makedepends:
     - git
@@ -23,17 +24,17 @@ pkgbase:
     - python
     - python-aiohttp
     - python-aiohttp-socks
-    - python-aiorpcx
-    - python-cryptography
     - python-electrum-ecc
   optdepends:
     - 'python-click: for command line interface'
+    - 'python-cryptography: for NIP-04 encryption'
+    - 'python-orjson: for faster JSON parsing'
   source:
-    - git+https://github.com/spesmilo/electrum-aionostr.git#tag=0.1.0?signed
+    - git+https://github.com/spesmilo/electrum-aionostr.git#tag=0.2.0?signed
   validpgpkeys:
     - 4AD64339DFA05E20B3F6AD51E7B748CDAF5E5ED9
   sha512sums:
-    - 4ad43fcb8766062d889f477697a9bc9c50e3aed6dbdac63a0eab49b6c545c7d66fa05e6576ab09b708f0b5e9279a833a01a272c5fa8e84fce8dce63831c0f433
+    - 4ef71303a4a06f2705e781e9d3c95bcca191996568c05bc68c458a26904e9ea72c1429a0ddece62f65a2962ef2997193216fcb6cf8b12c9976ca0de84e491f94
 pkgname:
   - name: python-electrum-aionostr
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
