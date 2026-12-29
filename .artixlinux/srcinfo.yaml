@@ -1,9 +1,9 @@
 ---
-version: 1.17.5-1
+version: 1.18.2-1
 pkgbase:
   name: python-turbohtml
   pkgdesc: A fast, fully typed HTML toolkit for Python
-  pkgver: 1.17.5
+  pkgver: 1.18.2
   pkgrel: 1
   url: https://turbohtml.readthedocs.io/
   arch:
@@ -24,9 +24,9 @@ pkgbase:
     - glibc
     - python
   source:
-    - git+https://github.com/tox-dev/turbohtml#tag=1.17.5
+    - git+https://github.com/tox-dev/turbohtml#tag=1.18.2
   sha256sums:
-    - 43dce95058aa58bd4c303c7cb84c6c518122525f0a9d7c4db87e1223ab9254ca
+    - 040dc14a29390c26cd7703d99c51e7ca150f3e3f4098b7caef4cae9b539f5281
 pkgname:
   - name: python-turbohtml
 # generated with artixpkg 0.40.1-1-any
