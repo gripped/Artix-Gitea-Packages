@@ -2,7 +2,7 @@
 # Contributor: Butui Hu <hot123tea123@gmail.com>
 
 pkgname=python-threadpoolctl
-pkgver=3.7.0
+pkgver=3.8.0
 pkgrel=1
 pkgdesc="Python helpers to limit the number of threads used in native libraries that handle their own internal threadpool"
 arch=('any')
@@ -11,7 +11,7 @@ license=('BSD-3-Clause')
 depends=('python')
 makedepends=('python-build' 'python-installer' 'python-flit-core')
 source=("https://files.pythonhosted.org/packages/source/t/threadpoolctl/threadpoolctl-${pkgver}.tar.gz")
-sha256sums=('61348cfb77d53b9242e0017029244b559b810c142ced65b4e21eeca1843959a7')
+sha256sums=('01080674ad7ac6182429c918a79de92da789bb448acc02fc0b620b1abd6b6137')
 
 build() {
   cd "$srcdir"/threadpoolctl-${pkgver}
