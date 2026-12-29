@@ -1,7 +1,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-bitarray
-pkgver=3.12.1
+pkgver=3.13.0
 pkgrel=1
 pkgdesc="Efficient arrays of booleans for Python"
 arch=(x86_64)
@@ -19,7 +19,7 @@ makedepends=(
 )
 checkdepends=(python-pytest)
 source=("$url/archive/$pkgver/${pkgname#python-}-$pkgver.tar.gz")
-b2sums=('e8c8f8c8d612581d8638b135a882b9b59989187c7cd689214d7e1b992fc97aa2a8b00a1f9ba2bdcb775a5d4a79eeb395b08c05a656652799750609d81c390de0')
+b2sums=('575eb5e67c0c8a353bb666338b7580aea74ca80cfee1572e4323f692cb688421fec29f2acd802b96f0c23f43e079cce486a2321ae783287d43dda5c510409d77')
 
 build() {
   cd ${pkgname#python-}-$pkgver
