@@ -5,7 +5,7 @@
 # Contributor: Andy Weidenbaum <archbaum@gmail.com>
 
 pkgname=electrum
-pkgver=4.8.3
+pkgver=4.8.4
 pkgrel=1
 pkgdesc="Lightweight Bitcoin wallet"
 arch=('any')
@@ -61,7 +61,7 @@ source=(
   "git+https://github.com/spesmilo/electrum-locale.git"
   "git+https://github.com/spesmilo/electrum-http.git"
 )
-b2sums=('5c90971a88e5b165e574d9869832bffc9d1bab4fb5667701495fb8c775a219f23286c01f6ba24c1c70f730e8757eee17401f9b68b29488ebbdadae64abb5250c'
+b2sums=('63a1a012ed6c91f7463e2bc62ce995129a6cbdc2e0b138171d4f1aacc31382c3061ec9200cbb7f87899abf568b9e297413f9998668273aaaabb69f470245edab'
         'SKIP'
         'SKIP')
 validpgpkeys=(

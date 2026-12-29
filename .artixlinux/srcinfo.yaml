@@ -1,9 +1,9 @@
 ---
-version: 4.8.3-1
+version: 4.8.4-1
 pkgbase:
   name: electrum
   pkgdesc: Lightweight Bitcoin wallet
-  pkgver: 4.8.3
+  pkgver: 4.8.4
   pkgrel: 1
   url: https://electrum.org
   arch:
@@ -50,16 +50,16 @@ pkgbase:
     - 'qt6-multimedia: camera QR code scanning in the QML interface'
     - 'zxing-cpp: QR code reading support'
   source:
-    - git+https://github.com/spesmilo/electrum.git#tag=4.8.3?signed
+    - git+https://github.com/spesmilo/electrum.git#tag=4.8.4?signed
     - git+https://github.com/spesmilo/electrum-locale.git
     - git+https://github.com/spesmilo/electrum-http.git
   validpgpkeys:
     - 6694D8DE7BE8EE5631BED9502BD5824B7F9470E6
     - 4AD64339DFA05E20B3F6AD51E7B748CDAF5E5ED9
   b2sums:
-    - 5c90971a88e5b165e574d9869832bffc9d1bab4fb5667701495fb8c775a219f23286c01f6ba24c1c70f730e8757eee17401f9b68b29488ebbdadae64abb5250c
+    - 63a1a012ed6c91f7463e2bc62ce995129a6cbdc2e0b138171d4f1aacc31382c3061ec9200cbb7f87899abf568b9e297413f9998668273aaaabb69f470245edab
     - SKIP
     - SKIP
 pkgname:
   - name: electrum
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
