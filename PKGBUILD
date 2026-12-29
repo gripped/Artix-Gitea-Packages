@@ -3,7 +3,7 @@
 
 _pyname=archinfo
 pkgname=python-${_pyname}
-pkgver=10.0.6
+pkgver=10.0.10
 pkgrel=1
 pkgdesc='Classes with architecture-specific information useful to other projects'
 url='https://github.com/angr/archinfo'
@@ -32,8 +32,8 @@ checkdepends=(
   python-pyvex
 )
 source=("${url}/archive/v${pkgver}/${pkgname}-${pkgver}.tar.gz")
-sha512sums=('cf293ed11c2c1b1c4bf6e42ffbb8bf7c1c2c8f77a3a6f0b6c841497f24bc15a68fcef494fbcd73ba45dd9872cb3c06f32ef38469c642202096ea9953d384c9c7')
-b2sums=('6e905295ebf312981c020e9482c625e73aa546eff6e1dfff9291937c365f5ead004faf04ec9fd751275ca0ea88f6a462e539c41eab2568b4dc904bbb7f782953')
+sha512sums=('dce155d14b734149bccbcdd0d88fefa37fd077e8c3b4261646c8b8518cd023b06dfbd5f64969bc60d7cb6206d799d7ef5554960aaa2a6f70beac4399e08236e9')
+b2sums=('721a905cc84602bacaaa5a99417e302b8286d51841e106d1ee56b0d96c068052b7288ace64e4cb02657b3ec33177d44f40eb60d83214e483e735b13190e8df65')
 
 build() {
   cd "${_pyname}-${pkgver}"
