@@ -1,9 +1,9 @@
 ---
-version: 0.36.2-1
+version: 1.0.0-1
 pkgbase:
   name: python-pytest-httpx
-  pkgdesc: Send responses to httpx
-  pkgver: 0.36.2
+  pkgdesc: Send responses to httpx2 and httpx
+  pkgver: 1.0.0
   pkgrel: 1
   url: https://colin-b.github.io/pytest_httpx
   arch:
@@ -11,7 +11,10 @@ pkgbase:
   license:
     - MIT
   checkdepends:
+    - python-httpx
+    - python-httpx2
     - python-pytest-asyncio
+    - python-pytest-cov
   makedepends:
     - git
     - python-build
@@ -19,12 +22,14 @@ pkgbase:
     - python-setuptools-scm
     - python-wheel
   depends:
-    - python-httpx
     - python-pytest
+  optdepends:
+    - 'python-httpx: for httpx support'
+    - 'python-httpx2: for httpx2 support'
   source:
-    - git+https://github.com/Colin-b/pytest_httpx.git#tag=0.36.2
+    - git+https://github.com/Colin-b/pytest_httpx.git#tag=1.0.0
   sha512sums:
-    - 710e23a8f93fc9e73f59b6c52f5857b02d5f9f95b5cacb2716869557416e3f7482bfbdb4e8d27b071d6d54b11cf34fbb667b4a4c652febb0f048d04bebc09153
+    - 75184ba960258b92717dded569c73b52b827f3f110db04473e00c13054a386bf80bf380481eb7a6e820ec44b257d725daf387d52ec668e2e97f7caa43f2effc9
 pkgname:
   - name: python-pytest-httpx
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -1,17 +1,19 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-pytest-httpx
-pkgver=0.36.2
+pkgver=1.0.0
 pkgrel=1
-pkgdesc='Send responses to httpx'
+pkgdesc='Send responses to httpx2 and httpx'
 arch=('any')
 license=('MIT')
 url='https://colin-b.github.io/pytest_httpx'
-depends=('python-httpx' 'python-pytest')
+depends=('python-pytest')
+optdepends=('python-httpx: for httpx support'
+            'python-httpx2: for httpx2 support')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools-scm' 'python-wheel')
-checkdepends=('python-pytest-asyncio')
+checkdepends=('python-httpx' 'python-httpx2' 'python-pytest-asyncio' 'python-pytest-cov')
 source=("git+https://github.com/Colin-b/pytest_httpx.git#tag=$pkgver")
-sha512sums=('710e23a8f93fc9e73f59b6c52f5857b02d5f9f95b5cacb2716869557416e3f7482bfbdb4e8d27b071d6d54b11cf34fbb667b4a4c652febb0f048d04bebc09153')
+sha512sums=('75184ba960258b92717dded569c73b52b827f3f110db04473e00c13054a386bf80bf380481eb7a6e820ec44b257d725daf387d52ec668e2e97f7caa43f2effc9')
 
 build() {
   cd pytest_httpx
@@ -19,18 +21,17 @@ build() {
 }
 
 check() {
-  # Hack entry points by installing it
-
   cd pytest_httpx
-  python -m installer --destdir="$PWD/tmp_install" dist/*.whl
-  local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
-  PYTHONPATH="$PWD/tmp_install/$site_packages:$PYTHONPATH" pytest
+  python -m venv --system-site-packages --without-pip "$srcdir/venv"
+  "$srcdir/venv/bin/python" -m installer dist/*.whl
+  # Upstream's 100% target spans several backend-isolated tox environments.
+  "$srcdir/venv/bin/python" -m pytest --no-cov
 }
 
 package() {
   cd pytest_httpx
   python -m installer --destdir="$pkgdir" dist/*.whl
-  install -D -m644 LICENSE "$pkgdir"/usr/share/licenses/$pkgname/LICENSE
+  install -D -m644 LICENSE.txt -t "$pkgdir/usr/share/licenses/$pkgname"
 }
 
 # vim:set ts=2 sw=2 et:
