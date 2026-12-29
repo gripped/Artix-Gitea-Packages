@@ -5,8 +5,8 @@
 # Contributor: Moritz Lipp <mlq@pwmt.org>
 
 pkgname=zathura-pdf-mupdf
-pkgver=2026.07.18
-pkgrel=9
+pkgver=2026.12.23
+pkgrel=1
 pkgdesc="PDF support for Zathura (MuPDF backend) (Supports PDF, ePub, and OpenXPS)"
 url="https://pwmt.org/projects/zathura-pdf-mupdf/"
 arch=('x86_64')
@@ -16,7 +16,7 @@ depends=('cairo' 'gumbo-parser' 'jbig2dec' 'libjpeg-turbo' 'libmupdf' 'openjpeg2
 makedepends=('meson' 'ninja' 'git' 'appstream' 'desktop-file-utils')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/pwmt/${pkgname}/archive/refs/tags/${pkgver}.tar.gz"
         0001-Remove-mupdf-linking-detection.patch)
-sha512sums=('cec5771582475d2379507e91ea571b203a8fbd4861d86754108746603e4ec58a441442e0b5e6c9c707c8c8f45a05571b0535acc0bc2023631c8955e1112dda0d'
+sha512sums=('1ec8efdb4dac683fdb417d9dbfede75c5a33d9cb45d22252013248ce106b1ff2d7172b36b883662489958e47a2937d3311e24a68632105884a6fe298d3c2481a'
             '5b8df69e68b4117b0363927b3efc7f07daeeb6ac72d24c14fae9417800ab28f9e786f92589bbeb4b4df4007832addf74bc313576cde6a14533316ffc6bf03824')
 
 prepare() {
