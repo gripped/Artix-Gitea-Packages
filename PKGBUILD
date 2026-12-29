@@ -3,7 +3,7 @@
 
 _pyname=fakeredis
 pkgname=python-fakeredis
-pkgver=2.42.0
+pkgver=2.42.1
 pkgrel=1
 pkgdesc='Fake implementation of redis API (redis-py) for testing purposes'
 arch=(any)
@@ -25,7 +25,7 @@ optdepends=('python-packaging: for aioredis support'
 # source=("$url/archive/v$pkgver/$_archive.tar.gz")
 _archive="$_pyname-$pkgver"
 source=("https://files.pythonhosted.org/packages/source/${_pyname::1}/$_pyname/$_archive.tar.gz")
-sha256sums=('d61574efa23a72cd8e67c1c15a36fea793d379f33d31c7dc1c027f4b977582fa')
+sha256sums=('bf331e11129a98bc7023f5781bf746115d80f012b6bd3dccb7deb3af06f15824')
 
 build(){
 	cd "$_archive"
