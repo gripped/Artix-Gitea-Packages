@@ -1,9 +1,9 @@
 ---
-version: 4.14.1-1
+version: 4.18.0-1
 pkgbase:
   name: python-blosc2
   pkgdesc: Wrapper for the blosc2 compressor
-  pkgver: 4.14.1
+  pkgver: 4.18.0
   pkgrel: 1
   url: https://github.com/Blosc/python-blosc2
   arch:
@@ -52,14 +52,14 @@ pkgbase:
     - 'python-textual: b2view terminal viewer'
     - 'python-ujson: faster HDF5 index serialization'
   source:
-    - python-blosc2::git+https://github.com/Blosc/python-blosc2#tag=v4.14.1
+    - python-blosc2::git+https://github.com/Blosc/python-blosc2#tag=v4.18.0
     - argh.patch
   sha512sums:
-    - 07ee3f6035cfcb8ee4ad11d47368696b5cfe6970bb0d0d8a81deffd2e1e2173ea0b074901e78e7cfe2ced9b02d79865bf6d29f23a85c18c8f5aaf1029be3bf10
+    - 3ee1d7d743dd8606c97b0f8799ab5f4acc6be86b569b1ee28678c13defa881822da9f85644c989de91ead2bcad329bbfff3d247eec381d26dc96b6c4fc84ba1e
     - 88f486cd6385055da9bad586bc885ea852c4deb745fd429dc63e104cb579190115746932664ebad1b435df83cc1b6134b42ee5107db3dc92fb67cf7a3fd7acb0
   b2sums:
-    - 17cc4ebd5c143b12ca0e353d548605d919ad9c5b8369106334bfc43e12ad3e20f9e84da6ddebf135c2f27f5cccd22196bbbf46de2a6af16c3b9a8d96a1ae5667
+    - 059ac7b4c39b0ac6333257e478dcb537bb39acaaa193cb7c7dee7c413609676ff176ce6eac9fab83d9308127359312223a27df5f5d810dfe7fcab431687e7a0b
     - 1595af3fe29e7410996a180d0456d276abae8f243eb6ec9497cb98979ccf03456f4c94e825375f70c2377987cc7d554e0df794e75c66830a05ecc7f4beb27864
 pkgname:
   - name: python-blosc2
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
