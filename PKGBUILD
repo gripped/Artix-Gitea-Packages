@@ -1,7 +1,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-msgspec
-pkgver=0.22.0
+pkgver=0.23.0
 pkgrel=1
 pkgdesc='A fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML'
 arch=(x86_64)
@@ -30,7 +30,7 @@ optdepends=(
   'python-yaml: for YAML support'
 )
 source=("$pkgname::git+$url.git#tag=$pkgver")
-b2sums=('c4f4dfdcde33ad7890a2483a58ea76c30d1583bc3e4a3675f6e66d4298ebb402f924cb2c0aa4534ab3858dccc21948c5890097a7102aa63d8a5def8cba781701')
+b2sums=('59e21fec02aa0b336d5f695a20feac6db542530f7855c3fa96966915575610179b00d709e5efcf131a64227e3a9ba65c6bd66d338ff8698f021a2f2fa10e4c6e')
 
 build() {
   cd $pkgname
