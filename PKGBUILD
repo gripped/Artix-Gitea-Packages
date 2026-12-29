@@ -3,7 +3,7 @@
 
 pkgname=python-strawberry-graphql
 _pkgname=strawberry
-pkgver=0.348.0
+pkgver=0.350.0
 pkgrel=1
 pkgdesc="A GraphQL library for Python that leverages type annotations"
 url="https://strawberry.rocks"
@@ -17,7 +17,7 @@ makedepends=('python-build' 'python-installer' 'python-uv-build')
 conflicts=('strawberry')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/strawberry-graphql/strawberry/archive/refs/tags/${pkgver}.tar.gz"
         remove-uv-build-version-upperbound.patch)
-sha256sums=('2a40e890b31396c58aa81d4443340c3684149a9f94e2f119c95f43e8dbdec6b3'
+sha256sums=('8264c6975e7a449a1dfddf53b21ef53b91834218a409ad8f5c204071a217d4b7'
             '0272761c912686bc4791c88947975a4f0c50be2fdb214ef36cde397915657a96')
 
 prepare() {
