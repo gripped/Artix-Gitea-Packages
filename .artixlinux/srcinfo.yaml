@@ -1,9 +1,9 @@
 ---
-version: 9.0.1-1
+version: 9.1.0-1
 pkgbase:
   name: python-gitlab
   pkgdesc: Python wrapper for the GitLab API
-  pkgver: 9.0.1
+  pkgver: 9.1.0
   pkgrel: 1
   url: https://github.com/python-gitlab/python-gitlab
   arch:
@@ -27,11 +27,11 @@ pkgbase:
     - 'python-argcomplete: for autocompletion'
     - 'python-pyyaml: for YAML support'
   source:
-    - python-gitlab-9.0.1.tar.gz::https://github.com/python-gitlab/python-gitlab/archive/v9.0.1/python-gitlab-v9.0.1.tar.gz
+    - python-gitlab-9.1.0.tar.gz::https://github.com/python-gitlab/python-gitlab/archive/v9.1.0/python-gitlab-v9.1.0.tar.gz
   sha512sums:
-    - 0d607ec19ce879e5aa80ac20c1d7fb526256a851fb2400019c7897b760ef79c117030eede68f6f547c42dc05f97f4e38d930df385c8960035b01264c7d8fa38d
+    - 95c3d62f4aedab70bd4fe914d8ed24993400b07af052918cacf50102ba3db132d76beec5cd442a68f0e34a1407655d4c3995b3bd81343ffaca3016d90591b50f
   b2sums:
-    - 23b339ac010fa4ccaddfe2afc0cdd44f4df1dcb4f26a0f9832856373bf2fc339411c5631406347574833377be588c81a9c54ed1afe2693d1b02eb2736aeccc77
+    - 18aed0651a88b3bb015139b48ed96977fed86fbe270b0c70e888eff054edce66c8a463bb0d9d9e76dbc2ee199627d3fd8fc66c2a04253e7b48e0a603482ea1e4
 pkgname:
   - name: python-gitlab
 # generated with artixpkg 0.40.1-1-any
