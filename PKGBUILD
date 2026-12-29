@@ -1,7 +1,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-pymdown-extensions
-pkgver=12.2
+pkgver=14.1
 pkgrel=1
 pkgdesc="Extensions for Python Markdown"
 arch=(any)
@@ -26,7 +26,7 @@ optdepends=('python-pygments: for code highlighting')
 provides=(pymdown-extensions)
 replaces=(pymdown-extensions)
 source=("$url/archive/$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('2285defa668d117926fd14a22bc62fccd6cb2e6c4ca0186f42307e7f0f250d51e60abacac58b46d83118386e21c399ced6fe46fd0c77abeda422ffe1fae4472f')
+b2sums=('21dfd54d4e724d507bf1ecfc926fdc3fcac9401650963ba2cc99177d1c35889555b17c630de90971815d50187ff046daec1e6d5e91afbf49302df0dedf939873')
 
 build() {
   cd ${pkgname#python-}-$pkgver
