@@ -4,7 +4,7 @@
 
 pkgname=python-pyvips
 _pkgname=pyvips
-pkgver=3.1.1
+pkgver=3.2.0
 pkgrel=1
 pkgdesc='Python binding for libvips using cffi'
 arch=('x86_64')
@@ -30,7 +30,7 @@ makedepends=(
   python-wheel
 )
 source=("${_pkgname}-${pkgver}.tar.gz::https://github.com/libvips/pyvips/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('1ab3c901fb9ae2221eef4b2258cddbaf52af30fc6d6023d610ebbe7cd94d3aff')
+sha256sums=('3a503a14a84c2b7de6c347c9f4e7c706d98c7077c1d63a38bb5b5470a4c233a1')
 
 build() {
   cd "${_pkgname}-${pkgver}"
