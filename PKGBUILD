@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-engineio
-pkgver=4.14.0
+pkgver=4.16.0
 pkgrel=1
 pkgdesc='Python implementation of the Engine.IO realtime server'
 url='https://github.com/miguelgrinberg/python-engineio'
@@ -38,8 +38,8 @@ optdepends=(
   'python-tornado: tornado driver'
 )
 source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
-sha512sums=('9079c5c831ee11f06b35f80c562ae3182c5dfc8694d711000c8d3d72b92325b25b2ea8a08d8315da8888c8d499c11c8c8db0b4dcc8cdf65fa80ec192ffbb6122')
-b2sums=('9bb26c1e94c2b156ec2c3d0f5e730234d08dfd1f36d130bfbe344b2209949c35bfcadc852fcd1396fd774dd7e4c96580992fb8e9918f9eb6cd2cdcecf94c7845')
+sha512sums=('1b23aa34f2cca008227ea48c59818671a9b3e964e73c045f2e7d55d058a60ed80e33326c8bd62aa2c8212c2ae4c72d21cc8c744ada85d2e12e4f4c8cd67e4915')
+b2sums=('abe865c25c3a6eabba12ac97f5784bbbc2b50b57f0f357d01e9c570c39e6b984e733e291a53a61bcb4f8cd0486bdeeff417ec9575edb293a16b782dff3862cc7')
 
 build() {
   cd $pkgname-$pkgver
