@@ -1,24 +1,17 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-aresponses
-pkgver=3.0.0
-pkgrel=7
+pkgver=3.1.0
+pkgrel=1
 pkgdesc="Asyncio http mocking. Similar to the responses library used for 'requests'"
 url="https://github.com/aresponses/aresponses"
 license=('MIT')
 arch=('any')
 depends=('python-aiohttp' 'python-pytest-asyncio')
-makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel')
-checkdepends=('python-pytest')
+makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-setuptools-scm' 'python-wheel')
+checkdepends=('python-pytest' 'python-pytest-aiohttp')
 source=("git+https://github.com/aresponses/aresponses.git#tag=$pkgver")
-sha512sums=('acf60278b6848a7af88c2bbd62450fc4892da8f8d7e2f7c08c1831d18252e7fb0623ae753a934b14ee88b83a04012f60adcebf63ac2f9a3329ee7f6e656f88c5')
-
-prepare() {
-  cd aresponses
-  # Replace remaining uses of event_loop fixture
-  # https://github.com/aresponses/aresponses/pull/85
-  git cherry-pick -n 7fdbc59b85f0a52f627a08d96acc4b63c0eaa49d
-}
+sha512sums=('1bb6c902bc1ee2c6b6bec279ffdb452c06e126f2de0a2d4f8789381975bc57877648c40b0aed14dae7fa2cd1472e782e3644ae24430a9fd1a22b05c835a08bc6')
 
 build() {
   cd aresponses
@@ -26,13 +19,10 @@ build() {
 }
 
 check() {
-  local pytest_options=(
-    # skip tests failing due to internal server error
-    --deselect tests/test_server.py::test_foo
-    --deselect tests/test_server.py::test_passthrough
-  )
   cd aresponses
-  python -m pytest "${pytest_options[@]}"
+  python -m venv --system-site-packages --without-pip test-env
+  test-env/bin/python -m installer dist/*.whl
+  test-env/bin/python -m pytest
 }
 
 package() {

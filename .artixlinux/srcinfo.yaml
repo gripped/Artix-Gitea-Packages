@@ -1,10 +1,10 @@
 ---
-version: 3.0.0-7
+version: 3.1.0-1
 pkgbase:
   name: python-aresponses
   pkgdesc: Asyncio http mocking. Similar to the responses library used for 'requests'
-  pkgver: 3.0.0
-  pkgrel: 7
+  pkgver: 3.1.0
+  pkgrel: 1
   url: https://github.com/aresponses/aresponses
   arch:
     - any
@@ -12,19 +12,21 @@ pkgbase:
     - MIT
   checkdepends:
     - python-pytest
+    - python-pytest-aiohttp
   makedepends:
     - git
     - python-build
     - python-installer
     - python-setuptools
+    - python-setuptools-scm
     - python-wheel
   depends:
     - python-aiohttp
     - python-pytest-asyncio
   source:
-    - git+https://github.com/aresponses/aresponses.git#tag=3.0.0
+    - git+https://github.com/aresponses/aresponses.git#tag=3.1.0
   sha512sums:
-    - acf60278b6848a7af88c2bbd62450fc4892da8f8d7e2f7c08c1831d18252e7fb0623ae753a934b14ee88b83a04012f60adcebf63ac2f9a3329ee7f6e656f88c5
+    - 1bb6c902bc1ee2c6b6bec279ffdb452c06e126f2de0a2d4f8789381975bc57877648c40b0aed14dae7fa2cd1472e782e3644ae24430a9fd1a22b05c835a08bc6
 pkgname:
   - name: python-aresponses
-# generated with artixpkg 0.37.6-1-any
+# generated with artixpkg 0.40.1-1-any
