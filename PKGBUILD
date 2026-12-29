@@ -3,7 +3,7 @@
 # Contributor: Josip Ponjavic <josipponjavic at gmail dot com>
 
 pkgname=python-pycryptodome
-pkgver=4.8.0
+pkgver=4.8.1
 pkgrel=1
 license=('BSD-2-Clause' 'Unlicense' 'MIT')
 arch=('x86_64')
@@ -16,7 +16,7 @@ conflicts=('python-crypto')
 provides=('python-crypto')
 replaces=('python-crypto')
 source=("git+https://github.com/Legrandin/pycryptodome.git#tag=v$pkgver")
-sha512sums=('b11cc722fb599748891e3afaf869c1612ae8358c9585c9bec988630b0c3bf78a70253e200751f580972e0cdcdef47f2f11ef1e4bbaf66f8e77ebbb06cdb0c273')
+sha512sums=('12cfba5099397aea95ef57b0cfaf2f17e5538f045506103e681a3887ef3080bd16fce1b68e231b77c184fc3933e425e7c1a549ddda06e0534f2de0fdbfcc6cd3')
 
 build() {
   cd pycryptodome
