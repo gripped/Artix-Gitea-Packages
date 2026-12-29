@@ -4,7 +4,7 @@
 
 _pkgname=coveragepy
 pkgname=python-coverage
-pkgver=7.18.0
+pkgver=7.18.1
 pkgrel=1
 pkgdesc="A tool for measuring code coverage of Python programs"
 arch=('x86_64')
@@ -13,14 +13,8 @@ license=('Apache-2.0')
 depends=('glibc' 'python')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel' 'python-pytest' 'python-pytest-xdist' 'python-flaky' 'python-hypothesis')
 source=("git+https://github.com/nedbat/coveragepy.git#tag=$pkgver")
-sha512sums=('c14c64760446a4d55937bb7fcab6fa874c05a03c88661e3ddc151884ed8f3f130a31b5e2b97d5833e5888e88922f9833b71aadd1a2231132ace3118d2a48e1dc')
-b2sums=('c4a013b409a9bc154874a1505de5513c7920b5207d05457ef059f923fddf225da724782d26f5f15d93bf125bab9e2868421c7895930b02fd8f13796371ec1a1b')
-
-prepare() {
-  cd $_pkgname
-  # Pytest 9.2 requires an integer for assertion verbosity in native TOML config.
-  sed -i 's/^verbosity_assertions = "5"$/verbosity_assertions = 5/' pyproject.toml
-}
+sha512sums=('576d9a6dd2302840c0cf72a4c37f0a081aec078448bf01174538f065feab29115490c13669aa7358902bd4aa6d94fac6806df68c7f551e5dc720782fc0f1f302')
+b2sums=('eaff6a21fcbaea4123f0d81b0ea1c3582fb0f367ff451867237fb6a39371cfc5df42da83a559be2597d0a15d753cddac8c2ae90b89fed2e0e753cf3492b451f2')
 
 build() {
   cd $_pkgname
