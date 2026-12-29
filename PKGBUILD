@@ -6,7 +6,7 @@
 
 _pkgbase=regex
 pkgname=python-regex
-pkgver=2026.12.19
+pkgver=2026.12.31
 pkgrel=1
 pkgdesc="Alternative python regular expression module."
 arch=('x86_64')
@@ -16,8 +16,8 @@ depends=('python' 'glibc')
 makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 options=(!emptydirs)
 source=("https://files.pythonhosted.org/packages/source/r/${_pkgbase}/${_pkgbase}-${pkgver}.tar.gz")
-sha256sums=('a37cc60c211acc3964e62acea22188636f90c6d4a017e0b1adf171219f7ae724')
-b2sums=('65aa05949bab0e7c66ed281710ba77b9db1930d1602cb2da7d348e9cd2d85247bc5a631b16ef35b6fec353dc0de8323b0abbf03985af7aef90b7c7ef1f793bee')
+sha256sums=('b6ff5c559a38a51b30680c00c267e80c79ab358ab81efb012ed6f58d4ae6e8a4')
+b2sums=('5925e3998c7ebd262e5fcd3d3b2c7842cc653bf6a5315f074d3de6981b42d13a45c6787bcca7bb7d8ee9b66d8c2581ebcec7d8551b83a1130c9141b7e258134d')
 
 build() {
   cd "regex-${pkgver}"
