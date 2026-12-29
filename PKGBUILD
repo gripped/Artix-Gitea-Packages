@@ -4,8 +4,8 @@
 # Contributor: Panagiotis Mavrogiorgos (pmav99) <> (gmail)
 
 pkgname=python-bottleneck
-pkgver=1.6.0
-pkgrel=2
+pkgver=1.6.1
+pkgrel=1
 pkgdesc="Fast NumPy array functions written in Cython"
 arch=(x86_64)
 url="https://github.com/kwgoodman/bottleneck"
@@ -14,7 +14,7 @@ depends=(glibc python python-numpy)
 makedepends=(python-setuptools python-build python-installer python-wheel python-versioneer)
 checkdepends=(python-pytest)
 source=($pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz)
-sha256sums=('f3ebfd2342f25e04dab7fac3db4190595fa9c47a2357eff6e18ce2e74a0dcc97')
+sha256sums=('b67ed7bd89866259bb30beb80d74890c9dec99c26d2ff0833dad83a8de39ea32')
 
 build() {
   cd bottleneck-${pkgver}
@@ -32,4 +32,3 @@ package() {
   python -m installer --destdir="$pkgdir" dist/*.whl
   install -Dm644 LICENSE -t "${pkgdir}"/usr/share/licenses/${pkgname}/
 }
- 
