@@ -1,9 +1,9 @@
 ---
-version: 4.2-1
+version: 4.3-1
 pkgbase:
   name: python-configupdater
   pkgdesc: Parser like ConfigParser but for updating configuration files
-  pkgver: 4.2
+  pkgver: 4.3
   pkgrel: 1
   url: https://github.com/pyscaffold/configupdater
   arch:
@@ -21,9 +21,9 @@ pkgbase:
   depends:
     - python
   source:
-    - git+https://github.com/pyscaffold/configupdater.git#tag=v4.2
+    - git+https://github.com/pyscaffold/configupdater.git#tag=v4.3
   sha512sums:
-    - 74f3d26fd2f6c956411ef9473928c71304096a1f703ac3abc9db975465b8e686ca2cace84e90328e36f4bb92c27a613e2b6efd01b4c42bd926ccd7872160d77c
+    - 5de39f8509be49009f5bef3b721836593a7d9a1ff20593226ca5ed064023a1e53660bd94e447ca562a4f468a2fc97c0d4a0ead37e8045088bf47afc0c60ab7b6
 pkgname:
   - name: python-configupdater
 # generated with artixpkg 0.40.1-1-any
