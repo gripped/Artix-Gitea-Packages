@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 2026.10.23-2
+    version: 2026.12.22-1
     packages:
-      - zathura-2026.10.23-2-x86_64.pkg.tar.zst
+      - zathura-2026.12.22-1-x86_64.pkg.tar.zst
     debug: []
 team: galaxy
