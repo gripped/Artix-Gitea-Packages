@@ -1,9 +1,9 @@
 ---
-version: 2026.09.0-1
+version: 2026.12.0-1
 pkgbase:
   name: python-xarray
   pkgdesc: N-D labeled arrays and datasets in Python
-  pkgver: 2026.09.0
+  pkgver: 2026.12.0
   pkgrel: 1
   url: https://xarray.pydata.org/
   arch:
@@ -58,9 +58,9 @@ pkgbase:
     - 'python-cupy: GPU array support'
     - 'python-hypothesis: strategies for testing code using xarray objects'
   source:
-    - https://github.com/pydata/xarray/archive/v2026.09.0/python-xarray-2026.09.0.tar.gz
+    - https://github.com/pydata/xarray/archive/v2026.12.0/python-xarray-2026.12.0.tar.gz
   b2sums:
-    - ecc2ae0c17f9cfface94c5a94015ae9c92393afdeb35da0d2376e9e2a8b76e4970bc0f1bc8f6aa10c056c2863c1b20884c8d871a3981ad6b74195e0e5553375c
+    - 09f5e167ad71452c092c725fddd7b8b4a48d3185da82d38ed412879b74cd55204f87768e6108c74265dc00ca918ae8b3bdcee4f5090cfd23ec4c304882def9b1
 pkgname:
   - name: python-xarray
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

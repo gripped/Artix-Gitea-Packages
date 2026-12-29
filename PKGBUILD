@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-xarray
-pkgver=2026.09.0
+pkgver=2026.12.0
 pkgrel=1
 pkgdesc="N-D labeled arrays and datasets in Python"
 arch=(any)
@@ -71,7 +71,7 @@ optdepends=(
   'python-hypothesis: strategies for testing code using xarray objects'
 )
 source=("https://github.com/pydata/xarray/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('ecc2ae0c17f9cfface94c5a94015ae9c92393afdeb35da0d2376e9e2a8b76e4970bc0f1bc8f6aa10c056c2863c1b20884c8d871a3981ad6b74195e0e5553375c')
+b2sums=('09f5e167ad71452c092c725fddd7b8b4a48d3185da82d38ed412879b74cd55204f87768e6108c74265dc00ca918ae8b3bdcee4f5090cfd23ec4c304882def9b1')
 
 build() {
   cd ${pkgname#python-}-$pkgver
@@ -89,12 +89,12 @@ check() {
     -W="default:The 'generic' unit for NumPy timedelta is deprecated:DeprecationWarning"
 
     # Segfaults with python-h5py installed
-    --deselect=xarray/tests/test_backends.py::TestDask::test_save_mfdataset_compute_false_roundtrip
+    --deselect=xarray/tests/backends/test_api.py::TestDask::test_save_mfdataset_compute_false_roundtrip
 
     # Fails with:
     # E   RuntimeError: NetCDF: Filter error: undefined filter encountered: (variable 'var2', group '/')
-    --deselect=xarray/tests/test_backends.py::TestNetCDF4Data::test_compression_encoding
-    --deselect=xarray/tests/test_backends.py::TestNetCDF4ViaDaskData::test_compression_encoding
+    --deselect=xarray/tests/backends/test_netCDF4.py::TestNetCDF4Data::test_compression_encoding
+    --deselect=xarray/tests/backends/test_netCDF4.py::TestNetCDF4ViaDaskData::test_compression_encoding
 
     # Fails with:
     # E       Failed: DID NOT RAISE <class 'ValueError'>
@@ -108,7 +108,8 @@ check() {
     # np.power, so no ValueError is raised
     --deselect=xarray/tests/test_dataarray.py::TestDataArray::test_curvefit_helpers
   )
-  pytest "${pytest_args[@]}"
+  # Fresh subprocesses launched by xdist workers need the source checkout on sys.path.
+  PYTHONPATH="$PWD" pytest "${pytest_args[@]}"
 }
 
 package() {
