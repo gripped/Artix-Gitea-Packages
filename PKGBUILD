@@ -1,7 +1,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-fastbencode
-pkgver=0.3.11
+pkgver=0.3.12
 pkgrel=1
 pkgdesc="Implementation of bencode with optional fast C extensions"
 arch=(x86_64)
@@ -20,7 +20,7 @@ makedepends=(
   python-wheel
 )
 source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('895104ea1c3d4d4c61c6c8c892f56e8bab8cbfb367cbf508ab46f2befb1688ceba4ab80462c6262a7b5dab42e9c17096d597663025ab6c4b983230697aa4a649')
+b2sums=('29cd81c20b06e0af7591ff60e27d9e24c28b607352e41f7119089a2ab6777d2679d93c76a1f8f39bf08353c4b69afef9016801ddec2510c070cc270ca42d6979')
 
 build() {
   cd ${pkgname#python-}-$pkgver
