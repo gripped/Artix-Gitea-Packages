@@ -2,7 +2,7 @@
 # Contributor: Jonas Witschel <diabonas@archlinux.org>
 
 pkgname=python-python-socks
-pkgver=3.1.1
+pkgver=3.2.0
 pkgrel=1
 pkgdesc='Core proxy client (SOCKS4, SOCKS5, HTTP) functionality for Python'
 arch=('any')
@@ -38,7 +38,7 @@ optdepends=(
 provides=('python-python_socks')
 replaces=('python-python_socks')
 source=("git+$url.git?signed#tag=v$pkgver")
-b2sums=('b0410cb38def76de0ddb8fdd7369b0b68252bdf23f0ac35f9f434e4000efde8f792a407dd7831636865632409a86442e1d850d01503ec862fa44816b29040a6c')
+b2sums=('a798af31bc82ca5bc9252ed24eea91953e41170a9a0ed7c80fe5635b4618a3288c92e2bb14ef8e09718343c0249e379719f64ef9a6206dad62fd231699963932')
 validpgpkeys=('706A8935FED55F3BFB7C188B5EEAD7400A5D80ED') # Roman Snegirev <rsng@mail.ru>
 
 build() {
