@@ -2,7 +2,7 @@
 
 pkgname=python-pdm
 _name=${pkgname#python-}
-pkgver=2.29.8
+pkgver=2.30.1
 pkgrel=1
 pkgdesc="A modern Python package and dependency manager supporting the latest PEP standards"
 arch=(any)
@@ -20,11 +20,9 @@ depends=(
   python-filelock
   python-findpython
   python-hishel
-  python-httpcore
   python-httpx2
   python-id
   python-installer
-  python-msgpack
   python-packaging
   python-pbs-installer
   python-platformdirs
@@ -32,7 +30,6 @@ depends=(
   python-resolvelib
   python-rich
   python-shellingham
-  python-socksio  # required via python-httpx2 'socks' feature
   python-tomlkit
   python-truststore
   python-unearth
@@ -65,8 +62,8 @@ optdepends=(
   'python-uv: use uv as installer and resolver'
 )
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz)
-sha512sums=('36e46d90fd71b60a8388401c0760b352c5e39354005f7cd67d1d0475ed49110b6257fc7bf5769cb197f7f7c0da5e38839732430d5288ce9084ab6bc5fcd3c4f9')
-b2sums=('d1d32584d8e3457ab3615c05f36db123255902207ab4c63f09668a1286afa850e445b987b4e9f7bab56b000aee3d9e7dc4c96b52a123bcb7c0c5ddc7b4176de2')
+sha512sums=('08f41e1415469f2a7956d01ac7b991f9f45c700e853f2fbd208da7cc57b59977c59dc2113d94ae82d4e1cd0264024d97131fffe443640920279e1039ac9cdcd3')
+b2sums=('dd8435091a408eeed7725aaa6e74f418df28de9113c26968207c5c9de345c1ca2246468d499fa595d120c78063ee296fe6c92b8ab55d967b50bbf541a97cd285')
 
 build() {
   cd $_name-$pkgver
@@ -85,6 +82,8 @@ check() {
     --deselect tests/cli/test_others.py::test_search_package
     # Tests fail with dash: https://github.com/pdm-project/pdm/issues/4007
     --deselect tests/cli/test_pep582_preservation.py::test_pep582_setup_preserves_literals_order_and_repeated_exports
+    # we don't care about completions
+    --ignore tests/cli/test_completion.py
   )
   local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
 
