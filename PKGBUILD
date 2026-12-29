@@ -5,7 +5,7 @@
 # Contributor: hexchain <i@hexchain.org>
 
 pkgname=mypy
-pkgver=2.4.0
+pkgver=2.4.1
 pkgrel=1
 pkgdesc='Optional static typing for Python (PEP484)'
 arch=('any')
@@ -44,7 +44,7 @@ source=(
   "$pkgname-$pkgver.tar.gz::https://github.com/python/mypy/archive/v$pkgver.tar.gz"
   "$pkgname-exclude-tests.patch"
 )
-b2sums=('b23ec1360600fca97db89b790b77fd13bdc235bb88161fe265f573b3ee7ec3f3a484bc49b1f025685f0038e8532b8c9d9671f0e8f449d874d4ab4d1f31fa56b8'
+b2sums=('a92a508fc865dab31456c014263763f5786d3c3085da39aee5ed8fb0ca9246728f7984af92ce09523dd1f4eff38c15191d759c13593733a640b501f872553133'
         '83b6d12dac919b917ba13c6a5b6da6e4cd6dc517f85b4f8e81d793d9c0e871af5a48708c4a5a54c45c7be89c5ed394b2f77007be89420fea4a1f3ca1efb04c0d')
 
 prepare() {
