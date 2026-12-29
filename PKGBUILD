@@ -2,8 +2,8 @@
 # Contributor: Kyle Keen <keenerd@gmail.com>
 
 pkgname=python-cwcwidth
-pkgver=0.1.12
-pkgrel=2
+pkgver=0.1.13
+pkgrel=1
 pkgdesc="Python bindings for wc(s)width"
 arch=('x86_64')
 url="https://github.com/sebastinas/cwcwidth"
@@ -18,7 +18,7 @@ makedepends=(
 )
 checkdepends=('python-pytest')
 source=("$url/archive/v$pkgver/${pkgname#python-}-$pkgver.tar.gz")
-sha256sums=('ade738d07c89c7390157721bdcf51e8844e2eb6479c6dbe4e13e78321c240133')
+sha256sums=('7d59c179a42db690d1efc34a3a7e6ef49819c902cc24595fcb35eee0123b2416')
 
 build() {
   cd ${pkgname#python-}-$pkgver
