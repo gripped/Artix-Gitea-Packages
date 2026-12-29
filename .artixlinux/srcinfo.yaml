@@ -1,10 +1,10 @@
 ---
-version: 10.1-1
+version: 10.2-3
 pkgbase:
   name: rocsolver
   pkgdesc: Subset of LAPACK functionality on the ROCm platform
-  pkgver: 10.1
-  pkgrel: 1
+  pkgver: 10.2
+  pkgrel: 3
   url: https://rocm.docs.amd.com/projects/rocSOLVER/en/latest/index.html
   arch:
     - x86_64
@@ -29,9 +29,9 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - rocsolver-10.1.tar.gz::https://github.com/ROCm/rocm-libraries/releases/download/therock-10.1/rocsolver.tar.gz
+    - rocsolver-10.2.tar.gz::https://github.com/ROCm/rocm-libraries/releases/download/therock-10.2/rocsolver.tar.gz
   sha256sums:
-    - 5c8a54fe17245f2d81ccf4f6c3491cfe61448dac44945c13eccf1ffd0cdfee67
+    - 7f4271546c1dfc960f2f02f5a5a2cd6cf27ffed1699fee685c13bb764908feaa
 pkgname:
   - name: rocsolver
 # generated with artixpkg 0.40.1-1-any

@@ -2,8 +2,8 @@
 # Maintainer: Christian Heusel <gromit@archlinux.org>
 
 pkgname=rocsolver
-pkgver=10.1
-pkgrel=1
+pkgver=10.2
+pkgrel=3
 pkgdesc='Subset of LAPACK functionality on the ROCm platform'
 arch=('x86_64')
 url='https://rocm.docs.amd.com/projects/rocSOLVER/en/latest/index.html'
@@ -29,7 +29,7 @@ makedepends=(
 )
 _git='https://github.com/ROCm/rocm-libraries'
 source=("$pkgname-$pkgver.tar.gz::$_git/releases/download/therock-$pkgver/$pkgname.tar.gz")
-sha256sums=('5c8a54fe17245f2d81ccf4f6c3491cfe61448dac44945c13eccf1ffd0cdfee67')
+sha256sums=('7f4271546c1dfc960f2f02f5a5a2cd6cf27ffed1699fee685c13bb764908feaa')
 options=(!lto)
 
 build() {
