@@ -1,9 +1,9 @@
 ---
-version: 0.8.5-1
+version: 0.9.0-1
 pkgbase:
   name: python-clevercsv
   pkgdesc: A Python package for handling messy CSV files
-  pkgver: 0.8.5
+  pkgver: 0.9.0
   pkgrel: 1
   url: https://github.com/alan-turing-institute/CleverCSV
   arch:
@@ -33,9 +33,9 @@ pkgbase:
     - python-wilderness
     - python-faust-cchardet
   source:
-    - git+https://github.com/alan-turing-institute/CleverCSV.git#tag=v0.8.5
+    - git+https://github.com/alan-turing-institute/CleverCSV.git#tag=v0.9.0
   sha512sums:
-    - fdd25aefd2b624cf5deba04fc10a14528e2fbc41a7552a29083d0b0a15517b84cb7a41b4cd42f4185076eed48c5f0bc16a7de2705f0f5bd319d861613130aa8f
+    - 15705bbf05d755a5b43b8bffdcc38c45d895b514edc3f1a5bbb9ec175f8b75115a2755b5ec0873b763e77e41251fa8017bfd585736c20c71aebd92ed584057f2
 pkgname:
   - name: python-clevercsv
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
