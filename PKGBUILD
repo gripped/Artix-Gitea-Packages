@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-pytest-ruff
-pkgver=0.5
+pkgver=0.6
 pkgrel=1
 pkgdesc="Pytest plugin to check ruff requirements"
 url="https://github.com/businho/pytest-ruff"
@@ -10,9 +10,9 @@ arch=('any')
 depends=('python' 'python-pytest' 'python-ruff')
 makedepends=('git' 'python-build' 'python-installer' 'python-poetry-core'
              'python-poetry-dynamic-versioning')
-checkdepends=('python-pytest-mock')
+checkdepends=('python-pytest-mock' 'python-pytest-xdist')
 source=("git+https://github.com/businho/pytest-ruff.git#tag=v$pkgver")
-sha512sums=('982894070cf3ac5ff88c44983ecc293b5399965029e424414c8b0bf637e7c8a02d6c8d134bc620a8eea86c557276faaf00122a87f4330dba174164b06c0cfaf2')
+sha512sums=('8970eb58874e6037d510963e9ab6719b8bab16129329a4704b36d8d9005da559cc75980ba7fbbed7a0a40c848a850ca4f4d30717d954e7c56c899baf12e95fb8')
 
 build() {
   cd pytest-ruff
