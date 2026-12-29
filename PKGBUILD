@@ -3,7 +3,7 @@
 
 pkgname=python-flask-socketio
 _pkgname=Flask-SocketIO
-pkgver=5.7.2
+pkgver=5.7.3
 pkgrel=1
 pkgdesc='Socket.IO integration for Flask applications'
 arch=('any')
@@ -29,8 +29,8 @@ checkdepends=(
   'python-redis'
 )
 source=("$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz")
-sha512sums=('6873d12454e58ace9f9812f653d40d3358386c484dc741a675cbe704a948fd9bbeb6e402919b28905cb371dfde5ec8a0470a7a001a7c23908b2b87e904886b46')
-b2sums=('b8e8594808177504f34bfd016651ad140c66d7e6139609bedfd7cbe244ab5962dd4cfc55a1eebc7cb6f68eda549667f9056f61fb0b87594097bbf6db03e13672')
+sha512sums=('81ab2b02abc3206fb8d65c7b3c496152821b67a3117f5305943e2193a69c169587ed63cd4754660a6e2ac8bb5a2d9ffa4139bedde4b723f2e22b0d373c796469')
+b2sums=('b68bce749a3ad415f929218ad64fb7dfef434ea60e5aa5f8e838c1b9c1ead4a713b5fe9e641f20f6823f025b971aa1d0623aa7c439ef6829244cacf7771ef750')
 
 build() {
   cd $_pkgname-$pkgver
