@@ -5,7 +5,7 @@
 # Contributor: Gilbert Kennen <gilbert firewatcher org>
 
 pkgname=elixir
-pkgver=1.20.4
+pkgver=1.20.5
 pkgrel=1
 pkgdesc="A dynamic, functional language for building scalable and maintainable applications"
 url="https://elixir-lang.org"
@@ -32,7 +32,7 @@ checkdepends=(
   'rebar3'
 )
 source=("git+https://github.com/elixir-lang/elixir.git#tag=v${pkgver}")
-sha512sums=('4142452cfbec69c0e869c1debfe9694bf7e17cb698a0c3920debe513e6594e75788af6554f4bb7b0814319e873de042ff9a762999fbc85cd8938a97be758e2cc')
+sha512sums=('2644de6b8aea6972b0c6d27db837af110842a3aa83883322f4ceb333c31ed0fea792a11c45c9434459b0cbe47389568aee2627de2ad0796524c975027ad5a207')
 
 prepare() {
   cd ${pkgname}
