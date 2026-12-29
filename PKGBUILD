@@ -4,7 +4,7 @@
 # Contributor: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-boto3
-pkgver=1.43.108
+pkgver=1.45.8
 pkgrel=1
 pkgdesc='The AWS SDK for Python'
 arch=('any')
@@ -29,7 +29,7 @@ checkdepends=(
 )
 optdepends=('python-awscrt: AWS CRT S3 transfers')
 source=("$url/archive/$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('73f98863859b8c1ff06655d84d6b155811ac120dc88afd377272187b000e09346ac9c6843967521d1576753427490080e4104ba811defc96bf7fc1595ba649c2')
+b2sums=('eba7c9c857a1ab30a5b1bda68b42de27e6b07b80a553e9f45d24e4702083a551155d2ff4d7d4a4297552123913cafc759a71e9a33cb7304c0b5c574ba6851520')
 
 build() {
   cd ${pkgname#python-}-$pkgver
