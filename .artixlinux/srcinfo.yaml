@@ -1,9 +1,9 @@
 ---
-version: 3.14.7.p1-1
+version: 4.0.1-1
 pkgbase:
   name: python-rapidfuzz
   pkgdesc: Rapid fuzzy string matching in Python using various string metrics
-  pkgver: 3.14.7.p1
+  pkgver: 4.0.1
   pkgrel: 1
   url: https://github.com/rapidfuzz/RapidFuzz
   arch:
@@ -18,6 +18,7 @@ pkgbase:
     - git
     - python-build
     - python-installer
+    - python-hatch-fancy-pypi-readme
     - cython
     - python-scikit-build-core
     - rapidfuzz-cpp
@@ -29,17 +30,14 @@ pkgbase:
   optdepends:
     - python-numpy
   source:
-    - python-rapidfuzz::git+https://github.com/rapidfuzz/RapidFuzz#tag=v3.14.7-1
-    - github.com-taskflow-taskflow::git+https://github.com/taskflow/taskflow
+    - python-rapidfuzz::git+https://github.com/rapidfuzz/RapidFuzz#tag=v4.0.1
     - remove-version-constraints.patch
   sha512sums:
-    - 56918c9df15288eb90267ba948788c1c048d523cbdcfee1d97bd6afced33c7bdc7b49722e8eba7961251234d46a111380452bfa1875ddb35c01c0889ce46295d
-    - SKIP
-    - 233f0a68c9ee74285dd6615f92a2ba1b16d49f1a75b8d1170693fa6acccc1070a3ea86bf3bb82f8e7a6736a4237f57150f4d6f0249770c79fcba7d3cc71b1a6b
+    - a51b0090833bc507e90dc3185396512d04dda6660120debf88bce074dcab265297ba0b182d55df5b6ad48558a19bb9718e349fbb577d763e12bf82afb3707d28
+    - d47ffce708db42307ffb8b4e1af485fd2df2cec4cde6ef84dd0befb679f56a3b9fdf21bed786777707ec77e7e73120226903f3bfbd58cd5c4f7d3b8bedf6544a
   b2sums:
-    - 204ee91b20a2c15f1d546c35d73cffdb1a4ac9bfcafc77cf6341e8015603efdabf6443e5bb5ee35e1232dd22314313a49b86f90a05c76148dc35151399498d1b
-    - SKIP
-    - e3fd18970254c9545df086d91423c0de3bd19d7dcf1012cc6959ca7e6e350dbd288432eb10f9e2a1ec707d491f0f2f065898f231d806858d70b53a8ff222c94b
+    - 27eb4cebc44fc5f45c9431bb6382f9335bcecd401d101da9a2ea8c8b19bdf79d2972e0c8f485530fb909fc01fc88ba29ddab59945502a49bff6ee9f0822acfef
+    - 3653c8007ae7295d2deaa064a74075a14c0bec9708c9ef9abf0938fe327ae033ba6a55636f0ec0762b1617a8a9478d2cb1867f6881a163903bce2c6961a96b54
 pkgname:
   - name: python-rapidfuzz
 # generated with artixpkg 0.40.1-1-any
