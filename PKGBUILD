@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-syrupy
-pkgver=7.0.4
+pkgver=8.0.2
 pkgrel=1
 pkgdesc="Pytest Snapshot Test Utility"
 arch=('any')
@@ -9,13 +9,17 @@ license=('MIT')
 url="https://github.com/syrupy-project/syrupy"
 depends=('python-pytest')
 makedepends=('git' 'python-build' 'python-hatchling' 'python-installer')
-checkdepends=('python-attrs' 'python-hypothesis' 'python-pydantic' 'python-pytest-xdist')
+checkdepends=('python-attrs' 'python-hypothesis' 'python-numpy' 'python-pandas' 'python-pillow' 'python-pixelmatch' 'python-pydantic' 'python-pytest-xdist')
 optdepends=(
   'python-attrs: attrs serializer plugin'
+  'python-numpy: NumPy serializer plugin'
+  'python-pandas: pandas serializer plugin'
   'python-pydantic: Pydantic serializer plugin'
+  'python-pillow: Pillow support for visual PNG snapshots'
+  'python-pixelmatch: visual PNG snapshot extension'
 )
 source=("git+https://github.com/syrupy-project/syrupy.git#tag=v$pkgver")
-sha512sums=('5be86ac37a66bd3c4248d3ad2ef0af9fe8af7ede40a7f829e7d2e2281925e7ac909854a313f3a0ffe760ab6acc7de09cbb4ff52d6683eef3e5d47baab76b2aab')
+sha512sums=('6a599ef25ff04eaa561f0f2661cd6fbf20773f99ebc39c85d6b9c2d7d5f62ec91626105478306c58e7298cfd02d24e6f8f8a18f76473c064325cd04971e00c12')
 
 build() {
   cd syrupy
