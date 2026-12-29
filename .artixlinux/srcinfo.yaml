@@ -1,10 +1,10 @@
 ---
-version: 5.2.0-1
+version: 5.2.0-2
 pkgbase:
   name: upx
   pkgdesc: Extendable, high-performance executable packer for several executable formats
   pkgver: 5.2.0
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/upx/upx
   arch:
     - x86_64
@@ -16,7 +16,8 @@ pkgbase:
     - git
     - perl
   depends:
-    - gcc-libs
+    - libgcc
+    - libstdc++
     - glibc
   source:
     - git+https://github.com/upx/upx-vendor-bzip2#commit=f6ff91c4ab4998a87bd17251fa311d84ff0797bc
@@ -38,4 +39,4 @@ pkgbase:
     - 66cf61e4915d2e8f21c71ec1940b1697812fcffe89aeca2b6330457f4003b884c2d47eb071b1c1fe16ef4804d98cbaf84e80560a579fdad5f132de84b617156f
 pkgname:
   - name: upx
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
