@@ -5,7 +5,7 @@
 
 pkgname=python-openai
 _name=openai-python
-pkgver=3.23.0
+pkgver=3.29.0
 pkgrel=1
 pkgdesc="Python client library for the OpenAI API"
 arch=('any')
@@ -34,6 +34,7 @@ checkdepends=(
   'nodejs-lts-krypton'
   'procps-ng'
   'python-dirty-equals'
+  'python-griffe'
   'python-aiohttp'
   'python-inline-snapshot'
   'python-nest-asyncio'
@@ -58,7 +59,7 @@ optdepends=(
 source=(
   "git+${url}.git#tag=v${pkgver}"
 )
-b2sums=('9d66a9d4e8c9043b445f1092c18f5c29ae353dbbd9a28ecf4f79b77b63fee80054b03bcf6238faaf7b166fadc0d96b4bb06e6014f6e8f56cc8586db59c92d8af')
+b2sums=('e17f732fecae8870db824a7906ae6243a58f8e4ce98f7824af15938a8fd9187984dd09321060f92525d74284f0193a5cda02f7d99f5c71227d08774d57ff241a')
 
 build() {
   cd "${_name}"
