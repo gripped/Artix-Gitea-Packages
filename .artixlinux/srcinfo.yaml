@@ -1,9 +1,9 @@
 ---
-version: 2.13.1-1
+version: 2.14.0-1
 pkgbase:
   name: python-httpx2
   pkgdesc: A next generation HTTP client for Python
-  pkgver: 2.13.1
+  pkgver: 2.14.0
   pkgrel: 1
   url: https://github.com/pydantic/httpx2
   arch:
@@ -42,11 +42,11 @@ pkgbase:
     - python-installer
     - python-uv-dynamic-versioning
   source:
-    - python-httpx2::git+https://github.com/pydantic/httpx2#tag=v2.13.1
+    - python-httpx2::git+https://github.com/pydantic/httpx2#tag=v2.14.0
   sha512sums:
-    - eb70f5c837d761832df8c9e40149aed05a5b84f067b824f05c66074f238102bc1888b0790425d791ce545312e498f49d4f09cbedcccb376435b519a4d33a8cfe
+    - e845bd9be252b0ced9a34dc876d22ae1a42377b23011cafe2e8de075629aa0567708168642fa540ba7fd71c73d47e32fa31a7e19d2c5cc34279e9480e52638b0
   b2sums:
-    - af9be26e678a11d96bbc464fbf0e994d22ecf6060e8f2c16867ee773bfa8ee904e787bc35e729d9805c6f092b938b6479aea302ac3a0fd52ff069a4d38771328
+    - e0f5275e73300623e61860431876e9f51553ccfe0605acc63edbc3fdca2ac2360af2998d8451d1d2dcd11e59af6cd0ad580893dd024b931634ce9915656548a5
 pkgname:
   - name: python-httpx2
     depends:
@@ -76,4 +76,4 @@ pkgname:
       - 'python-h2: HTTP/2 support'
       - 'python-socksio: SOCKS proxy support'
       - 'python-trio: trio async support'
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

@@ -5,7 +5,7 @@ pkgname=(
   python-httpx2
   python-httpcore2
 )
-pkgver=2.13.1
+pkgver=2.14.0
 pkgrel=1
 pkgdesc="A next generation HTTP client for Python"
 arch=(any)
@@ -45,8 +45,14 @@ checkdepends=(
   uvicorn
 )
 source=("$pkgbase::git+$url#tag=v$pkgver")
-sha512sums=('eb70f5c837d761832df8c9e40149aed05a5b84f067b824f05c66074f238102bc1888b0790425d791ce545312e498f49d4f09cbedcccb376435b519a4d33a8cfe')
-b2sums=('af9be26e678a11d96bbc464fbf0e994d22ecf6060e8f2c16867ee773bfa8ee904e787bc35e729d9805c6f092b938b6479aea302ac3a0fd52ff069a4d38771328')
+sha512sums=('e845bd9be252b0ced9a34dc876d22ae1a42377b23011cafe2e8de075629aa0567708168642fa540ba7fd71c73d47e32fa31a7e19d2c5cc34279e9480e52638b0')
+b2sums=('e0f5275e73300623e61860431876e9f51553ccfe0605acc63edbc3fdca2ac2360af2998d8451d1d2dcd11e59af6cd0ad580893dd024b931634ce9915656548a5')
+
+prepare() {
+  cd $pkgbase
+  # Accept ReadError from a read pending during ASGI WebSocket close on AnyIO 4.16+ (upstream #1354)
+  git cherry-pick -n cabbaca8888c32f33371fc85fb86c46cfb571559
+}
 
 build() {
   cd $pkgbase
