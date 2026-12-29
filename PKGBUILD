@@ -4,8 +4,8 @@
 
 pkgname=python-jaraco.collections
 _name="${pkgname#python-}"
-pkgver=5.1.0
-pkgrel=3
+pkgver=5.1.1
+pkgrel=1
 pkgdesc="Models and classes to supplement the stdlib 'collections' module."
 arch=('any')
 url='https://github.com/jaraco/jaraco.collections'
@@ -16,7 +16,7 @@ checkdepends=('python-pytest')
 conflicts=('python-jaraco')
 replaces=('python-jaraco')
 source=("$_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha512sums=('6dfb5bf22e55a5148e8c846bf2d3f5a6c628bbe2034b8425153c3978aeff738a9fe00e426e7e2c421827e8a87e5270716d211d9ee42eed786d81e14791cec842')
+sha512sums=('24d40a746b267094df4700337a517d493c3cc152f6befc73c7688b647fb4d4a23e4ab9ac735a954440fdf240d4f4219f6e71633ae91e976e4699f4bada88be71')
 
 build() {
   cd "$_name"-$pkgver
