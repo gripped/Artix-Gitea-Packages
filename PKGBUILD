@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-jsonpickle
-pkgver=4.1.4
+pkgver=5.0.0
 pkgrel=1
 arch=('any')
 pkgdesc="Python library for serializing any arbitrary object graph into JSON"
@@ -14,14 +14,7 @@ makedepends=('git' 'python-setuptools-scm' 'python-setuptools' 'python-build' 'p
 checkdepends=('python-numpy' 'python-feedparser' 'python-simplejson' 'python-gmpy2'
               'python-pymongo' 'python-ujson' 'python-pandas' 'python-pytest')
 source=("git+https://github.com/jsonpickle/jsonpickle.git#tag=v$pkgver")
-sha512sums=('09289352b880310563ee5df2883460f4f014b42c9c3eee51f638f517538cad4c70da8cc4b02de321b9250fe4b4bc49928536c587971acff72768a0f4f7701021')
-
-prepare() {
-  cd jsonpickle
-
-  # Replace removed NumPy dtype aliases: https://github.com/jsonpickle/jsonpickle/pull/592
-  sed -i -e 's/i2,a3,i4/i2,S3,i4/' -e 's/u1,f4,a1/u1,f4,S1/' tests/numpy_test.py
-}
+sha512sums=('0cd4144c54c2e79230a073fa8946f23cdcd70bcf4de51d12195896ed1992689c1e55ea83359a121f053cc4f41e6fabbab84c55074b5da8027f27b0bfb1cfbbc6')
 
 build() {
   cd jsonpickle
@@ -30,7 +23,8 @@ build() {
 
 check() {
   cd jsonpickle
-  pytest -W "ignore:keys will default to True in jsonpickle 5.0.0:DeprecationWarning" tests
+  # The root conftest ignores makepkg's /build path.
+  python -m pytest --confcutdir=tests jsonpickle tests
 }
 
 package() {
