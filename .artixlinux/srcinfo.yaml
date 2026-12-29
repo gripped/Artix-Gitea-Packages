@@ -1,9 +1,9 @@
 ---
-version: 10.0.6-1
+version: 10.0.10-1
 pkgbase:
   name: python-pyvex
   pkgdesc: Python bindings for Valgrind's VEX IR
-  pkgver: 10.0.6
+  pkgver: 10.0.10
   pkgrel: 1
   url: https://github.com/angr/pyvex
   arch:
@@ -15,6 +15,7 @@ pkgbase:
     - python-pytest-xdist
   makedepends:
     - git
+    - nanobind
     - python-build
     - python-installer
     - python-scikit-build-core
@@ -25,11 +26,11 @@ pkgbase:
     - python-bitstring
     - python-cffi
   source:
-    - git+https://github.com/angr/pyvex.git#commit=v10.0.6
+    - git+https://github.com/angr/pyvex.git#commit=v10.0.10
     - git+https://github.com/angr/vex.git
   sha512sums:
-    - 0a7b6bfc7230f8ac9350100ebbb35599c921ab6ba74fe307222648494e5f61cb535ef3dbce4d36705e9cdc531b865e7e47ea128bd7ad2ca379479234fb07c2e8
+    - 88be8359f31587b96792ce2d5494b6aba57542b74bf1cb6f64802df6902addf6e28ddc6c0b0fb71d052f1ef4316063110d3b016785ac8b0f955606e0945a4873
     - SKIP
 pkgname:
   - name: python-pyvex
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

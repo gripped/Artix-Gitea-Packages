@@ -3,7 +3,7 @@
 
 _pyname=pyvex
 pkgname=python-${_pyname}
-pkgver=10.0.6
+pkgver=10.0.10
 pkgrel=1
 pkgdesc="Python bindings for Valgrind's VEX IR"
 url='https://github.com/angr/pyvex'
@@ -17,6 +17,7 @@ depends=(
 )
 makedepends=(
   git
+  nanobind
   python-build
   python-installer
   python-scikit-build-core
@@ -30,7 +31,7 @@ source=(
   "git+${url}.git#commit=v${pkgver}"
   git+https://github.com/angr/vex.git
 )
-sha512sums=('0a7b6bfc7230f8ac9350100ebbb35599c921ab6ba74fe307222648494e5f61cb535ef3dbce4d36705e9cdc531b865e7e47ea128bd7ad2ca379479234fb07c2e8'
+sha512sums=('88be8359f31587b96792ce2d5494b6aba57542b74bf1cb6f64802df6902addf6e28ddc6c0b0fb71d052f1ef4316063110d3b016785ac8b0f955606e0945a4873'
             'SKIP')
 
 prepare() {
@@ -58,6 +59,8 @@ build() {
 check() {
   cd ${_pyname}
   python -m venv --system-site-packages .venv
+  .venv/bin/python -m installer dist/*.whl
+  mv pyvex{,.src}
   .venv/bin/python -m pytest tests
 }
 
