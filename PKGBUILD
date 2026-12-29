@@ -2,7 +2,7 @@
 # Contributor: Rafael Fontenelle <rafaelff@gnome.org>
 
 pkgname=python-pytest-env
-pkgver=1.11.1
+pkgver=1.11.2
 pkgrel=1
 pkgdesc='pytest plugin to set environment variables in pytest.ini or pyproject.toml file'
 arch=(any)
@@ -25,8 +25,8 @@ makedepends=(
 )
 checkdepends=(python-pytest-mock)
 source=("$pkgname::git+$url#tag=$pkgver")
-sha512sums=('50939b3c7c9d0892667ad295532282baeca82c85cf573efd956cb636613a1e2681e29bd053a123539b097c0907ce36b706c3e60db8d4e62eb42d378e16d98da7')
-b2sums=('20202fadcc2bf17635a131478f527df62c4b3419ebea95858100321ee46952d4cfcdd337618564b96c1345653583bda3fd51b5937b6c92edff93df0ad8e1abfc')
+sha512sums=('3c8a8f924a7717c63a4db20189080f5a9a98e8c608054bc1c05d8591985cdcdfd200efe11ee2ae30af15cde792e09d28c17352e16fa416cae8e74fe760966996')
+b2sums=('9a4e44d48830d6dcd0ddeda45aba2a23ea9ac038ce7d184b7c1335575ac348b1a6d705d576d1a55bbf456df16799193ba05ee6d7c1ed95158581537766f25290')
 
 build() {
   cd "$pkgname"
