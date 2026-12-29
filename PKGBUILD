@@ -1,8 +1,8 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-webcolors
-pkgver=25.10.0
-pkgrel=2
+pkgver=26.12.1
+pkgrel=1
 pkgdesc="A library for working with the color formats defined by HTML and CSS"
 url="https://github.com/ubernostrum/webcolors"
 license=('BSD-3-Clause')
@@ -11,7 +11,7 @@ depends=('python')
 makedepends=('git' 'python-build' 'python-installer' 'python-pdm-backend')
 checkdepends=('python-pytest')
 source=("git+https://github.com/ubernostrum/webcolors.git#tag=$pkgver")
-sha512sums=('b3cdd920278212b5c86d83b6f70c398bd773dc5c7fef8897514bf08c6ce389378bf52f6afc66e073111d4ee007574d8f10b1d30785b07ab505bfbb05a269b41d')
+sha512sums=('563e3f60b835fe9810c704cfa33cc2be734f83a5bec0ebfb0ce4cd6dc77d6d0fe245ab09cf555933c5aad2822ae8e589569a3895153d6f447c24ba88b65ee549')
 
 build() {
   cd webcolors

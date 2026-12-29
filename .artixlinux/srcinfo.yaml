@@ -1,10 +1,10 @@
 ---
-version: 25.10.0-2
+version: 26.12.1-1
 pkgbase:
   name: python-webcolors
   pkgdesc: A library for working with the color formats defined by HTML and CSS
-  pkgver: 25.10.0
-  pkgrel: 2
+  pkgver: 26.12.1
+  pkgrel: 1
   url: https://github.com/ubernostrum/webcolors
   arch:
     - any
@@ -20,9 +20,9 @@ pkgbase:
   depends:
     - python
   source:
-    - git+https://github.com/ubernostrum/webcolors.git#tag=25.10.0
+    - git+https://github.com/ubernostrum/webcolors.git#tag=26.12.1
   sha512sums:
-    - b3cdd920278212b5c86d83b6f70c398bd773dc5c7fef8897514bf08c6ce389378bf52f6afc66e073111d4ee007574d8f10b1d30785b07ab505bfbb05a269b41d
+    - 563e3f60b835fe9810c704cfa33cc2be734f83a5bec0ebfb0ce4cd6dc77d6d0fe245ab09cf555933c5aad2822ae8e589569a3895153d6f447c24ba88b65ee549
 pkgname:
   - name: python-webcolors
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
