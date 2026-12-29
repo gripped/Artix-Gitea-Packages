@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-socketio
-pkgver=5.17.0
+pkgver=5.20.0
 pkgrel=1
 pkgdesc='Python implementation of the Socket.IO realtime server'
 arch=('any')
@@ -37,9 +37,9 @@ source=(
   "$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz"
   "$pkgname-fix-type-error-freezing-tests.patch"
 )
-sha512sums=('059ccc8363c57bb60777fdd84c90c0380ed99fe2a6b513b669ea00f31d00ac9c3354ccec2a2df2b8bfaf46f917077d449b8ca5eb4e1ebb061f743ec184eda273'
+sha512sums=('7a34823e41d76898e68f4e2eba0da19ee2a84d1d440133fda06834b49a81ae437b55c7051b5e75df964707c7db8e0fb7319c88ba2c749ae100e0cd1ff9e7127e'
             'dbf2846cfc0193baefdc5a26c58f3378b13a0b18c2a87f0403841a97ed06d795c68c7fd6128429c7bb3edb6e53389a06dbf915028479933c849fcd7ffb8e6729')
-b2sums=('be1656fc9e1853656aa2dc7cbd18876b11df5465dfa2ba2ac7886351944d08f5a2afa4d388760c6a7684c2a53cff4fa36601217d985a02e7b26863b71e79aa93'
+b2sums=('b87325fbe403d3deab9d1775f14974c522d44ff93083373202b0ca85f09459232c6913639937bcddc5ea4985f87b76d2b95a05014398637513a79307eb756c93'
         '0dbcfe86665a986b422268fd9ffd03c72ba63cf97571078453d085a13b9793ee8552d99c81ed0cf77ea02b71e14252f607dfe7c819bb7b71a77fd258c242c156')
 
 prepare() {
