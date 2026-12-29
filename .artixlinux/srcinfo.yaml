@@ -1,10 +1,10 @@
 ---
-version: 3.11.1-3
+version: 3.12.0-1
 pkgbase:
   name: python-pytables
   pkgdesc: A Python package to manage extremely large amounts of data
-  pkgver: 3.11.1
-  pkgrel: 3
+  pkgver: 3.12.0
+  pkgrel: 1
   url: https://www.pytables.org
   arch:
     - x86_64
@@ -30,13 +30,13 @@ pkgbase:
     - python-packaging
     - python-py-cpuinfo
   source:
-    - git+https://github.com/PyTables/PyTables.git#tag=v3.11.1
+    - git+https://github.com/PyTables/PyTables.git#tag=v3.12.0
     - git+https://github.com/Blosc/c-blosc.git
     - git+https://github.com/Blosc/hdf5-blosc.git
   b2sums:
-    - 2197e4be34066e2803b588ec3fe1cb94b230dc4a4ac9e00eb7e0c4c6a4696653e8ad072b8196c8287784994cd74d8f04d0ea45b9c6b6bbe4b96d1cc170da2186
+    - e424c5924f6b55bcab0712529aeaca9bdf4be86ece5f587d083b8e14552915d79fbd8caf250a66db599a2974b4eab290e1555173076ee7e6efa594f82198a907
     - SKIP
     - SKIP
 pkgname:
   - name: python-pytables
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any

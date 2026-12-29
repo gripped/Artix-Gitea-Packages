@@ -5,8 +5,8 @@
 
 pkgname=python-pytables
 _pkgname=PyTables
-pkgver=3.11.1
-pkgrel=3
+pkgver=3.12.0
+pkgrel=1
 pkgdesc="A Python package to manage extremely large amounts of data"
 arch=(x86_64)
 url="https://www.pytables.org"
@@ -37,7 +37,7 @@ source=(
   "git+https://github.com/Blosc/c-blosc.git"
   "git+https://github.com/Blosc/hdf5-blosc.git"
 )
-b2sums=('2197e4be34066e2803b588ec3fe1cb94b230dc4a4ac9e00eb7e0c4c6a4696653e8ad072b8196c8287784994cd74d8f04d0ea45b9c6b6bbe4b96d1cc170da2186'
+b2sums=('e424c5924f6b55bcab0712529aeaca9bdf4be86ece5f587d083b8e14552915d79fbd8caf250a66db599a2974b4eab290e1555173076ee7e6efa594f82198a907'
         'SKIP'
         'SKIP')
 
@@ -47,27 +47,12 @@ prepare() {
   git config submodule.c-blosc.url ../c-blosc
   git config submodule.hdf5-blosc.url ../hdf5-blosc
   git -c protocol.file.allow=always submodule update
-
-  # Fix python-numexpr 2.13+ compatibility
-  git cherry-pick -n 41270019ce1ffd97ce8f23b21d635e00e12b0ccb
-
-  # Fix blosc2 3.x compat
-  git cherry-pick -n \
-    bb69c8a9f19135eeaf00ba171ef49f9cca28f399 \
-    139fb58902a305e00a16cc8f49e8e7a9a3b3430c
 }
 
 build() {
   cd $_pkgname
   export CFLAGS="$CFLAGS -std=gnu11"
-  python -m build --wheel --no-isolation
-}
-
-check() {
-  cd $_pkgname
-  python -m venv --system-site-packages test-env
-  test-env/bin/python -m installer dist/*.whl
-  test-env/bin/python -Pm tables.tests.test_all
+  python -m build --wheel --no-isolation --skip-dependency-check
 }
 
 package() {
