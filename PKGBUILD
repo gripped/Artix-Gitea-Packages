@@ -7,7 +7,7 @@
 
 pkgname=cinnamon
 pkgver=6.8.7
-pkgrel=1
+pkgrel=2
 pkgdesc='Desktop environment which provides advanced innovative features and a traditional user experience'
 arch=(x86_64)
 url='https://github.com/linuxmint/cinnamon'
@@ -26,7 +26,6 @@ depends=(
   cinnamon-translations
   cjs
   dconf
-  evolution-data-server
   gcr
   gdk-pixbuf2
   glib2
@@ -80,6 +79,8 @@ depends=(
 )
 optdepends=(
   'blueman: Bluetooth support'
+  'clockenstein: Default calendar event backend'
+  'evolution-data-server: Alternative calendar event backend'
   'gnome-keyring: Secrets service backend'
   'ibus: input method support'
   'switcheroo-control: GPU offloading'
@@ -100,9 +101,11 @@ source=(
   cinnamon-set-wheel.patch
   30_org.archlinux.cinnamon.gschema.override
 )
-b2sums=('e8ee4b8bdf05cac74eba3e7f77b162ad070e4a1576a5a6c83fc6cff861c2c3f021d631cdbc95529bb221ed6d37db90de797a89f8f1f72b156da8f2d5176b7616'
-        '3becf1f40068fc629109e6e7d464c3c484296afacc9ab6328b2ccbb3c9735bcbfa9550f9f73b430ede178ae668e37c660ce322b5b4d1873526de3d3d41185160'
-        'c071ce664c5189883c409d65b1d054ef4526c0283484e936b10500cec13efdaf3e3792459e648817e1c48e0505bc1154950ce3080cd9aafe0f5de8da5b16bafd')
+b2sums=(
+  e8ee4b8bdf05cac74eba3e7f77b162ad070e4a1576a5a6c83fc6cff861c2c3f021d631cdbc95529bb221ed6d37db90de797a89f8f1f72b156da8f2d5176b7616
+  3becf1f40068fc629109e6e7d464c3c484296afacc9ab6328b2ccbb3c9735bcbfa9550f9f73b430ede178ae668e37c660ce322b5b4d1873526de3d3d41185160
+  c15c1303528432607ba1e8381cff3be0a902464b501059258bcd97fc1fb0f96d4d57aa4abe012302d9be2e70b3fa792167d3ff7dc62d4f2f7d4d3faef7ac050e
+)
 
 prepare() {
   cd $pkgname
