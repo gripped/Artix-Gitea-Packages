@@ -1,9 +1,9 @@
 ---
-version: 10.6.0-1
+version: 12.0.0-1
 pkgbase:
   name: python-diff-cover
   pkgdesc: Automatically find diff lines that need test coverage
-  pkgver: 10.6.0
+  pkgver: 12.0.0
   pkgrel: 1
   url: https://github.com/Bachmann1234/diff_cover
   arch:
@@ -11,6 +11,7 @@ pkgbase:
   license:
     - Apache-2.0
   checkdepends:
+    - git
     - python-flake8
     - python-pycodestyle
     - python-pyflakes
@@ -32,9 +33,9 @@ pkgbase:
   optdepends:
     - 'python-tomli: for TOML support'
   source:
-    - python-diff-cover-10.6.0.tar.gz::https://github.com/Bachmann1234/diff_cover/archive/v10.6.0.tar.gz
+    - python-diff-cover-12.0.0.tar.gz::https://github.com/Bachmann1234/diff_cover/archive/v12.0.0.tar.gz
   b2sums:
-    - a0bd5e65a0b3806399c768c7125926b569277b6dd3b079a7367a78f73790a687ed4f7a3b2d293a309f82fba8d42a0b8ec740c96e0557008828ad507cd77d20a0
+    - fa0ed8b069ac8c1d3c1bdc6109773381d859314acb184dc2653bd6812f0bb7da7728dfa4b42273ab487536d6978be7f2ec61dd9b484324df49d3a1f15337a351
 pkgname:
   - name: python-diff-cover
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

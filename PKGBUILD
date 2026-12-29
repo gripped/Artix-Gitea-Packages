@@ -3,7 +3,7 @@
 
 pkgname=python-diff-cover
 _pkgname=diff_cover
-pkgver=10.6.0
+pkgver=12.0.0
 pkgrel=1
 pkgdesc="Automatically find diff lines that need test coverage"
 arch=(any)
@@ -23,6 +23,7 @@ makedepends=(
   python-wheel
 )
 checkdepends=(
+  git
   python-flake8
   python-pycodestyle
   python-pyflakes
@@ -33,7 +34,7 @@ checkdepends=(
 )
 optdepends=('python-tomli: for TOML support')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-b2sums=('a0bd5e65a0b3806399c768c7125926b569277b6dd3b079a7367a78f73790a687ed4f7a3b2d293a309f82fba8d42a0b8ec740c96e0557008828ad507cd77d20a0')
+b2sums=('fa0ed8b069ac8c1d3c1bdc6109773381d859314acb184dc2653bd6812f0bb7da7728dfa4b42273ab487536d6978be7f2ec61dd9b484324df49d3a1f15337a351')
 
 build() {
   cd $_pkgname-$pkgver
