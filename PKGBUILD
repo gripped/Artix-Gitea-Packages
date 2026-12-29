@@ -2,7 +2,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-pytest-mock
-pkgver=3.16.0
+pkgver=3.17.0
 pkgrel=1
 pkgdesc="Thin-wrapper around the mock package for easier use with py.test"
 arch=('any')
@@ -22,13 +22,7 @@ makedepends=(
 )
 checkdepends=('python-pytest-asyncio')
 source=("git+$url.git#tag=v$pkgver")
-b2sums=('6bbf3b9e3a9b08646ebee6f6c8e7727797b472935c2dbed5fb892fbeea380e8d7150745e891de2d297bd4cc7c0a2f00acc8037da39efc5a9f1343613bf5e6f69')
-
-prepare() {
-  cd ${pkgname#python-}
-  # Adapt tests to pytest 9.1
-  git cherry-pick -n 1d42981a1577207db5919852f30ef08c97208496
-}
+b2sums=('caa440a680350f1d56b158dbc0620a1a070d19a3ecfe5ee24199b83ec83f020e54de681fcef26b252165f7039498ce5f93cd59c6f55db33d86287898d51b9f92')
 
 build() {
   cd ${pkgname#python-}
