@@ -2,7 +2,7 @@
 # Contributor: Guillaume Horel <guillaume.horel@gmail.com>
 
 pkgname=python-fastparquet
-pkgver=2026.9.0
+pkgver=2026.11.0
 pkgrel=1
 pkgdesc="A Python implementation of the Parquet columnar file format"
 arch=(x86_64)
@@ -28,7 +28,7 @@ makedepends=(
 )
 checkdepends=(python-pytest)
 source=("$url/archive/$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('34eb6bb7fc9d7ea94640a9845d8f59b1d09567261e3895e130e9d30e828e00d53498d0bf8fe520431fb18c5acc87f4cc864cd888e7822cdb7acff513967457fc')
+b2sums=('878465caf2032919cf654431f4fe5b8be489f2efd2a87f299a80fe3f71c86b0a81d1ecf9cf74663f7ff5d1e43f835710b2bb64a0763a8dc6a09d5192c1a89fb8')
 
 build() {
   cd ${pkgname#python-}-$pkgver
