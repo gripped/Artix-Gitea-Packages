@@ -1,17 +1,17 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-railroad-diagrams
-pkgver=4.0.0
+pkgver=4.0.2
 pkgrel=1
 pkgdesc="Generate SVG railroad syntax diagrams, like on JSON.org."
 url="https://github.com/tabatkins/railroad-diagrams"
 license=('MIT')
 arch=('any')
 depends=('python' 'python-kdl-py')
-makedepends=('git' 'python-build' 'python-installer' 'python-wheel' 'python-setuptools')
+makedepends=('git' 'python-build' 'python-installer' 'python-wheel' 'python-uv-build')
 checkdepends=('python-pytest')
 source=("git+https://github.com/tabatkins/railroad-diagrams.git#tag=v$pkgver")
-sha512sums=('d3a5410faf172aee10629918a904d83e6b4e9a633a4134e37baedd5851e90ca37891cb12e721e406d5d6551202c04d17d5a3876850fae56a88f740147c3bbdb8')
+sha512sums=('9418b142443c06c1dc595693d4e3ea9720c29e38913d24917090a0de3cd2cb98e2b5a9fa2ca5877222f96b90422bc56f58630bcae819592dd103e1fd8094f761')
 
 build() {
   cd railroad-diagrams
