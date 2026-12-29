@@ -5,8 +5,8 @@
 # Contributor: karnath <karnathtorjian@gmail.com>
 
 pkgname=zathura-pdf-poppler
-pkgver=2026.07.18
-pkgrel=3
+pkgver=2026.12.22
+pkgrel=1
 pkgdesc="Adds pdf support to zathura by using the poppler engine"
 url="https://pwmt.org/projects/zathura-pdf-poppler/"
 arch=('x86_64')
@@ -14,7 +14,7 @@ license=('Zlib')
 depends=('poppler-glib' 'zathura')
 makedepends=('meson' 'ninja' 'appstream' 'desktop-file-utils')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/pwmt/${pkgname}/archive/refs/tags/${pkgver}.tar.gz")
-sha512sums=('6a1ca54a3041f1bcc591cd26c496d6e8868bd0f25336d78268724e4b65fa1fb4839660aca6fb93e5b8a0367da656185868186d1f7d033a3cd90075f197409c2e')
+sha512sums=('75f68248eb6e4cc76cb825039d19802586590f4b5f1b7483975ef0cfdea4082f19b80fb56ca85c819cb6d4d0978e7e9eaea7d4c929880a46dd6564db6d314484')
 
 build() {
         cd "${pkgname}-${pkgver}"
