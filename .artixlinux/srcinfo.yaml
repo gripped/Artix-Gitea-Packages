@@ -1,9 +1,9 @@
 ---
-version: 1.12.4-1
+version: 1.12.5-1
 pkgbase:
   name: python-ytmusicapi
   pkgdesc: Unofficial API for YouTube Music
-  pkgver: 1.12.4
+  pkgver: 1.12.5
   pkgrel: 1
   url: https://github.com/sigma67/ytmusicapi
   arch:
@@ -17,14 +17,15 @@ pkgbase:
     - python-setuptools-scm
     - python-sphinx
     - python-sphinx-autodoc-typehints
+    - python-typing_extensions
     - python-wheel
   depends:
     - python
     - python-requests
   source:
-    - git+https://github.com/sigma67/ytmusicapi#tag=1.12.4
+    - git+https://github.com/sigma67/ytmusicapi#tag=1.12.5
   sha256sums:
-    - 1000d9e0939c791b5e1ccde13a87b0e4a68289ed35f23804911dcac383b6835b
+    - 8f9b9275cda1865671a181c39b5229b3d1fe083c1a0005b139c1e202bd7eb330
 pkgname:
   - name: python-ytmusicapi
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
