@@ -3,7 +3,7 @@
 # Contributor: Daniel M. Capella <polyzen@archlinux.org>
 
 pkgname=python-sphinx-autodoc-typehints
-pkgver=3.17.12
+pkgver=3.17.13
 pkgrel=1
 pkgdesc='Type hints support for the Sphinx autodoc extension'
 arch=(any)
@@ -33,8 +33,8 @@ checkdepends=(
   python-sphinx-design
 )
 source=("$pkgname::git+$url.git#tag=$pkgver")
-sha512sums=('bf7473223cf0a733b8f0af6aa5f542260eb51e52a7ce8e334d1fd34075df331272ce85181f56d03ba4deae4211f71b66863ce16f95742df8b5ebe71997da9a92')
-b2sums=('b5637320703a3a681533148c70da1ddea38215889d2fad43d0abb060fbd2d8767a949ebb65a4814ea633179fc3b123df1f771130f426a841d338db338ba21f63')
+sha512sums=('078435f23ee2660a61a1643414b5ad263e449a1ea63352feab885a4ee225d6018137f56d79b271316036a7e195995f6e399cec0b18559bf448d4820bc819c389')
+b2sums=('775f67043a73671aec423891b87ce3c59c2f6b27f102cb24fe38bcffcd3f4c28ee327dfd666c8ab030ce0d10a787641f96935eb73ae9094e75d7410ec2912fc9')
 
 build() {
   cd "$pkgname"
