@@ -1,9 +1,9 @@
 ---
-version: 2.5.5-1
+version: 2.6.0-1
 pkgbase:
   name: python-numpy
   pkgdesc: Scientific tools for Python
-  pkgver: 2.5.5
+  pkgver: 2.6.0
   pkgrel: 1
   url: https://www.numpy.org/
   arch:
@@ -28,7 +28,7 @@ pkgbase:
   optdepends:
     - 'blas-openblas: faster linear algebra'
   source:
-    - git+https://github.com/numpy/numpy#tag=v2.5.5
+    - git+https://github.com/numpy/numpy#tag=v2.6.0
     - numpy-meson::git+https://github.com/numpy/meson.git
     - numpy-highway::git+https://github.com/google/highway.git
     - numpy-x86-simd-sort::git+https://github.com/intel/x86-simd-sort
@@ -36,7 +36,7 @@ pkgbase:
     - numpy-svml::git+https://github.com/numpy/SVML.git
     - numpy-pythoncapi-compat::git+https://github.com/python/pythoncapi-compat
   sha512sums:
-    - 7cd15ae161b99f0d2a940c561e6ed34d12d6164156fde29197e4e19d79609adb0f6e20f08fbc0869b0e5d3b2455ba1d80b420554980c3c06bf68a3d136f43854
+    - 3ccd2442730bb5435cc8cb62304e8e15c2ec5bae79a5985195f2e1236396845bdaf2d007fc0b2b6a6904d7f3b4ea28318687b05a472cd1142d1a2e4f7c673ed9
     - SKIP
     - SKIP
     - SKIP
@@ -45,4 +45,4 @@ pkgbase:
     - SKIP
 pkgname:
   - name: python-numpy
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

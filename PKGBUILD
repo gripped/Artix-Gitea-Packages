@@ -4,7 +4,7 @@
 # Contributor: Angel 'angvp' Velasquez <angvp[at]archlinux.com.ve>
 
 pkgname=python-numpy
-pkgver=2.5.5
+pkgver=2.6.0
 pkgrel=1
 pkgdesc="Scientific tools for Python"
 arch=('x86_64')
@@ -21,7 +21,7 @@ source=(git+https://github.com/numpy/numpy#tag=v$pkgver
         numpy-pocketfft::git+https://github.com/mreineck/pocketfft
         numpy-svml::git+https://github.com/numpy/SVML.git
         numpy-pythoncapi-compat::git+https://github.com/python/pythoncapi-compat)
-sha512sums=('7cd15ae161b99f0d2a940c561e6ed34d12d6164156fde29197e4e19d79609adb0f6e20f08fbc0869b0e5d3b2455ba1d80b420554980c3c06bf68a3d136f43854'
+sha512sums=('3ccd2442730bb5435cc8cb62304e8e15c2ec5bae79a5985195f2e1236396845bdaf2d007fc0b2b6a6904d7f3b4ea28318687b05a472cd1142d1a2e4f7c673ed9'
             'SKIP'
             'SKIP'
             'SKIP'
