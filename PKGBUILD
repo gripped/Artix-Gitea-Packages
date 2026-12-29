@@ -18,12 +18,10 @@ validpgpkeys=('5CDD574C22FF4D2480ACABDF5254B96BC608B511')
 source=("git+https://github.com/trusteddomainproject/OpenDKIM.git#commit=${_commit}"
         opendkim.sysusers
         opendkim.tmpfiles
-        opendkim.service
         openssl_1.1.0_compat.patch)
 sha256sums=('54d935a83291454e534ddd859ec9e249b124f2d3410bca8f31b99608c36da28c'
             '9cf80fce628104be279f82c120119284e5ab295d5ce64ced5b9d98271d2c752e'
             'ab66c9fdcb8913f2a550289dd44d56d17b960cf5275839ffd03cba70a27ab6ed'
-            'a9beeedc6fb543d92a9dd50c99c018dccdc2b7123675d37d7a4123a93d211487'
             '5095a7516493af08396060852851231c9b1cba5ee00493f810f0dfc9a69f8dfe')
 
 prepare() {
