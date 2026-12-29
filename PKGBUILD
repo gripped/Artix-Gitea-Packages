@@ -2,7 +2,7 @@
 # Contributor: Blair Bonnett <blair.bonnett@gmail.com>
 
 pkgname=python-scikit-build-core
-pkgver=1.1.1
+pkgver=1.2.1
 pkgrel=1
 pkgdesc='Next generation Python CMake adaptor and Python API for plugins'
 arch=(any)
@@ -35,7 +35,7 @@ checkdepends=(
   python-virtualenv
 )
 source=("$url/archive/v$pkgver/${pkgname#python-}-$pkgver.tar.gz")
-b2sums=('4e4a054a97c58015ac0491157325cda92dbd0ab299b23af8a10443be0f78b26eead6cf1b63cd74e76c7e9e58d779a9188ad8480a6a5b11c86d7b1399f6c690d4')
+b2sums=('f1dd7335d5bc98b58018cac139086711126616acb6ec6decbb49f8f36b41e9ec80bef7a5143c4f6a8aec8ecd9c90d5772b7f2ace0b637dbff5d890a64fab98ae')
 
 build() {
   cd ${pkgname#python-}-$pkgver
