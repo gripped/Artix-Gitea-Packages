@@ -3,7 +3,7 @@
 # Contributor: Julien Nicoulaud <julien DOT nicoulaud AT gmail DOT com>
 
 pkgname=python-cachelib
-pkgver=0.17.0
+pkgver=0.17.1
 pkgrel=1
 pkgdesc="A collection of cache libraries in the same API interface. Extracted from werkzeug"
 arch=(any)
@@ -32,7 +32,7 @@ optdepends=(
   'python-redis: for Redis backend'
 )
 source=("$url/archive/$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('d0ced891e0779215ed58e40b9d2da1c88287973c31cc00aa1a13ad7ce438a7bbe5d3092afdb033032307599db64ad4992b1ba5d0014685a660c20a104c4128f8')
+b2sums=('54318aa56923b46a256fe98a0a3dd12c1e0b8426f8050551d5e268f43684011e66d9bd89ea776c0011ade5076cad7d6e59971d8ce709b9854e01006268d81d7f')
 
 build() {
   cd ${pkgname#python-}-$pkgver
@@ -43,9 +43,11 @@ check() {
   cd ${pkgname#python-}-$pkgver
   python -m venv --system-site-packages test-env
   test-env/bin/python -m installer dist/*.whl
-  # The Python valkey client is not packaged in the repositories.
+  # The Python valkey and Google Cloud Storage clients are not packaged in the
+  # repositories; the GCS tests also require a fake-gcs-server emulator.
   test-env/bin/python -m pytest \
     --deselect tests/test_dynamodb_cache.py \
+    --deselect tests/test_googlecloudstorage_cache.py \
     --deselect tests/test_mongodb_cache.py \
     --deselect tests/test_valkey_cache.py
 }
