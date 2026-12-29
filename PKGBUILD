@@ -1,7 +1,7 @@
 # Maintainer: David Runge <dvzrv@archlinux.org>
 
 pkgname=python-ulid
-pkgver=4.1.0
+pkgver=4.2.0
 pkgrel=1
 pkgdesc="ULID implementation for Python"
 arch=(any)
@@ -20,11 +20,16 @@ checkdepends=(
   python-freezegun
   python-pydantic
   python-pytest
+  python-sqlalchemy
+  python-sqlmodel
 )
-optdepends=('python-pydantic: for pydantic integration')
+optdepends=(
+  'python-pydantic: for pydantic integration'
+  'python-sqlalchemy: for sqlalchemy integration'
+)
 source=($pkgname-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz)
-sha512sums=('202b2fd63134e27c424f50ffcbf5af97f213d4f4fbd8f8b7c01176d964ae6660646f632eb37d9b200499bf8f51f2611b85ee4909a5bea78c42bf1b12389f8bc0')
-b2sums=('2fde5c72e7e3658a091a2349308eaf5f74fd6d9e68387cc246111abd76bc03c5b0aecf3124aa2cbf2a195b9560ba54dfb1108802be8da06197af1894459e7e68')
+sha512sums=('c7046c88a73b59e99d31ea1d4f2a9086c767fd446af54c743a5c489c79acc03b03e1f3ebe891bf454e7906c2ff0ac9ffa9cf58a8edeb8614dd8965f2dd4d6faf')
+b2sums=('2f1bbea98e16918e0d981fbe49ed92d6df28ab86f516e9501b0e9405bfafcca608c2c313d822115db93d71e8131e07aa50560a2602881d64b603bbe69fcf2d5e')
 
 build() {
   cd $pkgname-$pkgver
