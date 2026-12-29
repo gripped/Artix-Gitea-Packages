@@ -1,9 +1,9 @@
 ---
-version: 1.9.14-1
+version: 1.9.16-1
 pkgbase:
   name: python-python-discovery
   pkgdesc: Python interpreter discovery
-  pkgver: 1.9.14
+  pkgver: 1.9.16
   pkgrel: 1
   url: https://python-discovery.readthedocs.io
   arch:
@@ -27,13 +27,13 @@ pkgbase:
     - python
     - python-filelock
   source:
-    - python-python-discovery::git+https://github.com/tox-dev/python-discovery#tag=1.9.14
+    - python-python-discovery::git+https://github.com/tox-dev/python-discovery#tag=1.9.16
     - no-vermin.patch
   sha512sums:
-    - 4c985aee05169944650051a035ca18f6998947cda8a1a59fac464ac5ca797b64a44bcf709853f636b880710251569f9ec2e9b8f7fb94a65a2f39b657cdbc687b
+    - b40b881722fd37517a5ae26fd07eed8f6af4cc325c7ede8e43267582fad56e7acb2c367a092498fb902608f5ddbadd427d9f73d8423e2af1ed86cc3cba90d889
     - 068c7ae0cd754733fbfa2dc79c418bd53e8260e029e59d399ad5751466efa091aee81c74bb6802fc39574f49c65002bd9dca8b30f825e23fb47479043d386152
   b2sums:
-    - e7d1dbd24e5db048a5b0a0b8658a0160b644c7816a463b9002bbdccb5eb969346575919659e1a90c32ae5b0ac15835fe26a2013f2406e67411feb51ea3d4e98e
+    - 54f781329ea8fabbb41055aa1c064852c78760c0796e10244bcd69c1da79cd2f9d4e73d976ff7d245164ab7fe487a6e5332af0542fc992443a95dfc5612710f0
     - 629feb031a435c2e80047ba3c42cdec099f2b446810d4bab99867a0b017828730b78bdc4341eb70407cbbf30aaa7d1cabb6dbbbb399b9488827c7b1904ae2573
 pkgname:
   - name: python-python-discovery
