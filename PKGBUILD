@@ -6,8 +6,8 @@
 # Contributor: Morten Linderud <morten@linderud.pw>
 
 pkgname=python-pytest-testinfra
-pkgver=10.2.2
-pkgrel=2
+pkgver=11.0.0
+pkgrel=1
 pkgdesc='Testinfra test your infrastructures'
 arch=(any)
 url='https://github.com/pytest-dev/pytest-testinfra'
@@ -43,8 +43,8 @@ optdepends=(
   'salt: for tests using saltstack'
 )
 source=("$pkgname::git+$url#tag=$pkgver")
-sha512sums=('5b61f4b8322aed2303cab4aa327b5f9f5c63786de5f3a31b00ab9203cda477b8245d4f81a9e5b8555a4092e2aa357c2c854e6be7fff61e99e8ab47fa0bbe6244')
-b2sums=('0f4d8fb9164d02315f0cf3477d5d0c9d72e7475292a05b0aab4bfdef89034c1c948f9e158d63f6693bec301d5a8e528eba10794ccd0acdeb442bef817a027a70')
+sha512sums=('f7b6c882a5c4dccd8e13f1224d5f3cad3c78d40330a9cd86dfc09b0dd30bfcc91f1aeeaa8081f4af604f954a8d58fa454b83b5f633da96a8261bed434087e133')
+b2sums=('984d736c0806a02ffe9573cc3eb12ba9bb6f51f68a1ca08515abd875ee75e26bde6539ae1610685ce84c213348ed08e5362a4b2b7d6d41adbf1c632001844275')
 
 build() {
   cd "$pkgname"
