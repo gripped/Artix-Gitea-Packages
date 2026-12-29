@@ -26,9 +26,9 @@ repos:
     packages: []
     debug: []
   world-gremlins:
-    version: 1.10.1-1
+    version: 1.11.0-1
     packages:
-      - python-jsonpath-ng-1.10.1-1-any.pkg.tar.zst
+      - python-jsonpath-ng-1.11.0-1-any.pkg.tar.zst
     debug: []
   world:
     version: 1.8.0-1

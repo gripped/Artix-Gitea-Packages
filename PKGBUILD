@@ -3,7 +3,7 @@
 # Contributor: Paul Irofti <paul@irofti.net>
 
 pkgname=python-jsonpath-ng
-pkgver=1.10.1
+pkgver=1.11.0
 pkgrel=1
 pkgdesc="JSONPath for Python that aims to be standard compliant"
 arch=('any')
@@ -22,7 +22,7 @@ checkdepends=(
   'python-pytest'
 )
 source=("git+$url.git#tag=v$pkgver")
-b2sums=('07a9409ef400166c5e5bd38716047d8694424d890a93fa1959565cd13da602780b8ef86196327ab55ed2ea436a101974a95bc33cee37f0bc4fecab68235d1eb6')
+b2sums=('df785ef7a773b35fe03e00d239aa8c314cdb5cb54632f1e5839e44e0531056df3095a1b9958c2ff53e9603be748bf0758c12709e0a53711882f2336effb3822e')
 
 build() {
   cd "${pkgname#python-}"
