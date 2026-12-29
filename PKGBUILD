@@ -1,9 +1,8 @@
-# Maintainer: Cory Sanin <corysanin@artixlinux.org>
-# Contributor: Jan Alexander Steffens (heftig) <heftig@archlinux.org>
+# Maintainer: Jan Alexander Steffens (heftig) <heftig@archlinux.org>
 # Contributor: Jan de Groot <jgc@archlinux.org>
 
 pkgname=fontconfig
-pkgver=2.18.4
+pkgver=2.19.0
 pkgrel=1
 epoch=2
 pkgdesc="Library for configuring and customizing font access"
@@ -35,7 +34,7 @@ source=(
   40-fontconfig-config.script
   fontconfig.hook
 )
-b2sums=('64649736bf97d4bf936bf685d5cb4232117ab5945a85105fc5aec4df53426dcda8527b2b1b971691eb5d80644b9afb3765759dfc315cb382b3c133b1d9745346'
+b2sums=('f0ab2996dc264f76d6b9a930d71d9283e5dbaacdae83cfc6b6c6f395d5875520edfabfb85d167c729e9dcc1725d6c512ec041b6c949a4e5d501da058ff3592f5'
         'b06b3f2b8c0c38139a9247c26a641e6dc01d50b530478dd14133175a603f60b0af901af16c9fcf1ce73d23786ea14bfdbacd39f1dcfd88f6382965ad22be1411'
         '7fb63e76ab126bc0a7decfd74c53429ad1ce6d13de2f14037259616d8d4150b8fa4601c7f02b75918ccd5995d424816dc9d01a5fe7e39dc3dd1fcc83dfdb0fe8'
         'dfbf47c069c88da7687511356cef5bb94b7190e558a6f08390d6976fa7065ba7137ccb0a5ca1defdef655091afe74eb8a3d33fb9f3e0633409aa79f753ad276d')
@@ -46,9 +45,6 @@ validpgpkeys=(
 
 prepare() {
   cd fontconfig
-
-  # https://gitlab.freedesktop.org/fontconfig/fontconfig/-/merge_requests/565
-  git cherry-pick -n e3d7208f456a67367ff6c675e28fd826284353cf
 }
 
 build() {
@@ -58,6 +54,7 @@ build() {
     -D doc-html=enabled
     -D doc-pdf=disabled
     -D doc-txt=disabled
+    -D tests-external-fonts=disabled
   )
 
   artix-meson fontconfig build "${meson_options[@]}"
