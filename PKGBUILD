@@ -2,7 +2,7 @@
 
 pkgname=python-elastic-transport
 _pkgname=elastic-transport-python
-pkgver=9.4.2
+pkgver=9.4.3
 pkgrel=1
 pkgdesc="Transport classes and utilities shared among Python Elastic client libraries"
 arch=(any)
@@ -36,17 +36,8 @@ checkdepends=(
 )
 source=(
   "$url/archive/v$pkgver/$pkgname-$pkgver.tar.gz"
-  "$pkgname-update-debug-logging-tests.patch::$url/commit/3e100bf9dca8724a38c65f3953dcf0d103cacfde.patch"
 )
-b2sums=('fde26b2d8f2adff6156ada512f4a36a09cc99fb3c85d4a72b7002e3f08e73d015df29e67db97adbc304576cf499f758987a0320a250f14c184d4bb958286a80d'
-        '87cb5104d1bfc54c7769ed9a8400ce1f560ad3f900ea76d5fe18270cfbe1c79965bbedad4c8909054086f3882a3be62de67b87c4ddd8acecc912c7f27030bfe4')
-
-prepare() {
-  cd $_pkgname-$pkgver
-  # httpbin 0.10.3 switched from the JSONIFY_PRETTYPRINT_REGULAR setting to
-  # app.json.compact, so its JSON responses are now indented.
-  patch -Np1 < ../$pkgname-update-debug-logging-tests.patch
-}
+b2sums=('f92147f52ce65920fb70eeaf7fea1429582d7d38bb8cea3f04bd4155ad10b3056b83666aff8a6551e3d1bd1b0a21fa0a63eb693149ac6621e9c730a961c1a19a')
 
 build() {
   cd $_pkgname-$pkgver
