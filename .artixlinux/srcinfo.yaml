@@ -1,9 +1,9 @@
 ---
-version: 0.12.4-1
+version: 0.13.0-1
 pkgbase:
   name: python-pyspnego
   pkgdesc: SPNEGO Authentication library
-  pkgver: 0.12.4
+  pkgver: 0.13.0
   pkgrel: 1
   url: https://github.com/jborean93/pyspnego
   arch:
@@ -29,9 +29,9 @@ pkgbase:
     - 'python-krb5: Kerberos support'
     - 'python-ruamel-yaml: YAML configuration'
   source:
-    - https://github.com/jborean93/pyspnego/archive/v0.12.4/python-pyspnego-0.12.4.tar.gz
+    - https://github.com/jborean93/pyspnego/archive/v0.13.0/python-pyspnego-0.13.0.tar.gz
   sha256sums:
-    - 43145dd35024f9011c995b31b81800ab1acb7e4d6adb33d71b4fb921b4885de7
+    - e813f58dcd860e49b5460f6967cf15145c41ba347acd73b6e14f1769c81c035d
 pkgname:
   - name: python-pyspnego
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

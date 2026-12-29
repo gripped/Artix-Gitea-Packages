@@ -2,7 +2,7 @@
 
 _pkg=pyspnego
 pkgname=python-${_pkg}
-pkgver=0.12.4
+pkgver=0.13.0
 pkgrel=1
 pkgdesc="SPNEGO Authentication library"
 arch=(any)
@@ -17,7 +17,7 @@ optdepends=('python-gssapi: Kerberos support'
 # No tests in pypi tarball
 #source=(https://files.pythonhosted.org/packages/source/${_pkg::1}/${_pkg}/${_pkg}-${pkgver}.tar.gz)
 source=(${url}/archive/v${pkgver}/${pkgname}-${pkgver}.tar.gz)
-sha256sums=('43145dd35024f9011c995b31b81800ab1acb7e4d6adb33d71b4fb921b4885de7')
+sha256sums=('e813f58dcd860e49b5460f6967cf15145c41ba347acd73b6e14f1769c81c035d')
 
 build() {
   cd ${_pkg}-${pkgver}
