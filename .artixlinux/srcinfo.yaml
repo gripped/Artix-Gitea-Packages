@@ -1,10 +1,10 @@
 ---
-version: 1.8.6-1
+version: 1.8.6-2
 pkgbase:
   name: python-libcst
   pkgdesc: A concrete syntax tree parser and serializer library for Python that preserves many aspects of Python's abstract syntax tree
   pkgver: 1.8.6
-  pkgrel: 1
+  pkgrel: 2
   url: https://github.com/Instagram/LibCST
   arch:
     - x86_64
@@ -18,7 +18,7 @@ pkgbase:
     - python-wheel
   depends:
     - glibc
-    - gcc-libs
+    - libgcc
     - python
     - python-pyyaml
   source:
@@ -27,4 +27,4 @@ pkgbase:
     - deea98a577125aa4f17c563d3be911b27f7ef5a978807e52b79ffa873deaaa02ea12b7916c45c64bab66540e3d2718c4cabf46bab3cb5c121600b3012c028791
 pkgname:
   - name: python-libcst
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any

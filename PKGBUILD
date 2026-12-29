@@ -3,12 +3,17 @@
 _pkgname=LibCST
 pkgname=python-libcst
 pkgver=1.8.6
-pkgrel=1
+pkgrel=2
 pkgdesc="A concrete syntax tree parser and serializer library for Python that preserves many aspects of Python's abstract syntax tree"
 arch=('x86_64')
 url='https://github.com/Instagram/LibCST'
 license=('MIT')
-depends=('glibc' 'gcc-libs' 'python' 'python-pyyaml')
+depends=(
+  'glibc'
+  'libgcc'
+  'python'
+  'python-pyyaml'
+)
 makedepends=('python-build' 'python-installer'
              'python-setuptools-rust' 'python-setuptools-scm' 'python-wheel')
 #checkdepends=('python-hypothesis' 'python-hypothesmith')
@@ -50,4 +55,3 @@ package() {
 }
 
 # vim:set ts=2 sw=2 et:
- 
