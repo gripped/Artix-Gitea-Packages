@@ -6,17 +6,18 @@
 # Contributor: Jeremy Sands <cto@jeremysands.com>
 
 pkgname=python-parsedatetime
-pkgver=2.6.1
+pkgver=2.8
 pkgrel=1
 pkgdesc="Parse human-readable date/time strings."
 arch=('any')
 license=('Apache-2.0')
 url='https://github.com/bear/parsedatetime'
 depends=('python')
+optdepends=('python-pyicu: ICU locale support')
 makedepends=('git' 'python-setuptools' 'python-build' 'python-installer' 'python-wheel')
 checkdepends=('python-pytest')
 source=("git+https://github.com/bear/parsedatetime.git#tag=v$pkgver")
-sha512sums=('ca9621aabd3a77159224e9e111daafd2d502303fe037d015733d9fdfa4e230fe3730d877e1da9a1da31df16b9e65e7b93ff80cd49a21abb6396b6066f0f736c9')
+sha512sums=('0c6cac293ac0bdb0376ade7e2966b64c79e70bc0c91c6b9d3708d2cb0e30790cd4e0c600d4d3506d80bb10a1690bda90d5d092f205585d6ac28e144ab0018779')
 
 build() {
   cd parsedatetime
