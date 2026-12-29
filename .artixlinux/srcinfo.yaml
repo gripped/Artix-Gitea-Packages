@@ -1,9 +1,9 @@
 ---
-version: 2026.11.1-1
+version: 2026.12.2-1
 pkgbase:
   name: python-rpds-py
   pkgdesc: Python bindings to the Rust rpds crate for persistent data structures
-  pkgver: 2026.11.1
+  pkgver: 2026.12.2
   pkgrel: 1
   url: https://github.com/crate-py/rpds
   arch:
@@ -20,11 +20,11 @@ pkgbase:
     - libgcc
     - python
   source:
-    - python-rpds-py::git+https://github.com/crate-py/rpds#tag=v2026.11.1
+    - python-rpds-py::git+https://github.com/crate-py/rpds#tag=v2026.12.2
   sha512sums:
-    - b92647fa74095656c8a37b84c107188850454c117437c8cf7a6b44fc5bb9989b468b52aba5b8c3ed4f6be61cf18bf2639a168bb5f9488c28906a1038cc653b86
+    - f9d46e9f66d1caaee36c1796f77178a0296acab35521bbc24678ce0d2fb8f1f4e9b77ce7deed16ebea86a71bbe84da1d845b388abd1ceced282f58999fc6df85
   b2sums:
-    - 9aa1466611a8a010813e0c1b2753f8d83c32d64ae7a966c488f0af0c8ac6f828b3b096d6eb0790a953edf73b775cf86d2f8b55f456da5bd822d5f043efc27385
+    - 9789c811f59a53804ebad25903dea2ba9d76216d620b09ade96edfde224ee165553d09d49fbc64c40dd090887cb5691ebb2ac51cda4f9295a5eda6cb23f575f1
 pkgname:
   - name: python-rpds-py
 # generated with artixpkg 0.40.1-1-any
