@@ -1,7 +1,7 @@
 # Maintainer: Felix Yan <felixonmars@archlinux.org>
 
 pkgname=python-zeep
-pkgver=5.0.0
+pkgver=5.0.1
 pkgrel=1
 pkgdesc="A fast and modern Python SOAP client"
 arch=('any')
@@ -17,7 +17,7 @@ optdepends=('python-httpx: async transport support'
             'python-packaging: async transport support'
             'python-xmlsec: WS-Security signature support')
 source=("git+https://github.com/mvantellingen/python-zeep.git#tag=$pkgver")
-sha512sums=('a7c3128e58e90986f8ae0e18d9b1ffd9f672008da2d8e32017c531ed8400dbdd3fe524e5ecfdca8e4c8d2c55403b6aab561f09ccd9c4c8c07735ae66442d6701')
+sha512sums=('8c7cb248b0cc9358843f1b6bf63170304f76c2731ff540cbc6b8b2cd1277522693de4a08d161c42a8360c22dc4988f031fa9d0fe3261eabaadb74bc94717506e')
 
 build() {
   cd python-zeep
