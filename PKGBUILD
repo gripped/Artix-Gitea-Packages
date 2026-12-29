@@ -4,8 +4,8 @@
 # Contributor: Daniel Müllner <muellner@math.stanford.edu>
 
 pkgname=autoconf-archive
-pkgver=2024.10.16
-pkgrel=4
+pkgver=2026.11.11
+pkgrel=1
 epoch=1
 pkgdesc="A collection of freely re-usable Autoconf macros"
 arch=('any')
@@ -14,17 +14,10 @@ license=('GPL-3.0-or-later WITH Autoconf-exception-3.0')
 depends=('autoconf')
 optdepends=('automake: macros for use with it')
 source=("https://ftpmirror.gnu.org/${pkgname}/${pkgname}-${pkgver}.tar.xz"{,.sig}
-        "0001_fix_AX_CXX_COMPILE_STDCXX.patch::https://cgit.git.savannah.gnu.org/cgit/autoconf-archive.git/patch/?id=241f7ae5f857b0c9bab7866b79b4e47587126b96")
-sha256sums=('7bcd5d001916f3a50ed7436f4f700e3d2b1bade3ed803219c592d62502a57363'
-            'SKIP'
-            '4bcc7a56332cd4f4f25fc9b1a67e8a3500e3bb6ea4d88ce1cc0fce31d4e7ea7f')
+)
+sha256sums=('2c18f15e2b3bb79e09622b27391df07d8608ce9f07fbfc7c1143fa683891ab26'
+            'SKIP')
 validpgpkeys=('1A4F63A13A4649B632F65EE141BC28FE99089D72') # Peter Simons <simons@cryp.to>
-
-prepare() {
-  cd ${pkgname}-${pkgver}
-  # Generated detection logic is broken for AX_CXX_COMPILE_STDCXX for serial 21-23
-  patch -Np1 -i ../0001_fix_AX_CXX_COMPILE_STDCXX.patch
-}
 
 build() {
   cd ${pkgname}-${pkgver}
