@@ -1,9 +1,9 @@
 ---
-version: 4.4.5-1
+version: 4.5.0-1
 pkgbase:
   name: python-cmd2
   pkgdesc: A tool for building interactive command line apps
-  pkgver: 4.4.5
+  pkgver: 4.5.0
   pkgrel: 1
   url: https://github.com/python-cmd2/cmd2
   arch:
@@ -28,9 +28,9 @@ pkgbase:
     - python-rich
     - python-rich-argparse
   source:
-    - git+https://github.com/python-cmd2/cmd2.git#tag=4.4.5
+    - git+https://github.com/python-cmd2/cmd2.git#tag=4.5.0
   sha512sums:
-    - 93f305fce8a44823aa1ab0b817370b3b61859231f7627ebde8ab39cef35a591c490af148fea9abb1170e6a4d114655593e07f1b5d185fca54ec1bdd3e4bfc83f
+    - 2e7125fbb7eb6196d61e5576116107c0e1440be9d3c57d3bb365326a3c232bfae098406511ce211f075cd11792e67dd97de2bea4541a572b3b179e7edd806e5a
 pkgname:
   - name: python-cmd2
 # generated with artixpkg 0.40.1-1-any
