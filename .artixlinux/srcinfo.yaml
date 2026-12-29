@@ -1,9 +1,9 @@
 ---
-version: 2.14.0-1
+version: 2.15.0-1
 pkgbase:
   name: python-cramjam
   pkgdesc: Thin Python bindings to de/compression algorithms in Rust
-  pkgver: 2.14.0
+  pkgver: 2.15.0
   pkgrel: 1
   url: https://github.com/milesgranger/cramjam
   arch:
@@ -29,9 +29,9 @@ pkgbase:
   options:
     - '!lto'
   source:
-    - https://github.com/milesgranger/cramjam/archive/v2.14.0/cramjam-2.14.0.tar.gz
+    - https://github.com/milesgranger/cramjam/archive/v2.15.0/cramjam-2.15.0.tar.gz
   sha256sums:
-    - d554c4f16111460c0feabeeb4d25169564245533644b285e16d1302fb32ee4b8
+    - 8136ae1f7eb42e3b9a5700581d7718a602577fe6f0565e0492428984f73848cd
 pkgname:
   - name: python-cramjam
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
