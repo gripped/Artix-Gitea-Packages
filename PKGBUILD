@@ -2,7 +2,7 @@
 
 pkgname=python-annotated-types
 _name=${pkgname#python-}
-pkgver=0.8.0
+pkgver=0.9.0
 pkgrel=1
 pkgdesc="Reusable constraint types to use with typing.Annotated"
 arch=(any)
@@ -20,8 +20,8 @@ checkdepends=(
   python-pytest-sugar
 )
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
-sha512sums=('ec55f24602a4a70f49630e1e8f3302d5f1f8f82129e3c0c16c0e083a18b6c832c5c89226d673042a8a185e807090ba950ca56b363ba1a65c336084e2591e9fbd')
-b2sums=('6ce2db545629ccea48eea38d5086d4903392f32b8fa92c26d592019c526155fc5314332434942b1826b6feaca39afc761bac91277118a5743562bbbbd7c7ace1')
+sha512sums=('174c8d5e1c73086b51fcf5afcbbe774eed7ae596fcb0dd04a32c97cf24b1e380a183206bd81f93064a48a48e31f3dd675b74652d04e2a890a4ff3c213407754e')
+b2sums=('68599b0dbfe0d0df9d85925d27a319e7dbbbc116fa8a889910310d35992716caf43a67779e4c1259e8185e154973ea1daf7160f5ef35ad9572e638e3242e3c81')
 
 build() {
   cd $_name-$pkgver
@@ -39,4 +39,3 @@ package() {
   install -vDm 644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -vDm 644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }
-
