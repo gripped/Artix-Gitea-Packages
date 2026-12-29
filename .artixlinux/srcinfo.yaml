@@ -1,9 +1,9 @@
 ---
-version: 1.4.2-1
+version: 1.5.0-1
 pkgbase:
   name: python-discid
   pkgdesc: Python binding of MusicBrainz libdiscid
-  pkgver: 1.4.2
+  pkgver: 1.5.0
   pkgrel: 1
   url: https://github.com/JonnyJD/python-discid
   arch:
@@ -15,17 +15,16 @@ pkgbase:
   makedepends:
     - python-build
     - python-installer
-    - python-setuptools
-    - python-wheel
+    - python-hatchling
   depends:
     - libdiscid
     - python
   source:
-    - python-discid-1.4.2.tar.gz::https://github.com/JonnyJD/python-discid/archive/refs/tags/v1.4.2.tar.gz
+    - python-discid-1.5.0.tar.gz::https://github.com/JonnyJD/python-discid/archive/refs/tags/v1.5.0.tar.gz
   sha512sums:
-    - 86afde3063142a47ca42d1c412ff1d657e9cda958082e686744b2590e844f079e71766c79961b678d8a138f3af4d67e6ac27b7505b7b47848f5d27755786b206
+    - 7c00df5dd0099d269636227cc2766aa954595cbab3bf86daeeabc32723b0f3a357559681cded8d34af2aff0b808de68e707e10ec8432edbd776b80c2a53057e9
   b2sums:
-    - d052aface9ce4b65ac7029ac431d7472e6c0c9c969a1a3b0dbbbf2362a11bb70696d45f1e33ddbe02e220820c0bd34aba88969d7709b6ff475456c16fe025c55
+    - c8002f525c26aeb10d7b3519dca178ef4474a5b76d5f7a5302e2127a72bcda72839c2229b29152b5b8fa828c1c9d6f20bdb87b61ead91d4c415a56a03e91456e
 pkgname:
   - name: python-discid
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
