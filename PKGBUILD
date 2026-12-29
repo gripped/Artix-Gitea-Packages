@@ -2,7 +2,7 @@
 # Maintainer: Caleb Maclennan <caleb@alerque.com>
 
 pkgname=python-puremagic
-pkgver=2.3.0
+pkgver=2.3.1
 pkgrel=1
 pkgdesc="A Python module that will identify a file based off it's magic numbers"
 arch=(any)
@@ -19,8 +19,8 @@ makedepends=(
 )
 checkdepends=(python-pytest)
 source=("$pkgname::git+$url#tag=$pkgver")
-sha512sums=('c6346afa79a68141d61f53520af5acd429e03e46d66b9e63266ba17c5cd1b05da1898d5a8a5ef13abc97f802a111fa9e2c70ecc2029ad74ee0c54120650cbacd')
-b2sums=('e33e286c8bd0d52d9aac32b056596467714ed2e373aa6899e5bf5c2e1c5bf74bafb05e36788af7de35d3898da6717198d9f3c1b94cb7d3adf08c1e0edf293bc6')
+sha512sums=('792dc130c5ad61e64f7c185313466db8992e5345afa9bf61995374b9d3abafcf4834ec79728d7fbb2da328e3c7dfb0f645581eea18f7d8998353cc7f8aa2062e')
+b2sums=('34b12ba3b6f83d9dc86a27dbf8e3808e57936c0912283c680f41f1ac2b83b96fe4a9413626bee0dec09cb5e4f9128b90b645ef739b4c4a68774a01cefa4c680f')
 
 build() {
   cd "$pkgname"
