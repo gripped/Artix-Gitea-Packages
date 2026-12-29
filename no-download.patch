@@ -21,8 +21,8 @@
 +set(NGHTTP2_URL "${DEPS_DOWNLOADS_DIR}/nghttp2-${NGHTTP2_VERSION}.tar.bz2")
 +set(NGTCP2_URL "${DEPS_DOWNLOADS_DIR}/ngtcp2-${NGTCP2_VERSION}.tar.bz2")
 +set(NGHTTP3_URL "${DEPS_DOWNLOADS_DIR}/nghttp3-${NGHTTP3_VERSION}.tar.bz2")
-+set(CURL_URL "${DEPS_DOWNLOADS_DIR}/${CURL_VERSION}.tar.gz")
 +set(CARES_URL "${DEPS_DOWNLOADS_DIR}/c-ares-${CARES_VERSION}.tar.gz")
++set(CURL_URL "${DEPS_DOWNLOADS_DIR}/${CURL_VERSION}.tar.gz")
  
  set(_disable_boringssl_asm_default OFF)
  if(WIN32)
