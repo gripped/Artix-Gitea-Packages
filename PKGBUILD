@@ -1,8 +1,8 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-isal
-pkgver=1.8.0
-pkgrel=2
+pkgver=1.9.0
+pkgrel=1
 pkgdesc='Faster zlib and gzip compatible compression and decompression by providing python bindings for the isa-l library'
 arch=(x86_64)
 url=https://github.com/pycompression/python-isal
@@ -30,7 +30,7 @@ source=(
   "git+$url.git#tag=v$pkgver"
   "git+https://github.com/intel/isa-l.git"
 )
-sha256sums=('33408c552fae7a31f7e7c71f63a26935a6a694c623a278daa976c66cb72ca299'
+sha256sums=('22a633cc3ebbdd94d893d7a145ffc92067196a4158fa13a8a8f433a28069569f'
             'SKIP')
 
 prepare() {
