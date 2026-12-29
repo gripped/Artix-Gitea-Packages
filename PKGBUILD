@@ -7,8 +7,8 @@ pkgname=(
   php-redis
   php-legacy-redis
 )
-pkgver=6.3.0
-pkgrel=2
+pkgver=6.4.0
+pkgrel=1
 pkgdesc="An API for communicating with the Redis key-value store"
 arch=(x86_64)
 url="https://github.com/phpredis/phpredis/"
@@ -26,8 +26,8 @@ checkdepends=(
 )
 optdepends=('valkey: use a local redis instance')
 source=($pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz)
-sha512sums=('44050095de7815547ca6f0ae263ea3a71eb7d1db9164cbc1df496ac25698546ae8fd3b9bd98863039b8ea5116f36f2d0fb3063370ab427b15472628939d8c7c5')
-b2sums=('c35bb8b5d487c9350e4e988de48ba25dfdaf094d66fd390fc09959635cc78ae70860a3e3d617acea24f33e1f72886d39465df362eea72b0f322e058926333c41')
+sha512sums=('1c846e9fddd545293ff32d51fba97ba08b399030832a521c415435e512fb034df16dc484401a6af86800b6971eff2da9c9537e127174b41b30d01c3f8b520969')
+b2sums=('4cb9d1c95facb04d4356f7ff71034387bcc2df996e4f9ede0060d938190cb2424f1a17dfdb8691a779cd60ead636bd570d267ba8bdc082fd826bacb42cc2fa3a')
 
 prepare() {
   mv -v $_upstream-$pkgver $pkgbase-$pkgver
