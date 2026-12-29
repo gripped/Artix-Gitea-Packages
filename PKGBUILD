@@ -2,7 +2,7 @@
 # Maintainer: Carl Smedstad <carsme@archlinux.org>
 
 pkgname=python-filelock
-pkgver=4.3.1
+pkgver=4.5.1
 pkgrel=1
 pkgdesc="A platform-independent file lock"
 arch=('any')
@@ -28,7 +28,7 @@ checkdepends=(
   'python-virtualenv'
 )
 source=("git+$url.git#tag=$pkgver")
-b2sums=('fa5af2cf96c8af3743604c57328e918ebfebddd32aaa88d5e5a71b3c75315d4a712c5a13dd3537f99a25394c0799e00540dea8f732a5df3bfec4f64dc6d3a7bc')
+b2sums=('1e63e630d31571950447b07c56586b3c4a6e0dab42c49ca0e86ed3bc02402a979524ad5a93291467777a33ffe6cd17b2e15b3f0ab01e2fe60c413b9bcc2e10bd')
 
 prepare() {
   cd ${pkgname#python-}
