@@ -1,10 +1,10 @@
 ---
-version: 2026.07.18-3
+version: 2026.12.22-1
 pkgbase:
   name: zathura-djvu
   pkgdesc: DjVu support for Zathura
-  pkgver: 2026.07.18
-  pkgrel: 3
+  pkgver: 2026.12.22
+  pkgrel: 1
   url: https://pwmt.org/projects/zathura-djvu/
   arch:
     - x86_64
@@ -19,9 +19,9 @@ pkgbase:
     - djvulibre
     - zathura
   source:
-    - zathura-djvu-2026.07.18.tar.gz::https://github.com/pwmt/zathura-djvu/archive/refs/tags/2026.07.18.tar.gz
+    - zathura-djvu-2026.12.22.tar.gz::https://github.com/pwmt/zathura-djvu/archive/refs/tags/2026.12.22.tar.gz
   sha512sums:
-    - 8844bec659e4de1266c2987eb937ce3ee99b55e62748343b16ca3a92e4464b8dbe8c2598fb8642c42e47af5206aed5fa002cf750d338876d9857daf74388bcad
+    - b75a3928cdff6a51a4ed2fc3a7e512a97c66a5fac3f1914fa8c2efa18ba23367fe3ad7ddfc5fbecb73dbff27c089ed6f22eeb93c5f584e8e36f6d2a0f416c57e
 pkgname:
   - name: zathura-djvu
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

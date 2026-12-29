@@ -5,8 +5,8 @@
 # Contributor: karnath <karnathtorjian@gmail.com>
 
 pkgname=zathura-djvu
-pkgver=2026.07.18
-pkgrel=3
+pkgver=2026.12.22
+pkgrel=1
 pkgdesc="DjVu support for Zathura"
 url="https://pwmt.org/projects/zathura-djvu/"
 arch=('x86_64')
@@ -14,7 +14,7 @@ license=('Zlib')
 depends=('djvulibre' 'zathura')
 makedepends=('meson' 'ninja' 'appstream' 'desktop-file-utils')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/pwmt/${pkgname}/archive/refs/tags/${pkgver}.tar.gz")
-sha512sums=('8844bec659e4de1266c2987eb937ce3ee99b55e62748343b16ca3a92e4464b8dbe8c2598fb8642c42e47af5206aed5fa002cf750d338876d9857daf74388bcad')
+sha512sums=('b75a3928cdff6a51a4ed2fc3a7e512a97c66a5fac3f1914fa8c2efa18ba23367fe3ad7ddfc5fbecb73dbff27c089ed6f22eeb93c5f584e8e36f6d2a0f416c57e')
 
 build() {
         cd "${pkgname}-${pkgver}"
