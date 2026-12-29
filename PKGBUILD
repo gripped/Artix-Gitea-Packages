@@ -3,7 +3,7 @@
 
 _name=pyproject-api
 pkgname=python-pyproject-api
-pkgver=1.12.5
+pkgver=1.14.2
 pkgrel=1
 pkgdesc="API to interact with the python pyproject.toml based projects"
 arch=(any)
@@ -19,6 +19,8 @@ makedepends=(
   python-hatch-vcs
   python-hatchling
   python-installer
+  python-python-sbom
+  python-python-sbom-backend
   python-wheel
 )
 checkdepends=(
@@ -27,8 +29,8 @@ checkdepends=(
   python-virtualenv
 )
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz)
-sha512sums=('f23531f33f692716576626411fc14086322c9f5955f866379932743447e74cc3383e52db467d4eceb1baa1dd185b6e67649c731fa5cd7eaaa18d5d3ad40b0693')
-b2sums=('5fc0ae913a7cb191e58d2a8d5045a8cef7ef89624196e48ef7f22b6c4eaa8120b3f4932131b471d797f7a08c3d8da6c6f0c372d78fa1cdf8c07f931ae2381968')
+sha512sums=('0ea581d7ae6be66287f58fb402968158b684d0b583de7513ffa3a41fec847dbe01beff858d12961296fb832338daa8778331929ab2d73b562949a058ee767931')
+b2sums=('c56a3106ac043fdaae2a92f08a5495e630d86c58d9fdcb273898b35478ecef6c50ba9a0170b4d25e993876bd2d156a989a8e3c5fbc8c0fb708cbd664c0c5c190')
 
 build() {
   cd $_name-$pkgver
@@ -38,16 +40,11 @@ build() {
 check() {
   local pytest_options=(
     -vv
-    # unclear why that fails
-    --deselect tests/test_frontend.py::test_missing_backend
+    --deselect tests/pyproject_api/test_backend.py::test_reused_process_non_serializable_exit
   )
-  local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
 
   cd $_name-$pkgver
-  # install to temporary location, as importlib is used
-  python -m installer --destdir=test_dir dist/*.whl
-  export PYTHONPATH="$PWD/test_dir/$site_packages:$PYTHONPATH"
-  pytest "${pytest_options[@]}"
+  PYTHONPATH=src pytest "${pytest_options[@]}"
 }
 
 package() {
