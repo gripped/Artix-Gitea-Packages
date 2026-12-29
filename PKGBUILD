@@ -3,8 +3,8 @@
 
 pkgname=python-pylibmc
 _pkgname=${pkgname#python-}
-pkgver=1.6.3
-pkgrel=6
+pkgver=1.7.0
+pkgrel=1
 pkgdesc='Quick and small memcached client for Python'
 arch=('x86_64')
 url='https://github.com/lericson/pylibmc'
@@ -25,18 +25,8 @@ checkdepends=(
   'memcached'
   'python-pytest'
 )
-source=(
-  "$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz"
-  # https://github.com/lericson/pylibmc/pull/292
-  "stop-accessing-none-as-a-dictionary.patch::$url/commit/d18ad2911676b4d6b03877ffe94178ea983dc387.patch"
-)
-sha256sums=('fd69164d798c7b1ca31f3ec29c7e61b40ca8b1c56f1df5c03048abc527d6c891'
-            '8b52a7370194bf8be449c263c06f6a334de4a8d35fa685f21191fa686ab9443e')
-
-prepare() {
-  cd "$_pkgname-$pkgver"
-  patch -Np1 -i ../stop-accessing-none-as-a-dictionary.patch
-}
+source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
+sha256sums=('9c9a170fa1466e162a09f0fe47c085b58fe5964ca5c059276b318694bbfc974b')
 
 build() {
   cd "$_pkgname-$pkgver"
@@ -56,7 +46,8 @@ check() {
 
   python -m installer --destdir="tmp_install" dist/*.whl
   local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
-  PYTHONPATH="$PWD/tmp_install/$site_packages" pytest
+  PYTHONPATH="$PWD/tmp_install/$site_packages" pytest \
+    --doctest-modules --doctest-glob='*.txt' tests
 }
 
 package() {
