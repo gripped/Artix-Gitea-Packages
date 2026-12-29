@@ -6,7 +6,7 @@
 
 pkgname=python-pymongo
 _pkgname=mongo-python-driver
-pkgver=4.18.3
+pkgver=4.19.0
 pkgrel=1
 pkgdesc="The official MongoDB Python driver"
 arch=(x86_64)
@@ -47,7 +47,7 @@ optdepends=(
   'python-snappy: for [snappy]'
 )
 source=("$url/archive/$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('830bd301aa011d1e21e61e29df699b4d64bccfc3fd49a6617ebdbe169ad7799b8a4a04dbeddbc570f8a92b22b7f078f062382ada27e8fdf116c86965876aa70f')
+b2sums=('cf19053f5baa9d74d9e3716fa3c8feb48b75660842598c657d0c0c1b3a0d55fc0e8f6354d9f58582066ace9a6c4cd193df9a952797a83e161d67550cd17e7e93')
 
 build() {
   cd "$_pkgname-$pkgver"
@@ -56,7 +56,8 @@ build() {
 
 check() {
   cd "$_pkgname-$pkgver"
-  pytest
+  # cryptography 51 deprecates DSA; PyMongo still supports DSA OCSP responses.
+  pytest -W "ignore:DSA is deprecated and support will be removed in a future release.:cryptography.utils.CryptographyDeprecationWarning"
 }
 
 package() {

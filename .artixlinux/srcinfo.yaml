@@ -1,9 +1,9 @@
 ---
-version: 4.18.3-1
+version: 4.19.0-1
 pkgbase:
   name: python-pymongo
   pkgdesc: The official MongoDB Python driver
-  pkgver: 4.18.3
+  pkgver: 4.19.0
   pkgrel: 1
   url: https://github.com/mongodb/mongo-python-driver
   arch:
@@ -38,9 +38,9 @@ pkgbase:
     - 'python-pykerberos: for [gssapi]'
     - 'python-snappy: for [snappy]'
   source:
-    - https://github.com/mongodb/mongo-python-driver/archive/4.18.3/python-pymongo-4.18.3.tar.gz
+    - https://github.com/mongodb/mongo-python-driver/archive/4.19.0/python-pymongo-4.19.0.tar.gz
   b2sums:
-    - 830bd301aa011d1e21e61e29df699b4d64bccfc3fd49a6617ebdbe169ad7799b8a4a04dbeddbc570f8a92b22b7f078f062382ada27e8fdf116c86965876aa70f
+    - cf19053f5baa9d74d9e3716fa3c8feb48b75660842598c657d0c0c1b3a0d55fc0e8f6354d9f58582066ace9a6c4cd193df9a952797a83e161d67550cd17e7e93
 pkgname:
   - name: python-pymongo
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
