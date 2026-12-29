@@ -3,7 +3,7 @@
 # Contributor: Maikel Wever <maikelwever@gmail.com>
 
 pkgname=python-pipenv
-pkgver=2026.14.2
+pkgver=2026.17.4
 pkgrel=1
 pkgdesc="Sacred Marriage of Pipfile, Pip, & Virtualenv."
 url="https://pipenv.pypa.io"
@@ -22,6 +22,7 @@ checkdepends=('git'
               'python-beautifulsoup4'
               'python-flaky'
               'python-invoke'
+              'python-parse'
               'python-pytest'
               'python-pytest-cov'
               'python-pytest-mock'
@@ -30,8 +31,9 @@ checkdepends=('git'
               'python-pytz'
               'python-requests'
               'python-semver')
+optdepends=('python-argcomplete: shell completion support')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/pypa/pipenv/archive/v${pkgver}.tar.gz")
-b2sums=('864c78c956ae59692e3386ddc0098442da24f0f4903861e26ede91994a3edb61d9262e5745c63d4e8ad4aa0b75932eeddaf5c10e314fa3cdcb6ee6733fc8f6b0')
+b2sums=('a98e5674469bfecf43a457a29d8a463e719c6e1ba94565406abe9c63b15a08f1bde73f936776d0cc95bffae06962f8f020760b2f9eec359d0939dc2d31a263bd')
 
 build() {
   cd "pipenv-${pkgver}"
@@ -53,10 +55,6 @@ package() {
   pushd pipenv
   find . -name \*LICENSE\* -exec install -Dm 644 \{\} "${pkgdir}/usr/share/licenses/${pkgname}/"\{\} \;
   popd
-
-  PYTHONPATH="${pkgdir}/${_site_packages}" _PIPENV_COMPLETE=bash_source "${pkgdir}"/usr/bin/pipenv | install -Dm644 /dev/stdin "${pkgdir}/usr/share/bash-completion/completions/pipenv"
-  PYTHONPATH="${pkgdir}/${_site_packages}" _PIPENV_COMPLETE=zsh_source  "${pkgdir}"/usr/bin/pipenv | install -Dm644 /dev/stdin "${pkgdir}/usr/share/zsh/site-functions/_pipenv"
-  PYTHONPATH="${pkgdir}/${_site_packages}" _PIPENV_COMPLETE=fish_source "${pkgdir}"/usr/bin/pipenv | install -Dm644 /dev/stdin "${pkgdir}/usr/share/fish/vendor_completions.d/pipenv.fish"
 
   # Remove vendored cacert.pem
   # Taken from python-certifi
