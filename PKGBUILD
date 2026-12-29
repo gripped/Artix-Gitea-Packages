@@ -2,7 +2,7 @@
 
 pkgname=python-hishel
 _name="${pkgname#python-}"
-pkgver=2.0.0
+pkgver=2.1.0
 pkgrel=1
 pkgdesc="An elegant HTTP Cache implementation for HTTPX and HTTP Core"
 arch=(any)
@@ -44,8 +44,8 @@ optdepends=(
   'python-requests: for requests support'
 )
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz)
-sha512sums=('b9022dddeb92fbd790bdb25fb6df45a184bed8231a9e0f01528f7d4c14e47f4d7015e41fc53d0ab91a9401e2bce563e94b87e62b225a92dc6bc27285c6a37641')
-b2sums=('56876b5991e74083a73b864ffc288debea94f1e7a15e3a90e6bca5ca795f86f0c7dcbdffea0166f91df6a078a23b71cc321419e73daa50603bb066f09f57dc2f')
+sha512sums=('135def1954e13b062872bec01250c0c0fc5a16c156cf81684e6c2b4f226c8d001d81a98a05a53ae4547c1b29f9162e135beefe68888f8d5ae5d34e227e02cf38')
+b2sums=('a3bb58a8650f0bacd423b3a6a3e60e5a24d0dc8a3f4901c4dc52150665af8daaa6ec2c2faf03c99058b83ecd7e67b658f484431292f5a8b78b1e8c472aa2cbef')
 
 build() {
   cd $_name-$pkgver
@@ -58,7 +58,7 @@ check() {
   )
 
   cd $_name-$pkgver
-  pytest "${pytest_options[@]}"
+  PYTHONPATH=src pytest "${pytest_options[@]}"
 }
 
 package() {
