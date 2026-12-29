@@ -6,7 +6,7 @@ pkgname=(
   maturin
   python-maturin
 )
-pkgver=1.17.0
+pkgver=1.17.2
 pkgrel=1
 pkgdesc="Build and publish crates with pyo3, rust-cpython and cffi bindings"
 url="https://github.com/PyO3/maturin"
@@ -34,11 +34,13 @@ checkdepends=(
 # https://github.com/briansmith/ring/issues/1444
 options=(!lto)
 source=("git+$url.git#tag=v$pkgver")
-sha512sums=('6881bc7fe085b8290df276e261c00694c57428b34d27f65760744920e841ac9e1dece002570e93df2d462bf5cb5f86a915b1a97d0cb9d1fa026641154eb96ecd')
-b2sums=('2228e319d9880fb55d5788b84a3abd2cfce9dbcb98347217e9f87ff5b2d91d06dcab633ff3550529054e59109bcbe5194b195d52570d1acdc6b19012988dee34')
+sha512sums=('19afe7fc9efac765f35893c27360621a0a1e9996d0f1e9db735e8cbcd08ea6e8f4edc9fb4928f8e4d65c790d830ea832815b2e71060ec3cb346a950b6722e159')
+b2sums=('4f3a67f1ef89ded46bb8a840be580abbdb7256281364d1d83deb44215c1227f9f9710c31f413a1c5afebb53216bcbca08955df89110c4154152dbb197be9e4a0')
 
 prepare() {
   cd $pkgbase
+  # Update stale CLI help snapshots for the publish deprecation (#3437, PR #3465).
+  git cherry-pick -n 1daba94841a8215df9bae2baed6ce891bb507157
   cargo fetch --locked --target host-tuple
 }
 
