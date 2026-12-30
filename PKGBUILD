@@ -4,8 +4,8 @@
 # Contributor: dseg
 
 pkgname=python-pytrie
-pkgver=0.4.0
-pkgrel=10
+pkgver=0.5.0
+pkgrel=1
 pkgdesc='A pure Python implementation of the trie data structure'
 arch=(any)
 url='https://github.com/gsakkis/pytrie'
@@ -15,42 +15,49 @@ depends=(
   python-sortedcontainers
 )
 makedepends=(
+  git
   python-build
   python-installer
-  python-setuptools
-  python-wheel
+  python-uv-build
 )
-# Tests in this package imports tests from CPython :/
-checkdepends=(python-tests)
+checkdepends=(python-pytest)
 source=(
-  "$pkgname-$pkgver.tar.gz::https://files.pythonhosted.org/packages/source/P/PyTrie/PyTrie-$pkgver.tar.gz"
-  python-3.14.patch
+  "$pkgname::git+$url#tag=$pkgver"
+  no-cov.patch
 )
-sha512sums=('c951568774c1e35d2b2bd5a52e5368da5ef2ffc83476d60882aa842debcd53c5eb0ed19f497a09f78c6a736ffba57702eda3aa0f3afa74dd0d1e770c17885c74'
-            '5fa5870caf0eda7a398a2953c91be67b8d3afa739aa20a739cef0271863936e88a1f271eb8544f4f2c82328ad60f2ed9dbfc7d0c4eb50eeb0f5e355d04dd7136')
-b2sums=('de57b4c36429c3e2d9ec7cb89e6515fd0a131e890bbfec17797a9a03b932ca2370cf283c67b4a99bb742b275c6f005789af410b875e857d30e6ba9e959403899'
-        '80b5decb13eb33efa127c80d867340ca160263c2658c0d99fa9d548809b0fdd8a8f5adf3ffc43e15bb4383fcfc09ff2a424839b0bf00e5f3280e49e45cdcb5e9')
+sha512sums=('0042dc03817ea30fd29a94db1b964bb83ac2a2b3ac2d6eaeff0e5064250be5212304f9effc8032939a2d7f9723d9be26724f435fce683648b2aa0a11bd4db23a'
+            '0a210f28e269f0ef4e17c950218ed45fe77f52761066ac50d67f6849b802396d1d831a56f9189962f9a4fcd7c6afb30eb18ba45a9d90f1b0692922fefc7b1dd3')
+b2sums=('cee1c56653ba2fca687b2b46f5e1b4e3fc14f9b5a45c446f86992a53ebff4ab1bdcca870ffb3f305be996ba0e5c6c4637a49cb64345c0ee76642a1802bd01513'
+        '653a7552535dc191cc41c615ffdc98edd4fb95cfc3790933175e63ad8a76f9349943c19519015f429da9512dda682f38f05915b800a39ef9e79f956bfc7d2ffc')
 
 prepare() {
-  cd "PyTrie-$pkgver"
+  cd "$pkgname"
 
-  patch -p1 -i "$srcdir/python-3.14.patch"
+  patch -p1 -i "$srcdir/no-cov.patch"
 }
 
 build() {
-  cd "PyTrie-$pkgver"
+  cd "$pkgname"
 
   python -m build --wheel --no-isolation
 }
 
 check() {
-  cd "PyTrie-$pkgver"
+  cd "$pkgname"
 
-  python -m unittest discover -v ./tests
+  # temporary install
+  python -m installer --destdir="$(pwd)/tmp" dist/*.whl
+  local site_packages=$(python -c "import site; print(site.getsitepackages()[0])")
+  export PYTHONPATH="$(pwd)/tmp/$site_packages"
+
+  local pytest_options=(
+    -vv
+  )
+  pytest "${pytest_options[@]}"
 }
 
 package() {
-  cd "PyTrie-$pkgver"
+  cd "$pkgname"
 
   python -m installer --destdir="$pkgdir" dist/*.whl
 
