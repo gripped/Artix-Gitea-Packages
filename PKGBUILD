@@ -56,7 +56,6 @@ prepare() {
 }
 
 build() {
-  sed -i "s/niri-session/dbus-launch --exit-with-session niri --session/" resources/$pkgname.desktop
 	cd "${pkgname}"
 
 	CFLAGS+=(' -ffat-lto-objects')
@@ -80,6 +79,7 @@ check() {
 package() {
 	cd "${pkgname}"
 
+	sed -i "s/niri-session/dbus-launch --exit-with-session niri --session/" resources/$pkgname.desktop
 	install -Dm 755 "target/release/${pkgname}" "${pkgdir}/usr/bin/${pkgname}"
 	install -Dm 755 "resources/${pkgname}-session" "${pkgdir}/usr/bin/${pkgname}-session"
 
