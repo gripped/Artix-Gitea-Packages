@@ -3,7 +3,7 @@
 
 pkgname=python-wheezy-template
 _pkgname=wheezy.template
-pkgver=3.2.6
+pkgver=3.2.7
 pkgrel=1
 pkgdesc="A lightweight template library"
 arch=(x86_64)
@@ -22,7 +22,7 @@ makedepends=(
 )
 checkdepends=(python-pytest)
 source=("$url/archive/$pkgver/$pkgname-$pkgver.tar.gz")
-b2sums=('c0832a6249d6cc32132360f85a98d9c1901b1f240762ad66c8783db0f4c32cb88ed3bddb1552e504685246f136c84305e334ab27f6cc993e7913bc5a921c5146')
+b2sums=('00c19304f547ac8c34ab566e4ecd5557581dc94759fa6fad5c81e9c3b1bedeef73b337296764c780eef3e6a462a9709cf797b9496145bae34bee929c66937b4d')
 
 build() {
   cd "$_pkgname-$pkgver"
