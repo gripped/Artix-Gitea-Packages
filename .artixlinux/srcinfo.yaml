@@ -1,9 +1,9 @@
 ---
-version: 3.2.0-1
+version: 3.2.1-1
 pkgbase:
   name: python-python-socks
   pkgdesc: Core proxy client (SOCKS4, SOCKS5, HTTP) functionality for Python
-  pkgver: 3.2.0
+  pkgver: 3.2.1
   pkgrel: 1
   url: https://github.com/romis2012/python-socks
   arch:
@@ -40,11 +40,11 @@ pkgbase:
   replaces:
     - python-python_socks
   source:
-    - git+https://github.com/romis2012/python-socks.git?signed#tag=v3.2.0
+    - git+https://github.com/romis2012/python-socks.git?signed#tag=v3.2.1
   validpgpkeys:
     - 706A8935FED55F3BFB7C188B5EEAD7400A5D80ED
   b2sums:
-    - a798af31bc82ca5bc9252ed24eea91953e41170a9a0ed7c80fe5635b4618a3288c92e2bb14ef8e09718343c0249e379719f64ef9a6206dad62fd231699963932
+    - b0fdf8cf55719e170412fa58eee3bea503433a2676a37fc6250962558c3601aae991ee9e27916aa6a5b4f4df05ab605b1685cf2c9f94ab37e4ed5a3634ca67b1
 pkgname:
   - name: python-python-socks
 # generated with artixpkg 0.40.1-1-any
