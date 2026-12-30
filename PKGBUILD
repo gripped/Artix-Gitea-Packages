@@ -3,12 +3,17 @@
 
 pkgname=lld20
 pkgver=20.1.8
-pkgrel=1
+pkgrel=2
 pkgdesc="Linker from the LLVM project (Version 20)"
 arch=('x86_64')
 url="https://lld.llvm.org/"
 license=('Apache-2.0 WITH LLVM-exception')
-depends=('llvm20-libs' 'gcc-libs' 'zlib' 'zstd')
+depends=(
+  'llvm20-libs'
+  'libstdc++'
+  'zlib'
+  'zstd'
+)
 makedepends=('llvm20' 'cmake' 'ninja' 'python-sphinx')
 checkdepends=('llvm')
 _source_base=https://github.com/llvm/llvm-project/releases/download/llvmorg-$pkgver

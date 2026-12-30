@@ -1,10 +1,10 @@
 ---
-version: 20.1.8-1
+version: 20.1.8-2
 pkgbase:
   name: lld20
   pkgdesc: Linker from the LLVM project (Version 20)
   pkgver: 20.1.8
-  pkgrel: 1
+  pkgrel: 2
   url: https://lld.llvm.org/
   arch:
     - x86_64
@@ -19,7 +19,7 @@ pkgbase:
     - python-sphinx
   depends:
     - llvm20-libs
-    - gcc-libs
+    - libstdc++
     - zlib
     - zstd
   source:
@@ -46,4 +46,4 @@ pkgbase:
     - SKIP
 pkgname:
   - name: lld20
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
