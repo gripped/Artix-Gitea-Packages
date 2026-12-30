@@ -1,9 +1,9 @@
 ---
-version: 1.7.0-1
+version: 1.7.1-1
 pkgbase:
   name: python-pylibmc
   pkgdesc: Quick and small memcached client for Python
-  pkgver: 1.7.0
+  pkgver: 1.7.1
   pkgrel: 1
   url: https://github.com/lericson/pylibmc
   arch:
@@ -24,9 +24,9 @@ pkgbase:
     - python
     - zlib
   source:
-    - python-pylibmc-1.7.0.tar.gz::https://github.com/lericson/pylibmc/archive/1.7.0.tar.gz
+    - python-pylibmc-1.7.1.tar.gz::https://github.com/lericson/pylibmc/archive/1.7.1.tar.gz
   sha256sums:
-    - 9c9a170fa1466e162a09f0fe47c085b58fe5964ca5c059276b318694bbfc974b
+    - a5e338fc5ab3e26979bd01bdaf412d41a7952d909841ad645066e07f2819133a
 pkgname:
   - name: python-pylibmc
 # generated with artixpkg 0.40.1-1-any

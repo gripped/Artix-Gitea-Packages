@@ -3,7 +3,7 @@
 
 pkgname=python-pylibmc
 _pkgname=${pkgname#python-}
-pkgver=1.7.0
+pkgver=1.7.1
 pkgrel=1
 pkgdesc='Quick and small memcached client for Python'
 arch=('x86_64')
@@ -26,7 +26,7 @@ checkdepends=(
   'python-pytest'
 )
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
-sha256sums=('9c9a170fa1466e162a09f0fe47c085b58fe5964ca5c059276b318694bbfc974b')
+sha256sums=('a5e338fc5ab3e26979bd01bdaf412d41a7952d909841ad645066e07f2819133a')
 
 build() {
   cd "$_pkgname-$pkgver"
