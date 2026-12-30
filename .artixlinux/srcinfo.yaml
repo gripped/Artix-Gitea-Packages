@@ -1,0 +1,34 @@
+---
+version: 0.1.9-1
+pkgbase:
+  name: python-sqlite-vec
+  pkgdesc: Python bindings for the sqlite-vec SQLite extension
+  pkgver: 0.1.9
+  pkgrel: 1
+  url: https://github.com/asg017/sqlite-vec
+  arch:
+    - x86_64
+  license:
+    - MIT OR Apache-2.0
+  checkdepends:
+    - python-numpy
+    - python-pytest
+    - python-syrupy
+  makedepends:
+    - gettext
+    - git
+    - python-installer
+    - sqlite-dist
+  depends:
+    - glibc
+    - python
+    - sqlite
+  optdepends:
+    - 'python-numpy: register NumPy arrays as static vector tables'
+  source:
+    - git+https://github.com/asg017/sqlite-vec.git#tag=v0.1.9
+  sha512sums:
+    - 38acff2fc110f138ae0188b7335e434614f2a7ba27a1d69666525b286866a78c5a540a4e215b5e0828de66325aa6328fba84da49b0e521c34464b9feb686e3a6
+pkgname:
+  - name: python-sqlite-vec
+# generated with artixpkg 0.40.1-1-any
