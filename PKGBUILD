@@ -3,7 +3,7 @@
 # Contributor: Morgenstern <charles [at] charlesbwise [dot] com>
 
 pkgname=cherrytree
-pkgver=1.7.3
+pkgver=1.7.4
 pkgrel=1
 pkgdesc="Hierarchical note-taking application"
 arch=('x86_64')
@@ -51,17 +51,10 @@ checkdepends=(
   'texlive-basic'
   'xorg-server-xvfb'
 )
-source=("https://github.com/giuspen/cherrytree/releases/download/v${pkgver}/${pkgname}_${pkgver}.tar.xz"{,.asc}
-         glycin-2.patch)
-b2sums=('f88d606779136368956a1f1a435efabdd8e02d0d5d7c71a6ae091498cc4717c98ffa11e18abb35e2f11f417380077fe2976e9dc0233a1060715db612e309f1cd'
-        'SKIP'
-        'fc7d69f1f771feee9ce65cb4bc78a4dd5dfc8cc1575b51d95ab9157126bd6cfa7f679b3367db2c947fbfaf99a8ca2dea11fedb3fcbc0760c8ea7262c301bddee')
+source=("https://github.com/giuspen/cherrytree/releases/download/v${pkgver}/${pkgname}_${pkgver}.tar.xz"{,.asc})
+b2sums=('ae37b678e4ab471d9133f54e9e731125a6bd63f2a15f2639ae04cfacdb874ec1e719ceaf420a67f76fe512c8d29263db84a38d050debb5486206c7e779122779'
+        'SKIP')
 validpgpkeys=('C7BF38CE0BD442C2369AA984049128A20CE0648D') # Giuseppe Penone <giuspen [at] gmail [dot] com>
-
-prepare() {
-  cd ${pkgname}_${pkgver}
-  patch -p1 -i ../glycin-2.patch # Adapt tests to glycin 2 decoders output
-}
 
 build() {
   cmake -B build -S "${pkgname}_${pkgver}" \
@@ -74,6 +67,7 @@ build() {
 }
 
 check() {
+  build/run_tests_no_x
   xvfb-run build/run_tests_with_x_1
   xvfb-run build/run_tests_with_x_2
 }
