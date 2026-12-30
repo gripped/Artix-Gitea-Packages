@@ -1,9 +1,9 @@
 ---
-version: 20261119-1
+version: 20261230-1
 pkgbase:
   name: artix-mirrorlist
   pkgdesc: Artix mirror list for use by pacman
-  pkgver: 20261119
+  pkgver: 20261230
   pkgrel: 1
   url: https://gitea.artixlinux.org/packages/artix-mirrorlist
   arch:
@@ -21,7 +21,7 @@ pkgbase:
   source:
     - mirrorlist
   sha256sums:
-    - b1bbcd85686bb750f2bf989d5f0751c43423e63b329bab029cef3c71321b5c43
+    - dcf4d1e0de87e16c98bf9accd2f078674d291570dcf2e2364f0253b8b5a89a32
 pkgname:
   - name: artix-mirrorlist
 # generated with artixpkg 0.38.5-1-any

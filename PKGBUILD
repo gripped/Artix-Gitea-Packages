@@ -5,7 +5,7 @@
 # Contributor: Carlos Torres <torr@artixlinux.org>
 
 pkgname=artix-mirrorlist
-pkgver=20261119
+pkgver=20261230
 pkgrel=1
 pkgdesc="Artix mirror list for use by pacman"
 arch=('any')
@@ -16,7 +16,7 @@ provides=('pacman-mirrorlist')
 conflicts=('pacman-mirrorlist')
 replaces=('pacman-mirrorlist')
 backup=(etc/pacman.d/mirrorlist)
-sha256sums=('b1bbcd85686bb750f2bf989d5f0751c43423e63b329bab029cef3c71321b5c43')
+sha256sums=('dcf4d1e0de87e16c98bf9accd2f078674d291570dcf2e2364f0253b8b5a89a32')
 
 package() {
   mkdir -p "${pkgdir}"/etc/pacman.d
