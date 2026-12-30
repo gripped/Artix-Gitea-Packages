@@ -3,7 +3,7 @@
 # Contributor: Stijn Segers <francesco dot borromini at gmail dot com>
 
 pkgname=freerdp
-pkgver=3.35.0
+pkgver=3.35.1
 _libver=${pkgver/.*/}
 pkgrel=1
 epoch=2
@@ -33,6 +33,7 @@ depends=(
   sdl3
   sdl3_ttf
   sndio
+  systemd-libs
   wayland
 )
 makedepends=(
@@ -70,8 +71,8 @@ provides=(
 source=(
   "git+https://github.com/$pkgname/$pkgname#tag=$pkgver"
 )
-sha512sums=('327f9c57a53d9c99a8c7bacdd9a40f60b31efd4540431a36e8548ce97fad9ca9e89e9ed65e5451ea462fb9459ffe6dff03f930df9bbe902d6fe2a77a4ca7c7cd')
-b2sums=('36da3b93eb7fef4d2c4bf2917ceb5338849b14a31bd054907bac899f4598c461bc5043a2918003dfc4bc0a546147f276554259a1af89c9ff00acac9c238b8b8c')
+sha512sums=('f957d550e2cd4ba5de08bf2a96300fccaeea32c8e2ab502ec6d61c10598ecd4b1ec27f026353fcf781f47ebb5e7d1636af321b54b08994791c870b4968c45717')
+b2sums=('80f08349c1122e5b130b65426d35801f5724225428e0ca2a8d7408745bface53ea05c9a54de99a0deba971940b146e1f5ad7e02dea0255c4e7b531974099b2cc')
 
 build() {
   # gcc14 buildfix
