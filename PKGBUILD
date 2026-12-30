@@ -28,7 +28,7 @@ pkgname=(
   linux-firmware-ti
 )
 pkgver=20261224
-pkgrel=1
+pkgrel=3
 pkgdesc="Firmware files for Linux"
 url="https://gitlab.com/kernel-firmware/linux-firmware"
 license=(LicenseRef-WHENCE)
@@ -50,9 +50,20 @@ validpgpkeys=(
 )
 
 _backports=(
+  # Fix AMD SEV firmware link
+  fa4e92964104ab289a7af90bf4892b2cd6d708f6
 )
 
 _reverts=(
+  # Revert WCN6855 hw2.0
+  # https://gitlab.archlinux.org/archlinux/packaging/packages/linux-firmware/-/work_items/59
+  # https://gitlab.com/kernel-firmware/linux-firmware/-/merge_requests/1485
+  d2f64dafe28f275d763e086463968ca9ee4b05c7
+
+  # Revert Xe3LPD DMC
+  # https://gitlab.archlinux.org/archlinux/packaging/packages/linux-firmware/-/work_items/60
+  # https://gitlab.freedesktop.org/drm/xe/kernel/-/work_items/10013
+  38999bf668c0a5f394c46743d684ebbdad6f9c70
 )
 
 prepare() {
