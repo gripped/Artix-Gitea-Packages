@@ -1,0 +1,28 @@
+---
+version: 0.0.1.alpha.22-2
+pkgbase:
+  name: sqlite-dist
+  pkgdesc: CLI tool for packing and distributing pre-compiled SQLite extensions
+  pkgver: 0.0.1.alpha.22
+  pkgrel: 2
+  url: https://github.com/asg017/sqlite-dist
+  arch:
+    - x86_64
+  license:
+    - MIT
+    - Apache-2.0
+  makedepends:
+    - cargo
+    - git
+  depends:
+    - bzip2
+    - libgcc
+    - glibc
+    - zstd
+  source:
+    - git+https://github.com/asg017/sqlite-dist.git#tag=v0.0.1-alpha.22
+  sha512sums:
+    - SKIP
+pkgname:
+  - name: sqlite-dist
+# generated with artixpkg 0.40.1-1-any
