@@ -54,7 +54,6 @@ pkgbase:
     - sdl3
     - sdl3_ttf
     - sndio
-    - systemd-libs
     - wayland
   provides:
     - libfreerdp-client3.so
@@ -95,7 +94,6 @@ pkgname:
       - sdl3
       - sdl3_ttf
       - sndio
-      - systemd-libs
       - wayland
       - alsa-lib
       - libasound.so

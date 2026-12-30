@@ -33,7 +33,6 @@ depends=(
   sdl3
   sdl3_ttf
   sndio
-  systemd-libs
   wayland
 )
 makedepends=(
@@ -112,7 +111,6 @@ build() {
     -D WITH_SERVER=ON
     -D WITH_SERVER_CHANNELS=ON
     -D WITH_SWSCALE=ON
-    -D WITH_SYSTEMD=OFF
     -D WITH_VAAPI=ON
     -D WITH_VERBOSE_WINPR_ASSERT=OFF
     -D WITH_WAYLAND=ON
