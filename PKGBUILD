@@ -5,7 +5,7 @@
 # Contributor: Andy Weidenbaum <archbaum@gmail.com>
 
 pkgname=electrum
-pkgver=4.8.4
+pkgver=4.9.0
 pkgrel=1
 pkgdesc="Lightweight Bitcoin wallet"
 arch=('any')
@@ -45,7 +45,7 @@ optdepends=(
   # Moved to AUR - dead project/upstream
   # 'python-btchip: BTChip hardware wallet support'
   'python-cbor2: Jade hardware wallet support'
-  'python-hidapi: Digital Bitbox hardware wallet support'
+  'python-hidapi: Trezor, KeepKey, Ledger, Coldcard and BitBox02 hardware wallet support'
   'python-matplotlib: plot transaction history in graphical mode'
   'python-objgraph: memory leak debugging'
   'python-pycryptodomex: use PyCryptodome AES implementation instead of pyaes'
@@ -61,7 +61,7 @@ source=(
   "git+https://github.com/spesmilo/electrum-locale.git"
   "git+https://github.com/spesmilo/electrum-http.git"
 )
-b2sums=('63a1a012ed6c91f7463e2bc62ce995129a6cbdc2e0b138171d4f1aacc31382c3061ec9200cbb7f87899abf568b9e297413f9998668273aaaabb69f470245edab'
+b2sums=('33a7cf6b7bc0b99e57f805de2afd36119bf3f3a73245f4479d996a291b2a92c4c078d20ae08fb9bd3c27063c7ff3e0571347a84eb60b5639fdadb7c8ebb25035'
         'SKIP'
         'SKIP')
 validpgpkeys=(
