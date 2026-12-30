@@ -1,9 +1,9 @@
 ---
-version: 33.0.3-1
+version: 33.1.0-1
 pkgbase:
   name: obs-studio
   pkgdesc: Free, open source software for live streaming and recording
-  pkgver: 33.0.3
+  pkgver: 33.1.0
   pkgrel: 1
   url: https://obsproject.com
   arch:
@@ -18,9 +18,9 @@ pkgbase:
     - git
     - nlohmann-json
     - simde
-    - sndio
     - swig
     - uthash
+    - vst3sdk
     - websocketpp
   depends:
     - alsa-lib
@@ -66,22 +66,21 @@ pkgbase:
     - 'libva-intel-driver: hardware encoding for older Intel GPUs'
     - 'intel-media-driver: hardware encoding for recent Intel GPUs'
     - 'libva-mesa-driver: hardware encoding'
-    - 'sndio: Sndio input client'
     - 'v4l2loopback-dkms: virtual camera support'
     - 'xdg-desktop-portal-impl: Wayland window/screen capture'
   provides:
-    - obs-studio-plugin-browser=33.0.3
+    - obs-studio-plugin-browser=33.1.0
   conflicts:
     - obs-studio-plugin-browser
   replaces:
     - obs-studio-plugin-browser<=32.2.2
   source:
-    - obs-studio::git+https://github.com/obsproject/obs-studio#tag=33.0.3
+    - obs-studio::git+https://github.com/obsproject/obs-studio#tag=33.1.0
     - obs-studio-libdshowcapture::git+https://github.com/obsproject/libdshowcapture.git
     - obs-studio-obs-browser::git+https://github.com/obsproject/obs-browser.git
     - obs-studio-obs-websocket::git+https://github.com/obsproject/obs-websocket.git
   sha256sums:
-    - 00e29d0f4f9f43118740ee427068cd31b0314e88da2088f92e115fadbcfb3149
+    - a8ed6319acc346b3d0198e536a830f5bf7bbd57690b2842edf7bb6e3f361f008
     - SKIP
     - SKIP
     - SKIP
