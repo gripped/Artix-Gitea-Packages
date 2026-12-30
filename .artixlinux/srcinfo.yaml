@@ -1,0 +1,41 @@
+---
+version: 3.13.0-1
+pkgbase:
+  name: python-meteorjson
+  pkgdesc: Fast Python JSON library forked from orjson
+  pkgver: 3.13.0
+  pkgrel: 1
+  url: https://github.com/trailofbits/meteorjson
+  arch:
+    - x86_64
+  license:
+    - MPL-2.0
+    - Apache-2.0 OR MIT
+  checkdepends:
+    - gunicorn
+    - python-dateutil
+    - python-faker
+    - python-flask
+    - python-httpx
+    - python-numpy
+    - python-pandas
+    - python-pendulum
+    - python-psutil
+    - python-pytest
+    - python-pytz
+  makedepends:
+    - git
+    - maturin
+    - python-installer
+    - rust
+  depends:
+    - glibc
+    - libgcc
+    - python
+  source:
+    - git+https://github.com/trailofbits/meteorjson.git#tag=v3.13.0
+  sha512sums:
+    - 02f3ef6aba40bb8a055a1144ab6092f169d08b000d4553307bb3ccb61793ec43c79c77ebf383a323ceed17647c1156dede5ad0a994870f1c953465ff35f2a7bc
+pkgname:
+  - name: python-meteorjson
+# generated with artixpkg 0.40.1-1-any

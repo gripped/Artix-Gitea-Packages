@@ -1,0 +1,3 @@
+[python-meteorjson]
+source = "pypi"
+pypi = "meteorjson"
