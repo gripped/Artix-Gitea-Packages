@@ -3,8 +3,8 @@
 # Maintainer: Robin Candau <antiz@archlinux.org>
 
 pkgname=niri
-pkgver=26.04
-pkgrel=2
+pkgver=26.12
+pkgrel=1
 pkgdesc="A scrollable-tiling Wayland compositor"
 url="https://github.com/niri-wm/niri"
 arch=('x86_64')
@@ -13,6 +13,7 @@ depends=(
 	cairo
 	glib2
 	glibc
+	hicolor-icon-theme
 	libdisplay-info
 	libgcc
 	libinput
@@ -37,32 +38,25 @@ optdepends=(
 	"org.freedesktop.secrets: for apps to rely on secrets portal"
 	"swaybg: a suggested Wayland wallpaper tool"
 	"swaylock: a suggested Wayland screen locker"
+	"gnome-control-center:  for the global shortcuts portal"
 	"waybar: a suggested Wayland customizable desktop bar"
 	"xwayland-satellite: for running X11 apps in XWayland"
 	"xdg-desktop-portal-gtk: a suggested XDG desktop portal"
 	"xdg-desktop-portal-gnome: a XDG desktop portal required for screencasting"
 )
 provides=('wayland-compositor')
-source=("git+${url}.git#tag=v${pkgver}"
-	'switch_to_libdisplay-info-rs_0.4.0_fork.patch')
-sha512sums=('abd2a2e523ffebfc08b178d9e55cdb836216c570459e0d3b3cd6d792e3fbde187a14072d27a495317f23aad4630169797b523503855cff705aa9dccad46bdd44'
-            '2fbaa4cf7d6609006b29b532e8702ed65446c681abb98a30bf579da3c0a9a56320c6cedb8d50abdabf896db92cec837dbac28648048a7c4f692db2f45f5fcbcb')
-b2sums=('8249fffaa4bc22d198c5bc26c87c3c04dff80d1afda01a37aa79e9b754d5b92dc173debe251a242de0d96752205184f07e926699dae1cb70121eda8e7485ff51'
-        '47e5bb21e3aaf0330a28e3898c269c687911d3bdde58c07a484d2fc1b739fcf0aac2c1d034de379f5fd86369424cfa74de6a999bcc1a5b31ce8b3cc6384b8d5c')
+source=("git+${url}.git#tag=v${pkgver}")
+sha512sums=('77cee635c0559100b16835862f3a65e42f3de6bf37450c2357638bd5fbd57226f76f2de3c1e521950bf6f7890f733a9aa50254413b739e87ef84ba9e02f4c9a5')
+b2sums=('ea2bc1788a5cffd496e19beeb06a163fc5c619a1da01f59406bba4c46b569afeb7a41d170dee23952c05e5caf4b3f7a453b70a37310509884d37711757ab95dc')
 
 prepare() {
 	cd "${pkgname}"
-
-	# Patch to switch to a libdisplay-info-rs fork with support for libdisplay 0.4.0
-	# See https://github.com/Smithay/libdisplay-info-rs/issues/19#issuecomment-7752252866
-	# and https://github.com/niri-wm/niri/pull/4916
-  sed -i "s/niri-session/dbus-launch --exit-with-session niri --session/" resources/$pkgname.desktop
-	patch -Np1 -i "${srcdir}/switch_to_libdisplay-info-rs_0.4.0_fork.patch"
 
 	cargo fetch --locked --target "$(rustc --print host-tuple)"
 }
 
 build() {
+  sed -i "s/niri-session/dbus-launch --exit-with-session niri --session/" resources/$pkgname.desktop
 	cd "${pkgname}"
 
 	CFLAGS+=(' -ffat-lto-objects')
@@ -92,7 +86,9 @@ package() {
 
 	install -Dm 644 "resources/${pkgname}.desktop" "${pkgdir}/usr/share/wayland-sessions/${pkgname}.desktop"
 	install -Dm 644 "resources/${pkgname}-portals.conf" "${pkgdir}/usr/share/xdg-desktop-portal/${pkgname}-portals.conf"
-
+	install -Dm 644 "resources/${pkgname}.png" "${pkgdir}/usr/share/icons/hicolor/256x256/apps/${pkgname}.png"
+	install -Dm 644 "resources/${pkgname}.svg" "${pkgdir}/usr/share/icons/hicolor/scalable/apps/${pkgname}.svg"
+	install -Dm 644 resources/rs.bxt.niri.desktop "${pkgdir}/usr/share/applications/rs.bxt.niri.desktop"
 	install -Dm 644 resources/default-config.kdl "${pkgdir}/usr/share/doc/${pkgname}/default-config.kdl"
 	install -Dm 644 README.md "${pkgdir}/usr/share/doc/${pkgname}/README.md"
 

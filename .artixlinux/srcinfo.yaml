@@ -1,10 +1,10 @@
 ---
-version: 26.04-2
+version: 26.12-1
 pkgbase:
   name: niri
   pkgdesc: A scrollable-tiling Wayland compositor
-  pkgver: 26.04
-  pkgrel: 2
+  pkgver: 26.12
+  pkgrel: 1
   url: https://github.com/niri-wm/niri
   arch:
     - x86_64
@@ -18,6 +18,7 @@ pkgbase:
     - cairo
     - glib2
     - glibc
+    - hicolor-icon-theme
     - libdisplay-info
     - libgcc
     - libinput
@@ -36,6 +37,7 @@ pkgbase:
     - 'org.freedesktop.secrets: for apps to rely on secrets portal'
     - 'swaybg: a suggested Wayland wallpaper tool'
     - 'swaylock: a suggested Wayland screen locker'
+    - 'gnome-control-center:  for the global shortcuts portal'
     - 'waybar: a suggested Wayland customizable desktop bar'
     - 'xwayland-satellite: for running X11 apps in XWayland'
     - 'xdg-desktop-portal-gtk: a suggested XDG desktop portal'
@@ -43,14 +45,11 @@ pkgbase:
   provides:
     - wayland-compositor
   source:
-    - git+https://github.com/niri-wm/niri.git#tag=v26.04
-    - switch_to_libdisplay-info-rs_0.4.0_fork.patch
+    - git+https://github.com/niri-wm/niri.git#tag=v26.12
   sha512sums:
-    - abd2a2e523ffebfc08b178d9e55cdb836216c570459e0d3b3cd6d792e3fbde187a14072d27a495317f23aad4630169797b523503855cff705aa9dccad46bdd44
-    - 2fbaa4cf7d6609006b29b532e8702ed65446c681abb98a30bf579da3c0a9a56320c6cedb8d50abdabf896db92cec837dbac28648048a7c4f692db2f45f5fcbcb
+    - 77cee635c0559100b16835862f3a65e42f3de6bf37450c2357638bd5fbd57226f76f2de3c1e521950bf6f7890f733a9aa50254413b739e87ef84ba9e02f4c9a5
   b2sums:
-    - 8249fffaa4bc22d198c5bc26c87c3c04dff80d1afda01a37aa79e9b754d5b92dc173debe251a242de0d96752205184f07e926699dae1cb70121eda8e7485ff51
-    - 47e5bb21e3aaf0330a28e3898c269c687911d3bdde58c07a484d2fc1b739fcf0aac2c1d034de379f5fd86369424cfa74de6a999bcc1a5b31ce8b3cc6384b8d5c
+    - ea2bc1788a5cffd496e19beeb06a163fc5c619a1da01f59406bba4c46b569afeb7a41d170dee23952c05e5caf4b3f7a453b70a37310509884d37711757ab95dc
 pkgname:
   - name: niri
 # generated with artixpkg 0.40.1-1-any
