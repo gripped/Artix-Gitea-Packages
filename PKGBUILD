@@ -5,7 +5,7 @@ pkgname=(
   python-httpx2
   python-httpcore2
 )
-pkgver=2.14.0
+pkgver=2.15.0
 pkgrel=1
 pkgdesc="A next generation HTTP client for Python"
 arch=(any)
@@ -45,8 +45,8 @@ checkdepends=(
   uvicorn
 )
 source=("$pkgbase::git+$url#tag=v$pkgver")
-sha512sums=('e845bd9be252b0ced9a34dc876d22ae1a42377b23011cafe2e8de075629aa0567708168642fa540ba7fd71c73d47e32fa31a7e19d2c5cc34279e9480e52638b0')
-b2sums=('e0f5275e73300623e61860431876e9f51553ccfe0605acc63edbc3fdca2ac2360af2998d8451d1d2dcd11e59af6cd0ad580893dd024b931634ce9915656548a5')
+sha512sums=('5eb4daa07bbd4b2948ac4f9cd1fc028c7e4b64d3d55f29d41e263d579724e5a3100c766ce81ac325de7a0304849b57c376ebc93ee7defa44dd99d16d219a63b6')
+b2sums=('b684b09545b959ea4e746744b1d4a5b1aa2719d143519223fa353f961acc7b336b5e91e5eefd332ee90542d01a8ffac5788868a4ffd51f08c07dfae04c431a06')
 
 prepare() {
   cd $pkgbase
