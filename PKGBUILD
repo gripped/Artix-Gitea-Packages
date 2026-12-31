@@ -5,8 +5,8 @@
 # Contributor: Jakob Gahde <j5lx@fmail.co.uk>
 
 pkgname=dune
-pkgver=3.25.0
-pkgrel=2
+pkgver=3.26.0
+pkgrel=1
 pkgdesc="A composable build system for OCaml (formerly jbuilder)"
 arch=(x86_64)
 url="https://github.com/ocaml/dune"
@@ -16,7 +16,7 @@ makedepends=('git' 'ocaml-compiler-libs' 'ocaml-findlib')
 optdepends=()
 provides=('dune-configurator')
 source=("git+https://github.com/ocaml/dune.git#tag=${pkgver}")
-sha256sums=('4af89ce483c6df5d828d09d06dec8cc8f0f9077d1825305dc476f088fcd735c3')
+sha256sums=('5905a6480aacb89340417e3b2c3498338ed3b7b1b818b4f78bebd019b824a905')
 
 # Packages to install from the dune release
 _dune_release_pkgs=(
@@ -25,6 +25,7 @@ _dune_release_pkgs=(
     'dune-configurator'
     'dune-private-libs'
     'dune-rpc'
+    'dune-rules-plugin'
     'dune-site'
     'chrome-trace'
     'dyn'
