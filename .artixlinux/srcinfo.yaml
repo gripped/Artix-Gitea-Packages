@@ -1,9 +1,9 @@
 ---
-version: 9.3.3-1
+version: 9.5.0-1
 pkgbase:
   name: simdutf
   pkgdesc: Unicode routines (UTF8, UTF16, UTF32) and Base64
-  pkgver: 9.3.3
+  pkgver: 9.5.0
   pkgrel: 1
   url: https://simdutf.github.io/simdutf/
   arch:
@@ -20,9 +20,9 @@ pkgbase:
   provides:
     - libsimdutf.so
   source:
-    - git+https://github.com/simdutf/simdutf.git#tag=v9.3.3
+    - git+https://github.com/simdutf/simdutf.git#tag=v9.5.0
   sha256sums:
-    - 8184c35e36fb63e3ab80b44f023540a7caa29121ff9fc236fb17dba22c6b5a82
+    - 89ad1bbe6ebb099f6dfd666a7b7f18264cec2ba45072e026acdc23ebd94b09b4
 pkgname:
   - name: simdutf
 # generated with artixpkg 0.40.1-1-any
