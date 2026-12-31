@@ -8,7 +8,7 @@ pkgname=(
   libgit2-glib-docs
 )
 pkgver=1.2.1
-pkgrel=2
+pkgrel=3
 pkgdesc="GLib wrapper for libgit2"
 url="https://gitlab.gnome.org/GNOME/libgit2-glib"
 license=(LGPL-2.1-or-later)
@@ -26,9 +26,11 @@ makedepends=(
 source=(
   "git+$url.git#tag=v$pkgver"
   0001-Fix-definition-of-GGIT_VERSION_HEX.patch
+  0002-Compatibility-changes-for-libgit2-2.0.0.patch
 )
 b2sums=('2988b0b89c132779c1070887b8c11e004594667d5ec791834d9ab1fe5025260e7a02a6d77bc9e3e24f004dc0a5f614ed771b3b90b896ceeea41282c097ae551f'
-        '254fb23cdc66670582e6cf453bc8b8c7ee1a53a28a23969c5c08f65d83e1d9cbb34b6f3fef10ef010073e012a94faf2ba0561dab88380199ba0756398127515e')
+        '254fb23cdc66670582e6cf453bc8b8c7ee1a53a28a23969c5c08f65d83e1d9cbb34b6f3fef10ef010073e012a94faf2ba0561dab88380199ba0756398127515e'
+        '4f57239d9c44dfa5ac371919878f487aa7908d229a4ee60b52c786c16413ef469f1943cd0eebaca378f1f53315254efff6cfc72bbef8e55c4f007862c7879b74')
 
 _pick() {
   local p="$1" f d; shift
@@ -42,6 +44,7 @@ _pick() {
 
 prepare() {
   git -C $pkgname apply -3 ../0001-Fix-definition-of-GGIT_VERSION_HEX.patch
+  git -C $pkgname apply -3 ../0002-Compatibility-changes-for-libgit2-2.0.0.patch
 }
 
 build() {

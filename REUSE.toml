@@ -6,10 +6,13 @@ path = [
     "README.md",
     "keys/**",
     ".SRCINFO",
+    ".gitignore",
     ".nvchecker.toml",
     "*.install",
     "*.sysusers",
+    "*sysusers.conf",
     "*.tmpfiles",
+    "*tmpfiles.conf",
     "*.logrotate",
     "*.pam",
     "*.service",
@@ -23,7 +26,7 @@ SPDX-License-Identifier = "0BSD"
 
 [[annotations]]
 path = [
-    "0001-Fix-definition-of-GGIT_VERSION_HEX.patch",
+    "*.patch",
 ]
 SPDX-FileCopyrightText = "libgit2-glib contributors"
 SPDX-License-Identifier = "LGPL-2.1-or-later"
