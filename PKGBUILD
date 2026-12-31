@@ -9,7 +9,7 @@
 pkgname=lib32-libssh2
 _name=${pkgname#lib32-}
 pkgver=1.11.1
-pkgrel=6
+pkgrel=7
 pkgdesc="A library implementing the SSH2 protocol as defined by Internet Drafts (32-bit)"
 url="https://www.libssh2.org/"
 arch=('x86_64')
@@ -44,6 +44,8 @@ validpgpkeys=('27EDEAF22F3ABCEB50DB9A125CC908FDB71E12C2')   # Daniel Stenberg
 
 prepare() {
   cd ${_name}
+  # CVE-2026-35100: apply first so later transport.c edits do not block cherry-pick.
+  git cherry-pick -n 18c3a345520be0ec00194cd1401815574dbcb559
   patch -Np1 -i ../$_name-1.11.1-CVE-2025-15661.patch  # CVE-2025-15661
   git cherry-pick -n 256d04b60d80bf1190e96b0ad1e91b2174d744b1  # CVE-2026-7598
   git cherry-pick -n 17626857d20b3c9a1addfa45979dadcee1cd84a4  # CVE-2026-55199
