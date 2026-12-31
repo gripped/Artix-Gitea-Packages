@@ -13,9 +13,9 @@ repos:
     packages: []
     debug: []
   system-gremlins:
-    version: 20261230-1
+    version: 20261231-1
     packages:
-      - artix-mirrorlist-20261230-1-any.pkg.tar.zst
+      - artix-mirrorlist-20261231-1-any.pkg.tar.zst
     debug: []
   system:
     version: 20261119-1
