@@ -6,7 +6,7 @@
 # Contributor: lucke <lucke at o2 dot pl>
 
 pkgname=weechat
-pkgver=4.10.6
+pkgver=4.10.7
 pkgrel=1
 pkgdesc="Fast, light and extensible IRC client (curses UI)"
 arch=('x86_64')
@@ -33,9 +33,9 @@ optdepends=('enchant: spellchecker support'
             'ruby: support for ruby scripts'
             'tcl: support for tcl scripts')
 source=("https://www.weechat.org/files/src/${pkgname}-${pkgver}.tar.xz"{,.asc})
-sha512sums=('2fc1af1ca55766083385fd7a86ecfdc2e7bde063b6c500c1600849c0b5c196128cf912ece318b5b068ed66016e60785de2e0b59584ff196f77927833c629e8f5'
+sha512sums=('02907da9cd0f3558aa0047eaf32f15300baee558eb6f063e2d52275ae70510a5affa542af75ac3218d2801039c91a8dbaa8a4208a5e203fadcf8aae642ede9ec'
             'SKIP')
-b2sums=('aa9433c194f3239497482e52b8bbeaae85dbde98a77e6a8b8a33e82c4bc59dd8b2bf1b028e2fa261add6cb8e60139d0b6b32396814c9c15dc681f1323bc2ba92'
+b2sums=('c513cdaccbe59cf51f6513926fdf169e57e49500af18760e62267a02eb231a4d7a90249dfa5811fad1978bd2a5b7acfee6dd7c74ca0d83a015021f6ae942d28e'
         'SKIP')
 validpgpkeys=('A9AB5AB778FA5C3522FD0378F82F4B16DEC408F8') # WeeChat (signing key) <webmaster@weechat.org>
 
