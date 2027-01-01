@@ -6,8 +6,8 @@
 # Contributor: Link Dupont <link@subpop.net>
 
 pkgname=mpc
-pkgver=0.35
-pkgrel=2
+pkgver=0.36
+pkgrel=1
 pkgdesc="Minimalist command line interface to MPD"
 arch=(x86_64)
 url="https://www.musicpd.org/clients/mpc/"
@@ -20,9 +20,9 @@ makedepends=(
   rsync
 )
 source=(https://www.musicpd.org/download/$pkgname/${pkgver%.*}/$pkgname-$pkgver.tar.xz{,.sig})
-sha512sums=('be7ec268432eb8e34092d025e6a40379e83d54e5f87943beeb87ed8fe9db4c5c8261b09cc3230ada28300151382f97b1c2da45f54e8aad68af9946f484d0b28b'
+sha512sums=('1af77ab96c25e7f69afee544d4525d827faf6c67eb893132e0e1875dba999d34b8a5dfbb68efe29a8922ac83061aaaccf84bdd6da07ef3498e2965df0fb1580f'
             'SKIP')
-b2sums=('7e47d78b762b7334f5fec13897bdf11859310932371a55c189c4554b347f097852e5fa17be3df03d047fabcc60699a3b310d0aa395aadd96a5ebff009a2ddba0'
+b2sums=('18335d1b13d0ed934ca75d97b4824ca8d1e8722f229b349540a1103761c215921f4574b2e9cc6692df5bbfd92b526631a281490706a1a130312c325a9052b62f'
         'SKIP')
 validpgpkeys=('0392335A78083894A4301C43236E8A58C6DB4512') # Max Kellermann <max@blarg.de>
 
