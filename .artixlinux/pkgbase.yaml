@@ -1,11 +1,11 @@
 ---
 actions:
   addRepo: galaxy
-  removeRepo: world
-  triggersBuild: false
+  removeRepo: null
+  triggersBuild: true
   triggersRebuild: false
   triggersRepoAdd: true
-  triggersRepoRemove: true
+  triggersRepoRemove: false
   triggersNoCheck: false
 repos:
   system-goblins:
@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 20180706-5
+    version: 20270101-1
     packages:
-      - stubby-runit-20180706-5-any.pkg.tar.zst
+      - stubby-runit-20270101-1-any.pkg.tar.zst
     debug: []
 team: galaxy

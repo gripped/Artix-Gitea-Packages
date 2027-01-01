@@ -3,8 +3,8 @@
 _sed_args=(-e 's|/var/run|/run|g' -e 's|/usr/sbin|/usr/bin|g' -e 's|/opt/bin|/usr/bin|g' -e 's|/var/service|/run/runit/service|g' -e 's|/usr/libexec|/usr/lib|g')
 
 pkgname=stubby-runit
-pkgver=20180706
-pkgrel=5
+pkgver=20270101
+pkgrel=1
 pkgdesc="Runit service script for stubby"
 arch=('any')
 url="https://artixlinux.org"
@@ -16,7 +16,7 @@ groups=('runit-galaxy')
 provides=('init-stubby')
 conflicts=('init-stubby')
 source=("stubby.run")
-sha256sums=('c3652819d3b78036022ec89b805936a12647924fde6b49c928d601b31798ea06')
+sha256sums=('fdb8e9af582fbe40af373ec9c4247a178c48478be2ff31d8f2e2acb15255a6ee')
 
 _inst_logsv() {
     for file in run finish check; do

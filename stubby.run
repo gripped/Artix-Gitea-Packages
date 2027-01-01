@@ -1,2 +1,2 @@
 #!/bin/sh
-exec chpst -u stubby stubby
+exec chpst -u stubby stubby -C /etc/stubby/stubby.yml
