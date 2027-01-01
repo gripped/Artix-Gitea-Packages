@@ -6,10 +6,13 @@ path = [
     "README.md",
     "keys/**",
     ".SRCINFO",
+    ".gitignore",
     ".nvchecker.toml",
     "*.install",
     "*.sysusers",
+    "*sysusers.conf",
     "*.tmpfiles",
+    "*tmpfiles.conf",
     "*.logrotate",
     "*.pam",
     "*.service",
@@ -20,3 +23,13 @@ path = [
 ]
 SPDX-FileCopyrightText = "Arch Linux contributors"
 SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+    "fvwm3-locale.patch",
+    "fvwm3-prefix.patch",
+    "fvwm3-reference.patch",
+    "fvwm3-svg.patch",
+]
+SPDX-FileCopyrightText = "fvwm3 contributors"
+SPDX-License-Identifier = "GPL-2.0-or-later"

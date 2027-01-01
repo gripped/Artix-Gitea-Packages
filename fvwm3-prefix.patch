@@ -1,0 +1,23 @@
+From e16b72742d72a9e07df6b7b052d713fa070b50fc Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Ball=C3=B3=20Gy=C3=B6rgy?= <ballogyor@gmail.com>
+Date: Mon, 21 Dec 2026 03:24:41 +0100
+Subject: [PATCH] Don't remove dash from xdg_menu_prefix
+
+This fixes loading menu files that contains dash in their prefix name.
+---
+ bin/fvwm-menu-desktop.in | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/bin/fvwm-menu-desktop.in b/bin/fvwm-menu-desktop.in
+index 7c950f86f..eb84a5965 100644
+--- a/bin/fvwm-menu-desktop.in
++++ b/bin/fvwm-menu-desktop.in
+@@ -427,7 +427,7 @@ Standard output is a series Fvwm commands."""
+         if desktop == '':
+             # check if $XDG_MENU_PREFIX is set
+             if not xdg_menu_prefix == '':
+-                desktop = xdg_menu_prefix.replace('-', '').lower()
++                desktop = xdg_menu_prefix.lower()
+         
+         vprint("Parameters for creating menu list:")
+         vprint(" XDG_MENU_PREFIX:  \'%s\'" %xdg_menu_prefix)

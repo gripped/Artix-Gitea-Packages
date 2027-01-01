@@ -1,0 +1,22 @@
+From 62578e3181eb68071dc0376654e746edebb1f0f0 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Ball=C3=B3=20Gy=C3=B6rgy?= <ballogyor@gmail.com>
+Date: Mon, 21 Dec 2026 00:47:32 +0100
+Subject: [PATCH] Fix reference to filename in error message
+
+---
+ bin/fvwm-menu-desktop.in | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/bin/fvwm-menu-desktop.in b/bin/fvwm-menu-desktop.in
+index 7c950f86f..e45a3bd9f 100644
+--- a/bin/fvwm-menu-desktop.in
++++ b/bin/fvwm-menu-desktop.in
+@@ -119,7 +119,7 @@ class BaseIconScaleTool(object):
+         self.filename = filename
+ 
+     def _do_check(self):
+-        sys.stderr.write('Cannot find ImageMagick binaries or PIL module. Skipping scaling icon %s\n' % filename)
++        sys.stderr.write('Cannot find ImageMagick binaries or PIL module. Skipping scaling icon %s\n' % self.filename)
+         return True
+ 
+     def check_size(self):

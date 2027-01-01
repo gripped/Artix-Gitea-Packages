@@ -1,0 +1,28 @@
+From 62fe478f4c572d27f766025321d5668ff77898a3 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Ball=C3=B3=20Gy=C3=B6rgy?= <ballogyor@gmail.com>
+Date: Mon, 21 Dec 2026 01:13:18 +0100
+Subject: [PATCH] Fix SVG icons in application menus
+
+Check the existence of SVG icon files without the FVWM-specific
+size suffix, while preserving the suffix in the menu entry.
+---
+ bin/fvwm-menu-desktop.in | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+diff --git a/bin/fvwm-menu-desktop.in b/bin/fvwm-menu-desktop.in
+index 7c950f86f..a5c1f0e91 100644
+--- a/bin/fvwm-menu-desktop.in
++++ b/bin/fvwm-menu-desktop.in
+@@ -723,7 +723,11 @@ def printmenu(name, icon, command):
+     iconfile = ''
+     if IconScaleTool.enable_icon:
+         iconfile = geticonfile(icon) or getdefaulticonfile(command) or icon
+-        if not (iconfile == '' or iconfile == None) and os.path.isfile(iconfile):
++        iconpath = iconfile
++        if iconfile and iconfile.endswith(':%ix%i' % (size, size)):
++            iconpath = iconfile.rsplit(':', 1)[0]
++
++        if iconfile and os.path.isfile(iconpath):
+             iconfile = '%'+iconfile+'%'
+         else:
+             vprint(f"{iconfile} icon or default icon not found!")
