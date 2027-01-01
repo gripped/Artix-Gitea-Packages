@@ -1,7 +1,7 @@
 # Maintainer: Sl (Shahaf Levi) <arch@slsrepo.com>
 
 pkgname=sl-artixinstall
-pkgver=0.9.0.57
+pkgver=0.10.0.58
 pkgrel=1
 pkgdesc="Multi-init Artix edition of Arch Linux Installer TUI"
 arch=('any')
@@ -23,7 +23,7 @@ prepare() {
 }
 
 check() {
-  python3 -m py_compile "$srcdir/installer/sl-artixinstall"
+  python3 -m py_compile "$srcdir/isqnstaller/sl-artixinstall"
 }
 
 package() {
