@@ -2,17 +2,19 @@
 # Contributor: Mark Wagie
 
 pkgname=xdg-desktop-portal-xapp
-pkgver=1.1.3
-pkgrel=2
+pkgver=1.2.4
+pkgrel=1
 pkgdesc='A backend implementation for xdg-desktop-portal using GTK and various pieces of Cinnamon/MATE/Xfce4 infrastructure'
 arch=(x86_64)
 url='https://github.com/linuxmint/xdg-desktop-portal-xapp'
 license=(LGPL-2.1-or-later)
 depends=(
-  gcc-libs
+  cairo
+  gdk-pixbuf2
   glib2
   glibc
   gtk3
+  libgcc
   xapp
   xapp-symbolic-icons
   xdg-desktop-portal
@@ -25,7 +27,7 @@ makedepends=(
 )
 provides=(xdg-desktop-portal-impl)
 source=("git+https://github.com/linuxmint/xdg-desktop-portal-xapp.git#tag=$pkgver")
-b2sums=(a2b1623d741a00adc8519d7794de1e3b5887a5d03ea93bcd80865bc77c780630d29b306b2c32845c8e209e04f0c7fa38072c23da89f668717d797b3394bd7d70)
+b2sums=('cae2deb53647e814ff902cf229599d1b5004107e2158690a8d7a739140dcadb8680e8dc36fda3510495a7873dc774c8c2a94bb75416b4b919817edff66a0cf72')
 
 build() {
   artix-meson -D systemduserunitdir=/usr/lib/systemd $pkgname build

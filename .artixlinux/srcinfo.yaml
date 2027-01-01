@@ -1,10 +1,10 @@
 ---
-version: 1.1.3-2
+version: 1.2.4-1
 pkgbase:
   name: xdg-desktop-portal-xapp
   pkgdesc: A backend implementation for xdg-desktop-portal using GTK and various pieces of Cinnamon/MATE/Xfce4 infrastructure
-  pkgver: 1.1.3
-  pkgrel: 2
+  pkgver: 1.2.4
+  pkgrel: 1
   url: https://github.com/linuxmint/xdg-desktop-portal-xapp
   arch:
     - x86_64
@@ -15,10 +15,12 @@ pkgbase:
     - glib2-devel
     - meson
   depends:
-    - gcc-libs
+    - cairo
+    - gdk-pixbuf2
     - glib2
     - glibc
     - gtk3
+    - libgcc
     - xapp
     - xapp-symbolic-icons
     - xdg-desktop-portal
@@ -26,9 +28,9 @@ pkgbase:
   provides:
     - xdg-desktop-portal-impl
   source:
-    - git+https://github.com/linuxmint/xdg-desktop-portal-xapp.git#tag=1.1.3
+    - git+https://github.com/linuxmint/xdg-desktop-portal-xapp.git#tag=1.2.4
   b2sums:
-    - a2b1623d741a00adc8519d7794de1e3b5887a5d03ea93bcd80865bc77c780630d29b306b2c32845c8e209e04f0c7fa38072c23da89f668717d797b3394bd7d70
+    - cae2deb53647e814ff902cf229599d1b5004107e2158690a8d7a739140dcadb8680e8dc36fda3510495a7873dc774c8c2a94bb75416b4b919817edff66a0cf72
 pkgname:
   - name: xdg-desktop-portal-xapp
-# generated with artixpkg 0.37.4-1-any
+# generated with artixpkg 0.40.1-1-any
