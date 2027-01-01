@@ -23,7 +23,7 @@ prepare() {
 }
 
 check() {
-  python3 -m py_compile "$srcdir/isqnstaller/sl-artixinstall"
+  python3 -m py_compile "$srcdir/installer/sl-artixinstall"
 }
 
 package() {
