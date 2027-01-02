@@ -1,10 +1,10 @@
 ---
-version: 0.11.1-2
+version: 0.11.2-1
 pkgbase:
   name: greetd-tuigreet
   pkgdesc: A console UI greeter for greetd
-  pkgver: 0.11.1
-  pkgrel: 2
+  pkgver: 0.11.2
+  pkgrel: 1
   url: https://github.com/tuigreet/tuigreet
   arch:
     - x86_64
@@ -33,10 +33,10 @@ pkgbase:
   backup:
     - etc/tuigreet/config.toml
   source:
-    - https://github.com/tuigreet/tuigreet/archive/0.11.1/tuigreet-0.11.1.tar.gz
+    - https://github.com/tuigreet/tuigreet/archive/0.11.2/tuigreet-0.11.2.tar.gz
     - tuigreet.tmpfiles
   sha256sums:
-    - 7d643ba224c40c6a63f9462a826630543071aea08e732ccd2e880bcd80d939e8
+    - e8b422ae7b32c3e82b2610664fea549b3148a7e661f4ae3b89b9a36eea1be8a9
     - 8f83aee7874aab5d06981a1d1cd05df906368a79dbca90d157a33a2f023b67d3
 pkgname:
   - name: greetd-tuigreet
@@ -45,4 +45,4 @@ pkgname:
       - greetd
       - libgcc
       - libgcc_s.so
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
