@@ -1,0 +1,41 @@
+---
+version: 3.2.4-1
+pkgbase:
+  name: fpc
+  pkgdesc: Free Pascal Compiler, Turbo Pascal 7.0 and Delphi compatible.
+  pkgver: 3.2.4
+  pkgrel: 1
+  url: http://www.freepascal.org/
+  arch:
+    - x86_64
+  license:
+    - GPL-2.0-or-later
+    - LGPL-2.1-or-later
+    - LicenseRef-FPC-COPYING
+  makedepends:
+    - fpc
+  depends:
+    - ncurses
+    - zlib
+    - expat
+    - binutils
+    - make
+  options:
+    - zipman
+    - libtool
+    - staticlibs
+  backup:
+    - etc/fpc.cfg
+    - etc/fppkg.cfg
+    - etc/fppkg/default
+  source:
+    - https://downloads.sourceforge.net/project/freepascal/Source/3.2.4/fpcbuild-3.2.4.source.tar.gz
+    - honor_SOURCE_DATE_EPOCH_in_date.patch
+    - prevent_date_in_fpcdocs.patch
+  sha512sums:
+    - 4a602fb90e8e180900535c428dd8cf0195eaf58bf633ad7842a45ab41ea2a4995218cafa7adb335178a7406079a178d2ac96605bd219a431e1649593394e48ff
+    - a2261628760e85fc0a8f427b56b6054b9bd2b3641bd5c1a9e757a4d0c307162c8cce84c4623789606bddf14f4a010fd6f3020c38928d8e8825b05e6f7e390fa1
+    - 26c036ba37982881ce9ae318e32b0ccdda54a6e477dbb54953b2f64dec2ff5a484282558da821d8ec43d7616593d8482813b42623acc7b4655f739b82aa3834f
+pkgname:
+  - name: fpc
+# generated with artixpkg 0.40.1-1-any
