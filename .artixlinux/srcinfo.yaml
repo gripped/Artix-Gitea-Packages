@@ -1,10 +1,10 @@
 ---
-version: 1.31.0-1.1
+version: 1.33.3-1
 pkgbase:
   name: limine-snapper-sync
   pkgdesc: Integrates Limine boot entries with Snapper snapshots.
-  pkgver: 1.31.0
-  pkgrel: 1.1
+  pkgver: 1.33.3
+  pkgrel: 1
   url: https://gitlab.com/Zesko/limine-snapper-sync
   arch:
     - x86_64
@@ -12,34 +12,37 @@ pkgbase:
   license:
     - GPL3
   makedepends:
+    - git
     - gradle
+    - gettext
   depends:
     - bash
-    - inotify-tools
     - limine
     - snapper
     - btrfs-progs
     - libnotify
   optdepends:
-    - 'limine-dracut-support: Automates kernel installation/removal and Limine boot entry management.'
     - 'limine-mkinitcpio-hook: Automates kernel installation/removal and Limine boot entry management.'
     - 'inotify-tools: Monitors when snapshots are created or deleted.'
     - 'rsync: Alternative method for restoring snapshots.'
     - 'b3sum: Fast Blake3 hash function to prevent duplication.'
     - 'xxhash: Fast hashing utility for deduplication with shorter hashes.'
+  conflicts:
+    - limine-snapper-cli
+    - limine-snapper-sync-git
   options:
     - '!debug'
     - '!strip'
   backup:
     - etc/limine-snapper-sync.conf
   source:
-    - https://gitlab.com/Zesko/limine-snapper-sync/-/archive/1.31.0/limine-snapper-sync-1.31.0.tar.gz
-    - https://github.com/graalvm/graalvm-ce-builds/releases/download/jdk-25.0.2/graalvm-community-jdk-25.0.2_linux-x64_bin.tar.gz
+    - limine-snapper-sync::git+https://gitlab.com/Zesko/limine-snapper-sync.git#tag=1.33.3
+    - https://github.com/graalvm/graalvm-ce-builds/releases/download/graal-25.6.5.1/graalvm-community-jdk-25i6-25.0.5.1_linux-x64_bin.tar.gz
     - syslog-watch-command.patch
   sha256sums:
-    - d7424c11e3dbd80ad771a5562a77c61a60551d07d36c60d1ab15dc278710fb45
-    - e0be791c8fda4d03b6b0a0cb824fef3149736170057b3a515252b44419606af0
+    - 93e567ebf39f07295c3767647a9813f112d3d62530a35547b9e385ac2576018c
+    - d792848db26f1602f0a5cf2cd9279d9a652d32ab450d891ce616c9ca67e359d0
     - 9a971662b33208734513af8ed40fe867d1119a78a2dda7105dae708b1e42ec03
 pkgname:
   - name: limine-snapper-sync
-# generated with artixpkg 0.38.5-1-any
+# generated with artixpkg 0.40.1-1-any
