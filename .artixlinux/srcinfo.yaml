@@ -1,9 +1,9 @@
 ---
-version: 0.18.3-1
+version: 0.18.4-1
 pkgbase:
   name: hotdoc
   pkgdesc: The tastiest API documentation system
-  pkgver: 0.18.3
+  pkgver: 0.18.4
   pkgrel: 1
   url: https://github.com/hotdoc/hotdoc
   arch:
@@ -40,15 +40,15 @@ pkgbase:
     - 'clang: for the C extension'
     - 'llvm: for the C extension'
   source:
-    - git+https://github.com/hotdoc/hotdoc#tag=0.18.3
+    - git+https://github.com/hotdoc/hotdoc#tag=0.18.4
     - hotdoc-cmark::git+https://github.com/MathieuDuponchelle/cmark
     - hotdoc-prism::git+https://github.com/PrismJS/prism
     - hotdoc-hotdoc_bootstrap_theme::git+https://github.com/hotdoc/hotdoc_bootstrap_theme
   b2sums:
-    - 71d28da16934a9adaf2e8eda658842e296c75e5728393947ae2f88c18608112323e3e5bd409209b29f7f5944a64a8a2a4bd41eb48ec2ae4959cc4a46f23cd53b
+    - bcee88ca3d584e6024a483c3ae6546cc19aec1b7ef4c0876676eae16e90cff7b8ee981518f0936fa49eaaade12c26a220c042b6db6707ea5c812d82a295198f9
     - SKIP
     - SKIP
     - SKIP
 pkgname:
   - name: hotdoc
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any

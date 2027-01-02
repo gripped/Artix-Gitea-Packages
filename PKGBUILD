@@ -2,7 +2,7 @@
 # Contributor: Eli Schwartz <eschwartz@archlinux.org>
 
 pkgname=hotdoc
-pkgver=0.18.3
+pkgver=0.18.4
 pkgrel=1
 pkgdesc="The tastiest API documentation system"
 arch=(x86_64)
@@ -46,7 +46,7 @@ source=(
   "$pkgname-prism::git+https://github.com/PrismJS/prism"
   "$pkgname-hotdoc_bootstrap_theme::git+https://github.com/hotdoc/hotdoc_bootstrap_theme"
 )
-b2sums=('71d28da16934a9adaf2e8eda658842e296c75e5728393947ae2f88c18608112323e3e5bd409209b29f7f5944a64a8a2a4bd41eb48ec2ae4959cc4a46f23cd53b'
+b2sums=('bcee88ca3d584e6024a483c3ae6546cc19aec1b7ef4c0876676eae16e90cff7b8ee981518f0936fa49eaaade12c26a220c042b6db6707ea5c812d82a295198f9'
         'SKIP'
         'SKIP'
         'SKIP')
@@ -58,9 +58,6 @@ prepare() {
   git config submodule.hotdoc/extensions/syntax_highlighting/prism.url ../$pkgname-prism
   git config submodule.hotdoc/hotdoc_bootstrap_theme.url ../$pkgname-hotdoc_bootstrap_theme
   git -c protocol.file.allow=always submodule update
-
-  # Fix theme CSS dependency tracking with Meson >= 1.12
-  git -C hotdoc/hotdoc_bootstrap_theme cherry-pick -n 551472db5280128c1666d5b862d31f6f76c92d00
 
   # Place submodules in subprojects/ so meson doesn't clone them
   cp -a cmark subprojects/cmark
