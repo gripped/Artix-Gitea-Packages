@@ -30,7 +30,7 @@ backup=(etc/limine-snapper-sync.conf)
 conflicts=('limine-snapper-cli' 'limine-snapper-sync-git')
 sha256sums=('93e567ebf39f07295c3767647a9813f112d3d62530a35547b9e385ac2576018c'
             'd792848db26f1602f0a5cf2cd9279d9a652d32ab450d891ce616c9ca67e359d0'
-            '9a971662b33208734513af8ed40fe867d1119a78a2dda7105dae708b1e42ec03')
+            '32ba9b25276723d9c74f225529475d50db283be568d5acaee542e052033a0dc6')
 
 prepare() {
 	[[ -d "${_graalvm_version}" ]] && rm -rf "${_graalvm_version}"
@@ -39,7 +39,7 @@ prepare() {
 		echo "Error: "${_graalvm_version}"/bin/javac not found." >&2
 		return 1
 	fi
-        cd $pkgname-$pkgver
+        cd "$srcdir/${pkgname}"
         patch -Np1 -i ../syslog-watch-command.patch
 }
 
@@ -54,6 +54,8 @@ build() {
 package() {
 	cd "$srcdir/${pkgname}"
 	local src="install/arch-linux"
+
+        rm -r "$src/usr/lib/systemd"
 
 	# directories
 	install -dm 755 \

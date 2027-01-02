@@ -1,6 +1,6 @@
---- a/install/arch-linux/usr/bin/limine-snapper-notify	2026-07-03 10:27:58.875810137 +0200
-+++ b/install/arch-linux/usr/bin/limine-snapper-notify	2026-07-03 10:43:37.273490931 +0200
-@@ -92,7 +92,7 @@
+--- a/install/arch-linux/usr/bin/limine-snapper-notify	2027-01-02 10:36:22.562709827 +0100
++++ b/install/arch-linux/usr/bin/limine-snapper-notify	2027-01-02 10:35:02.502922790 +0100
+@@ -97,7 +97,7 @@
  		# Store last notification state
  		last_notify_time=$(date +%s)
  
@@ -9,12 +9,12 @@
  }
  
  # Main logic
-@@ -101,9 +101,18 @@
+@@ -107,9 +107,18 @@
  	exit 1
  fi
  
 -if ! command -v journalctl &>/dev/null; then
--	echo -e "journalctl is not installed." >&2
+-	echo -e $"journalctl is not installed." >&2
 -	exit 0
 +if [ -f /usr/bin/metalog ] ; then
 +  logfile="/var/log/everything/current"
