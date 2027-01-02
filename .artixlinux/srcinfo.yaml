@@ -1,0 +1,22 @@
+---
+version: 3.2.4-1
+pkgbase:
+  name: fpc-src
+  pkgdesc: Sources for the FreePascal compiler (required by the Lazarus IDE)
+  pkgver: 3.2.4
+  pkgrel: 1
+  url: https://www.freepascal.org/
+  arch:
+    - any
+  license:
+    - GPL
+  options:
+    - '!strip'
+    - staticlibs
+  source:
+    - https://downloads.sourceforge.net/project/freepascal/Source/3.2.4/fpcbuild-3.2.4.source.tar.gz
+  sha512sums:
+    - 4a602fb90e8e180900535c428dd8cf0195eaf58bf633ad7842a45ab41ea2a4995218cafa7adb335178a7406079a178d2ac96605bd219a431e1649593394e48ff
+pkgname:
+  - name: fpc-src
+# generated with artixpkg 0.40.1-1-any
