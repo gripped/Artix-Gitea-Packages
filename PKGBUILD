@@ -6,7 +6,7 @@ pkgbase=lazarus
 pkgname=('lazarus' 'lazarus-qt5' 'lazarus-qt6')
 _lazarus_tag=4_8
 pkgver=4.8
-pkgrel=1
+pkgrel=3
 url='http://www.lazarus.freepascal.org/'
 license=('GPL-2.0-or-later' 'LGPL-2.1-or-later' 'MPL-1.1')
 arch=('x86_64')
@@ -33,7 +33,8 @@ build() {
 
 package_lazarus() {
   pkgdesc='Delphi-like IDE for FreePascal common files'
-  depends=('fpc' 'fpc-src' 'gdb')
+  fpcver=$(pacman -Q fpc | grep -oP '[\d.]{3,}')
+  depends=("fpc=$fpcver" "fpc-src=$fpcver" 'gdb')
   optdepends=(
     'perl: to run some scripts in the tools directory'
     'qt5pas: to compile Qt5 apps'
