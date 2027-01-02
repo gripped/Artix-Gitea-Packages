@@ -2,7 +2,7 @@
 # Contributor: Mark Wagie <mark dot wagie at proton dot me>
 
 pkgname=fastfetch
-pkgver=2.73.1
+pkgver=2.74.0
 pkgrel=1
 pkgdesc="A feature-rich and performance oriented neofetch like system information tool"
 url="https://github.com/fastfetch-cli/fastfetch"
@@ -31,7 +31,7 @@ optdepends=('chafa: Image output as ascii art'
             'vulkan-icd-loader: Vulkan module & fallback for GPU output'
             'zlib: Faster image output when using kitty graphics protocol')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('56c00419319b5d5ea33c927da7977c08fcbf52e4a330d83cbd146d653482d71e')
+sha256sums=('a76d0c15d394115c313d00bc42a3ff4bb30dd3a8752230e348fd8b276c4263a0')
 
 build() {
 	cmake -B build -S "${pkgname}-${pkgver}" \
